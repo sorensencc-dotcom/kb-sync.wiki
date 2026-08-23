@@ -1,0 +1,14 @@
+---
+title: "ObsidianKbSyncNightlyRun20260719"
+category: "wiki"
+status: "active"
+citations: ["obsidian-kb-sync-nightly-run-2026-07-19.md"]
+---
+
+# ObsidianKbSyncNightlyRun20260719
+
+## Summary
+Synthesized documentation node for obsidian-kb-sync-nightly-run-2026-07-19.md
+
+## Source Citations
+- Staged: `obsidian-kb-sync-nightly-run-2026-07-19.md`
