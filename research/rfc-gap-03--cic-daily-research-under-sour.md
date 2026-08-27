@@ -4,25 +4,25 @@ category: "research"
 topic: "rfc-gap-03--cic-daily-research-under-sour"
 gap_id: "GAP-03"
 status: "draft"
-created_at: "2026-08-26T21:48:24.757Z"
+created_at: "2026-08-27T03:17:41.419Z"
 expansion_method: "heuristic"
-citations: ["docs/kb/notebooklm-sync/authentication.md","docs/kb/notebooklm-sync/architecture.md","wiki/concepts/trm-closed-loop-research.md"]
+citations: ["wiki/research/rfc-gap-03--cic-daily-research-under-sour.md","trm-research-gaps.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md"]
 ---
 
 # RFC: GAP-03 - **CIC - Daily Research (under-sourced)**
 
 ## 1. Problem Statement & Context
-A close look at your primary oral histories, declassified records, and internal research files reveals several major claims that are either **single-s)
+A close look at your primary oral histories, declassified records, and internal research files reveals several major claims that are either **single-s))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base:
 
-- **authentication** (`docs/kb/notebooklm-sync/authentication.md`):
-  > ...in your local `.env` file.  ## Vault Integration & Security Under Rewrite Labs security guidelines: - **Zero-Commit**: Never commit credentials to Git history. The `.env` file is git-ignored by default. - **Vault Sourcing**: In...
-- **architecture** (`docs/kb/notebooklm-sync/architecture.md`):
-  > ...A single consolidated text file containing all codebases with file delimiters. This avoids NotebookLM's 50-source limit and ensures a clean retrieval target. 4. **NotebookLM MCP / CLI**: The bridge that programmatically...
-- **trm-closed-loop-research** (`wiki/concepts/trm-closed-loop-research.md`):
-  > ...sync-pipeline|Deterministic Sync Pipeline - kb-sync/concepts/immutable-staging|Immutable Staging - kb-sync/concepts/local-context-cache|Local SQLite Context Cache  ## Source Citations - Staged: `wiki/concepts/trm-closed-loop-research.md`
+- **rfc-gap-03--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03--cic-daily-research-under-sour.md`):
+  > ...CIC - Daily Research under-sourced**  ## 1. Problem Statement & Context A close look at your primary oral histories, declassified records, and internal research files reveals several major claims that are either **single-s...
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`):
+  > ...CIC - Daily Research under-sourced**: A close look at your primary oral histories, declassified records, and internal research files reveals several major claims that are either **single-s Drafted: RFCwiki/research...
+- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`):
+  > ...GAP-04 - **CIC - Daily Research open-contradictions**  ## 1. Problem Statement & Context Cross-referencing the primary dictated oral histories, declassified Foreign Claims Settlement Commission FCSC records, and private family papers rev  ## 2. Evidence...
 
 ## 3. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.

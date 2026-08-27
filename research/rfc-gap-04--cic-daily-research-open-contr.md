@@ -4,25 +4,25 @@ category: "research"
 topic: "rfc-gap-04--cic-daily-research-open-contr"
 gap_id: "GAP-04"
 status: "draft"
-created_at: "2026-08-26T21:48:24.758Z"
+created_at: "2026-08-27T03:17:41.421Z"
 expansion_method: "heuristic"
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-02-cross-platform-path-normalizat.md","docs/kb/notebooklm-sync/architecture.md"]
+citations: ["wiki/research/rfc-gap-04--cic-daily-research-open-contr.md","trm-research-gaps.md","wiki/research/rfc-gap-03--cic-daily-research-under-sour.md"]
 ---
 
 # RFC: GAP-04 - **CIC - Daily Research (open-contradictions)**
 
 ## 1. Problem Statement & Context
-Cross-referencing the primary dictated oral histories, declassified Foreign Claims Settlement Commission (FCSC) records, and private family papers rev)
+Cross-referencing the primary dictated oral histories, declassified Foreign Claims Settlement Commission (FCSC) records, and private family papers rev))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base:
 
-- **trm-research-gaps** (`trm-research-gaps.md`):
-  > # Topic Research Matrix: Research & Conformance Gaps  This document tracks unresolved research questions, protocol edge cases, and architectural open items across the ecosystem. The automated TRM Gap Triage agent cross-references these items...
-- **rfc-gap-02-cross-platform-path-normalizat** (`wiki/research/rfc-gap-02-cross-platform-path-normalizat.md`):
-  > ...GAP-02 - Cross-platform path normalization for Windows and POSIX vault roots" category: "research" topic: "rfc-gap-02-cross-platform-path-normalizat" gap_id: "GAP-02" status: "draft" created_at: "2026-08...
-- **architecture** (`docs/kb/notebooklm-sync/architecture.md`):
-  > ...Architecture  This document describes the architectural layout and component flow for the deterministic synchronization loop between the Rewrite Labs / CIC monorepo and Google NotebookLM.  ## Component Topology  The Ingestion loop connects our filesystem...
+- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`):
+  > ...GAP-04 - **CIC - Daily Research open-contradictions**  ## 1. Problem Statement & Context Cross-referencing the primary dictated oral histories, declassified Foreign Claims Settlement Commission FCSC records, and private family papers rev  ## 2. Evidence...
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`):
+  > ...cic-daily-research-under-sour.md  - / GAP-04 **CIC - Daily Research open-contradictions**: Cross-referencing the primary dictated oral histories, declassified Foreign Claims Settlement Commission FCSC records, and private family papers rev...
+- **rfc-gap-03--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03--cic-daily-research-under-sour.md`):
+  > ...GAP-03 - **CIC - Daily Research under-sourced**  ## 1. Problem Statement & Context A close look at your primary oral histories, declassified records, and internal research files reveals several major claims that are either...
 
 ## 3. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.

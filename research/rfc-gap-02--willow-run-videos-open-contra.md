@@ -4,25 +4,25 @@ category: "research"
 topic: "rfc-gap-02--willow-run-videos-open-contra"
 gap_id: "GAP-02"
 status: "draft"
-created_at: "2026-08-26T21:48:24.762Z"
+created_at: "2026-08-27T03:17:41.425Z"
 expansion_method: "heuristic"
-citations: ["docs/kb/notebooklm-sync/error-boundaries.md","docs/kb/notebooklm-sync/architecture.md","wiki/research/rfc-gap-01-fail-soft-recovery-during-conc.md"]
+citations: ["wiki/research/rfc-gap-02--willow-run-videos-open-contra.md","trm-research-gaps.md","wiki/research/.catalog.json"]
 ---
 
 # RFC: GAP-02 - **Willow Run Videos (open-contradictions)**
 
 ## 1. Problem Statement & Context
-No source found for the 1943 production date.)))))))))
+No source found for the 1943 production date.))))))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base:
 
-- **error-boundaries** (`docs/kb/notebooklm-sync/error-boundaries.md`):
-  > ...Obtain the target Notebook ID from the NotebookLM URL e.g. `https://notebooklm.google.com/notebook/<id>` and set `NOTEBOOK_ID` in `.env`.  ### 3. CLI Binary Not Found - **Symptom**: Script logs `Skipping...
-- **architecture** (`docs/kb/notebooklm-sync/architecture.md`):
-  > ...This avoids NotebookLM's 50-source limit and ensures a clean retrieval target. 4. **NotebookLM MCP / CLI**: The bridge that programmatically invokes the Google NotebookLM backend to purge old sources and upload...
-- **rfc-gap-01-fail-soft-recovery-during-conc** (`wiki/research/rfc-gap-01-fail-soft-recovery-during-conc.md`):
-  > ...MATCH-orchestration.md  ## Source Citations - Staged: `wiki/concepts/fail-soft... - **operator-rules** `docs/kb/notebooklm-sync/operator-rules.md`:   > ...The nightly edge-node evaluation runner also executes this...
+- **rfc-gap-02--willow-run-videos-open-contra** (`wiki/research/rfc-gap-02--willow-run-videos-open-contra.md`):
+  > ...GAP-02 - **Willow Run Videos open-contradictions**  ## 1. Problem Statement & Context No source found for the 1943 production date.  ## 2. Evidence Grounding & Cache Findings The following related context nodes were retrieved from...
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`):
+  > ...Some other answer. Drafted: RFCwiki/research/rfc-gap-01--willow-run-videos-under-sourc.md  - / GAP-02 **Willow Run Videos open-contradictions**: No source found for the 1943 production date. Drafted...
+- **-catalog** (`wiki/research/.catalog.json`):
+  > ...0       }     },     {       "file": "C:\\dev\\kb-sync\\wiki\\research\\rfc-gap-02--willow-run-videos-open-contra.md",       "title": "RFC: GAP-02 - **Willow Run Videos open-contradictions**",       "description": null,       "tags": ,       "author": null,       "date...
 
 ## 3. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.

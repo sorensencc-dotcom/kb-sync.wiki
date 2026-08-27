@@ -4,25 +4,25 @@ category: "research"
 topic: "rfc-gap-01--cic-daily-research-follow-up"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-08-26T21:48:24.753Z"
+created_at: "2026-08-27T03:17:41.414Z"
 expansion_method: "heuristic"
-citations: ["docs/kb/notebooklm-sync/authentication.md","wiki/research/rfc-gap-01-fail-soft-recovery-during-conc.md","docs/kb/notebooklm-sync/architecture.md"]
+citations: ["wiki/research/rfc-gap-01--cic-daily-research-follow-up.md","trm-research-gaps.md","wiki/research/rfc-gap-03--cic-daily-research-under-sour.md"]
 ---
 
 # RFC: GAP-01 - **CIC - Daily Research (follow-up)**
 
 ## 1. Problem Statement & Context
-To secure a bulletproof foundation for both your **historical documentary** and the **legal asset recovery strategy**, future research should systemat)
+To secure a bulletproof foundation for both your **historical documentary** and the **legal asset recovery strategy**, future research should systemat))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base:
 
-- **authentication** (`docs/kb/notebooklm-sync/authentication.md`):
-  > ...Copy the complete cookie string and paste it as `NOTEBOOKLM_COOKIE` in your local `.env` file.  ## Vault Integration & Security Under Rewrite Labs security guidelines: - **Zero-Commit**: Never commit credentials to Git history...
-- **rfc-gap-01-fail-soft-recovery-during-conc** (`wiki/research/rfc-gap-01-fail-soft-recovery-during-conc.md`):
-  > ...GAP-01 - Fail-soft recovery during concurrent WebSocket packet collision" category: "research" topic: "rfc-gap-01-fail-soft-recovery-during-conc" gap_id: "GAP-01" status: "draft" created_at: "2026-08-21T21...
-- **architecture** (`docs/kb/notebooklm-sync/architecture.md`):
-  > ...loop between the Rewrite Labs / CIC monorepo and Google NotebookLM.  ## Component Topology  The Ingestion loop connects our filesystem state directly to our NotebookLM instances using the following flow:  ``` Local Codebase ──> pyragify ──> Combined...
+- **rfc-gap-01--cic-daily-research-follow-up** (`wiki/research/rfc-gap-01--cic-daily-research-follow-up.md`):
+  > ...GAP-01 - **CIC - Daily Research follow-up**  ## 1. Problem Statement & Context To secure a bulletproof foundation for both your **historical documentary** and the **legal asset recovery strategy**, future research should systemat  ## 2...
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`):
+  > ...To secure a bulletproof foundation for both your **historical documentary** and the **legal asset recovery strategy**, future research should systemat Drafted: RFCwiki/research/rfc-gap-01--cic-daily-research-follow-up...
+- **rfc-gap-03--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03--cic-daily-research-under-sour.md`):
+  > ...GAP-03 - **CIC - Daily Research under-sourced**  ## 1. Problem Statement & Context A close look at your primary oral histories, declassified records, and internal research files reveals several major claims that are either...
 
 ## 3. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.
