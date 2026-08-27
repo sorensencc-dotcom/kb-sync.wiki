@@ -1,0 +1,14 @@
+---
+title: "WikiEntitiesCleanupStagingArchivesMjs"
+category: "wiki"
+status: "active"
+citations: ["wiki/entities/cleanup-staging-archives.mjs.md"]
+---
+
+# WikiEntitiesCleanupStagingArchivesMjs
+
+## Summary
+Synthesized documentation node for wiki/entities/cleanup-staging-archives.mjs.md
+
+## Source Citations
+- Staged: `wiki/entities/cleanup-staging-archives.mjs.md`
