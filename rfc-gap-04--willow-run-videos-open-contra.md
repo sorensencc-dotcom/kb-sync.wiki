@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-04--willow-run-videos-open-contra"
 gap_id: "GAP-04"
 status: "draft"
-created_at: "2026-08-27T12:24:02.561Z"
+created_at: "2026-08-28T15:16:19.456Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-04--willow-run-videos-open-contra.md","trm-research-gaps.md","wiki/research/rfc-gap-02--willow-run-videos-open-contra.md"]
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-04--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-02--the-sorensen-photographic-arc.md"]
 ---
 
 # RFC: GAP-04 - **Willow Run Videos (open-contradictions)**
 
 ## 1. Problem Statement & Context
-### **The Aircraft Mismatch: B-17 Flying Fortress vs. B-24 Liberator** The most glaring, irreconcilable contradiction across your video transcripts is)))))
+Based on **The Sorensen Records** [1] and your newly imported **Research Report on the L-Bend** [2], we now have the primary source evidence to **defi))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-04--willow-run-videos-open-contra** (`wiki/research/rfc-gap-04--willow-run-videos-open-contra.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-04--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-04--cic-reddit-open-contradiction.md`) [lexical_only]:
   > 
-- **rfc-gap-02--willow-run-videos-open-contra** (`wiki/research/rfc-gap-02--willow-run-videos-open-contra.md`) [vector_only]:
-  > --- title: "RFC: GAP-02 - **Willow Run Videos open-contradictions**" category: "research" topic: "rfc-gap-02--willow-run-videos-open-contra" gap_id: "GAP-02" status: "draft" created_at: "2026-08-27T03:17:41.425Z" expansion_method: "heuristic" citatio
+- **rfc-gap-02--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-02--the-sorensen-photographic-arc.md`) [vector_only]:
+  > --- title: "RFC: GAP-02 - **The Sorensen Photographic Archive" category: "research" topic: "rfc-gap-02--the-sorensen-photographic-arc" gap_id: "GAP-02" status: "draft" created_at: "2026-08-28T00:18:48.385Z" expansion_method: "heuristic" retrieval_mod
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

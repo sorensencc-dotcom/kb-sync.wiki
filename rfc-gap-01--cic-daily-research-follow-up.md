@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-01--cic-daily-research-follow-up"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-08-27T12:24:12.167Z"
+created_at: "2026-08-28T15:16:19.456Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01--cic-daily-research-follow-up.md","wiki/research/rfc-gap-01--willow-run-videos-follow-up.md","wiki/research/rfc-gap-01--cast-iron-charlie-research-lo.md"]
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-01--cic-daily-research-follow-up.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md"]
 ---
 
 # RFC: GAP-01 - **CIC - Daily Research (follow-up)**
 
 ## 1. Problem Statement & Context
-To secure a bulletproof foundation for both your **historical documentary** and the **legal asset recovery strategy**, future research should systemat)))))))))))
+To push your documentary and legal asset recovery efforts to a professional finish, you need to turn the **unresolved contradictions** and **under-cor)))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+  > 
 - **rfc-gap-01--cic-daily-research-follow-up** (`wiki/research/rfc-gap-01--cic-daily-research-follow-up.md`) [hybrid]:
   > 
-- **rfc-gap-01--willow-run-videos-follow-up** (`wiki/research/rfc-gap-01--willow-run-videos-follow-up.md`) [hybrid]:
-  > 
-- **rfc-gap-01--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-01--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

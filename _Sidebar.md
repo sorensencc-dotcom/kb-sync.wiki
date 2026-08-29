@@ -16,8 +16,10 @@
 - [[Historical Revocation Verification|historical-revocation-verification]]
 - [[Mobile Websocket Heartbeats|mobile-websocket-heartbeats]]
 - [[RFC 01   Cast Iron Charlie Research Lo|rfc-gap-01--cast-iron-charlie-research-lo]]
+- [[RFC 01   Castironcharlie Facebook Adja|rfc-gap-01--castironcharlie-facebook-adja]]
 - [[RFC 01   Castironcharlie Facebook Foll|rfc-gap-01--castironcharlie-facebook-foll]]
 - [[RFC 01   Cic Daily Research Follow Up|rfc-gap-01--cic-daily-research-follow-up]]
+- [[RFC 01   Cic Kb Adjacent Topics|rfc-gap-01--cic-kb-adjacent-topics]]
 - [[RFC 01   Cic Kb Follow Up|rfc-gap-01--cic-kb-follow-up]]
 - [[RFC 01   Cic Reddit Follow Up|rfc-gap-01--cic-reddit-follow-up]]
 - [[RFC 01   The Sorensen Photographic Arc|rfc-gap-01--the-sorensen-photographic-arc]]
@@ -26,8 +28,6 @@
 - [[RFC 01 Fail Soft Recovery During Conc|rfc-gap-01-fail-soft-recovery-during-conc]]
 - [[RFC 02   Cast Iron Charlie Research Lo|rfc-gap-02--cast-iron-charlie-research-lo]]
 - [[RFC 02   Castironcharlie Facebook Adja|rfc-gap-02--castironcharlie-facebook-adja]]
-- [[RFC 02   Cic Daily Research Adjacent T|rfc-gap-02--cic-daily-research-adjacent-t]]
-- [[RFC 02   Cic Kb Adjacent Topics|rfc-gap-02--cic-kb-adjacent-topics]]
 
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]
