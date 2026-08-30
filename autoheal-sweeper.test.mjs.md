@@ -2,22 +2,22 @@
 title: autoheal-sweeper.test.mjs
 category: scaffolds
 status: active
-sourceRepository: kb-sync-drift-fix
+sourceRepository: kb-sync
 sourceFile: tests/modules/wiki/autoheal-sweeper.test.mjs
-sha256: c7ae118de9d96c0f424995df86ed7556db911572fee4dbaac86dbc7b959da3b7
-lastCommit: 2026-08-29T22:42:31-04:00
+sha256: 43f30e385b09f0b19b293461482b9ec1796a929899b98f029fb445da297483df
+lastCommit: 2026-08-29T09:50:43-04:00
 ---
 
 # autoheal-sweeper.test.mjs
 
 ## Overview
-Synthesized entity documentation for `tests/modules/wiki/autoheal-sweeper.test.mjs` in **kb-sync-drift-fix**.
+Synthesized entity documentation for `tests/modules/wiki/autoheal-sweeper.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/modules/wiki/autoheal-sweeper.test.mjs`
-- **Lines of Code:** 203
-- **Last Modified:** `2026-08-29T22:42:31-04:00`
-- **SHA-256:** `c7ae118de9d96c0f424995df86ed7556db911572fee4dbaac86dbc7b959da3b7`
+- **Lines of Code:** 180
+- **Last Modified:** `2026-08-29T09:50:43-04:00`
+- **SHA-256:** `43f30e385b09f0b19b293461482b9ec1796a929899b98f029fb445da297483df`
 
 ## Source Citations
 - Source: `tests/modules/wiki/autoheal-sweeper.test.mjs`
-- Repository: `kb-sync-drift-fix`
+- Repository: `kb-sync`

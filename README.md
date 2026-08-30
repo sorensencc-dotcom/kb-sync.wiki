@@ -1,20 +1,15 @@
 ---
-title: README
-category: wiki
-status: draft
-sourceRepository: kb-sync
----
----
-title: "DocsREADME"
+title: "README"
 category: "wiki"
 status: "active"
-citations: ["docs/README.md"]
 ---
 
-# DocsREADME
+# CIC Knowledge Base
 
-## Summary
-Synthesized documentation node for docs/README.md
+Welcome to the CIC Knowledge Base repository. This repository stores all documentation, scripts, configurations, and integration test runners for the NotebookLM Synchronization Pipeline.
 
-## Source Citations
-- Staged: `docs/README.md`
+## Repository Layout
+- `docs/kb/notebooklm-sync/`: Synchronization documentation (Architecture, Operator Rules, boundaries, etc.).
+- `scripts/notebooklm/`: Execution automation and background Git hooks.
+- `tests/`: Automated integration verification tests.
+- `pyragify.yaml`: Codebase packing filter settings.

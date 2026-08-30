@@ -46,7 +46,7 @@ Exposes the local SQLite context cache directly to interactive coding agents (e.
 ### 5. TRM Cognitive Gap Triage, Hybrid Semantic RAG & AST Grounding
 Automated daily research triage that evaluates pending gaps in `trm-research-gaps.md`, expands search queries using local (Ollama) or remote (OpenRouter) models with fail-soft heuristic fallbacks, executes dual-lane retrieval (FTS5 + Dense Vector) blended via Reciprocal Rank Fusion (RRF), grounds candidate code symbols using Graft AST static analysis, and synthesizes structured RFC decision documents in `wiki/research/`.
 
-![Topic Research Mining: Cognitive Gap Triage & Daily Synthesis](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/trm-gap-triage-architecture.png)
+![Topic Research Mining: Cognitive Gap Triage & Daily Synthesis](trm-gap-triage-architecture.png)
 
 <details>
 <summary>Mermaid source for TRM Gap Triage Architecture</summary>
@@ -142,3 +142,7 @@ node --test tests/vector-store.test.mjs tests/ast-grounding.test.mjs tests/query
 # Run full TRM validation suite
 npm run test:trm
 ```
+
+
+---
+*Last Synchronized: 2026-08-30T03:13:13.603Z • Fleet Reconciler*

@@ -2,24 +2,23 @@
 title: detect-drift.ts
 category: wiki
 status: active
-sourceRepository: kb-sync-drift-fix
+sourceRepository: kb-sync
 sourceFile: modules/wiki/detect-drift.ts
-sha256: 592dc2b1d203e4b09924bf94b2207f383b733a1e18aa03a198da1b446607cb26
-lastCommit: 2026-08-29T23:01:31-04:00
+sha256: 64b566bdcdf4461174e4acaa81f445c2f0544ba6fbcc7e81a597f5c87686845c
+lastCommit: 2026-08-24T15:30:54-04:00
 ---
 
 # detect-drift.ts
 
 ## Overview
-Synthesized entity documentation for `modules/wiki/detect-drift.ts` in **kb-sync-drift-fix**.
+Synthesized entity documentation for `modules/wiki/detect-drift.ts` in **kb-sync**.
 
 - **File Path:** `modules/wiki/detect-drift.ts`
-- **Lines of Code:** 849
-- **Last Modified:** `2026-08-29T23:01:31-04:00`
-- **SHA-256:** `592dc2b1d203e4b09924bf94b2207f383b733a1e18aa03a198da1b446607cb26`
+- **Lines of Code:** 816
+- **Last Modified:** `2026-08-24T15:30:54-04:00`
+- **SHA-256:** `64b566bdcdf4461174e4acaa81f445c2f0544ba6fbcc7e81a597f5c87686845c`
 
 ## Exported Symbols & API
-- `validateIsoUtcTimestamp`
 - `DriftReport`
 - `StagingPathOptions`
 - `SyncMeta`
@@ -35,4 +34,4 @@ Synthesized entity documentation for `modules/wiki/detect-drift.ts` in **kb-sync
 
 ## Source Citations
 - Source: `modules/wiki/detect-drift.ts`
-- Repository: `kb-sync-drift-fix`
+- Repository: `kb-sync`

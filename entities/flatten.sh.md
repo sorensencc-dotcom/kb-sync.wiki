@@ -2,7 +2,7 @@
 title: flatten.sh
 category: sync-tools
 status: active
-sourceRepository: kb-sync-drift-fix
+sourceRepository: kb-sync
 sourceFile: core/flatten.sh
 sha256: ce4d75d8a1a924c71f82177261301e5d9aa102ea3b39c23318cf2e17e9642eea
 lastCommit: 2026-08-21T10:19:51-04:00
@@ -11,7 +11,7 @@ lastCommit: 2026-08-21T10:19:51-04:00
 # flatten.sh
 
 ## Overview
-Synthesized entity documentation for `core/flatten.sh` in **kb-sync-drift-fix**.
+Synthesized entity documentation for `core/flatten.sh` in **kb-sync**.
 
 - **File Path:** `core/flatten.sh`
 - **Lines of Code:** 261
@@ -20,4 +20,4 @@ Synthesized entity documentation for `core/flatten.sh` in **kb-sync-drift-fix**.
 
 ## Source Citations
 - Source: `core/flatten.sh`
-- Repository: `kb-sync-drift-fix`
+- Repository: `kb-sync`

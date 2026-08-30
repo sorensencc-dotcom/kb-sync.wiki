@@ -2,22 +2,22 @@
 title: drift-detection.test.ts
 category: scaffolds
 status: active
-sourceRepository: kb-sync-drift-fix
+sourceRepository: kb-sync
 sourceFile: tests/drift-detection.test.ts
-sha256: 04fcfa30686c7572d4b87e846647b20b2e575fc9364b9841b5c26896a5024bdd
-lastCommit: 2026-08-29T22:42:31-04:00
+sha256: b537d770b9962d8933411c44dadc0e59022be0a8a710f4eae6630fd27ac71a9c
+lastCommit: 2026-08-24T15:30:54-04:00
 ---
 
 # drift-detection.test.ts
 
 ## Overview
-Synthesized entity documentation for `tests/drift-detection.test.ts` in **kb-sync-drift-fix**.
+Synthesized entity documentation for `tests/drift-detection.test.ts` in **kb-sync**.
 
 - **File Path:** `tests/drift-detection.test.ts`
 - **Lines of Code:** 40
-- **Last Modified:** `2026-08-29T22:42:31-04:00`
-- **SHA-256:** `04fcfa30686c7572d4b87e846647b20b2e575fc9364b9841b5c26896a5024bdd`
+- **Last Modified:** `2026-08-24T15:30:54-04:00`
+- **SHA-256:** `b537d770b9962d8933411c44dadc0e59022be0a8a710f4eae6630fd27ac71a9c`
 
 ## Source Citations
 - Source: `tests/drift-detection.test.ts`
-- Repository: `kb-sync-drift-fix`
+- Repository: `kb-sync`
