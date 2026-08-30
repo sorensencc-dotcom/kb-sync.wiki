@@ -4,27 +4,28 @@ category: "research"
 topic: "rfc-gap-01--willow-run-videos-follow-up"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-08-28T15:16:13.109Z"
+created_at: "2026-08-29T00:30:13.981Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/.catalog.json","wiki/research/rfc-gap-01--cic-kb-follow-up.md"]
+citations: ["wiki/research/rfc-gap-01--willow-run-videos-follow-up.md","trm-research-gaps.md","wiki/research/.catalog.json"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-01 - **Willow Run Videos (follow-up)**
 
 ## 1. Problem Statement & Context
-Our recent investigation into **Albert Kahn's L-Bend** successfully demystified the architectural and tax battle of the county line, proving that airp))))))))))
+Our recent investigation into **Albert Kahn's L-Bend** successfully demystified the architectural and tax battle of the county line, proving that airp))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-01--willow-run-videos-follow-up** (`wiki/research/rfc-gap-01--willow-run-videos-follow-up.md`) [hybrid]:
+  > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
 - **-catalog** (`wiki/research/.catalog.json`) [lexical_only]:
   > 
-- **rfc-gap-01--cic-kb-follow-up** (`wiki/research/rfc-gap-01--cic-kb-follow-up.md`) [vector_only]:
-  > --- title: "RFC: GAP-01 - **CIC-KB follow-up**" category: "research" topic: "rfc-gap-01--cic-kb-follow-up" gap_id: "GAP-01" status: "draft" created_at: "2026-08-28T00:19:11.745Z" expansion_method: "heuristic" retrieval_mode: "hybrid-rrf" ast_grounded
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

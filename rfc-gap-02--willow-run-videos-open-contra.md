@@ -9,6 +9,7 @@ expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-02--willow-run-videos-open-contra.md","trm-research-gaps.md","wiki/research/.catalog.json"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-02 - **Willow Run Videos (open-contradictions)**

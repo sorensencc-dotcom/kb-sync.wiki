@@ -4,24 +4,25 @@ category: "research"
 topic: "rfc-gap-03--cic-daily-research-under-sour"
 gap_id: "GAP-03"
 status: "draft"
-created_at: "2026-08-28T15:16:22.207Z"
+created_at: "2026-08-29T00:30:14.819Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-03--cic-daily-research-under-sour.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md"]
+citations: ["wiki/research/rfc-gap-03--cic-daily-research-under-sour.md","trm-research-gaps.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-03 - **CIC - Daily Research (under-sourced)**
 
 ## 1. Problem Statement & Context
-Reviewing the primary dictated oral histories, declassified litigation files, and historical research logs reveals several prominent claims that are *)))))))))))
+Reviewing the primary dictated oral histories, declassified litigation files, and historical research logs reveals several prominent claims that are *)))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  > 
 - **rfc-gap-03--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
 - **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [hybrid]:
   > 

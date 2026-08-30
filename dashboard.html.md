@@ -3,6 +3,7 @@ title: "WikiEntitiesDashboardHtml"
 category: "wiki"
 status: "active"
 citations: ["modules/wiki/dashboard.html"]
+sourceRepository: kb-sync
 ---
 
 # WikiEntitiesDashboardHtml

@@ -9,6 +9,7 @@ expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-03--castironcharlie-facebook-unde.md","trm-research-gaps.md","wiki/research/rfc-gap-02--willow-run-videos-adjacent-to.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-03 - **CastIronCharlie-Facebook (under-sourced)**

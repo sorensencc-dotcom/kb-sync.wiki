@@ -4,26 +4,27 @@ category: "research"
 topic: "rfc-gap-03--willow-run-videos-under-sourc"
 gap_id: "GAP-03"
 status: "draft"
-created_at: "2026-08-28T15:16:17.368Z"
+created_at: "2026-08-29T00:30:14.805Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-04--willow-run-videos-open-contra.md","wiki/research/rfc-gap-02--willow-run-videos-adjacent-to.md","trm-research-gaps.md"]
+citations: ["wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md","trm-research-gaps.md","wiki/research/rfc-gap-02--willow-run-videos-open-contra.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-03 - **Willow Run Videos (under-sourced)**
 
 ## 1. Problem Statement & Context
-### **The Boeing B-17 Flying Fortress Production Claim** *   **The Claim:** One highly detailed video transcript asserts that Boeing's **B-17 Flying F))))))))))
+### **The Boeing B-17 Flying Fortress Production Claim** *   **The Claim:** One highly detailed video transcript asserts that Boeing's **B-17 Flying F))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-04--willow-run-videos-open-contra** (`wiki/research/rfc-gap-04--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-03--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-02--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-02--willow-run-videos-adjacent-to.md`) [vector_only]:
-  > --- title: "RFC: GAP-02 - **Willow Run Videos adjacent-topics**" category: "research" topic: "rfc-gap-02--willow-run-videos-adjacent-to" gap_id: "GAP-02" status: "draft" created_at: "2026-08-28T00:18:59.110Z" expansion_method: "heuristic" retrieval_m
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+  > 
+- **rfc-gap-02--willow-run-videos-open-contra** (`wiki/research/rfc-gap-02--willow-run-videos-open-contra.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

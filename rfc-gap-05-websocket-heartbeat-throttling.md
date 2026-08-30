@@ -9,6 +9,7 @@ expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-05-websocket-heartbeat-throttling.md","wiki/research/mobile-websocket-heartbeats.md","trm-research-gaps.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-05 - WebSocket Heartbeat Throttling

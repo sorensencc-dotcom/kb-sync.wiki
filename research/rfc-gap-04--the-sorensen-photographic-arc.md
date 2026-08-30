@@ -9,6 +9,7 @@ expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-04--the-sorensen-photographic-arc.md","trm-research-gaps.md","wiki/research/rfc-gap-03--the-sorensen-photographic-arc.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-04 - **The Sorensen Photographic Archive

@@ -3,6 +3,7 @@ title: "WikiEntitiesVerifyDependenciesTestMjs"
 category: "wiki"
 status: "active"
 citations: ["scripts/verify-dependencies.test.mjs"]
+sourceRepository: kb-sync
 ---
 
 # WikiEntitiesVerifyDependenciesTestMjs

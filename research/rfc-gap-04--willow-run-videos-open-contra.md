@@ -4,27 +4,28 @@ category: "research"
 topic: "rfc-gap-04--willow-run-videos-open-contra"
 gap_id: "GAP-04"
 status: "draft"
-created_at: "2026-08-28T15:16:19.456Z"
+created_at: "2026-08-29T00:30:14.806Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-04--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-02--the-sorensen-photographic-arc.md"]
+citations: ["wiki/research/rfc-gap-04--willow-run-videos-open-contra.md","trm-research-gaps.md","wiki/research/rfc-gap-02--willow-run-videos-adjacent-to.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-04 - **Willow Run Videos (open-contradictions)**
 
 ## 1. Problem Statement & Context
-Based on **The Sorensen Records** [1] and your newly imported **Research Report on the L-Bend** [2], we now have the primary source evidence to **defi))))))))))
+Based on **The Sorensen Records** [1] and your newly imported **Research Report on the L-Bend** [2], we now have the primary source evidence to **defi))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-04--willow-run-videos-open-contra** (`wiki/research/rfc-gap-04--willow-run-videos-open-contra.md`) [hybrid]:
+  > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-04--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-04--cic-reddit-open-contradiction.md`) [lexical_only]:
+- **rfc-gap-02--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-02--willow-run-videos-adjacent-to.md`) [lexical_only]:
   > 
-- **rfc-gap-02--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-02--the-sorensen-photographic-arc.md`) [vector_only]:
-  > --- title: "RFC: GAP-02 - **The Sorensen Photographic Archive" category: "research" topic: "rfc-gap-02--the-sorensen-photographic-arc" gap_id: "GAP-02" status: "draft" created_at: "2026-08-28T00:18:48.385Z" expansion_method: "heuristic" retrieval_mod
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
