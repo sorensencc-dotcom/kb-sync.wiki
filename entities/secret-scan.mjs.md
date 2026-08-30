@@ -2,7 +2,7 @@
 title: secret-scan.mjs
 category: utilities
 status: active
-sourceRepository: kb-sync
+sourceRepository: kb-sync-drift-fix
 sourceFile: scripts/secret-scan.mjs
 sha256: 0b62fd799dd33b852a9ecc711c0fb319bac38a8dcec9338266d08a1f979ae1cd
 lastCommit: 2026-08-25T10:28:21-04:00
@@ -11,7 +11,7 @@ lastCommit: 2026-08-25T10:28:21-04:00
 # secret-scan.mjs
 
 ## Overview
-Synthesized entity documentation for `scripts/secret-scan.mjs` in **kb-sync**.
+Synthesized entity documentation for `scripts/secret-scan.mjs` in **kb-sync-drift-fix**.
 
 - **File Path:** `scripts/secret-scan.mjs`
 - **Lines of Code:** 51
@@ -20,4 +20,4 @@ Synthesized entity documentation for `scripts/secret-scan.mjs` in **kb-sync**.
 
 ## Source Citations
 - Source: `scripts/secret-scan.mjs`
-- Repository: `kb-sync`
+- Repository: `kb-sync-drift-fix`

@@ -1,47 +1,41 @@
-### **KB-Sync Wiki**
+### Knowledge Base Sync (`kb-sync`)
+- [[Home]]
+- [[Documentation Index|Index]]
+- [[Audit Log|Log]]
 
-* [[Home]]
-* [[Index]]
-* [[Log]]
+#### Core Subsystems
+- [[TRM Gap Triage & Hybrid Synthesis|rfc-gap-01--cic-daily-research-follow-up]]
+- [[Competitor Watchlist & Drift Engine|competitor-watchlist-drift-engine]]
+- [[WhichLLM Model Selection Evaluator|whichllm-model-selection-evaluator]]
+- [[Local Context Cache|local-context-cache]]
+- [[TRM Closed-Loop Research|trm-closed-loop-research]]
+- [[Fail-Soft Orchestration|fail-soft-orchestration]]
+- [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]
 
----
+#### Key Research RFCs
+- [[Historical Revocation Verification|historical-revocation-verification]]
+- [[Mobile Websocket Heartbeats|mobile-websocket-heartbeats]]
+- [[RFC 01   Cast Iron Charlie Research Lo|rfc-gap-01--cast-iron-charlie-research-lo]]
+- [[RFC 01   Castironcharlie Facebook Adja|rfc-gap-01--castironcharlie-facebook-adja]]
+- [[RFC 01   Castironcharlie Facebook Foll|rfc-gap-01--castironcharlie-facebook-foll]]
+- [[RFC 01   Cic Daily Research Follow Up|rfc-gap-01--cic-daily-research-follow-up]]
+- [[RFC 01   Cic Kb Adjacent Topics|rfc-gap-01--cic-kb-adjacent-topics]]
+- [[RFC 01   Cic Kb Follow Up|rfc-gap-01--cic-kb-follow-up]]
+- [[RFC 01   Cic Reddit Follow Up|rfc-gap-01--cic-reddit-follow-up]]
+- [[RFC 01   The Sorensen Photographic Arc|rfc-gap-01--the-sorensen-photographic-arc]]
+- [[RFC 01   Willow Run Videos Follow Up|rfc-gap-01--willow-run-videos-follow-up]]
+- [[RFC 01   Willow Run Videos Under Sourc|rfc-gap-01--willow-run-videos-under-sourc]]
+- [[RFC 01 Fail Soft Recovery During Conc|rfc-gap-01-fail-soft-recovery-during-conc]]
+- [[RFC 02   Cast Iron Charlie Research Lo|rfc-gap-02--cast-iron-charlie-research-lo]]
+- [[RFC 02   Castironcharlie Facebook Adja|rfc-gap-02--castironcharlie-facebook-adja]]
 
-### **📐 Architecture & Concepts**
-* [[deterministic-sync-pipeline]]
-* [[karpathy-llm-wiki-pattern]]
-* [[local-context-cache]]
-* [[fail-soft-orchestration]]
-* [[pack-based-knowledge-management]]
-* [[trm-closed-loop-research]]
-
----
-
-### **🔬 Research RFCs**
-* [[rfc-gap-01--cast-iron-charlie-research-lo]]
-* [[rfc-gap-02--cast-iron-charlie-research-lo]]
-* [[rfc-gap-03--cast-iron-charlie-research-lo]]
-* [[rfc-gap-04--cast-iron-charlie-research-lo]]
-
----
-
-### **🛠️ Core Modules**
-* [[fleet-wiki-reconciler.ts]]
-* [[cross-repo-drift-scanner.ts]]
-* [[autoheal-sweeper.mjs]]
-* [[entity-synthesizer.ts]]
-* [[detect-drift.ts]]
-* [[sync-github-wiki.mjs]]
-
----
-
-### **ℹ️ Quick Instructions**
-1. **Check Drift:**  
-   `npm run kb:drift`
-2. **Publish Wiki:**  
-   `npm run wiki:publish`
-3. **Reconcile Fleet:**  
-   `npm run fleet:wiki:reconcile`
-4. **Run Autoheal:**  
-   `node modules/wiki/autoheal-sweeper.mjs --dry-run`
-5. **TRM Triage:**  
-   `npm run trm:triage`
+#### Concepts & Architecture
+- [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]
+- [[Fail Soft Orchestration|fail-soft-orchestration]]
+- [[Immutable Staging|immutable-staging]]
+- [[Karpathy Llm Wiki Pattern|karpathy-llm-wiki-pattern]]
+- [[Local Context Cache|local-context-cache]]
+- [[Manifest Mode|manifest-mode]]
+- [[Pack Based Knowledge Management|pack-based-knowledge-management]]
+- [[Raw Source Staging|raw-source-staging]]
+- [[Trm Closed Loop Research|trm-closed-loop-research]]
