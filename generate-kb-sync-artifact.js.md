@@ -1,23 +1,20 @@
 ---
 title: generate-kb-sync-artifact.js
-category: utilities
-status: active
-sourceRepository: kb-sync-drift-fix
-sourceFile: scripts/notebooklm/generate-kb-sync-artifact.js
-sha256: b4c17428c186f95800584ea05de3af512405b710b36a71bf0a0c0b1e63e25d2e
-lastCommit: 2026-07-10T23:50:53-04:00
+category: wiki
+status: draft
+sourceRepository: kb-sync
+---
+---
+title: "WikiEntitiesGenerateKbSyncArtifactJs"
+category: "wiki"
+status: "active"
+citations: ["wiki/entities/generate-kb-sync-artifact.js.md"]
 ---
 
-# generate-kb-sync-artifact.js
+# WikiEntitiesGenerateKbSyncArtifactJs
 
-## Overview
-Synthesized entity documentation for `scripts/notebooklm/generate-kb-sync-artifact.js` in **kb-sync-drift-fix**.
-
-- **File Path:** `scripts/notebooklm/generate-kb-sync-artifact.js`
-- **Lines of Code:** 430
-- **Last Modified:** `2026-07-10T23:50:53-04:00`
-- **SHA-256:** `b4c17428c186f95800584ea05de3af512405b710b36a71bf0a0c0b1e63e25d2e`
+## Summary
+Synthesized documentation node for wiki/entities/generate-kb-sync-artifact.js.md
 
 ## Source Citations
-- Source: `scripts/notebooklm/generate-kb-sync-artifact.js`
-- Repository: `kb-sync-drift-fix`
+- Staged: `wiki/entities/generate-kb-sync-artifact.js.md`

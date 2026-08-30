@@ -1,23 +1,20 @@
 ---
 title: check-status.mjs
-category: utilities
-status: active
-sourceRepository: kb-sync-drift-fix
-sourceFile: scripts/check-status.mjs
-sha256: 82d452938049ac85829754da07df4ea5194f666cafc30e457a7512c4a2c539c9
-lastCommit: 2026-08-03T16:54:16-04:00
+category: wiki
+status: draft
+sourceRepository: kb-sync
+---
+---
+title: "WikiEntitiesCheckStatusMjs"
+category: "wiki"
+status: "active"
+citations: ["wiki/entities/check-status.mjs.md"]
 ---
 
-# check-status.mjs
+# WikiEntitiesCheckStatusMjs
 
-## Overview
-Synthesized entity documentation for `scripts/check-status.mjs` in **kb-sync-drift-fix**.
-
-- **File Path:** `scripts/check-status.mjs`
-- **Lines of Code:** 133
-- **Last Modified:** `2026-08-03T16:54:16-04:00`
-- **SHA-256:** `82d452938049ac85829754da07df4ea5194f666cafc30e457a7512c4a2c539c9`
+## Summary
+Synthesized documentation node for wiki/entities/check-status.mjs.md
 
 ## Source Citations
-- Source: `scripts/check-status.mjs`
-- Repository: `kb-sync-drift-fix`
+- Staged: `wiki/entities/check-status.mjs.md`

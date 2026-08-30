@@ -1,23 +1,20 @@
 ---
 title: wiki-contract-backfill.mjs
-category: utilities
-status: active
-sourceRepository: kb-sync-drift-fix
-sourceFile: scripts/wiki-contract-backfill.mjs
-sha256: ffdf4c65e0cee2ad3e71caae78c1091828c732c656375fd9d71ef4ab124dd4c1
-lastCommit: 2026-07-21T19:34:38-04:00
+category: wiki
+status: draft
+sourceRepository: kb-sync
+---
+---
+title: "WikiEntitiesWikiContractBackfillMjs"
+category: "wiki"
+status: "active"
+citations: ["wiki/entities/wiki-contract-backfill.mjs.md"]
 ---
 
-# wiki-contract-backfill.mjs
+# WikiEntitiesWikiContractBackfillMjs
 
-## Overview
-Synthesized entity documentation for `scripts/wiki-contract-backfill.mjs` in **kb-sync-drift-fix**.
-
-- **File Path:** `scripts/wiki-contract-backfill.mjs`
-- **Lines of Code:** 195
-- **Last Modified:** `2026-07-21T19:34:38-04:00`
-- **SHA-256:** `ffdf4c65e0cee2ad3e71caae78c1091828c732c656375fd9d71ef4ab124dd4c1`
+## Summary
+Synthesized documentation node for wiki/entities/wiki-contract-backfill.mjs.md
 
 ## Source Citations
-- Source: `scripts/wiki-contract-backfill.mjs`
-- Repository: `kb-sync-drift-fix`
+- Staged: `wiki/entities/wiki-contract-backfill.mjs.md`
