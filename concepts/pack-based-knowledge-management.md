@@ -1,9 +1,16 @@
+---
+title: Pack-Based Knowledge Management
+category: concepts
+status: active
+sourceRepository: kb-sync
+---
+
 # Pack-Based Knowledge Management
 
-**Type:** Core Architecture Specification  
-**Domain:** kb-sync | storage | packing | distribution  
-**Status:** Active  
-**Last Updated:** 2026-08-30  
+**Type:** Core Architecture Specification
+**Domain:** kb-sync | storage | packing | distribution
+**Status:** Active
+**Last Updated:** 2026-08-30
 
 ---
 
@@ -39,7 +46,7 @@ flowchart TD
         TASKS["specs/task-*.json<br/>(research.task.v1 work items)"]:::packStyle
         AUDIT["config/audit_rules.json<br/>(Adversarial verification rules)"]:::packStyle
         CATALOG["corpus/source_catalog.json<br/>(Cryptographic source registry)"]:::packStyle
-        
+
         STAGING --> MANIFEST
         MANIFEST --> TASKS
         MANIFEST --> AUDIT
