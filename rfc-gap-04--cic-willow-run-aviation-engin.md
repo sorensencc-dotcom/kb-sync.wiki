@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-04--cic-willow-run-aviation-engin"
 gap_id: "GAP-04"
 status: "draft"
-created_at: "2026-08-31T13:07:13.823Z"
+created_at: "2026-09-01T00:39:37.681Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-02--cic-kb-open-contradictions.md","wiki/research/historical-revocation-verification.md"]
+citations: ["wiki/research/rfc-gap-04--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-03--cic-willow-run-aviation-engin.md"]
 ---
 
 # RFC: GAP-04 - **CIC - Willow Run & Aviation Engineering (open-contradictions)**
 
 ## 1. Problem Statement & Context
-An analysis of your notebook's canonical records, technical dossiers, and first-person accounts reveals several critical contradictions, historical my))
+An analysis of your notebook's canonical records, technical dossiers, and first-person accounts reveals several critical contradictions, historical my))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-04--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-04--cic-willow-run-aviation-engin.md`) [hybrid]:
+  > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-02--cic-kb-open-contradictions** (`wiki/research/rfc-gap-02--cic-kb-open-contradictions.md`) [hybrid]:
+- **rfc-gap-03--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-03--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **historical-revocation-verification** (`wiki/research/historical-revocation-verification.md`) [vector_only]:
-  > --- title: "Historical Revocation Verification & Key Epoch Lifecycle" source_title: "Historical Revocation Verification & Key Epoch Lifecycle" repository: "Sigil Trust Engine Protocols - Accession 42, Box 12" document_date: "2026-08-23" verification_
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

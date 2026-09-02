@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-01--cic-ford-executive-dynamics-p"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-08-31T13:06:55.100Z"
+created_at: "2026-09-01T00:39:19.115Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-01--cic-daily-research-follow-up.md","wiki/research/historical-revocation-verification.md"]
+citations: ["wiki/research/rfc-gap-01--cic-ford-executive-dynamics-p.md","trm-research-gaps.md","wiki/research/rfc-gap-04--cic-ford-executive-dynamics-p.md"]
 ---
 
 # RFC: GAP-01 - **CIC - Ford Executive Dynamics & Politics (follow-up)**
 
 ## 1. Problem Statement & Context
-To resolve the uncorroborated claims, archival gaps, and historical contradictions we have examined, follow-up research should be directed at **five t
+To resolve the uncorroborated claims, archival gaps, and historical contradictions we have examined, follow-up research should be directed at **five t))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-01--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-01--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-01--cic-daily-research-follow-up** (`wiki/research/rfc-gap-01--cic-daily-research-follow-up.md`) [vector_only]:
-  > --- title: "RFC: GAP-01 - **CIC - Daily Research follow-up**" category: "research" topic: "rfc-gap-01--cic-daily-research-follow-up" gap_id: "GAP-01" status: "draft" created_at: "2026-08-31T00:02:43.981Z" expansion_method: "heuristic" retrieval_mode:
-- **historical-revocation-verification** (`wiki/research/historical-revocation-verification.md`) [lexical_only]:
+- **rfc-gap-04--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-04--cic-ford-executive-dynamics-p.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

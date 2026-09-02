@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-01--cic-willow-run-aviation-engin"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-08-31T13:07:10.515Z"
+created_at: "2026-09-01T00:39:32.915Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-01--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-01--willow-run-videos-follow-up.md"]
+citations: ["wiki/research/rfc-gap-01--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-01--cic-post-war-willys-overland.md"]
 ---
 
 # RFC: GAP-01 - **CIC - Willow Run & Aviation Engineering (follow-up)**
 
 ## 1. Problem Statement & Context
-To most effectively strengthen your current findings, follow-up research should target the specific **archival gaps** and **contested narratives** whe))
+To most effectively strengthen your current findings, follow-up research should target the specific **archival gaps** and **contested narratives** whe))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+- **rfc-gap-01--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-01--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-01--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-01--castironcharlie-facebook-foll.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-01--willow-run-videos-follow-up** (`wiki/research/rfc-gap-01--willow-run-videos-follow-up.md`) [vector_only]:
-  > --- title: "RFC: GAP-01 - **Willow Run Videos follow-up**" category: "research" topic: "rfc-gap-01--willow-run-videos-follow-up" gap_id: "GAP-01" status: "draft" created_at: "2026-08-31T00:02:42.229Z" expansion_method: "heuristic" retrieval_mode: "hy
+- **rfc-gap-01--cic-post-war-willys-overland** (`wiki/research/rfc-gap-01--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: "RFC: GAP-01 - **CIC - Post-War & Willys-Overland follow-up**" category: "research" topic: "rfc-gap-01--cic-post-war-willys-overland" gap_id: "GAP-01" status: "draft" created_at: "2026-09-01T00:03:37.424Z" expansion_method: "heuristic" ret
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
