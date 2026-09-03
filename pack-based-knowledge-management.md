@@ -22,7 +22,7 @@ sourceRepository: kb-sync
 
 ## ⚡ Architecture Diagram
 
-![Pack-Based Knowledge Management Architecture](pack-based-knowledge-management.png)
+![](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>

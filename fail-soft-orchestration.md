@@ -16,7 +16,7 @@ lastUpdated: "2026-08-30"
 
 Automated maintenance tasks (autoheal sweepers, background indexing, telemetry collection) should **never block or corrupt primary developer workflows** when non-critical anomalies arise, while strictly failing closed on safety and security boundaries.
 
-![Fail-Soft Orchestration Architecture](fail-soft-orchestration.png)
+![](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
