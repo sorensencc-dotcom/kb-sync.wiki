@@ -14,7 +14,7 @@ The **Deterministic Sync Pipeline** is the core state management and publication
 
 ## 📐 Pipeline Stages & Invariants
 
-![](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/)
+![Deterministic Sync Pipeline Architecture](deterministic-sync-pipeline.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>

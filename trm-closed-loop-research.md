@@ -14,7 +14,7 @@ lastUpdated: "2026-08-30"
 
 ## 🔄 The Closed-Loop Lifecycle
 
-![](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/)
+![TRM Closed-Loop Research Lifecycle](trm-closed-loop-research.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
