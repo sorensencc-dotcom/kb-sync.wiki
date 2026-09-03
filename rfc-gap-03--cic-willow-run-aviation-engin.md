@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-03--cic-willow-run-aviation-engin"
 gap_id: "GAP-03"
 status: "draft"
-created_at: "2026-09-02T18:08:39.339Z"
+created_at: "2026-09-03T00:30:09.737Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-03--cic-willow-run-aviation-engin.md","trm-re
 # RFC: GAP-03 - **CIC - Willow Run & Aviation Engineering (under-sourced)**
 
 ## 1. Problem Statement & Context
-Across your notebook's historical retrospectives, technical registries, and academic files, several major claims emerge as **single-sourced, disputed,))))))))))))
+Across your notebook's historical retrospectives, technical registries, and academic files, several major claims emerge as **single-sourced, disputed,))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

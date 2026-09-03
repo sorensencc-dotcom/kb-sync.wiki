@@ -4,17 +4,17 @@ category: "research"
 topic: "rfc-gap-01--cic-cuban-seizures-retired-as"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-09-02T18:08:39.357Z"
+created_at: "2026-09-03T00:30:09.754Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-01--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-01--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-03--cic-cuban-seizures-retired-as.md"]
 ---
 
 # RFC: GAP-01 - **CIC - Cuban Seizures & Retired Assets (follow-up)**
 
 ## 1. Problem Statement & Context
-To significantly strengthen our current findings and resolve the key contradictions and uncorroborated claims we have uncovered, follow-up research sh)))))))))))))
+To significantly strengthen our current findings and resolve the key contradictions and uncorroborated claims we have uncovered, follow-up research sh)))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
@@ -23,7 +23,7 @@ The following related context nodes were retrieved from the local knowledge base
   > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-01--cic-post-war-willys-overland** (`wiki/research/rfc-gap-01--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-03--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-03--cic-cuban-seizures-retired-as.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

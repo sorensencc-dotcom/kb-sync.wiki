@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-03--cic-cuban-seizures-retired-as"
 gap_id: "GAP-03"
 status: "draft"
-created_at: "2026-09-02T18:08:39.361Z"
+created_at: "2026-09-03T00:30:09.755Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-03--cic-cuban-seizures-retired-as.md","wiki/r
 # RFC: GAP-03 - **CIC - Cuban Seizures & Retired Assets (open-contradictions)**
 
 ## 1. Problem Statement & Context
-An analysis of the Foreign Claims Settlement Commission (FCSC) adjudications and the operational dossiers reveals several core **legal, methodological)))))))))))))
+An analysis of the Foreign Claims Settlement Commission (FCSC) adjudications and the operational dossiers reveals several core **legal, methodological)))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
