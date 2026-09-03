@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-02--cic-daily-research-adjacent-t"
 gap_id: "GAP-02"
 status: "draft"
-created_at: "2026-08-30T00:30:08.096Z"
+created_at: "2026-09-02T18:09:20.212Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-02--cic-daily-research-adjacent-t.md","trm-research-gaps.md","wiki/research/rfc-gap-03--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-02--cic-daily-research-adjacent-t.md","trm-research-gaps.md","wiki/research/rfc-gap-03--cast-iron-charlie-research-lo.md"]
 ---
 
 # RFC: GAP-02 - **CIC - Daily Research (adjacent-topics)**
 
 ## 1. Problem Statement & Context
-The extensive primary source oral histories, private family papers, and local research logs point to **five highly compelling, unmapped adjacent stori)))))))))))))))
+The extensive primary source oral histories, private family papers, and local research logs point to **five highly compelling, unmapped adjacent stori))))))))))))))))))))))))))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-02--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-02--cic-daily-research-adjacent-t.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-03--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03--cic-daily-research-under-sour.md`) [lexical_only]:
-  > 
+- **rfc-gap-03--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-03--cast-iron-charlie-research-lo.md`) [vector_only]:
+  > --- title: "RFC: GAP-03 - **Cast Iron Charlie - Research Logs under-sourced**" category: "research" topic: "rfc-gap-03--cast-iron-charlie-research-lo" gap_id: "GAP-03" status: "draft" created_at: "2026-09-02T00:18:46.042Z" expansion_method: "heuristi
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
