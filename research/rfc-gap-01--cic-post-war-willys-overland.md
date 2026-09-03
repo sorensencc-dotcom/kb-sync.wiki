@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-01--cic-post-war-willys-overland"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-09-03T00:30:05.706Z"
+created_at: "2026-09-03T01:43:08.478Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-01--cic-post-war-willys-overland.md","wiki/re
 # RFC: GAP-01 - **CIC - Post-War & Willys-Overland (follow-up)**
 
 ## 1. Problem Statement & Context
-To significantly strengthen the historical findings in your notebook and resolve current ambiguities, follow-up research should target several specifi)))))))))))))
+To significantly strengthen the historical findings in your notebook and resolve current ambiguities, follow-up research should target several specifi))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

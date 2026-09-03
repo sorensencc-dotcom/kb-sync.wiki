@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-01--the-sorensen-photographic-arc"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-09-03T00:30:44.720Z"
+created_at: "2026-09-03T01:44:00.764Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-01--the-sorensen-photographic-arc.md","trm-re
 # RFC: GAP-01 - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (follow-up)**: To transform the minimalist index of photograph captions into a thorough, narrative-driven history of Willow Run, follow-up research should target thr)))))))))))))))))))))))))))))))))))))))))))))))))
+Industrial Giants at Willow Run (follow-up)**: To transform the minimalist index of photograph captions into a thorough, narrative-driven history of Willow Run, follow-up research should target thr))))))))))))))))))))))))))))))))))))))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
