@@ -14,6 +14,11 @@ The **Deterministic Sync Pipeline** is the core state management and publication
 
 ## 📐 Pipeline Stages & Invariants
 
+![Deterministic Sync Pipeline Architecture](deterministic-sync-pipeline.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
+
 ```mermaid
 flowchart LR
     classDef stageStyle fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc;
@@ -28,6 +33,8 @@ flowchart LR
     S3 --> S4["4. Navigation & Layout Generation"]:::stageStyle
     S4 --> S5["5. Atomic Push & Receipt Emission"]:::outStyle
 ```
+
+</details>
 
 ---
 

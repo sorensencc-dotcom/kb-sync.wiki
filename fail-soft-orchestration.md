@@ -16,6 +16,11 @@ lastUpdated: "2026-08-30"
 
 Automated maintenance tasks (autoheal sweepers, background indexing, telemetry collection) should **never block or corrupt primary developer workflows** when non-critical anomalies arise, while strictly failing closed on safety and security boundaries.
 
+![Fail-Soft Orchestration Architecture](fail-soft-orchestration.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
+
 ```mermaid
 flowchart TD
     classDef safeStyle fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#f8fafc;
@@ -30,6 +35,8 @@ flowchart TD
     
     EVAL -- "Clean State" --> PASS["PASS (Exit 0)<br/>• All checks verified"]:::safeStyle
 ```
+
+</details>
 
 ---
 

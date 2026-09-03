@@ -21,6 +21,11 @@ The **Competitor Watchlist & Drift Engine** (`watch-competitors-v2.mjs`) is an a
 
 ## 🏛️ Architecture & Pipeline Flow
 
+![Competitor Watchlist & Drift Engine Architecture](competitor-watchlist-drift-engine.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
+
 ```mermaid
 flowchart TD
     classDef watchStyle fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#f8fafc;
@@ -40,6 +45,8 @@ flowchart TD
     DIFF -->|Drift Detected| SIGIL
     SIGIL --> QUEUE
 ```
+
+</details>
 
 ---
 

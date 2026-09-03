@@ -14,6 +14,11 @@ lastUpdated: "2026-08-30"
 
 ## 🔄 The Closed-Loop Lifecycle
 
+![TRM Closed-Loop Research Lifecycle](trm-closed-loop-research.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
+
 ```mermaid
 flowchart TD
     classDef gapStyle fill:#7f1d1d,stroke:#f87171,stroke-width:2px,color:#f8fafc;
@@ -29,6 +34,8 @@ flowchart TD
     TRIAGE --> RFC
     RFC --> SYNC
 ```
+
+</details>
 
 ---
 

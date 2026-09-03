@@ -14,6 +14,11 @@ The **Karpathy LLM-Wiki Pattern** models knowledge distillation as a compilation
 
 ## 📐 The Compilation Model
 
+![Karpathy LLM-Wiki Compilation Pattern](karpathy-llm-wiki-pattern.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
+
 ```mermaid
 flowchart TD
     classDef rawStyle fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#f8fafc;
@@ -34,6 +39,8 @@ flowchart TD
     RAW --> COMPILER
     COMPILER --> Target
 ```
+
+</details>
 
 ---
 

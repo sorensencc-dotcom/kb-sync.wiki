@@ -16,6 +16,11 @@ The **Local Context Cache** is a zero-cloud, embedded SQLite knowledge engine (`
 
 The Local Context Cache indexes markdown and JSON documentation into an embedded SQLite database using `fts5` full-text BM25 search. An MCP stdio server exposes `query_context_cache` and `fetch_topic_note` tools to interactive agents.
 
+![Local Context Cache Architecture](local-context-cache.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
+
 ```mermaid
 flowchart LR
     classDef clientStyle fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#f8fafc;
@@ -29,6 +34,8 @@ flowchart LR
     AGENT -->|query_context_cache| MCP
     MCP <--> SQLITE
 ```
+
+</details>
 
 ---
 

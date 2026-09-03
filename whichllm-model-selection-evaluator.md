@@ -24,6 +24,11 @@ The **WhichLLM Model Selection Evaluator** provides deterministic LLM evaluation
 
 ## 🏛️ Architecture & Governance Gate
 
+![WhichLLM Model Selection Evaluator Architecture](whichllm-model-selection-evaluator.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
+
 ```mermaid
 flowchart TD
     classDef whichStyle fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#f8fafc;
@@ -41,6 +46,8 @@ flowchart TD
     PROPOSAL --> GATE
     GATE --> LINEAGE
 ```
+
+</details>
 
 ---
 
