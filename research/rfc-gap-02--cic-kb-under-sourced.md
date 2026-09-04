@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-02--cic-kb-under-sourced"
 gap_id: "GAP-02"
 status: "draft"
-created_at: "2026-09-04T00:31:10.402Z"
+created_at: "2026-09-04T22:27:23.984Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-02--cic-kb-under-sourced.md","wiki/research/r
 # RFC: GAP-02 - **CIC-KB (under-sourced)**
 
 ## 1. Problem Statement & Context
-An audit of the multi-repository specifications, performance reviews, and active documentation reveals several prominent technical claims and baseline)))))))))))))))))))))))))))))))))))))))))))))))
+An audit of the multi-repository specifications, performance reviews, and active documentation reveals several prominent technical claims and baseline)))))))))))))))))))))))))))))))))))))))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
