@@ -24,7 +24,7 @@ The **WhichLLM Model Selection Evaluator** provides deterministic LLM evaluation
 
 ## 🏛️ Architecture & Governance Gate
 
-![WhichLLM Model Selection Evaluator Architecture](whichllm-model-selection-evaluator.png)
+![Diagram](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/whichllm-model-selection-evaluator.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>

@@ -14,7 +14,7 @@ The **Karpathy LLM-Wiki Pattern** models knowledge distillation as a compilation
 
 ## 📐 The Compilation Model
 
-![Karpathy LLM-Wiki Compilation Pattern](karpathy-llm-wiki-pattern.png)
+![Diagram](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/karpathy-llm-wiki-pattern.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
