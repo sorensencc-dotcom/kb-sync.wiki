@@ -1,3 +1,11 @@
+---
+title: Karpathy LLM-Wiki Pattern
+category: concepts
+status: active
+sourceRepository: kb-sync
+lastUpdated: "2026-08-30"
+---
+
 # Karpathy LLM-Wiki Pattern
 
 The **Karpathy LLM-Wiki Pattern** models knowledge distillation as a compilation pipeline where **raw, noisy source corpora are compiled by LLMs into structured, interconnected markdown wiki nodes**.
@@ -5,11 +13,6 @@ The **Karpathy LLM-Wiki Pattern** models knowledge distillation as a compilation
 ---
 
 ## 📐 The Compilation Model
-
-![Karpathy LLM-Wiki Compilation Pattern](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/karpathy-llm-wiki-pattern.png)
-
-<details>
-<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
 
 ```mermaid
 flowchart TD
@@ -31,8 +34,6 @@ flowchart TD
     RAW --> COMPILER
     COMPILER --> Target
 ```
-
-</details>
 
 ---
 

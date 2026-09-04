@@ -1,3 +1,11 @@
+---
+title: Fail-Soft Orchestration
+category: concepts
+status: active
+sourceRepository: kb-sync
+lastUpdated: "2026-08-30"
+---
+
 # Fail-Soft Orchestration
 
 **Fail-Soft Orchestration** is the operational safety pattern governing all automated background daemons, scheduled tasks, and Git hooks across KB-Sync and the wider Toolforge ecosystem.
@@ -7,11 +15,6 @@
 ## 🛡️ Core Philosophy
 
 Automated maintenance tasks (autoheal sweepers, background indexing, telemetry collection) should **never block or corrupt primary developer workflows** when non-critical anomalies arise, while strictly failing closed on safety and security boundaries.
-
-![Fail-Soft Orchestration](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/fail-soft-orchestration.png)
-
-<details>
-<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
 
 ```mermaid
 flowchart TD
@@ -27,8 +30,6 @@ flowchart TD
     
     EVAL -- "Clean State" --> PASS["PASS (Exit 0)<br/>• All checks verified"]:::safeStyle
 ```
-
-</details>
 
 ---
 
