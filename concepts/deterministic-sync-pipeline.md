@@ -1,11 +1,3 @@
----
-title: Deterministic Sync Pipeline
-category: concepts
-status: active
-sourceRepository: kb-sync
-lastUpdated: "2026-08-30"
----
-
 # Deterministic Sync Pipeline
 
 The **Deterministic Sync Pipeline** is the core state management and publication protocol of **KB-Sync**. It ensures that all synchronizations between local checkouts, Obsidian vaults, NotebookLM, and remote GitHub Wikis are repeatable, idempotent, and backed by cryptographic verification receipts.
@@ -13,6 +5,11 @@ The **Deterministic Sync Pipeline** is the core state management and publication
 ---
 
 ## 📐 Pipeline Stages & Invariants
+
+![Deterministic Sync Pipeline](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/deterministic-sync-pipeline.png)
+
+<details>
+<summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
 
 ```mermaid
 flowchart LR
@@ -28,6 +25,8 @@ flowchart LR
     S3 --> S4["4. Navigation & Layout Generation"]:::stageStyle
     S4 --> S5["5. Atomic Push & Receipt Emission"]:::outStyle
 ```
+
+</details>
 
 ---
 

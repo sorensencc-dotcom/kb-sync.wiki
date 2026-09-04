@@ -1,10 +1,3 @@
----
-title: Pack-Based Knowledge Management
-category: concepts
-status: active
-sourceRepository: kb-sync
----
-
 # Pack-Based Knowledge Management
 
 **Type:** Core Architecture Specification
@@ -22,7 +15,7 @@ sourceRepository: kb-sync
 
 ## ⚡ Architecture Diagram
 
-![Diagram](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/pack-based-knowledge-management.png)
+![Pack-Based Knowledge Management](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/pack-based-knowledge-management.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>

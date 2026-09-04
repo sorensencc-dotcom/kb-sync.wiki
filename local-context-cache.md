@@ -1,11 +1,3 @@
----
-title: Local Context Cache
-category: concepts
-status: active
-sourceRepository: kb-sync
-lastUpdated: "2026-08-30"
----
-
 # Local Context Cache
 
 The **Local Context Cache** is a zero-cloud, embedded SQLite knowledge engine (`knowledge.db`) providing ultra-fast semantic and full-text retrieval across all repository documents and entity specifications.
@@ -16,7 +8,7 @@ The **Local Context Cache** is a zero-cloud, embedded SQLite knowledge engine (`
 
 The Local Context Cache indexes markdown and JSON documentation into an embedded SQLite database using `fts5` full-text BM25 search. An MCP stdio server exposes `query_context_cache` and `fetch_topic_note` tools to interactive agents.
 
-![Diagram](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/local-context-cache.png)
+![Local Context Cache](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/local-context-cache.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>

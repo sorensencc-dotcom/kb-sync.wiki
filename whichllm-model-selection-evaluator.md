@@ -1,11 +1,3 @@
----
-title: WhichLLM Model Selection Evaluator
-category: subsystems
-status: active
-sourceRepository: kb-sync
-lastUpdated: "2026-09-03"
----
-
 # WhichLLM Model Selection Evaluator
 
 The **WhichLLM Model Selection Evaluator** provides deterministic LLM evaluation, Berkeley Function Calling Leaderboard (BFCL) benchmark scoring, and automated model upgrade proposals for CIC and Toolforge pipelines.
@@ -24,7 +16,7 @@ The **WhichLLM Model Selection Evaluator** provides deterministic LLM evaluation
 
 ## 🏛️ Architecture & Governance Gate
 
-![Diagram](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/whichllm-model-selection-evaluator.png)
+![WhichLLM Model Selection Evaluator](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/whichllm-model-selection-evaluator.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>

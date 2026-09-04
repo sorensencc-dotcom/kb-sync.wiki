@@ -1,11 +1,3 @@
----
-title: Competitor Watchlist & Drift Engine
-category: subsystems
-status: active
-sourceRepository: kb-sync
-lastUpdated: "2026-09-03"
----
-
 # Competitor Watchlist & Drift Engine
 
 The **Competitor Watchlist & Drift Engine** (`watch-competitors-v2.mjs`) is an automated monitoring daemon that periodically inspects upstream repositories, competitor documentation, and reference specifications against local Layer 2 knowledge baselines.
@@ -21,7 +13,7 @@ The **Competitor Watchlist & Drift Engine** (`watch-competitors-v2.mjs`) is an a
 
 ## 🏛️ Architecture & Pipeline Flow
 
-![Diagram](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/competitor-watchlist-drift-engine.png)
+![Competitor Watchlist & Drift Engine](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/competitor-watchlist-drift-engine.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>

@@ -1,11 +1,3 @@
----
-title: TRM Closed-Loop Research
-category: concepts
-status: active
-sourceRepository: kb-sync
-lastUpdated: "2026-08-30"
----
-
 # TRM Closed-Loop Research
 
 **TRM Closed-Loop Research** is the autonomous gap detection, triage, and RFC materialization workflow connecting **TRM** and **KB-Sync**.
@@ -14,7 +6,7 @@ lastUpdated: "2026-08-30"
 
 ## 🔄 The Closed-Loop Lifecycle
 
-![Diagram](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/trm-closed-loop-research.png)
+![TRM Closed-Loop Research](https://raw.githubusercontent.com/wiki/sorensencc-dotcom/kb-sync/trm-closed-loop-research.png)
 
 <details>
 <summary>Mermaid source (kept for editing — the image above is what renders on the wiki)</summary>
