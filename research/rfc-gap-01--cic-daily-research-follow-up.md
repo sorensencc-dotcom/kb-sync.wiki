@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-01--cic-daily-research-follow-up"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-09-05T03:18:17.589Z"
+created_at: "2026-09-06T03:07:53.052Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01--cic-daily-research-follow-up.md","trm-research-gaps.md","wiki/research/rfc-gap-01--cic-kb-follow-up.md"]
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-01--cic-daily-research-follow-up.md","wiki/research/rfc-gap-01--cic-kb-follow-up.md"]
 ---
 
 # RFC: GAP-01 - **CIC - Daily Research (follow-up)**
 
 ## 1. Problem Statement & Context
-To push your documentary and legal asset recovery efforts to a professional finish, you need to turn the **unresolved contradictions** and **under-cor))))))))))))))))))))))))))))))))))))))))))))))))))))
+To push your documentary and legal asset recovery efforts to a professional finish, you need to turn the **unresolved contradictions** and **under-cor))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+  > 
 - **rfc-gap-01--cic-daily-research-follow-up** (`wiki/research/rfc-gap-01--cic-daily-research-follow-up.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  > 
 - **rfc-gap-01--cic-kb-follow-up** (`wiki/research/rfc-gap-01--cic-kb-follow-up.md`) [vector_only]:
-  > --- title: "RFC: GAP-01 - **CIC-KB follow-up**" category: "research" topic: "rfc-gap-01--cic-kb-follow-up" gap_id: "GAP-01" status: "draft" created_at: "2026-09-04T22:41:58.507Z" expansion_method: "heuristic" retrieval_mode: "hybrid-rrf" ast_grounded
+  > --- title: "RFC: GAP-01 - **CIC-KB follow-up**" category: "research" topic: "rfc-gap-01--cic-kb-follow-up" gap_id: "GAP-01" status: "draft" created_at: "2026-09-05T17:42:09.248Z" expansion_method: "heuristic" retrieval_mode: "hybrid-rrf" ast_grounded
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
