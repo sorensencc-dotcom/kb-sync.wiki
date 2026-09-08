@@ -4,44 +4,30 @@ category: "research"
 topic: "rfc-gap-03--cic-daily-research-under-sour"
 gap_id: "GAP-03"
 status: "draft"
-created_at: "2026-09-07T19:09:08.684Z"
+created_at: "2026-09-05T03:18:17.606Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
-ast_grounded_symbols: ["scripts/notebooklm/ingest-notebooklm.sh"]
-citations: ["wiki/research/rfc-gap-03--cic-daily-research-under-sour.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md","docs/kb/notebooklm-sync/pipeline.md"]
+ast_grounded_symbols: []
+citations: ["wiki/research/rfc-gap-03--cic-daily-research-under-sour.md","trm-research-gaps.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md"]
 ---
 
 # RFC: GAP-03 - **CIC - Daily Research (under-sourced)**
 
 ## 1. Problem Statement & Context
-Reviewing the primary dictated oral histories, declassified litigation files, and historical research logs reveals several prominent claims that are *)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+Reviewing the primary dictated oral histories, declassified litigation files, and historical research logs reveals several prominent claims that are *))))))))))))))))))))))))))))))))))))))))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-03--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03--cic-daily-research-under-sour.md`) [hybrid]:
   > 
-- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **pipeline** (`docs/kb/notebooklm-sync/pipeline.md`) [vector_only]:
-  > --- title: "pipeline" category: "wiki" status: "active" ---  # NotebookLM Sync Pipeline: Ingestion Loop  This document outlines the sequential, deterministic steps performed during the sync execution pipeline.  ## Execution Sequence  The sync pipelin
+- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
-
-Static analysis computed via Graft symbol indexing:
-
-#### Symbol: `scripts/notebooklm/ingest-notebooklm.sh`
-
-* **Callees**: `[graft] tokens saved ≈ 4,878 (99%) — this output ≈ 58 tok vs reading the 1 file(s) it covers whole ≈ 4,936 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".`, `calls ← loadModelSelection (scripts/run-closed-loop-research-v2.mjs:L80-L107) [depth 1]`, `calls ← run (scripts/run-closed-loop-research-v2.mjs:L113-L435) [depth 2]`
-
-```text
-[graft] tokens saved ≈ 4,878 (99%) — this output ≈ 58 tok vs reading the 1 file(s) it covers whole ≈ 4,936 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".
-
-sh · function · scripts/run-closed-loop-research-v2.mjs:L66-L69
-  calls ← loadModelSelection (scripts/run-closed-loop-research-v2.mjs:L80-L107) [depth 1]
-  calls ← run (scripts/run-closed-loop-research-v2.mj
-```
-
+*No static call-graph symbols detected in target codebase for this item.*
 
 ## 4. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.
