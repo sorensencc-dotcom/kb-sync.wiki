@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-01--cast-iron-charlie-research-lo"
 gap_id: "GAP-01"
 status: "draft"
-created_at: "2026-09-05T03:17:59.008Z"
+created_at: "2026-09-07T19:08:49.429Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-02--cast-iron-charlie-research-lo.md","trm-research-gaps.md"]
+citations: ["wiki/research/rfc-gap-01--cast-iron-charlie-research-lo.md","trm-research-gaps.md","wiki/research/.catalog.json"]
 ---
 
 # RFC: GAP-01 - **Cast Iron Charlie - Research Logs (follow-up)**
 
 ## 1. Problem Statement & Context
-To turn your current documentary leads into historically rigorous proof, your research logs outline several highly targeted, actionable follow-up inve))))))))))))))))))))))))))))))))))))))))))))))))))
+To turn your current documentary leads into historically rigorous proof, your research logs outline several highly targeted, actionable follow-up inve)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-01--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-01--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-02--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-02--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
+- **-catalog** (`wiki/research/.catalog.json`) [vector_only]:
+  > {   "generated": "2026-08-22T01:52:02.931Z",   "files":      {       "file": "C:\\dev\\kb-sync\\wiki\\research\\rfc-gap-01--willow-run-videos-under-sourc.md",       "title": "RFC: GAP-01 - **Willow Run Videos under-sourced**",       "description": nu
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
