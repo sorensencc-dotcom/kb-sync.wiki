@@ -1,12 +1,12 @@
 ---
-title: "RFC: GAP-04 - **CIC-KB (open-contradictions)**"
-category: "research"
-topic: "rfc-gap-04--cic-kb-open-contradictions"
-gap_id: "GAP-04"
-status: "draft"
-created_at: "2026-08-28T14:43:08.616Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-04 - **CIC-KB (open-contradictions)**
+category: research
+topic: rfc-gap-04--cic-kb-open-contradictions
+gap_id: GAP-04
+status: draft
+created_at: 2026-08-28T14:43:08.616Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-04--cic-kb-open-contradictions.md","trm-research-gaps.md","wiki/research/rfc-gap-03--cic-kb-under-sourced.md"]
 sourceRepository: kb-sync

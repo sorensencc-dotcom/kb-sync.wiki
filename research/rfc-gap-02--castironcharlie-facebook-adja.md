@@ -1,12 +1,12 @@
 ---
-title: "RFC: GAP-02 - **CastIronCharlie-Facebook (adjacent-topics)**"
-category: "research"
-topic: "rfc-gap-02--castironcharlie-facebook-adja"
-gap_id: "GAP-02"
-status: "draft"
-created_at: "2026-08-28T14:43:00.551Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-02 - **CastIronCharlie-Facebook (adjacent-topics)**
+category: research
+topic: rfc-gap-02--castironcharlie-facebook-adja
+gap_id: GAP-02
+status: draft
+created_at: 2026-08-28T14:43:00.551Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-02--castironcharlie-facebook-adja.md","trm-research-gaps.md","wiki/research/rfc-gap-02--cic-reddit-adjacent-topics.md"]
 sourceRepository: kb-sync

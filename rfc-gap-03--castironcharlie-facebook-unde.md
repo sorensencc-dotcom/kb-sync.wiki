@@ -1,12 +1,12 @@
 ---
-title: "RFC: GAP-03 - **CastIronCharlie-Facebook (under-sourced)**"
-category: "research"
-topic: "rfc-gap-03--castironcharlie-facebook-unde"
-gap_id: "GAP-03"
-status: "draft"
-created_at: "2026-08-28T14:43:01.260Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-03 - **CastIronCharlie-Facebook (under-sourced)**
+category: research
+topic: rfc-gap-03--castironcharlie-facebook-unde
+gap_id: GAP-03
+status: draft
+created_at: 2026-08-28T14:43:01.260Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-03--castironcharlie-facebook-unde.md","trm-research-gaps.md","wiki/research/rfc-gap-02--willow-run-videos-adjacent-to.md"]
 sourceRepository: kb-sync
