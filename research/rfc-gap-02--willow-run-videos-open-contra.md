@@ -1,12 +1,12 @@
 ---
-title: RFC: GAP-02 - **Willow Run Videos (open-contradictions)**
-category: research
-topic: rfc-gap-02--willow-run-videos-open-contra
-gap_id: GAP-02
-status: draft
-created_at: 2026-08-28T14:43:13.133Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-02 - **Willow Run Videos (open-contradictions)**"
+category: "research"
+topic: "rfc-gap-02--willow-run-videos-open-contra"
+gap_id: "GAP-02"
+status: "draft"
+created_at: "2026-08-28T14:43:13.133Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-02--willow-run-videos-open-contra.md","trm-research-gaps.md","wiki/research/.catalog.json"]
 sourceRepository: kb-sync
