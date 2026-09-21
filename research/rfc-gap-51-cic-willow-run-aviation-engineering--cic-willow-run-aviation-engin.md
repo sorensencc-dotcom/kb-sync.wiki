@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-51--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Inkster Secession Attempt (1943)"
-category: "research"
-topic: "rfc-gap-51-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-51--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:05:36.120Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-51--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Authoritarianism vs. Democratic Process
+category: research
+topic: rfc-gap-51-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-51--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:56.572Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-109-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-126-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-52-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-51--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Inkster Secession Attempt (1943)
+# RFC: GAP-51--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Authoritarianism vs. Democratic Process
 
 ## 1. Problem Statement & Context
-)**: **The Inkster Secession Attempt (1943):** Fearing that the growing Black population in federal war housing (Carver Homes) would win political control of Inkster, white residents pe
+)**: **Authoritarianism vs. Democratic Process:** Sociologists Lowell J. Carr and James E. Stermer concluded in 1952 that *"democratic ends even in civilian life can best be served by a
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece** (`wiki/research/rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece.md`) [lexical_only]:
-  > 
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
-- **rfc-gap-02--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md`) [lexical_only]:
-  > 
+- **rfc-gap-109-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-109-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-126-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-126-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-52-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-52-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

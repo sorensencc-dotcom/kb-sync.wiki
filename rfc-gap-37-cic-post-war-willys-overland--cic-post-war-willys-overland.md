@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-37--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - The Hotel del Coronado Sketch"
-category: "research"
-topic: "rfc-gap-37-cic-post-war-willys-overland--cic-post-war-willys-overland"
-gap_id: "GAP-37--cic-post-war-willys-overland"
-status: "draft"
-created_at: "2026-09-19T21:11:46.377Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-37--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question
+category: research
+topic: rfc-gap-37-cic-post-war-willys-overland--cic-post-war-willys-overland
+gap_id: GAP-37--cic-post-war-willys-overland
+status: draft
+created_at: 2026-09-20T11:17:42.601Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-02--cic-post-war-willys-overland.md","wiki/research/rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md","trm-research-gaps.md"]
+citations: ["wiki/research/rfc-gap-40-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-95-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-28-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-37--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - The Hotel del Coronado Sketch
+# RFC: GAP-37--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question
 
 ## 1. Problem Statement & Context
-)**: **The Hotel del Coronado Sketch:** Unsatisfied with San Diego aircraft "craft production," Sorensen spent the night of January 8–9, 1941, sketching a factory layout capable of deli
+)**: **The Open Question:** In December 1963, 82-year-old Sorensen met with designer Brooks Stevens in Florida to create the **Low Cost Molded Vehicle (LCMV)**, using a "Ferris-wheel" f
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-02--cic-post-war-willys-overland** (`wiki/research/rfc-gap-02--cic-post-war-willys-overland.md`) [hybrid]:
-  > 
-- **rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
-  > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-08-23" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-40-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-40-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+  >
+- **rfc-gap-95-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-95-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+  >
+- **rfc-gap-28-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-28-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

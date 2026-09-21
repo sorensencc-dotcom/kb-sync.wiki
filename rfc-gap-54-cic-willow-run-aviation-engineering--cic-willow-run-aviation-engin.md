@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-54--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Cesor Farms"
-category: "research"
-topic: "rfc-gap-54-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-54--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:05:40.196Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-54--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Mobile WebSocket Specification
+category: research
+topic: rfc-gap-54-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-54--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:57.210Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-23-cic-kb--cic-kb-open-contradictions-5.md","wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-55-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-130-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-113-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-54--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Cesor Farms
+# RFC: GAP-54--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Mobile WebSocket Specification
 
 ## 1. Problem Statement & Context
-)**: **Cesor Farms:** Following his 1944 resignation from Ford, Charles Sorensen operated **Cesor Farms** in New Hudson/Farmington, Michigan, breeding purebred Guernsey cattle [21].
+)**: **Mobile WebSocket Specification:** Filed under "Accession 65, Box 69," the source collection includes a modern software engineering specification labeled **"Workstream H"** [27, 2
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  > 
-- **rfc-gap-23-cic-kb--cic-kb-open-contradictions-5** (`wiki/research/rfc-gap-23-cic-kb--cic-kb-open-contradictions-5.md`) [lexical_only]:
-  > 
-- **rfc-gap-02--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-02 - **CIC - Willow Run & Aviation Engineering adjacent-topics** category: research topic: rfc-gap-02--cic-willow-run-aviation-engin gap_id: GAP-02 status: draft created_at: 2026-09-05T03:17:49.496Z expansion_method: heuristic ret
+- **rfc-gap-55-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-55-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-130-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-130-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-113-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-113-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

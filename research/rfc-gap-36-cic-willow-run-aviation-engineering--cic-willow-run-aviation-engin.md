@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Limited-Access Solution"
-category: "research"
-topic: "rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-36--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:04:47.551Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - William C. Cowling's Forced Exit (1937)
+category: research
+topic: rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-36--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:55.605Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-22-cic-kb--cic-kb-adjacent-topics-4-sigi.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/historical-revocation-verification.md"]
+citations: ["wiki/research/rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Limited-Access Solution
+# RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - William C. Cowling's Forced Exit (1937)
 
 ## 1. Problem Statement & Context
-)**: **The Limited-Access Solution:** Michigan State Highway Commissioner G. Donald Kennedy proposed the state's first limited-access expressway connecting Detroit to Willow Run to tran
+)**: **William C. Cowling's Forced Exit (1937):** Sales manager William Cowling's forced resignation is single-sourced to Bennett's memoir, where Bennett claimed he and Henry Ford prese
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-22-cic-kb--cic-kb-adjacent-topics-4-sigi** (`wiki/research/rfc-gap-22-cic-kb--cic-kb-adjacent-topics-4-sigi.md`) [lexical_only]:
-  > 
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
-- **historical-revocation-verification** (`wiki/research/historical-revocation-verification.md`) [lexical_only]:
-  > 
+- **rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

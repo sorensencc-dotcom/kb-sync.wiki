@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-13--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (follow-up - 4.)**"
-category: "research"
-topic: "rfc-gap-13-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
-gap_id: "GAP-13--cic-cuban-seizures-retired-assets"
-status: "draft"
-created_at: "2026-09-19T21:00:33.187Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-13--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (follow-up - Operational Fix
+category: research
+topic: rfc-gap-13-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as
+gap_id: GAP-13--cic-cuban-seizures-retired-assets
+status: draft
+created_at: 2026-09-20T11:09:52.712Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-01--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t.md"]
+citations: ["wiki/research/rfc-gap-13-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-126-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-146-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-13--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (follow-up - 4.)**
+# RFC: GAP-13--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (follow-up - Operational Fix
 
 ## 1. Problem Statement & Context
-4. Industrial Manufacturing vs. Distribution Franchise Case Studies
+)**: **Operational Fix:** Addressing technical knowledge ingestion gaps resolves instances where strict notebook scope isolation prevents queries for specific entities (such as *Sorense
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
-  > 
-- **rfc-gap-01--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-01--cic-cuban-seizures-retired-as.md`) [vector_only]:
-  > --- title: RFC: GAP-01 - **CIC - Cuban Seizures & Retired Assets follow-up** category: research topic: rfc-gap-01--cic-cuban-seizures-retired-as gap_id: GAP-01 status: draft created_at: 2026-09-05T03:17:49.520Z expansion_method: heuristic retrieval_m
-- **rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t.md`) [lexical_only]:
-  > 
+- **rfc-gap-13-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-13-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+  >
+- **rfc-gap-126-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-126-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+  >
+- **rfc-gap-146-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-146-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - 6. Investigating the Domestic Infrastructure Burden & CCPA Interventions)**"
-category: "research"
-topic: "rfc-gap-16-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-16--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:04:04.075Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Korean War Production
+category: research
+topic: rfc-gap-16-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-16--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:43.819Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-07-cic-kb--cic-kb-under-sourced-1-softwa.md","wiki/research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-w.md","wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-32-cic-reddit--cic-reddit-adjacent-topics-ca.md","wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - 6. Investigating the Domestic Infrastructure Burden & CCPA Interventions)**
+# RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Korean War Production
 
 ## 1. Problem Statement & Context
-**6. Investigating the Domestic Infrastructure Burden & CCPA Interventions**
+)**: **Korean War Production:** During the Korean War, the plant returned to military service under Kaiser-Frazer to manufacture **C-119 "Flying Boxcars"** [2, 4].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-07-cic-kb--cic-kb-under-sourced-1-softwa** (`wiki/research/rfc-gap-07-cic-kb--cic-kb-under-sourced-1-softwa.md`) [lexical_only]:
-  > 
-- **rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-w** (`wiki/research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-w.md`) [vector_only]:
-  > --- title: "RFC: GAP-12--willow-run-videos - **Willow Run Videos follow-up - Why It Strengthens Findings" category: "research" topic: "rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-w" gap_id: "GAP-12--willow-run-videos" status: "draft" cr
-- **rfc-gap-02--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md`) [lexical_only]:
-  > 
+- **rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-32-cic-reddit--cic-reddit-adjacent-topics-ca** (`wiki/research/rfc-gap-32-cic-reddit--cic-reddit-adjacent-topics-ca.md`) [lexical_only]:
+  >
+- **rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
+  > --- title: "RFC: GAP-29--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - The Inkster Secession Attempt 1943" category: "research" topic: "rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

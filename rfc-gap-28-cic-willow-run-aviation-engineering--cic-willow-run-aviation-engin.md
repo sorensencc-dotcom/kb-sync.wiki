@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-28--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - The Strategic Friction"
-category: "research"
-topic: "rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-28--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:04:29.081Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-28--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Inkster Secession Attempt (1943)
+category: research
+topic: rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-28--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:53.224Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w.md","wiki/research/rfc-gap-01--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-68-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-28--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - The Strategic Friction
+# RFC: GAP-28--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Inkster Secession Attempt (1943)
 
 ## 1. Problem Statement & Context
-)**: **The Strategic Friction:** Tensions between military leadership and Ford reached a peak in early 1942 over high rejection rates for subassemblies delivered to Fort Worth, exposing
+)**: **The Inkster Secession Attempt (1943):** Fearing that the growing Black population in federal war housing (Carver Homes) would win political control of Inkster, white residents pe
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  > 
-- **rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w** (`wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w.md`) [lexical_only]:
-  > 
-- **rfc-gap-01--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-01--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-01 - **CIC - Willow Run & Aviation Engineering follow-up** category: research topic: rfc-gap-01--cic-willow-run-aviation-engin gap_id: GAP-01 status: draft created_at: 2026-09-05T03:17:49.472Z expansion_method: heuristic retrieval
+- **rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-68-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-68-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

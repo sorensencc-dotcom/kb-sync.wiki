@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - 5. Pre-War Aerodynamic Failure"
-category: "research"
-topic: "rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-46--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:05:24.636Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Bennett's Backchannel Transport Contracts
+category: research
+topic: rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-46--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:56.471Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece.md","wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-47-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - 5. Pre-War Aerodynamic Failure
+# RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Bennett's Backchannel Transport Contracts
 
 ## 1. Problem Statement & Context
-The Ford Model 15-P "Flying Wing")**: **5. Pre-War Aerodynamic Failure: The Ford Model 15-P "Flying Wing"**
+)**: **Bennett's Backchannel Transport Contracts:** Ford engineered custom 60-foot articulated truck-trailer rigs powered by twin Ford Flathead V-8 engines to ship 1,893 complete B-24 k
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece** (`wiki/research/rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece.md`) [lexical_only]:
-  > 
-- **rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md`) [vector_only]:
-  > --- title: "RFC: GAP-24--willow-run-videos - **Willow Run Videos adjacent-topics - 1. Clara Ford" category: "research" topic: "rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to" gap_id: "GAP-24--willow-run-videos" status: "draft" created_at
-- **rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
-  > 
+- **rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-47-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-47-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

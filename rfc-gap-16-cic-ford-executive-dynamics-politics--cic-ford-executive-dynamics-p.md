@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-16--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - **6.)**"
-category: "research"
-topic: "rfc-gap-16-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
-gap_id: "GAP-16--cic-ford-executive-dynamics-politics"
-status: "draft"
-created_at: "2026-09-19T21:15:08.694Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-16--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (adjacent-topics - Shareholder Primacy Precedent
+category: research
+topic: rfc-gap-16-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p
+gap_id: GAP-16--cic-ford-executive-dynamics-politics
+status: draft
+created_at: 2026-09-20T11:20:11.789Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-16-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-22-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-17-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-89-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-16-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-69-cic-reddit--cic-reddit-open-contradiction.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-16--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - **6.)**
+# RFC: GAP-16--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (adjacent-topics - Shareholder Primacy Precedent
 
 ## 1. Problem Statement & Context
-**6. Legal & Financial Reconstruction of *Dodge v. Ford Motor Co.* (GAP-04)**
+)**: **Shareholder Primacy Precedent:** In **1919**, the **Michigan Supreme Court** ruled in favor of the Dodges, ordering a **\$19.3 million special dividend** (\$19,275,385.96) and es
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-89-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-89-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  >
 - **rfc-gap-16-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-16-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
-  > 
-- **rfc-gap-22-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-22-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
-  > 
-- **rfc-gap-17-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-17-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
-  > --- title: "RFC: GAP-17--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics follow-up - Target Repositories" category: "research" topic: "rfc-gap-17-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p" g
+  >
+- **rfc-gap-69-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-69-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-23--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Archival Target"
-category: "research"
-topic: "rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-23--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:04:18.306Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-23--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Class Discrimination
+category: research
+topic: rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-23--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:51.509Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-o.md","trm-research-gaps.md"]
+citations: ["wiki/research/rfc-gap-24-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-61-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/concepts/karpathy-llm-wiki-pattern.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-23--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Archival Target
+# RFC: GAP-23--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Class Discrimination
 
 ## 1. Problem Statement & Context
-)**: **Archival Target:** Investigate **National Archives (NACP) Record Group 179** (Records of the War Production Board), specifically Policy Documentation Files under Entry 1 [1, 5, 9
+)**: **Class Discrimination:** Local landladies and residents resisted mixing factory workers with students, insisting that only "high class American women" corresponding to the student
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [lexical_only]:
-  > 
-- **rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-o** (`wiki/research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-o.md`) [vector_only]:
-  > --- title: "RFC: GAP-02--willow-run-videos - **Willow Run Videos follow-up - Objective" category: "research" topic: "rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-o" gap_id: "GAP-02--willow-run-videos" status: "draft" created_at: "2026-09
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  > 
+- **rfc-gap-24-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-24-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-61-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-61-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **karpathy-llm-wiki-pattern** (`wiki/concepts/karpathy-llm-wiki-pattern.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

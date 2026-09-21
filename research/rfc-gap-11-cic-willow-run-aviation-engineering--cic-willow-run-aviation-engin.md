@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-11--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - The Strategic Friction"
-category: "research"
-topic: "rfc-gap-11-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-11--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:03:52.480Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-11--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Domestic Labor Impact
+category: research
+topic: rfc-gap-11-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-11--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:34.124Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w.md","wiki/research/rfc-gap-01--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-12-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-11-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-127-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-11--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - The Strategic Friction
+# RFC: GAP-11--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Domestic Labor Impact
 
 ## 1. Problem Statement & Context
-)**: **The Strategic Friction:** Tensions between military leadership and Ford reached a peak in early 1942 over high rejection rates for subassemblies delivered to Fort Worth, exposing
+)**: **Domestic Labor Impact:** Temporary housing flaws—such as drafty stovepipes, melting iceboxes, and hours-long laundry lines—directly increased housework burdens and accelerated fe
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  > 
-- **rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w** (`wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w.md`) [lexical_only]:
-  > 
-- **rfc-gap-01--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-01--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-01 - **CIC - Willow Run & Aviation Engineering follow-up** category: research topic: rfc-gap-01--cic-willow-run-aviation-engin gap_id: GAP-01 status: draft created_at: 2026-09-05T03:17:49.472Z expansion_method: heuristic retrieval
+- **rfc-gap-12-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-12-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-11-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-11-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
+  >
+- **rfc-gap-127-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-127-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
+  > --- title: "RFC: GAP-127--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering open-contradictions - Military vs. Civilian Housing Priorities" category: "research" topic: "rfc-gap-127-cic-willow-run-aviation-engineering--ci
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - 4. Reconstructing the Arnold–Edsel Ford Quality Dispute)**"
-category: "research"
-topic: "rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-27--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:04:26.864Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Project Suspension
+category: research
+topic: rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-27--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:52.442Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-03--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-66-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - 4. Reconstructing the Arnold–Edsel Ford Quality Dispute)**
+# RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Project Suspension
 
 ## 1. Problem Statement & Context
-**4. Reconstructing the Arnold–Edsel Ford Quality Dispute**
+)**: **Project Suspension:** The prototype crashed into trees in late 1936, prompting Henry Ford to scrap the project [19]. This pre-war failure explains why Charles Sorensen and Charle
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-03--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-03--cic-willow-run-aviation-engin.md`) [lexical_only]:
-  > 
-- **rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md`) [vector_only]:
-  > --- title: "RFC: GAP-24--willow-run-videos - **Willow Run Videos adjacent-topics - 1. Clara Ford" category: "research" topic: "rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to" gap_id: "GAP-24--willow-run-videos" status: "draft" created_at
-- **rfc-gap-02--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md`) [lexical_only]:
-  > 
+- **rfc-gap-66-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-66-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

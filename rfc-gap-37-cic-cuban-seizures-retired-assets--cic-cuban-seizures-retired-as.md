@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - Law 568 (Foreign Exchange Controls)"
-category: "research"
-topic: "rfc-gap-37-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
-gap_id: "GAP-37--cic-cuban-seizures-retired-assets"
-status: "draft"
-created_at: "2026-09-19T21:00:57.287Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Freeport Sulphur Company (Islexco — Claim CU-2625)
+category: research
+topic: rfc-gap-37-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as
+gap_id: GAP-37--cic-cuban-seizures-retired-assets
+status: draft
+created_at: 2026-09-20T11:10:28.042Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-03--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-02--cic-cuban-seizures-retired-as.md"]
+citations: ["wiki/research/rfc-gap-34-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-89-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-69-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - Law 568 (Foreign Exchange Controls)
+# RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Freeport Sulphur Company (Islexco — Claim CU-2625)
 
 ## 1. Problem Statement & Context
-)**: **Law 568 (Foreign Exchange Controls):** Enacted on September 29, 1959, Law 568 prevented local debtors and consignees from remitting payments to American exporters [1-3]. The Fore
+)**: **Freeport Sulphur Company (Islexco — Claim CU-2625):** The vice president of Freeport Sulphur submitted an internal appraisal calculating the gross value of unmined ore in the gro
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-03--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-03--cic-cuban-seizures-retired-as.md`) [hybrid]:
-  > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-08-23" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **rfc-gap-02--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-02--cic-cuban-seizures-retired-as.md`) [lexical_only]:
-  > 
+- **rfc-gap-34-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-34-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+  >
+- **rfc-gap-89-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-89-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+  >
+- **rfc-gap-69-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-69-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

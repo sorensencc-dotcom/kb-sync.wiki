@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Class Discrimination"
-category: "research"
-topic: "rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-44--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:05:15.993Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Cold-Storage Rivet Thermal Failure Logs
+category: research
+topic: rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-44--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:56.396Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-06-willow-run-b-24-knock-down-kit.md","wiki/research/rfc-gap-22-cic-kb--cic-kb-adjacent-topics-4-sigi.md"]
+citations: ["wiki/research/rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Class Discrimination
+# RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Cold-Storage Rivet Thermal Failure Logs
 
 ## 1. Problem Statement & Context
-)**: **Class Discrimination:** Local landladies and residents resisted mixing factory workers with students, insisting that only female students corresponding to the existing student bo
+)**: **Cold-Storage Rivet Thermal Failure Logs:** High-strength aluminum D-17S "ice-box" rivets required heat treatment to 950°F, sub-zero cold storage at -20°F to arrest age-hardening
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-02--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-02--cic-willow-run-aviation-engin.md`) [hybrid]:
-  > 
-- **rfc-gap-06-willow-run-b-24-knock-down-kit** (`wiki/research/rfc-gap-06-willow-run-b-24-knock-down-kit.md`) [vector_only]:
-  > --- title: "RFC: GAP-06 - Willow Run B-24 knock-down kit manufacturing and logistics" category: "research" topic: "rfc-gap-06-willow-run-b-24-knock-down-kit" gap_id: "GAP-06" status: "draft" created_at: "2026-08-23T01:58:16.720Z" citations: "wiki/res
-- **rfc-gap-22-cic-kb--cic-kb-adjacent-topics-4-sigi** (`wiki/research/rfc-gap-22-cic-kb--cic-kb-adjacent-topics-4-sigi.md`) [lexical_only]:
-  > 
+- **rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

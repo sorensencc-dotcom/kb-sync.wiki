@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-12--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - Action"
-category: "research"
-topic: "rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland"
-gap_id: "GAP-12--cic-post-war-willys-overland"
-status: "draft"
-created_at: "2026-09-19T21:10:55.703Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-12--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - Action
+category: research
+topic: rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland
+gap_id: GAP-12--cic-post-war-willys-overland
+status: draft
+created_at: 2026-09-20T11:17:36.592Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-follow-up.md"]
+citations: ["wiki/research/rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-06-cic-post-war-willys-overland--cic-post-war-willys-overland.md","trm-research-gaps.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-12--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - Action
 
 ## 1. Problem Statement & Context
-)**: **Action:** Obtain **Claim CU-2067** within the **Foreign Claims Settlement Commission (FCSC)** records at the Department of Justice / National Archives to establish verified docum
+)**: **Action:** Review Ford war production records and contract correspondence in Accession 65 at the Benson Ford Research Center and Bentley Historical Library [6].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+  >
+- **rfc-gap-06-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-06-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+  >
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  > 
-- **rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
-  > 
-- **rfc-gap-08-cic-daily-research--cic-daily-research-follow-up** (`wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-follow-up.md`) [vector_only]:
-  > --- title: "RFC: GAP-08--cic-daily-research - **CIC - Daily Research follow-up - The Target" category: "research" topic: "rfc-gap-08-cic-daily-research--cic-daily-research-follow-up" gap_id: "GAP-08--cic-daily-research" status: "draft" created_at: "2
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

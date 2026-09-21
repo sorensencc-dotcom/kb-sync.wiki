@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-54--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - Edsel's Quality Intervention"
-category: "research"
-topic: "rfc-gap-54-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
-gap_id: "GAP-54--cic-ford-executive-dynamics-politics"
-status: "draft"
-created_at: "2026-09-19T21:16:38.570Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-54--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Uncorroborated Boardroom Legends
+category: research
+topic: rfc-gap-54-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p
+gap_id: GAP-54--cic-ford-executive-dynamics-politics
+status: draft
+created_at: 2026-09-20T11:20:29.180Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-19-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-26-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-61-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-125-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-44-cic-kb--cic-kb-under-sourced-clara-fo.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-54--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - Edsel's Quality Intervention
+# RFC: GAP-54--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Uncorroborated Boardroom Legends
 
 ## 1. Problem Statement & Context
-)**: **Edsel's Quality Intervention:** War Department inspection logs and Charles Lindbergh's diary entry from October 26, 1942, reveal that **Edsel Ford directly confronted and reprima
+)**: **Uncorroborated Boardroom Legends:** Ernest Kanzler's claim that **Clara Ford directly demanded Sorensen's removal** in 1944 to protect her grandson Henry Ford II's succession lac
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-19-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-19-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
-  > 
-- **rfc-gap-26-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-26-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
-  > 
-- **rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
-  > --- title: "RFC: GAP-05--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics follow-up - Target Repositories" category: "research" topic: "rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p" g
+- **rfc-gap-61-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-61-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  >
+- **rfc-gap-125-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-125-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  >
+- **rfc-gap-44-cic-kb--cic-kb-under-sourced-clara-fo** (`wiki/research/rfc-gap-44-cic-kb--cic-kb-under-sourced-clara-fo.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

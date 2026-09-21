@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-14--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - The Civil Rights Battle"
-category: "research"
-topic: "rfc-gap-14-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
-gap_id: "GAP-14--cic-willow-run-aviation-engineering"
-status: "draft"
-created_at: "2026-09-19T21:04:00.054Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-14--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Tooling Reallocation
+category: research
+topic: rfc-gap-14-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin
+gap_id: GAP-14--cic-willow-run-aviation-engineering
+status: draft
+created_at: 2026-09-20T11:13:39.927Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-w.md"]
+citations: ["wiki/research/rfc-gap-15-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-14--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - The Civil Rights Battle
+# RFC: GAP-14--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Tooling Reallocation
 
 ## 1. Problem Statement & Context
-)**: **The Civil Rights Battle:** In late 1943, white residents petitioned to secede from Inkster to incorporate "Westwood," meticulously carving out 75% of the land area, 80% of the wh
+)**: **Tooling Reallocation:** Over **\$47,000,000 in heavy aircraft stamping presses and production tooling** were reallocated post-VJ Day from Ford’s Aircraft Building Division to Kai
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w** (`wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-w.md`) [hybrid]:
-  > 
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
-- **rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-w** (`wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-w.md`) [lexical_only]:
-  > 
+- **rfc-gap-15-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-15-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  >
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
+- **rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
+  > --- title: "RFC: GAP-48--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering open-contradictions - Arnold–Edsel Ford Strategic Correspondence" category: "research" topic: "rfc-gap-48-cic-willow-run-aviation-engineering--ci
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
