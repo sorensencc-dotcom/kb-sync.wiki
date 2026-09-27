@@ -4,6 +4,8 @@ category: research
 topic: rfc-gap-01--cic-daily-research-follow-up
 gap_id: GAP-01
 status: draft
+owner: chris
+brand: internal-obsidian
 created_at: 2026-09-05T03:18:17.589Z
 expansion_method: heuristic
 retrieval_mode: hybrid-rrf

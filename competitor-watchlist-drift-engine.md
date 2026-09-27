@@ -1,3 +1,11 @@
+---
+title: "Competitor Watchlist & Drift Engine"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: internal-obsidian
+---
+
 # Competitor Watchlist & Drift Engine
 
 The **Competitor Watchlist & Drift Engine** (`watch-competitors-v2.mjs`) is an automated monitoring daemon that periodically inspects upstream repositories, competitor documentation, and reference specifications against local Layer 2 knowledge baselines.

@@ -4,6 +4,8 @@ category: research
 topic: rfc-gap-01--cast-iron-charlie-research-lo
 gap_id: GAP-01
 status: draft
+owner: chris
+brand: internal-obsidian
 created_at: 2026-09-05T03:17:59.008Z
 expansion_method: heuristic
 retrieval_mode: hybrid-rrf

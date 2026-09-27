@@ -1,3 +1,11 @@
+---
+title: "Knowledge Base Sync Pipeline (kb-sync)"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: internal-obsidian
+---
+
 # Knowledge Base Sync Pipeline (`kb-sync`)
 
 The `kb-sync` pipeline provides automated knowledge management, synthesis, and real-time retrieval for engineering artifacts, architecture decision records, and deep research matrices across local workspaces and external targets.

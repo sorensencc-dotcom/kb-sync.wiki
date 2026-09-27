@@ -4,6 +4,8 @@ category: research
 topic: rfc-gap-01--cic-ford-executive-dynamics-p
 gap_id: GAP-01
 status: draft
+owner: chris
+brand: internal-obsidian
 created_at: 2026-09-05T03:17:44.753Z
 expansion_method: heuristic
 retrieval_mode: hybrid-rrf

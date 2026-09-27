@@ -1,3 +1,11 @@
+---
+title: "WhichLLM Model Selection Evaluator"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: internal-obsidian
+---
+
 # WhichLLM Model Selection Evaluator
 
 The **WhichLLM Model Selection Evaluator** provides deterministic LLM evaluation, Berkeley Function Calling Leaderboard (BFCL) benchmark scoring, and automated model upgrade proposals for CIC and Toolforge pipelines.
