@@ -9,8 +9,6 @@ topic: mobile-websocket-heartbeats
 status: active
 last_updated: 2026-09-19T19:33:01.718Z
 sourceRepository: kb-sync
-owner: chris
-brand: internal-obsidian
 ---
 # Mobile Browser WebSocket Heartbeats
 

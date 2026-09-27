@@ -3,8 +3,6 @@ title: Manifest Mode
 category: concepts
 status: active
 sourceRepository: kb-sync
-owner: chris
-brand: internal-obsidian
 lastUpdated: 2026-08-30
 ---
 

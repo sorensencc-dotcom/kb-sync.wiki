@@ -9,8 +9,6 @@ topic: historical-revocation-verification
 status: active
 last_updated: 2026-09-19T19:33:01.718Z
 sourceRepository: kb-sync
-owner: chris
-brand: internal-obsidian
 ---
 # Historical Revocation Verification
 

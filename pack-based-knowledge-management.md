@@ -3,8 +3,6 @@ title: Pack-Based Knowledge Management
 category: concepts
 status: active
 sourceRepository: kb-sync
-owner: chris
-brand: internal-obsidian
 ---
 
 # Pack-Based Knowledge Management
