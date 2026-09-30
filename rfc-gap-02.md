@@ -1,5 +1,10 @@
+---
+title: rfc-gap-02
+category: research
+status: draft
+sourceRepository: kb-sync
+---
 # RFC: GAP-02
-
 
 ## Candidate Evidence: Remote Agent Finding (2026-09-22T19:08:53.313Z)
 

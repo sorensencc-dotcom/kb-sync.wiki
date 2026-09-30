@@ -15,6 +15,7 @@
 #### Key Research RFCs
 - [[Historical Revocation Verification|historical-revocation-verification]]
 - [[Mobile Websocket Heartbeats|mobile-websocket-heartbeats]]
+- [[Rfc Frontier Lab Verification Standards Dissent|rfc-frontier-lab-verification-standards-dissent]]
 - [[RFC 01   Cast Iron Charlie Research Lo|rfc-gap-01--cast-iron-charlie-research-lo]]
 - [[RFC 01   Castironcharlie Facebook Adja|rfc-gap-01--castironcharlie-facebook-adja]]
 - [[RFC 01   Castironcharlie Facebook Foll|rfc-gap-01--castironcharlie-facebook-foll]]
@@ -27,7 +28,6 @@
 - [[RFC 01   Cic Reddit Follow Up|rfc-gap-01--cic-reddit-follow-up]]
 - [[RFC 01   Cic Willow Run Aviation Engin|rfc-gap-01--cic-willow-run-aviation-engin]]
 - [[RFC 01   The Sorensen Photographic Arc|rfc-gap-01--the-sorensen-photographic-arc]]
-- [[RFC 01   Willow Run Videos Follow Up|rfc-gap-01--willow-run-videos-follow-up]]
 
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]

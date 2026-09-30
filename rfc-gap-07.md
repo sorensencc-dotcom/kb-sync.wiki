@@ -1,5 +1,10 @@
+---
+title: rfc-gap-07
+category: research
+status: draft
+sourceRepository: kb-sync
+---
 # RFC: GAP-07
-
 
 ## Candidate Evidence: Remote Agent Finding (2026-09-24T04:00:34.376Z)
 
