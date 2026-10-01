@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-24--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:07.496Z"
+created_at: "2026-09-30T11:27:13.129Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-42-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-adjacent-t.md","trm-research-gaps.md"]
+citations: ["wiki/research/rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-42-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
 # RFC: GAP-24--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets
 
 ## 1. Problem Statement & Context
-)**: **Unexplored Facets:** The technical design of Stevens' proposed \$560 Studebaker Low Cost Molded Vehicle (LCMV) and Sorensen's proposal for a "Ferris Wheel" rotary compression mol
+)**: **Unexplored Facets:** Technical details include Stevens' proposed \$560 Studebaker Low Cost Molded Vehicle (LCMV) and Sorensen's proposal for a "Ferris Wheel" rotary compression m
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
 - **rfc-gap-42-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-42-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
   > 
-- **rfc-gap-13-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-adjacent-t.md`) [lexical_only]:
-  > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
+  > --- title: "RFC: GAP-21--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix adjacent-topics - Unexplored Facets" category: "research" topic: "rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

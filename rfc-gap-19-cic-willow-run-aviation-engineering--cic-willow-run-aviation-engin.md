@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-19--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Delayed Completion"
+title: "RFC: GAP-19--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Rose Will Monroe as "Rosie the Riveter""
 category: "research"
 topic: "rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-19--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:30:28.895Z"
+created_at: "2026-09-30T11:06:05.763Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-80-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-97-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-39-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-19--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Delayed Completion
+# RFC: GAP-19--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Rose Will Monroe as "Rosie the Riveter"
 
 ## 1. Problem Statement & Context
-)**: **Delayed Completion:** Political and funding delays prevented the full Detroit–Willow Run Expressway from opening until **March 1945**—just five weeks before B-24 production cease
+)**: **Rose Will Monroe as "Rosie the Riveter":** While Ford Motor Company officially associated real-life Willow Run riveter Rose Will Monroe with the national "Rosie the Riveter" camp
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-80-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-80-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-97-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-97-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-23--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - Class Discrimination category: research topic: rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin gap
+- **rfc-gap-39-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-39-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

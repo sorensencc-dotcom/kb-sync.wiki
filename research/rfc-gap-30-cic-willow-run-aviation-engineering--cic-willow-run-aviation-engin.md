@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-30--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Cesor Farms"
+title: "RFC: GAP-30--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - The "Secret Codicil" Signature Mystery"
 category: "research"
 topic: "rfc-gap-30-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-30--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:52.675Z"
+created_at: "2026-09-30T11:06:10.799Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-30-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-27-cic-daily-research--cic-daily-research-adjacent-t.md"]
+citations: ["wiki/research/rfc-gap-106-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-123-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-49-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-30--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Cesor Farms
+# RFC: GAP-30--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - The "Secret Codicil" Signature Mystery
 
 ## 1. Problem Statement & Context
-)**: **Cesor Farms:** Following his 1944 resignation from Ford, Charles Sorensen operated **Cesor Farms** in New Hudson/Farmington, Michigan, breeding purebred Guernsey cattle [10].
+)**: **The "Secret Codicil" Signature Mystery:** Bennett claimed he burned the original signed codicil to Henry Ford's will—which would have handed 10-year trustee control of Ford Motor
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-30-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-30-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-106-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-106-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-123-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-123-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-27-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-27-cic-daily-research--cic-daily-research-adjacent-t.md`) [vector_only]:
-  > --- title: RFC: GAP-27--cic-daily-research - **CIC - Daily Research adjacent-topics - 2.** category: research topic: rfc-gap-27-cic-daily-research--cic-daily-research-adjacent-t gap_id: GAP-27--cic-daily-research status: draft created_at: 2026-09-19T
+- **rfc-gap-49-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-49-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

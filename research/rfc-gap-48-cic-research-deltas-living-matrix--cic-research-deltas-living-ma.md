@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
+title: "RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
 category: "research"
 topic: "rfc-gap-48-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-48--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:28.410Z"
+created_at: "2026-09-30T11:27:53.611Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-08.md","wiki/research/rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the.md"]
+citations: ["wiki/research/rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-55-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
+# RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** Historical popular narratives attribute early assembly line breakthroughs—such as reducing chassis rope-pull assembly cycle times from 12.5 hours down to 93 minutes—
+)**: **Evidentiary Status:** **Under investigation and contradicted.** Primary oral history records from Willow Run production manager Logan Miller indicate the floorplan emerged from c
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+- **rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [lexical_only]:
+- **rfc-gap-55-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-55-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the.md`) [vector_only]:
-  > --- title: RFC: GAP-51--cic-reddit - **CIC-Reddit under-sourced - The Claim category: research topic: rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the gap_id: GAP-51--cic-reddit status: draft created_at: 2026-09-19T21:26:25.849Z expansion_method:
+- **rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
+  > --- title: "RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix under-sourced - Evidentiary Status" category: "research" topic: "rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

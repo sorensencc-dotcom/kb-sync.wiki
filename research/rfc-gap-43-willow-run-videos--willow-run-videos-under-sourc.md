@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-43--willow-run-videos - **Willow Run Videos (under-sourced - Historical Reality"
+title: "RFC: GAP-43--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion"
 category: "research"
 topic: "rfc-gap-43-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-43--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:51.375Z"
+created_at: "2026-09-30T10:25:32.813Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-64-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-84-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-41-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-26-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-59-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-43--willow-run-videos - **Willow Run Videos (under-sourced - Historical Reality
+# RFC: GAP-43--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion
 
 ## 1. Problem Statement & Context
-)**: **Historical Reality:** This intimate emotional anecdote relies entirely on a single video narrative [32, 33].
+)**: **The Assertion:** One transcript asserts that the actual lathe operator photographed for the iconic Westinghouse "We Can Do It!" poster was a Willow Run worker named **Naomi Parke
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-64-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-64-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-26-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-26-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-84-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-84-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-59-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-59-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-41-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-41-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

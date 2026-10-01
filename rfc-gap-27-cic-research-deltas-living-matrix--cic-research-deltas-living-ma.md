@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 4.)**"
+title: "RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets"
 category: "research"
 topic: "rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-27--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:19.171Z"
+created_at: "2026-09-30T11:27:19.217Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-63-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/2026-09-25/closed-loop-pipeline-adversarial.md"]
+citations: ["wiki/research/rfc-gap-26-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 4.)**
+# RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets
 
 ## 1. Problem Statement & Context
-4. **Maritime Architecture & Yacht Provenance**
+)**: **Unexplored Facets:** Reorganizing hospital administrative flow, inpatient routing, and surgical suites by applying automotive assembly line logistics, material-handling principle
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-26-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-26-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-63-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-63-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
-  > --- title: RFC: GAP-63--cic-daily-research - **CIC - Daily Research open-contradictions - 8.** category: research topic: rfc-gap-63-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-63--cic-daily-research status: draft created_at: 2026-09
-- **trm** (`wiki/research/2026-09-25/closed-loop-pipeline-adversarial.md`) [lexical_only]:
+- **rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
+- **rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

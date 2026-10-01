@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-22--willow-run-videos - **Willow Run Videos (adjacent-topics - The 1907 Hawkins Cost-Card Purge"
+title: "RFC: GAP-22--willow-run-videos - **Willow Run Videos (adjacent-topics - The Ultimatum"
 category: "research"
 topic: "rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-22--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:33.456Z"
+created_at: "2026-09-30T10:25:16.883Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-68-willow-run-videos--willow-run-videos-adjacent-to.md"]
+citations: ["wiki/research/rfc-gap-19-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-04.md","docs/kb/notebooklm-sync/operator-rules.md"]
 ---
 
-# RFC: GAP-22--willow-run-videos - **Willow Run Videos (adjacent-topics - The 1907 Hawkins Cost-Card Purge
+# RFC: GAP-22--willow-run-videos - **Willow Run Videos (adjacent-topics - The Ultimatum
 
 ## 1. Problem Statement & Context
-)**: **The 1907 Hawkins Cost-Card Purge:** Commercial manager Norval Hawkins installed an onerous accounting system where every part like a piston carried a paper ticket, and if a singl
+)**: **The Ultimatum:** He unexpectedly surrendered overnight and signed the agreement, giving up the absolute power he had wielded for 38 years [1, 4]. He later confessed to Charles E.
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-19-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-19-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-48-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-04** (`wiki/research/rfc-gap-04.md`) [lexical_only]:
   > 
-- **rfc-gap-68-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-68-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
-  > 
+- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
+  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-14-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-14--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:37:54.455Z"
+created_at: "2026-09-30T11:12:39.089Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-14-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-14--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - Architectural & Tax Engineering (Frame 141)
 
 ## 1. Problem Statement & Context
-)**: **Architectural & Tax Engineering (Frame 141):** Industrial architect Albert Kahn designed the 2.8 million-square-foot facility [1]. To prevent the plant from extending across the
+)**: **Architectural & Tax Engineering (Frame 141):** Industrial architect Albert Kahn designed the 2.8 million-square-foot facility [4, 5]. To prevent the plant from extending across t
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

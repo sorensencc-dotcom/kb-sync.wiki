@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-13--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Automotive Reconversion"
+title: "RFC: GAP-13--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - The Unsigned Codicil"
 category: "research"
 topic: "rfc-gap-13-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-13--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:29:52.605Z"
+created_at: "2026-09-30T11:06:03.601Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-13-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-33-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-88-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-106-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-13--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Automotive Reconversion
+# RFC: GAP-13--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - The Unsigned Codicil
 
 ## 1. Problem Statement & Context
-)**: **Automotive Reconversion:** On November 1, 1945, Henry J. Kaiser's **Kaiser-Frazer Corporation** leased the former bomber plant from the federal government to produce passenger au
+)**: **The Unsigned Codicil:** Attorney I. A. Capizzi admitted that he drafted the secret codicil to Henry Ford's will—which would have placed Ford Motor Company under a 10-year board o
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-13-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-13-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-33-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-33-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-88-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-88-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md`) [vector_only]:
-  > --- title: RFC: GAP-57--willow-run-videos - **Willow Run Videos under-sourced - The Claim category: research topic: rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc gap_id: GAP-57--willow-run-videos status: draft created_at: 2026-09-19T20:
+- **rfc-gap-106-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-106-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

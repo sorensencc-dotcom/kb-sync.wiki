@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-37--willow-run-videos - **Willow Run Videos (under-sourced - Historical Reality"
+title: "RFC: GAP-37--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion"
 category: "research"
 topic: "rfc-gap-37-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-37--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:47.339Z"
+created_at: "2026-09-30T10:25:32.455Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-20-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-32-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-89-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-37--willow-run-videos - **Willow Run Videos (under-sourced - Historical Reality
+# RFC: GAP-37--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion
 
 ## 1. Problem Statement & Context
-)**: **Historical Reality:** This high-stakes personal drama is single-sourced exclusively to Charles E. Sorensen's memoir (*My Forty Years with Ford*), recounting a private, first-pers
+)**: **The Assertion:** One video transcript in the collection explicitly asserts that Boeing’s **B-17 Flying Fortress** was the primary heavy bomber built at Willow Run, claiming Ford
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-25-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-20-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-20-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-32-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-32-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
-- **rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
+- **rfc-gap-89-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-89-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
+  > --- title: RFC: GAP-89--willow-run-videos - **Willow Run Videos open-contradictions - The Contradiction category: research topic: rfc-gap-89-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-89--willow-run-videos status: draft created_at:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

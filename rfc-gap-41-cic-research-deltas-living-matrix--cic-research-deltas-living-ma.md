@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-41--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 3.)**"
+title: "RFC: GAP-41--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-41-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-41--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:07.452Z"
+created_at: "2026-09-30T11:27:41.760Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-70-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-64-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-41--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 3.)**
+# RFC: GAP-41--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-3. **The Willow Run Overnight Sketch Narrative**
+)**: **The Claim:** Assertions that King Christian X of Denmark appointed Sorensen a **Knight (1930)** and elevated him to **Commander (1937)** of the Order of the Dannebrog [1, 2].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-50-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-70-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-70-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-70--cic-daily-research - **CIC - Daily Research under-sourced - 3.** category: research topic: rfc-gap-70-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-70--cic-daily-research status: draft created_at: 2026-09-19T20
-- **rfc-gap-38-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-64-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-64-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
+- **rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-80--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland under-sourced - The Claim category: research topic: rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-80--cic-post-war-willys-ov
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

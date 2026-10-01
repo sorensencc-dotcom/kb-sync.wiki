@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
+title: "RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 7.)**"
 category: "research"
 topic: "rfc-gap-37-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-37--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:54.042Z"
+created_at: "2026-09-30T11:27:33.913Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md","wiki/research/trm-drive-transport-adapter-spec.md"]
+citations: ["wiki/research/rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-28-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-17-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
+# RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 7.)**
 
 ## 1. Problem Statement & Context
-)**: **Evidentiary Status:** Explicitly flagged as **single-sourced**, deriving strictly from internal family legal accessions and private estate papers [1, 2]. They currently lack exte
+7. **Estate Probate & Post-War Tax Precedents**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-03--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md`) [vector_only]:
-  > --- title: RFC: GAP-03 - **Willow Run Videos under-sourced** category: research topic: rfc-gap-03--willow-run-videos-under-sourc gap_id: GAP-03 status: draft created_at: 2026-09-05T03:18:15.023Z expansion_method: heuristic retrieval_mode: hybrid-rrf
-- **trm-drive-transport-adapter-spec** (`wiki/research/trm-drive-transport-adapter-spec.md`) [lexical_only]:
+- **rfc-gap-28-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-28-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
+- **rfc-gap-17-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-17-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
+  > --- title: "RFC: GAP-17--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix follow-up - Target Issue" category: "research" topic: "rfc-gap-17-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-17--
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

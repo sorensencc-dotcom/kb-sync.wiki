@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-40--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
+title: "RFC: GAP-40--willow-run-videos - **Willow Run Videos (under-sourced - Source Grounding"
 category: "research"
 topic: "rfc-gap-40-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-40--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:47.526Z"
+created_at: "2026-09-30T10:25:32.652Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-81-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-35-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-40--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
+# RFC: GAP-40--willow-run-videos - **Willow Run Videos (under-sourced - Source Grounding
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** When the first B-24 rolled off the assembly line on May 17, 1942, military inspectors allegedly rejected the aircraft after documenting **exactly 1,847 separate defe
+)**: **Source Grounding:** This sensational story appears in only a single video transcript [11-13], which itself notes that *"no one outside the purchasing department ever knows"* [11-
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-35-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-35-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-23-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-81-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-81-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-56-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

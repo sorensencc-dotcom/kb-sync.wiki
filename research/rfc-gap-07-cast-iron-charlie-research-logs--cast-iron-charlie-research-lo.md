@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-07--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Pivot Search Away from Personal Name"
+title: "RFC: GAP-07--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Next Action"
 category: "research"
 topic: "rfc-gap-07-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-07--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-09-27T11:49:36.787Z"
+created_at: "2026-09-30T10:30:21.060Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-89-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
 ---
 
-# RFC: GAP-07--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Pivot Search Away from Personal Name
+# RFC: GAP-07--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Next Action
 
 ## 1. Problem Statement & Context
-)**: **Pivot Search Away from Personal Name:** Because FOIA requests under "Charles E. Sorensen" returned no records, and Claim CU-2067 (Ralph Oppenheim) was re-classified as a public s
+)**: **Next Action:** Contact `library@mam.org` at the **Milwaukee Art Museum Research Center** to inspect Brooks Stevens' personal appointment diaries, meeting notes, and original LCMV
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+- **rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
-- **rfc-gap-89-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-89-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
-  > --- title: RFC: GAP-89--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - FOIA Denials vs. Seizure Narrative category: research topic: rfc-gap-89-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
+- **rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
+  > --- title: RFC: GAP-31--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Research Objective category: research topic: rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll gap_id: GAP-31--castironcharlie-facebook status:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

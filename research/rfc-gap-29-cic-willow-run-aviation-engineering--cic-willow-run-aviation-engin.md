@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-29--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Ypsilanti's First Black Alderman"
+title: "RFC: GAP-29--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Sorensen vs. Bennett Memoir Discrepancies"
 category: "research"
 topic: "rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-29--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:50.781Z"
+created_at: "2026-09-30T11:06:10.799Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-122-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-29--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Ypsilanti's First Black Alderman
+# RFC: GAP-29--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Sorensen vs. Bennett Memoir Discrepancies
 
 ## 1. Problem Statement & Context
-)**: **Ypsilanti's First Black Alderman:** Federal officials insisted on building a Black recreation center at Park Ridge deep inside a segregated housing project rather than an integra
+)**: **Sorensen vs. Bennett Memoir Discrepancies:** Retrospective first-person accounts by production chief Charles Sorensen (*My Forty Years with Ford*) and security chief Harry Bennet
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-122-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-122-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-31--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - Bovine Air Passenger category: research topic: rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin gap
+- **rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

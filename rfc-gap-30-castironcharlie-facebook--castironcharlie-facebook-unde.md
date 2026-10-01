@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-30--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
-category: research
-topic: rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-unde
-gap_id: GAP-30--castironcharlie-facebook
-status: draft
-created_at: 2026-09-26T13:30:51.539Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-30--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-unde"
+gap_id: "GAP-30--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-09-30T10:42:47.483Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
 ---
 
-# RFC: GAP-30--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
+# RFC: GAP-30--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Source Deficit:** This claim is based on **local Warrendale community memory and oral tradition** [8, 19, 20]. Formal federal USO charters or civilian leases confirming it wa
+)**: **The Claim:** Charles Sorensen's former country home ("The White House" / Sorensen Recreation Center) at Sawyer and Spinoza Drive in Rouge Park operated as an officially registere
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [lexical_only]:
-  >
+- **rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

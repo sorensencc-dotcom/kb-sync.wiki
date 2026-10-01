@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-52--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Operational Frustrator"
+title: "RFC: GAP-52--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Asserted Claim"
 category: "research"
 topic: "rfc-gap-52-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-52--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-09-27T12:45:35.192Z"
+created_at: "2026-09-30T11:23:18.432Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-53-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-116-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-46-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-01.md","wiki/research/rfc-gap-08.md"]
 ---
 
-# RFC: GAP-52--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Operational Frustrator
+# RFC: GAP-52--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Asserted Claim
 
 ## 1. Problem Statement & Context
-)**: **The Operational Frustrator:** Conversely, revisionist analyses and contemporary reviews (such as Charles C. Thompson's 1957 review) observe that Sorensen was simultaneously Henry
+)**: **The Asserted Claim:** The published text of *My Forty Years with Ford* (1956) is presented as an unvarnished account of Sorensen's career and observations [20, 22, 23].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-53-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-53-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-46-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-46-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-116-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-116-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [hybrid]:
   > 
-- **rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
-  > --- title: RFC: GAP-51--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics open-contradictions - 2. Charles Sorensen’s Executive Role category: research topic: rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-e
+- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [vector_only]:
+  > --- title: rfc-gap-08 category: research status: draft sourceRepository: kb-sync --- # RFC: GAP-08  ## Candidate Evidence: Remote Agent Finding 2026-09-25T04:00:21.331Z <!-- finding_id: 534b28df4fea1b4baadce6778423f43c2e8a98efd970cb21175b4bc54eba639a
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

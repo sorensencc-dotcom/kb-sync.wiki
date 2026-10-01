@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-24--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Door-Knocking Compromise"
+title: "RFC: GAP-24--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - 1. Primary Archival Gaps & Missing Records)**"
 category: "research"
 topic: "rfc-gap-24-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-24--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:30:57.779Z"
+created_at: "2026-09-30T11:06:10.338Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-24-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-03.md","wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md"]
+citations: ["wiki/research/rfc-gap-116-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-99-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md"]
 ---
 
-# RFC: GAP-24--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Door-Knocking Compromise
+# RFC: GAP-24--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - 1. Primary Archival Gaps & Missing Records)**
 
 ## 1. Problem Statement & Context
-)**: **The Door-Knocking Compromise:** To protect the college, Ford Motor Company’s plant security force went door-to-door in Ypsilanti and Ann Arbor for a "room canvas", begging reside
+**1. Primary Archival Gaps & Missing Records**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-24-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-24-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-116-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-116-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-03** (`wiki/research/rfc-gap-03.md`) [lexical_only]:
+- **rfc-gap-99-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-99-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md`) [vector_only]:
-  > --- title: RFC: GAP-72--willow-run-videos - **Willow Run Videos adjacent-topics - The June 1943 Packard Strike category: research topic: rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to gap_id: GAP-72--willow-run-videos status: draft creat
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

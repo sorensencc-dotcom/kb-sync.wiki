@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Korean War Production"
+title: "RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - William C. Cowling's Forced Exit (1937)"
 category: "research"
 topic: "rfc-gap-16-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-16--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:30:04.538Z"
+created_at: "2026-09-30T11:06:03.828Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-16-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-14-cic-reddit--cic-reddit-adjacent-topics-ca.md","wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Korean War Production
+# RFC: GAP-16--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - William C. Cowling's Forced Exit (1937)
 
 ## 1. Problem Statement & Context
-)**: **Korean War Production:** During the Korean War, the plant returned to military service under Kaiser-Frazer to manufacture **C-119 "Flying Boxcars"** [1, 3].
+)**: **William C. Cowling's Forced Exit (1937):** Sales manager William Cowling's forced resignation is single-sourced to internal company recollections regarding prankish and punitive
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-16-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-16-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-14-cic-reddit--cic-reddit-adjacent-topics-ca** (`wiki/research/rfc-gap-14-cic-reddit--cic-reddit-adjacent-topics-ca.md`) [lexical_only]:
+- **rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-28--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - The Inkster Secession Attempt 1943 category: research topic: rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-avia
+- **rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

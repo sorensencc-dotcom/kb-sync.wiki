@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-38--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Unresolved Question
-category: research
-topic: rfc-gap-38-castironcharlie-facebook--castironcharlie-facebook-open
-gap_id: GAP-38--castironcharlie-facebook
-status: draft
-created_at: 2026-09-26T13:31:11.366Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-38--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Precision Gap"
+category: "research"
+topic: "rfc-gap-38-castironcharlie-facebook--castironcharlie-facebook-open"
+gap_id: "GAP-38--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-09-30T10:43:00.111Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-48-cic-kb--cic-kb-open-contradictions-hi.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-51-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-07-cic-daily-research--cic-daily-research-adjacent-t.md"]
 ---
 
-# RFC: GAP-38--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Unresolved Question
+# RFC: GAP-38--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Precision Gap
 
 ## 1. Problem Statement & Context
-)**: **The Unresolved Question:** Historical commentary debates how to interpret Edsel's tone—whether he was scolding Sorensen, poking fun at his lack of foresight, or engaging in tough
+)**: **The Precision Gap:** Containing over 8,000 components, the M-7 operated under microscopic tolerances that resisted standard automotive interchangeable repetition [8-10]. Toleranc
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  >
-- **rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  >
-- **rfc-gap-48-cic-kb--cic-kb-open-contradictions-hi** (`wiki/research/rfc-gap-48-cic-kb--cic-kb-open-contradictions-hi.md`) [vector_only]:
-  > --- title: RFC: GAP-48--cic-kb - **CIC-KB open-contradictions - Historical Revocation Authority Split** category: research topic: rfc-gap-48-cic-kb--cic-kb-open-contradictions-hi gap_id: GAP-48--cic-kb status: draft created_at: 2026-09-19T20:28:05.66
+- **rfc-gap-51-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-51-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
+- **rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
+- **rfc-gap-07-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-07-cic-daily-research--cic-daily-research-adjacent-t.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-06--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Next Action"
+title: "RFC: GAP-06--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Brooks Stevens Archive (Milwaukee Art Museum)"
 category: "research"
 topic: "rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-06--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-09-27T11:49:29.122Z"
+created_at: "2026-09-30T10:30:18.690Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-07-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
+citations: ["wiki/research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-14-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-06--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Next Action
+# RFC: GAP-06--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Brooks Stevens Archive (Milwaukee Art Museum)
 
 ## 1. Problem Statement & Context
-)**: **Next Action:** Contact `library@mam.org` at the **Milwaukee Art Museum Research Center** to inspect Brooks Stevens' personal appointment diaries, meeting notes, and original LCMV
+)**: **Brooks Stevens Archive (Milwaukee Art Museum):** The narrative of an 82-year-old Sorensen meeting industrial designer Brooks Stevens on December 12, 1963, in Florida to conceive
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-07-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-07-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+- **rfc-gap-14-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-14-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
-- **rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
-  > --- title: RFC: GAP-31--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Research Objective category: research topic: rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll gap_id: GAP-31--castironcharlie-facebook status:
+- **rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
+  > --- title: RFC: GAP-93--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - Unexplored Primary Archive category: research topic: rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo gap_id:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

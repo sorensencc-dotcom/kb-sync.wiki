@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-49--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
+title: "RFC: GAP-49--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 4.)**"
 category: "research"
 topic: "rfc-gap-49-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-49--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:31.683Z"
+created_at: "2026-09-30T11:27:53.778Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","trm-research-gaps.md","wiki/research/rfc-gap-06.md"]
+citations: ["wiki/research/rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-57-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-13-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-49--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
+# RFC: GAP-49--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 4.)**
 
 ## 1. Problem Statement & Context
-)**: **Evidentiary Status:** **Flagged as a historiographical distortion.** Primary archival engineering records show these advancements were collaborative team efforts involving C. Har
+4. **Geographic Debut Location of "Jeep Day" (July 18, 1945)**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **rfc-gap-06** (`wiki/research/rfc-gap-06.md`) [lexical_only]:
+- **rfc-gap-57-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-57-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
+- **rfc-gap-13-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-13-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

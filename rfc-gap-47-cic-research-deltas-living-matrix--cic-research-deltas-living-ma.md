@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 5.)**"
+title: "RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-47-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-47--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:26.404Z"
+created_at: "2026-09-30T11:27:51.831Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-follow-up.md","wiki/research/rfc-gap-63-cic-kb--cic-kb-open-contradictions-mo.md"]
+citations: ["wiki/research/rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 5.)**
+# RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-5. **"Singular Genius" Assembly Line Attribution**
+)**: **The Claim:** In his memoir (*My Forty Years with Ford*), Sorensen asserts that he single-handedly conceptualized and sketched the entire layout for the 2.8 million-square-foot Wi
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-84-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-open-contr.md`) [lexical_only]:
+- **rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-13-cic-daily-research--cic-daily-research-follow-up** (`wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-follow-up.md`) [vector_only]:
-  > --- title: RFC: GAP-13--cic-daily-research - **CIC - Daily Research follow-up - 5.** category: research topic: rfc-gap-13-cic-daily-research--cic-daily-research-follow-up gap_id: GAP-13--cic-daily-research status: draft created_at: 2026-09-19T20:32:4
-- **rfc-gap-63-cic-kb--cic-kb-open-contradictions-mo** (`wiki/research/rfc-gap-63-cic-kb--cic-kb-open-contradictions-mo.md`) [lexical_only]:
+- **rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
+- **rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
+  > --- title: "RFC: GAP-30--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix adjacent-topics - The Topic" category: "research" topic: "rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-3
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

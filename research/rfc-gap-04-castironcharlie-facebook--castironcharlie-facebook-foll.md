@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-04--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories"
+title: "RFC: GAP-04--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - 2. Sperry M-7 Precision Optics & Control Calibration Memos)**"
 category: "research"
 topic: "rfc-gap-04-castironcharlie-facebook--castironcharlie-facebook-foll"
 gap_id: "GAP-04--castironcharlie-facebook"
 status: "draft"
-created_at: "2026-09-27T12:03:49.118Z"
+created_at: "2026-09-30T10:42:06.182Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-08-cic-kb--cic-kb-follow-up-precision-en.md"]
+citations: ["wiki/research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
 ---
 
-# RFC: GAP-04--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories
+# RFC: GAP-04--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - 2. Sperry M-7 Precision Optics & Control Calibration Memos)**
 
 ## 1. Problem Statement & Context
-)**: **Target Repositories:** **Hagley Museum and Library** (*Sperry Gyroscope Company Records*) and **NARA Record Group 74 / RG 227** (*OSRD Division 7*) [3, 4].
+**2. Sperry M-7 Precision Optics & Control Calibration Memos**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-08-cic-kb--cic-kb-follow-up-precision-en** (`wiki/research/rfc-gap-08-cic-kb--cic-kb-follow-up-precision-en.md`) [lexical_only]:
+- **rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

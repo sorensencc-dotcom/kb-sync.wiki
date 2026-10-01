@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-03--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - 2. Sperry M-7 Precision Optics & Control Calibration Memos)**"
+title: "RFC: GAP-03--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective"
 category: "research"
 topic: "rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll"
 gap_id: "GAP-03--castironcharlie-facebook"
 status: "draft"
-created_at: "2026-09-27T12:03:48.013Z"
+created_at: "2026-09-30T10:42:02.300Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-07.md"]
+citations: ["wiki/research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-foll.md","trm-research-gaps.md"]
 ---
 
-# RFC: GAP-03--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - 2. Sperry M-7 Precision Optics & Control Calibration Memos)**
+# RFC: GAP-03--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective
 
 ## 1. Problem Statement & Context
-**2. Sperry M-7 Precision Optics & Control Calibration Memos**
+)**: **Research Objective:** Locate official War Department inspection manifests and Consolidated Fort Worth plant rejection logs from October 1942 to provide administrative corroborati
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [lexical_only]:
+- **rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-07** (`wiki/research/rfc-gap-07.md`) [vector_only]:
-  > --- title: rfc-gap-07 category: research status: draft sourceRepository: kb-sync --- # RFC: GAP-07  ## Candidate Evidence: Remote Agent Finding 2026-09-24T04:00:34.376Z <!-- finding_id: 98c398d7fd558dcee5538613f65e5e2e706c2a46584d1bd3a4c357601da44ff5
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

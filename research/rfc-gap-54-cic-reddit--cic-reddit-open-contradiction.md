@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-54--cic-reddit - **CIC-Reddit (open-contradictions - The \$2 Delivery Tax Legend"
+title: "RFC: GAP-54--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance"
 category: "research"
 topic: "rfc-gap-54-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-54--cic-reddit"
 status: "draft"
-created_at: "2026-09-27T12:09:54.193Z"
+created_at: "2026-09-30T10:48:42.175Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-54-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-66-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-40-cic-reddit--cic-reddit-under-sourced-the.md"]
+citations: ["wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
-# RFC: GAP-54--cic-reddit - **CIC-Reddit (open-contradictions - The \$2 Delivery Tax Legend
+# RFC: GAP-54--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance
 
 ## 1. Problem Statement & Context
-)**: **The \$2 Delivery Tax Legend:** Local oral accounts attribute the turn to a retaliatory \$2-per-bomber delivery tax passed by Wayne County [4, 8, 9]. However, primary source audit
+)**: **Airfield Taxiway Clearance:** Technical layouts and airport historical summaries show that extending the mile-long assembly line straight east would have cut directly across acti
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-54-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-54-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-52-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-66-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-66-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-48-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-40-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-40-cic-reddit--cic-reddit-under-sourced-the.md`) [lexical_only]:
+- **rfc-gap-39-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

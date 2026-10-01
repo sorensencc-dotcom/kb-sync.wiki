@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-23--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Claim"
+title: "RFC: GAP-23--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status"
 category: "research"
 topic: "rfc-gap-23-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-23--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:37:59.034Z"
+created_at: "2026-09-30T11:12:49.189Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-25-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-20-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-32-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-59-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-23--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Claim
+# RFC: GAP-23--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** On May 31, 1929, Sorensen personally signed a landmark agreement in Moscow with the Supreme Council of the National Economy to license Ford Model A and Model AA tool
+)**: **Status:** Under-corroborated because the primary **1945–1946 Willys-Overland board minutes** documenting his specific debate with Canaday over cancelling the passenger car line r
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-20-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-20-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-25-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-25-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-32-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-32-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-59-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-59-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-13--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - The Trustee/Nominee Misconception)**"
+title: "RFC: GAP-13--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Miami-Dade Property Appraiser Search"
 category: "research"
 topic: "rfc-gap-13-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-13--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-09-27T11:50:03.304Z"
+created_at: "2026-09-30T10:30:30.741Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-90-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-11-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-03-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md"]
 ---
 
-# RFC: GAP-13--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - The Trustee/Nominee Misconception)**
+# RFC: GAP-13--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Miami-Dade Property Appraiser Search
 
 ## 1. Problem Statement & Context
-**The Trustee/Nominee Misconception**: FCSC Claim CU-2067 (registered under Ralph Oppenheim) was hypothesized to be a land trustee link [3]. Primary decision documents clarify that
+)**: **Miami-Dade Property Appraiser Search:** Extract historical chain-of-title records from the Miami-Dade Property Appraiser for the waterfront compound at **5185 N. Bay Rd.** (Folio
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-11-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-11-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+- **rfc-gap-03-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-03-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-90-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-90-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
-  > --- title: RFC: GAP-90--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - The Ralph Oppenheim Nominee Lead category: research topic: rfc-gap-90-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo g
+- **rfc-gap-03-cic-daily-research--cic-daily-research-follow-up** (`wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md`) [vector_only]:
+  > --- title: RFC: GAP-03--cic-daily-research - **CIC - Daily Research follow-up - The Target category: research topic: rfc-gap-03-cic-daily-research--cic-daily-research-follow-up gap_id: GAP-03--cic-daily-research status: draft created_at: 2026-09-21T1
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

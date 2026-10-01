@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-16-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-16--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:37:56.817Z"
+created_at: "2026-09-30T11:12:43.331Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-16-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-16--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - Operational Controls & Labor Dynamics
 
 ## 1. Problem Statement & Context
-)**: **Operational Controls & Labor Dynamics:** Sorensen instituted the automotive **"block concept"** (approved by Gen. Henry "Hap" Arnold) to freeze design specifications for set prod
+)**: **Operational Controls & Labor Dynamics:** Sorensen persuaded Gen. Henry "Hap" Arnold to adopt the automotive **"block concept"** to freeze design specifications for set production
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

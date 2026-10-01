@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-62--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction"
+title: "RFC: GAP-62--willow-run-videos - **Willow Run Videos (open-contradictions - 4. Timeline and Defect Count of the First Rollout)**"
 category: "research"
 topic: "rfc-gap-62-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-62--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:40:35.023Z"
+created_at: "2026-09-30T10:25:48.255Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-104-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-115-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-95-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-2.md"]
 ---
 
-# RFC: GAP-62--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction
+# RFC: GAP-62--willow-run-videos - **Willow Run Videos (open-contradictions - 4. Timeline and Defect Count of the First Rollout)**
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** Sorensen's memoir claims he was the primary conceptual driving force behind the **July 1908** rope-and-chassis experiment at the Piquette Avenue plant [36].
+**4. Timeline and Defect Count of the First Rollout**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-104-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-104-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-115-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-115-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-76-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-95-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-95-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-50-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-2** (`wiki/research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-2.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

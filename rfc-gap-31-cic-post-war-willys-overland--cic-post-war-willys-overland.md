@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-31--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question"
+title: "RFC: GAP-31--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status"
 category: "research"
 topic: "rfc-gap-31-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-31--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:38:08.260Z"
+created_at: "2026-09-30T11:12:56.965Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-58-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-33-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-86-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-28-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-81-cic-post-war-willys-overland--cic-post-war-willys-overland.md","trm-research-gaps.md"]
 ---
 
-# RFC: GAP-31--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question
+# RFC: GAP-31--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status
 
 ## 1. Problem Statement & Context
-)**: **The Open Question:** Sorensen blocked board proposals to construct traditional passenger sedans, opting instead for his simple, die-stamping-free **"Utility Line"** (the 1946 Jee
+)**: **Status:** This assertion is drawn from family legal accessions without supporting primary diplomatic registry entries in the notebook [8, 12].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-58-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-58-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-28-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-28-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-33-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-33-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-81-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-81-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-86-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-86-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
-  > --- title: RFC: GAP-86--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland open-contradictions - The Open Question category: research topic: rfc-gap-86-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-86--cic-post
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

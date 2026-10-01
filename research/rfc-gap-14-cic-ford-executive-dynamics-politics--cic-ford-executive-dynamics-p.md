@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-14--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Focus"
+title: "RFC: GAP-14--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Objective"
 category: "research"
 topic: "rfc-gap-14-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-14--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-09-27T12:43:02.446Z"
+created_at: "2026-09-30T11:22:12.970Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-14-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-80-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-10.md"]
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/the-henry-ford-sorensen-photographic-accessions.md"]
 ---
 
-# RFC: GAP-14--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Focus
+# RFC: GAP-14--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Objective
 
 ## 1. Problem Statement & Context
-)**: **Research Focus:** Inspect third-party correspondence, parish records, and internal office memos from the early 1920s to find independent contemporary accounts testing Reverend Sa
+)**: **Research Objective:** Audit official military inspection sheets from October 1942 to quantify defect rates on Willow Run center-wing subassemblies [14, 15].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-14-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-14-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-80-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-80-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
-  > 
-- **rfc-gap-10** (`wiki/research/rfc-gap-10.md`) [lexical_only]:
+- **rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
+  > --- title: RFC: GAP-28--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Research Objective category: research topic: rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-foll gap_id: GAP-28--castironcharlie-facebook status:
+- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

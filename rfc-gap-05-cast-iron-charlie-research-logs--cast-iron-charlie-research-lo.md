@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-05--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Brooks Stevens Archive (Milwaukee Art Museum)"
+title: "RFC: GAP-05--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Woodlawn Park North Cemetery Records"
 category: "research"
 topic: "rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-05--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-09-27T11:49:26.263Z"
+created_at: "2026-09-30T10:30:16.558Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-02-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
 ---
 
-# RFC: GAP-05--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Brooks Stevens Archive (Milwaukee Art Museum)
+# RFC: GAP-05--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Woodlawn Park North Cemetery Records
 
 ## 1. Problem Statement & Context
-)**: **Brooks Stevens Archive (Milwaukee Art Museum):** The narrative of an 82-year-old Sorensen meeting industrial designer Brooks Stevens on December 12, 1963, in Florida to conceive
+)**: **Woodlawn Park North Cemetery Records:** Request the official cemetery interment card for **Mausoleum 7-2 (Crypt 2, Row E)** at Woodlawn Park North Cemetery in Miami Beach to conf
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+- **rfc-gap-02-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-02-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
-- **rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
-  > --- title: RFC: GAP-93--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - Unexplored Primary Archive category: research topic: rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo gap_id:
+- **rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [vector_only]:
+  > --- title: "RFC: GAP-02--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets follow-up - Benson Ford Research Center BFRC" category: "research" topic: "rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-a
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

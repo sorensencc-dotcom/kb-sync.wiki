@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-36--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - Current Status"
+title: "RFC: GAP-36--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question"
 category: "research"
 topic: "rfc-gap-36-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-36--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:38:08.444Z"
+created_at: "2026-09-30T11:13:00.924Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-63-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-38-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-93-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-33-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-60-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-89-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-36--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - Current Status
+# RFC: GAP-36--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question
 
 ## 1. Problem Statement & Context
-)**: **Current Status:** While Sorensen described these meetings in his 1956 memoir [503–515], his unedited personal meeting logs and Amtorg trading transcripts in **Accession 65, Box 6
+)**: **The Open Question:** Sorensen held extensive sugar and agricultural estates in pre-revolutionary Cuba structured under nominee entities and a holding company named **"CESOR S.A."
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-63-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-63-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-33-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-33-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-38-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-38-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-60-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-60-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-93-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-93-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
-  > 
+- **rfc-gap-89-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-89-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-89--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland open-contradictions - The Open Question category: research topic: rfc-gap-89-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-89--cic-post
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

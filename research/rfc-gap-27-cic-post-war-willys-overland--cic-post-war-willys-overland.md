@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-27--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Claim"
+title: "RFC: GAP-27--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status"
 category: "research"
 topic: "rfc-gap-27-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-27--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:38:01.442Z"
+created_at: "2026-09-30T11:12:54.364Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-29-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-79-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-24-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-01.md","wiki/research/rfc-gap-75-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-27--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Claim
+# RFC: GAP-27--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** King Christian X appointed Sorensen a Knight (1930) and Commander (1937) of the **Order of the Dannebrog** for his industrial achievements and support for Danish int
+)**: **Status:** While Sorensen detailed this trip in his 1956 memoir (*My Forty Years with Ford*) [524–533] and oral history interviews, day-to-day accounts of his meetings with Soviet
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-24-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-24-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-29-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-29-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-79-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-79-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
-  > 
+- **rfc-gap-75-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-75-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-75--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland under-sourced - Status category: research topic: rfc-gap-75-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-75--cic-post-war-willys-overl
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-13--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:37:54.455Z"
+created_at: "2026-09-30T11:12:39.089Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-13-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-13--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - The Hotel del Coronado Floor Plan Sketch
 
 ## 1. Problem Statement & Context
-)**: **The Hotel del Coronado Floor Plan Sketch:** Unsatisfied with San Diego aircraft "craft production," Sorensen spent the night of January 8–9, 1941, at the Hotel del Coronado sketc
+)**: **The Hotel del Coronado Floor Plan Sketch:** Unsatisfied with San Diego aircraft "craft production," Sorensen spent a night in January 1941 at the Hotel del Coronado sketching a f
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

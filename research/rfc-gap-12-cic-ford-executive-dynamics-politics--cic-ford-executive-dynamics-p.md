@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Focus"
+title: "RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - 3. USAAF Defense Rejection Logs for Willow Run B-24 Subassemblies)**"
 category: "research"
 topic: "rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-12--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-09-27T12:43:02.173Z"
+created_at: "2026-09-30T11:22:03.440Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-07.md","wiki/research/rfc-gap-81-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-85-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-w.md","wiki/research/rfc-gap-17-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Focus
+# RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - 3. USAAF Defense Rejection Logs for Willow Run B-24 Subassemblies)**
 
 ## 1. Problem Statement & Context
-)**: **Research Focus:** Cross-examine Klann’s 400-page 1955 oral history transcript against Avery’s time-study ledgers and Martin’s superintendency files to establish a precise divisio
+**3. USAAF Defense Rejection Logs for Willow Run B-24 Subassemblies**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-85-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-85-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
   > 
-- **rfc-gap-07** (`wiki/research/rfc-gap-07.md`) [lexical_only]:
+- **rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-w** (`wiki/research/rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-w.md`) [vector_only]:
+  > --- title: RFC: GAP-11--willow-run-videos - **Willow Run Videos follow-up - Why It Strengthens Findings category: research topic: rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-w gap_id: GAP-11--willow-run-videos status: draft created_at:
+- **rfc-gap-17-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-17-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
   > 
-- **rfc-gap-81-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-81-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-81--cic-daily-research - **CIC - Daily Research under-sourced - Father's Trade category: research topic: rfc-gap-81-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-81--cic-daily-research status: draft created_at: 202
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

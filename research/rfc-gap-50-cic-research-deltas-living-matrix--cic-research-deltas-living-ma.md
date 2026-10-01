@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-50--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 6.)**"
+title: "RFC: GAP-50--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-50-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-50--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:34.012Z"
+created_at: "2026-09-30T11:27:55.732Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/concepts/immutable-staging.md"]
+citations: ["wiki/research/rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-58-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-50--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 6.)**
+# RFC: GAP-50--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-6. **Direct Personal Cuban Asset Filings**
+)**: **The Claim:** Foundational research files assert the public press demonstration and debut of the civilian CJ-2A Jeep occurred at Sorensen's 2,000-acre **CESOR Farm in New Hudson,
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
+- **rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **immutable-staging** (`wiki/concepts/immutable-staging.md`) [lexical_only]:
+- **rfc-gap-58-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-58-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
+- **rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
+  > --- title: "RFC: GAP-30--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix adjacent-topics - The Topic" category: "research" topic: "rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-3
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

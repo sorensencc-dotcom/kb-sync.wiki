@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Robert L. Cheaney (Claim CU-0915)"
+title: "RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Twentieth Century-Fox Film Corporation (Claim CU-2114) & Intercontinental Hotels Corporation (Claim CU-2521)"
 category: "research"
 topic: "rfc-gap-37-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-37--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-09-27T12:15:54.262Z"
+created_at: "2026-09-30T10:54:14.609Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-97-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-36-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-73-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+citations: ["wiki/research/rfc-gap-38-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-61-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
 ---
 
-# RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Robert L. Cheaney (Claim CU-0915)
+# RFC: GAP-37--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Twentieth Century-Fox Film Corporation (Claim CU-2114) & Intercontinental Hotels Corporation (Claim CU-2521)
 
 ## 1. Problem Statement & Context
-)**: **Robert L. Cheaney (Claim CU-0915):** Cheaney asserted a personal loss of **\$150,000.00** for three sets of experimental seed rice samples he developed over five years [347–348].
+)**: **Twentieth Century-Fox Film Corporation (Claim CU-2114) & Intercontinental Hotels Corporation (Claim CU-2521):** Fox claimed prospective film rentals, and IHC claimed **\$3,138,19
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-97-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-97-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-38-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-38-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-36-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-36-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-61-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-61-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-73-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-73-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
-  > 
+- **rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [vector_only]:
+  > --- title: RFC: GAP-98--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets under-sourced - Twentieth Century-Fox Film Corporation Claim CU-2114 category: research topic: rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

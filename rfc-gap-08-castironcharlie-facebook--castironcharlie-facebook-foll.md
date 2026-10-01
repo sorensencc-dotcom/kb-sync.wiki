@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-08--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories"
+title: "RFC: GAP-08--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding"
 category: "research"
 topic: "rfc-gap-08-castironcharlie-facebook--castironcharlie-facebook-foll"
 gap_id: "GAP-08--castironcharlie-facebook"
 status: "draft"
-created_at: "2026-09-27T12:04:02.592Z"
+created_at: "2026-09-30T10:42:11.536Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-03.md","wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
+citations: ["wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-64-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open.md"]
 ---
 
-# RFC: GAP-08--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories
+# RFC: GAP-08--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding
 
 ## 1. Problem Statement & Context
-)**: **Target Repositories:** **Bentley Historical Library** (*University of Michigan Department of Aerospace Engineering Archives*) and **Civil Aeronautics Authority (CAA) Registry Fil
+)**: **Primary Source Grounding:** Ford engineer Logan Miller recalled spending several months on Consolidated Aircraft's shop floor in San Diego during 1941, making freehand sketches b
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
   > 
-- **rfc-gap-03** (`wiki/research/rfc-gap-03.md`) [lexical_only]:
+- **rfc-gap-64-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-64-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
   > 
-- **rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
-  > --- title: RFC: GAP-30--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Target Repositories category: research topic: rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll gap_id: GAP-30--castironcharlie-facebook status
+- **rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

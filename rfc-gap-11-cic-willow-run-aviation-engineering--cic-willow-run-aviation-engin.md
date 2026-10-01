@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-11-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-11--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:29:32.393Z"
+created_at: "2026-09-30T11:06:00.458Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []

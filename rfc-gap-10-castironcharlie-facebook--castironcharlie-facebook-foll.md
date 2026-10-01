@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-10--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories"
+title: "RFC: GAP-10--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective"
 category: "research"
 topic: "rfc-gap-10-castironcharlie-facebook--castironcharlie-facebook-foll"
 gap_id: "GAP-10--castironcharlie-facebook"
 status: "draft"
-created_at: "2026-09-27T12:04:11.361Z"
+created_at: "2026-09-30T10:42:13.780Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-12-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-09-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
+citations: ["wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-34-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open.md"]
 ---
 
-# RFC: GAP-10--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories
+# RFC: GAP-10--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective
 
 ## 1. Problem Statement & Context
-)**: **Target Repositories:** **Detroit River Custom House Vessel Documentation** and **Wayne County Property Records** [12].
+)**: **Research Objective:** Examine March–July 1941 joint engineering correspondence and drawing room logs to cross-verify Logan Miller's retrospective recollections against administra
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-12-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-12-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-34-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-34-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-09-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-09-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

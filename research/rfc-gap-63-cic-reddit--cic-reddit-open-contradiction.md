@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-63-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-63--cic-reddit"
 status: "draft"
-created_at: "2026-09-27T12:10:00.843Z"
+created_at: "2026-09-30T10:48:50.522Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-63-cic-reddit--cic-reddit-open-contradiction.
 # RFC: GAP-63--cic-reddit - **CIC-Reddit (open-contradictions - Verified Quality Baseline
 
 ## 1. Problem Statement & Context
-)**: **Verified Quality Baseline:** The documented early quality baseline comes from **Charles Lindbergh’s May 1942 inspection at Douglas in Tulsa**, where inspectors flagged "hundreds"
+)**: **Verified Quality Baseline:** The documented early quality baseline comes from **Charles Lindbergh’s May 1942 inspection at Douglas in Tulsa**, where Douglas inspectors flagged "h
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
@@ -23,7 +23,7 @@ The following related context nodes were retrieved from the local knowledge base
   > 
 - **rfc-gap-74-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-74-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-09-cic-reddit--cic-reddit-follow-up-document** (`wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-document.md`) [hybrid]:
+- **rfc-gap-09-cic-reddit--cic-reddit-follow-up-document** (`wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-document.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
