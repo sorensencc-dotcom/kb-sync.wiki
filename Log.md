@@ -249,4 +249,3 @@ sourceRepository: kb-sync
 - [2026-09-27T19:43:21.925Z] Ingested mobile drop 2026-09-27T142745Z__cic__dannebrog-protocol-verified.md (gdrive-mobile-inbox) into cic/2026-09-27/dannebrog-protocol-verified.md
 - [2026-09-28T02:51:13.697Z] Ingested remote finding 925d9ce14fa090e64c7bdf573da49ee07d37b8556f5af2c896a4e05cfd123383 for GAP-11
 - [2026-09-28T02:51:40.394Z] Ingested remote finding d6a37c8f7b85bc29c65b5df6ae61b94448b7cd5a105a89bbe96efa8631e6f017 for GAP-01
-- [2026-09-30T03:53:47.017Z] Ingested remote finding b38833bc0082e7a3b130a5417b40dc29f4c8340a0e8a6995b5f54dd6772d47c0 for GAP-13

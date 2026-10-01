@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-59--willow-run-videos - **Willow Run Videos (open-contradictions - 3. Motive Behind the 90-Degree L-Bend"
+title: "RFC: GAP-59--willow-run-videos - **Willow Run Videos (open-contradictions - Primary Context"
 category: "research"
 topic: "rfc-gap-59-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-59--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:48.124Z"
+created_at: "2026-09-27T11:40:34.819Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-112-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-92-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-62-cic-kb--cic-kb-open-contradictions-wi.md"]
+citations: ["wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-29-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-59--willow-run-videos - **Willow Run Videos (open-contradictions - 3. Motive Behind the 90-Degree L-Bend
+# RFC: GAP-59--willow-run-videos - **Willow Run Videos (open-contradictions - Primary Context
 
 ## 1. Problem Statement & Context
-Airfield Geometry vs. Tax Evasion)**: **3. Motive Behind the 90-Degree L-Bend: Airfield Geometry vs. Tax Evasion**
+)**: **Primary Context:** Plant logs record that the May 17 rollout was an educational mockup and hard-die testbed built to analyze stamping variations, whereas October 1 marked the fir
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-112-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-112-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-47-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-92-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-92-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-58-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-62-cic-kb--cic-kb-open-contradictions-wi** (`wiki/research/rfc-gap-62-cic-kb--cic-kb-open-contradictions-wi.md`) [hybrid]:
+- **rfc-gap-29-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-29-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

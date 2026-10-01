@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-04-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-04--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-30T11:12:11.110Z"
+created_at: "2026-09-27T12:37:20.899Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-04-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-04--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - Target Archival Action
 
 ## 1. Problem Statement & Context
-)**: **Target Archival Action:** Inspect the **Ward M. Canaday Papers** and unrecovered **1945–1946 Willys-Overland Board Minutes** housed at the **Toledo-Lucas County Public Library**
+)**: **Target Archival Action:** Inspect the **Ward M. Canaday Papers** [7] and unrecovered **1945–1946 Willys-Overland Board Minutes** housed at the **Toledo-Lucas County Public Librar
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

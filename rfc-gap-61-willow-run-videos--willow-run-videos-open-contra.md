@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - The Architectural & Academic Record"
+title: "RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - Historical Record"
 category: "research"
 topic: "rfc-gap-61-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-61--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:48.255Z"
+created_at: "2026-09-27T11:40:35.023Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-54-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-42-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-114-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-60-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - The Architectural & Academic Record
+# RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - Historical Record
 
 ## 1. Problem Statement & Context
-)**: **The Architectural & Academic Record:** Primary blueprints by architect Albert Kahn and academic studies (*Planning the Home Front* by Sarah Jo Peterson) confirm the 90-degree tur
+)**: **Historical Record:** The Westinghouse campaign preceded Monroe's discovery, and historical photo archives place Naomi Parker Fraley's famous lathe photograph at **Alameda Naval A
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-54-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-54-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-49-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-42-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-42-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-60-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-60-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-114-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-114-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-65-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

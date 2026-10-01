@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-12-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-12--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-09-30T10:53:17.913Z"
+created_at: "2026-09-27T12:14:42.505Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-12-cic-cuban-seizures-retired-assets--cic-cub
 # RFC: GAP-12--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - Subassembly Outsourcing ("505 Program")
 
 ## 1. Problem Statement & Context
-)**: **Subassembly Outsourcing ("505 Program"):** Implemented by general manager Mead Bricker, the "505 Program" outsourced nacelles to Lincoln, tail stabilizers to the Rouge complex, a
+)**: **Subassembly Outsourcing ("505 Program"):** General manager Mead Bricker executed the "505 Program," outsourcing nacelles to Lincoln, tail stabilizers to the Rouge complex, and sm
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

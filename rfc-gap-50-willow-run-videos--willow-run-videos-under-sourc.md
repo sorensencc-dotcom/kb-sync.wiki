@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-50--willow-run-videos - **Willow Run Videos (under-sourced - John Dodge's Office Slap"
-category: "research"
-topic: "rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc"
-gap_id: "GAP-50--willow-run-videos"
-status: "draft"
-created_at: "2026-09-30T10:25:42.185Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-50--willow-run-videos - **Willow Run Videos (under-sourced - Status
+category: research
+topic: rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc
+gap_id: GAP-50--willow-run-videos
+status: draft
+created_at: 2026-09-23T12:13:13.761Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-01.md","wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-02.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-50--willow-run-videos - **Willow Run Videos (under-sourced - John Dodge's Office Slap
+# RFC: GAP-50--willow-run-videos - **Willow Run Videos (under-sourced - Status
 
 ## 1. Problem Statement & Context
-)**: **John Dodge's Office Slap:** A heavily intoxicated John Dodge ran over a man's horse and carriage; when the victim came to Dodge's office demanding payment, Dodge reportedly yelle
+)**: **Status:** **Single-sourced memoir accounts.** These vivid anecdotes rely strictly on Sorensen's personal autobiography (*My Forty Years with Ford*) [14, 19, 45, 56-60, 62-65].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-44-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
+- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [lexical_only]:
+  >
+- **rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
+  > --- title: RFC: GAP-105--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering open-contradictions - Sorensen vs. Bennett Memoir Discrepancies category: research topic: rfc-gap-105-cic-willow-run-aviation-engineering--cic-wi
+- **rfc-gap-02** (`wiki/research/rfc-gap-02.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

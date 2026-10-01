@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-19--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit"
-category: "research"
-topic: "rfc-gap-19-castironcharlie-facebook--castironcharlie-facebook-unde"
-gap_id: "GAP-19--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-09-30T10:42:32.953Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-19--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
+category: research
+topic: rfc-gap-19-castironcharlie-facebook--castironcharlie-facebook-unde
+gap_id: GAP-19--castironcharlie-facebook
+status: draft
+created_at: 2026-09-26T13:30:15.560Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-20-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
+citations: ["wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-open.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-19--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
+# RFC: GAP-19--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Source Deficit:** This specific verbal exchange—and the observation that Edsel was calling out Sorensen in front of executive peers—rests entirely on **Charles Lindbergh's pr
+)**: **The Claim:** During an executive conference at Willow Run regarding lagging schedules and returned defective subassemblies from Fort Worth, Charles Sorensen excused production fa
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-20-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-20-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  > 
-- **rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  > 
-- **rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [vector_only]:
-  > --- title: RFC: GAP-55--castironcharlie-facebook - **CastIronCharlie-Facebook under-sourced - The Source Deficit category: research topic: rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde gap_id: GAP-55--castironcharlie-facebook sta
+- **rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  >
+- **rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  >
+- **rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

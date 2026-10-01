@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - The 1907 Hawkins Cost-Card Purge"
+title: "RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - Systemic Housing Segregation"
 category: "research"
 topic: "rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-25--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:18.234Z"
+created_at: "2026-09-27T11:39:35.574Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-68-willow-run-videos--willow-run-videos-adjacent-to.md"]
+citations: ["wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - The 1907 Hawkins Cost-Card Purge
+# RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - Systemic Housing Segregation
 
 ## 1. Problem Statement & Context
-)**: **The 1907 Hawkins Cost-Card Purge:** Commercial manager Norval Hawkins installed an onerous accounting system where every part like a piston carried a paper ticket, and if a singl
+)**: **Systemic Housing Segregation:** While Willow Run offered equal pay to female riveters [27, 28], local housing authorities refused to integrate primary dormitories, forcing Black
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-48-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-68-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-68-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

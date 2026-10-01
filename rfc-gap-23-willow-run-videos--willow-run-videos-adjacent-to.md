@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - The John Dodge Office Slap"
+title: "RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills"
 category: "research"
 topic: "rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-23--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:16.883Z"
+created_at: "2026-09-27T11:39:33.456Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-20-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - The John Dodge Office Slap
+# RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills
 
 ## 1. Problem Statement & Context
-)**: **The John Dodge Office Slap:** Early Ford shareholder John Dodge ran over a man's horse and carriage while driving heavily intoxicated through Detroit [8, 9]. When the victim late
+)**: **The Downfall of C. Harold Wills:** Early Ford engineering pioneer Harold Wills grew wealthy, drifted from his work ethic, and built an overly complex luxury car (*Wills Sainte Cl
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-20-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-20-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-45--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
+title: "RFC: GAP-45--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-45--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:47.762Z"
+created_at: "2026-09-27T12:51:15.656Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-40-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-49-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-83-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-45--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
+# RFC: GAP-45--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **Evidentiary Status:** **Un-corroborated.** Secondary business analyses suggest Chairman Ward Canaday forced Sorensen out after Sorensen blocked board initiatives to launch post-w
+)**: **The Claim:** Foundational research files assert the public press demonstration and debut of the civilian CJ-2A Jeep occurred at Sorensen's 2,000-acre **CESOR Farm in New Hudson,
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-40-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-40-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
   > 
-- **rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-45-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
+  > --- title: RFC: GAP-45--cic-daily-research - **CIC - Daily Research open-contradictions - The Resolution in Dictation category: research topic: rfc-gap-45-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-45--cic-daily-research status: dr
+- **rfc-gap-83-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-83-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
   > 
-- **rfc-gap-49-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-49-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
-  > --- title: "RFC: GAP-49--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix under-sourced - Evidentiary Status" category: "research" topic: "rfc-gap-49-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

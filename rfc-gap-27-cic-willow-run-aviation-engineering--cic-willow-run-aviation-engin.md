@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Bennett's Backchannel Transport Contracts"
+title: "RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Project Suspension"
 category: "research"
 topic: "rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-27--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-30T11:06:10.621Z"
+created_at: "2026-09-27T12:31:25.554Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/the-henry-ford-sorensen-photographic-accessions.md","trm-research-gaps.md"]
 ---
 
-# RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Bennett's Backchannel Transport Contracts
+# RFC: GAP-27--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Project Suspension
 
 ## 1. Problem Statement & Context
-)**: **Bennett's Backchannel Transport Contracts:** Ford engineered custom 60-foot articulated truck-trailer rigs to ship 1,893 complete B-24 knock-down subassembly kits across the coun
+)**: **Project Suspension:** The prototype crashed into trees in late 1936, prompting Henry Ford to scrap the project [8]. This pre-war failure explains why Charles Sorensen and Charles
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [hybrid]:
   > 
-- **rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

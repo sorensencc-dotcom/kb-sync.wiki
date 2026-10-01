@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 5.)**"
+title: "RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 6.)**"
 category: "research"
 topic: "rfc-gap-31-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-31--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:26.092Z"
+created_at: "2026-09-27T12:50:44.192Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["trm-research-gaps.md","wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t.md"]
 ---
 
-# RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 5.)**
+# RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 6.)**
 
 ## 1. Problem Statement & Context
-5. **Ford Executive Politics, Internal Surveillance & Harry Bennett**
+6. **Pre-War Luxury Engineering: Lincoln Zephyr Monobloc Castings**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
-  > --- title: "RFC: GAP-22--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix adjacent-topics - 2.**" category: "research" topic: "rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-22--ci
+- **rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t.md`) [vector_only]:
+  > --- title: RFC: GAP-40--cic-daily-research - **CIC - Daily Research adjacent-topics - 6.** category: research topic: rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t gap_id: GAP-40--cic-daily-research status: draft created_at: 2026-09-19T
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

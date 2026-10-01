@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-22--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Claim"
+title: "RFC: GAP-22--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status"
 category: "research"
 topic: "rfc-gap-22-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-22--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-30T11:12:49.189Z"
+created_at: "2026-09-27T12:37:59.034Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-19-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-68-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-58-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-24-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-72-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-90-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-22--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Claim
+# RFC: GAP-22--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - Status
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** Sorensen blocked board proposals to construct traditional passenger sedans, advocating instead for his simple, slab-sided "Utility Line" (the 1946 Jeep Station Wagon
+)**: **Status:** The exact acreage, corporate veil, and financial valuation of these holdings remain unverified pending primary examination of **Foreign Claims Settlement Commission (FC
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-19-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-19-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-24-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-24-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-68-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-68-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-72-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-72-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-58-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-58-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
+- **rfc-gap-90-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-90-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

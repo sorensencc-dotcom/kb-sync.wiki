@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-59--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Executive Alliance"
-category: "research"
-topic: "rfc-gap-59-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
-gap_id: "GAP-59--cic-ford-executive-dynamics-politics"
-status: "draft"
-created_at: "2026-09-30T11:23:22.622Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-59--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Censorship of the Owen Bombard Transcripts
+category: research
+topic: rfc-gap-59-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p
+gap_id: GAP-59--cic-ford-executive-dynamics-politics
+status: draft
+created_at: 2026-09-26T13:59:28.649Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-115-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-06.md"]
+citations: ["wiki/research/rfc-gap-61-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-124-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-01.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-59--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Executive Alliance
+# RFC: GAP-59--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Censorship of the Owen Bombard Transcripts
 
 ## 1. Problem Statement & Context
-)**: **The Executive Alliance:** Sorensen portrayed himself in his 1956 memoir as Edsel Ford's loyal corporate protector against Harry Bennett’s paramilitary Service Department, citing
+)**: **Censorship of the Owen Bombard Transcripts:** The raw 1,000+ page 1953 Owen Bombard oral history interviews (BFRC Accession 65, Boxes 66–69) contain unvarnished details regarding
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
-  > 
-- **rfc-gap-115-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-115-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
-  > 
-- **rfc-gap-06** (`wiki/research/rfc-gap-06.md`) [lexical_only]:
-  > 
+- **rfc-gap-61-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-61-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  >
+- **rfc-gap-124-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-124-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  >
+- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

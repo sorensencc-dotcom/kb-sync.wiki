@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-27--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Single Secondary Narrative Chain"
-category: "research"
-topic: "rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
-gap_id: "GAP-27--cast-iron-charlie-research-logs"
-status: "draft"
-created_at: "2026-09-30T10:30:58.938Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-27--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Vague Family Rumor
+category: research
+topic: rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
+gap_id: GAP-27--cast-iron-charlie-research-logs
+status: draft
+created_at: 2026-09-23T12:18:29.948Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-14-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-24-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-45-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-82-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-65-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-27--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Single Secondary Narrative Chain
+# RFC: GAP-27--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Vague Family Rumor
 
 ## 1. Problem Statement & Context
-)**: **Single Secondary Narrative Chain:** The narrative of an 82-year-old Sorensen meeting industrial designer Brooks Stevens on December 12, 1963, in Florida to conceive a \$560 unit-
+)**: **Vague Family Rumor:** Mentions of a retirement location or real estate asset in the U.S. Virgin Islands alongside Florida stem solely from secondary reference entries and family
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-14-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-14-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-24-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-24-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  > 
+- **rfc-gap-45-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-45-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-82-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-82-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-65-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-65-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

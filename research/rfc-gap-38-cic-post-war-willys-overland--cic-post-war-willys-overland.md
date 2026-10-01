@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-38--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question"
+title: "RFC: GAP-38--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - Current Status"
 category: "research"
 topic: "rfc-gap-38-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-38--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-30T11:13:02.930Z"
+created_at: "2026-09-27T12:38:08.576Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-62-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-05-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-41-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-40-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-65-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-38--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - The Open Question
+# RFC: GAP-38--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (open-contradictions - Current Status
 
 ## 1. Problem Statement & Context
-)**: **The Open Question:** On May 31, 1929, Sorensen personally signed an agreement in Moscow with Supreme Economic Council representative Valery Mezhlauk to license Ford Model A and M
+)**: **Current Status:** It remains unknown whether Studebaker ever conducted a formal capital expenditure or engineering cost audit of the proposal, and historical commentary notes tha
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-62-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-62-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-41-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-41-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-05-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-05-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
+- **rfc-gap-40-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-40-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
-  > --- title: RFC: GAP-92--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland open-contradictions - The Open Question category: research topic: rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-92--cic-post
+- **rfc-gap-65-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-65-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc"
 gap_id: "GAP-01--the-sorensen-photographic-archive"
 status: "draft"
-created_at: "2026-09-30T10:35:30.581Z"
+created_at: "2026-09-27T11:56:26.021Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/the-henry-ford-sorensen-photographic-accessions.md","wiki/research/rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-02.md"]
+citations: ["wiki/research/rfc-gap-09-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-15-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/the-henry-ford-sorensen-photographic-accessions.md"]
 ---
 
 # RFC: GAP-01--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (follow-up - Acc. 435 (Charles C. La Croix Records, Volumes 13–16))**: **Acc. 435 (Charles C. La Croix Records, Volumes 13–16)**: Inspect material control logbooks (Vols. 13–15) and plant chronology volumes (Vol. 16) to document the factory-floor suba
+Industrial Giants at Willow Run (open-contradictions - Series Labeling Error)**: **Series Labeling Error**: Secondary literature frequently conflates manuscript collection **Acc. 38** (Charles E. Sorensen Office Files) with the **64.167** photograph accession p
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [lexical_only]:
+- **rfc-gap-09-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-09-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
   > 
-- **rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [vector_only]:
-  > --- title: RFC: GAP-04--the-sorensen-photographic-archive - **The Sorensen Photographic Archive category: research topic: rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc gap_id: GAP-04--the-sorensen-photographic-archive st
-- **rfc-gap-02** (`wiki/research/rfc-gap-02.md`) [lexical_only]:
+- **rfc-gap-15-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-15-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
+- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-34--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Integration vs. Local Segregation Policies"
+title: "RFC: GAP-34--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Contradictory Memoirs"
 category: "research"
 topic: "rfc-gap-34-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-34--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-30T11:06:15.565Z"
+created_at: "2026-09-27T12:31:55.785Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-111-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-53-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-128-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-89-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-34-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-34--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Integration vs. Local Segregation Policies
+# RFC: GAP-34--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Contradictory Memoirs
 
 ## 1. Problem Statement & Context
-)**: **Integration vs. Local Segregation Policies:** Although advocates like Josephine Gomon pushed for mixed-race housing at Willow Lodge [28, 29], federal officials yielded to local h
+)**: **Contradictory Memoirs:** First-person retrospective memoirs by production chief Charles Sorensen (*My Forty Years with Ford*) and security chief Harry Bennett (*We Never Called H
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-111-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-111-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-89-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-89-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-53-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-53-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-34-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-34-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-128-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-128-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

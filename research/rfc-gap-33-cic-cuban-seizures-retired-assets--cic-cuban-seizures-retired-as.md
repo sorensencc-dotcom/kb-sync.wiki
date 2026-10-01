@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - The Coca-Cola Company (Holguin Land — Claim CU-1743)"
+title: "RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Archibald S. Abbey / Estate of Chester E. Abbey (Claim CU-0352)"
 category: "research"
 topic: "rfc-gap-33-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-33--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-09-30T10:54:11.430Z"
+created_at: "2026-09-27T12:15:53.740Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-34-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-93-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-43-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+citations: ["wiki/research/rfc-gap-91-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-32-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-34-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
-# RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - The Coca-Cola Company (Holguin Land — Claim CU-1743)
+# RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Archibald S. Abbey / Estate of Chester E. Abbey (Claim CU-0352)
 
 ## 1. Problem Statement & Context
-)**: **The Coca-Cola Company (Holguin Land — Claim CU-1743):** Coca-Cola claimed **\$37,460.00** (\$35,000.00 for land plus \$2,460.00 for plans) for a proposed bottling plant site in H
+)**: **Archibald S. Abbey / Estate of Chester E. Abbey (Claim CU-0352):** Abbey asserted that the El Cupey concessions contained **58 million tons of ore** [25]. However, records reveal
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-34-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-34-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-91-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-91-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-93-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-93-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-32-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-32-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-43-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-43-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
+- **rfc-gap-34-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-34-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

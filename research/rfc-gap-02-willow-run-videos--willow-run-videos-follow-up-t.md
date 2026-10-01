@@ -4,24 +4,24 @@ category: "research"
 topic: "rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t"
 gap_id: "GAP-02--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:08.464Z"
+created_at: "2026-09-27T11:39:22.711Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-03.md"]
+citations: ["wiki/research/rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-03.md"]
 ---
 
 # RFC: GAP-02--willow-run-videos - **Willow Run Videos (follow-up - Target Collection
 
 ## 1. Problem Statement & Context
-)**: **Target Collection:** **Albert Kahn Associates Records (Job 1888 / 1888R, Call number 0420 Aa/2)** at the University of Michigan's Bentley Historical Library, which holds **12,731
+)**: **Target Collection:** Albert Kahn Associates Records (Job 1888 / 1888R, Call number 0420 Aa/2) at the University of Michigan's **Bentley Historical Library**, which contains **12,
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
-  > 
 - **rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
+  > 
+- **rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
   > 
 - **rfc-gap-03** (`wiki/research/rfc-gap-03.md`) [lexical_only]:
   > 

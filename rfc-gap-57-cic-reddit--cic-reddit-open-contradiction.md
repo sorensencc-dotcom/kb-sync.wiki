@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-57--cic-reddit - **CIC-Reddit (open-contradictions - Puhl / Heritage League Count"
+title: "RFC: GAP-57--cic-reddit - **CIC-Reddit (open-contradictions - Secondary & Reference Counts"
 category: "research"
 topic: "rfc-gap-57-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-57--cic-reddit"
 status: "draft"
-created_at: "2026-09-30T10:48:47.386Z"
+created_at: "2026-09-27T12:09:56.942Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-56-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-77-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-target.md"]
+citations: ["wiki/research/rfc-gap-57-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-78-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-08.md"]
 ---
 
-# RFC: GAP-57--cic-reddit - **CIC-Reddit (open-contradictions - Puhl / Heritage League Count
+# RFC: GAP-57--cic-reddit - **CIC-Reddit (open-contradictions - Secondary & Reference Counts
 
 ## 1. Problem Statement & Context
-)**: **Puhl / Heritage League Count:** Historian Steven Puhl records **6,792 completed B-24s built on-site + 1,893 KD kits** shipped to Fort Worth and Tulsa [16-18].
+)**: **Secondary & Reference Counts:** Wikipedia records **6,972 complete aircraft** alongside the 1,893 KD kits [12], while other wartime summaries and documentary references report **
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-56-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-56-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-57-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-57-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-77-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-77-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-78-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-78-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-05-cic-reddit--cic-reddit-follow-up-target** (`wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-target.md`) [lexical_only]:
+- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -1,20 +1,20 @@
 ---
-title: "RFC: GAP-01--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Technical Challenge"
+title: "RFC: GAP-01--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Technical Requirement"
 category: "research"
 topic: "rfc-gap-01-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-01--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-30T11:05:17.637Z"
+created_at: "2026-09-27T12:28:29.369Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
 citations: ["wiki/research/rfc-gap-01-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-01--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Technical Challenge
+# RFC: GAP-01--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Technical Requirement
 
 ## 1. Problem Statement & Context
-)**: **Technical Challenge:** Constructing a single B-24 Liberator required 313,000 rivets [1]. High-strength aluminum D-17S "ice-box" rivets required heat treatment to 950°F, sub-zero
+)**: **Technical Requirement:** Constructing a single B-24 Liberator required over 313,000 rivets. High-strength aluminum D-17S "ice-box" rivets required heat treatment to 950°F, sub-ze
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

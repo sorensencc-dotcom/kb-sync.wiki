@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-25--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - The Trustee/Nominee Misconception"
-category: "research"
-topic: "rfc-gap-25-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
-gap_id: "GAP-25--cast-iron-charlie-research-logs"
-status: "draft"
-created_at: "2026-09-30T10:30:58.938Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-25--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Unexamined Primary Archive
+category: research
+topic: rfc-gap-25-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
+gap_id: GAP-25--cast-iron-charlie-research-logs
+status: draft
+created_at: 2026-09-23T12:18:29.948Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-13-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-63-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-25--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - The Trustee/Nominee Misconception
+# RFC: GAP-25--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Unexamined Primary Archive
 
 ## 1. Problem Statement & Context
-)**: **The Trustee/Nominee Misconception:** FCSC Claim CU-2067 (registered under Ralph Oppenheim) was hypothesized to be a land trustee link [3]. Primary decision documents clarify that
+)**: **Unexamined Primary Archive:** Primary validation—auditing Brooks Stevens' personal appointment diaries, meeting notes, and LCMV sketches from December 1963—remains unexamined at
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-13-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-13-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  > 
+- **rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-63-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-63-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

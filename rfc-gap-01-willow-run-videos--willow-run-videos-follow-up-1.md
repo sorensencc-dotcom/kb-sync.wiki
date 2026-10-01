@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-1"
 gap_id: "GAP-01--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:08.435Z"
+created_at: "2026-09-27T11:39:22.688Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-22--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - WPB Handover Memos"
+title: "RFC: GAP-22--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The College Takeover Threat"
 category: "research"
 topic: "rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-22--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-30T11:06:10.338Z"
+created_at: "2026-09-27T12:30:53.891Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-84-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-42-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-22--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - WPB Handover Memos
+# RFC: GAP-22--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The College Takeover Threat
 
 ## 1. Problem Statement & Context
-)**: **WPB Handover Memos:** Specific internal War Production Board memos documenting the December 1942 management transition from Roscoe Smith to Mead Bricker remain unlocated in prima
+)**: **The College Takeover Threat:** In early 1943, federal housing officials threatened to seize the dormitories of **Michigan State Normal School** (now Eastern Michigan University)
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-84-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-84-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-42-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-42-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
-  > 
+- **rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md`) [vector_only]:
+  > --- title: RFC: GAP-72--willow-run-videos - **Willow Run Videos adjacent-topics - The June 1943 Packard Strike category: research topic: rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to gap_id: GAP-72--willow-run-videos status: draft creat
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

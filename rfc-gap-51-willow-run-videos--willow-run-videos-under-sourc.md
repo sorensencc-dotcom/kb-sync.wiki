@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-51--willow-run-videos - **Willow Run Videos (under-sourced - Harold Wills' Time-Clock Rejection"
-category: "research"
-topic: "rfc-gap-51-willow-run-videos--willow-run-videos-under-sourc"
-gap_id: "GAP-51--willow-run-videos"
-status: "draft"
-created_at: "2026-09-30T10:25:42.185Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-51--willow-run-videos - **Willow Run Videos (under-sourced - 6. Sorensen’s Silent Lake Rowboat Breakdown)**
+category: research
+topic: rfc-gap-51-willow-run-videos--willow-run-videos-under-sourc
+gap_id: GAP-51--willow-run-videos
+status: draft
+created_at: 2026-09-19T20:39:54.104Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-66-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-86-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-04--willow-run-videos-open-contra.md","wiki/research/rfc-gap-01--the-sorensen-photographic-arc.md","trm-research-gaps.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-51--willow-run-videos - **Willow Run Videos (under-sourced - Harold Wills' Time-Clock Rejection
+# RFC: GAP-51--willow-run-videos - **Willow Run Videos (under-sourced - 6. Sorensen’s Silent Lake Rowboat Breakdown)**
 
 ## 1. Problem Statement & Context
-)**: **Harold Wills' Time-Clock Rejection:** Early Ford pioneer C. Harold Wills went broke with his luxury car company (*Wills Sainte Claire*) and turned down a purchasing job at Ford b
+**6. Sorensen’s Silent Lake Rowboat Breakdown**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-66-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-66-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-86-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-86-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-45-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
+- **rfc-gap-04--willow-run-videos-open-contra** (`wiki/research/rfc-gap-04--willow-run-videos-open-contra.md`) [lexical_only]:
+  >
+- **rfc-gap-01--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-01--the-sorensen-photographic-arc.md`) [vector_only]:
+  > --- title: RFC: GAP-01 - **The Sorensen Photographic Archive category: research topic: rfc-gap-01--the-sorensen-photographic-arc gap_id: GAP-01 status: draft created_at: 2026-09-05T03:18:28.827Z expansion_method: heuristic retrieval_mode: hybrid-rrf
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

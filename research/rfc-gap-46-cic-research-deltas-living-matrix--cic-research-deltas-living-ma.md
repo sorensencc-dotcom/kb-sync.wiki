@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 3.)**"
+title: "RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
 category: "research"
 topic: "rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-46--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:49.998Z"
+created_at: "2026-09-27T12:51:24.260Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-41-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-70-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al.md","trm-research-gaps.md","wiki/research/2026-09-25/rfc-gap-01.md"]
 ---
 
-# RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 3.)**
+# RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
 
 ## 1. Problem Statement & Context
-3. **The Willow Run Overnight Sketch Narrative**
+)**: **Evidentiary Status:** **Under-corroborated / Contradicted.** Al-Toy promotional launch records conflict with the research files, placing the press banquet and demonstration at **
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-41-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-41-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al** (`wiki/research/rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al.md`) [lexical_only]:
   > 
-- **rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-70-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-70-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-70--cic-daily-research - **CIC - Daily Research under-sourced - 3.** category: research topic: rfc-gap-70-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-70--cic-daily-research status: draft created_at: 2026-09-19T20
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

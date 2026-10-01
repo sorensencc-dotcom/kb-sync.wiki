@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-58--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - 2. Charles Sorensen’s Executive Role"
+title: "RFC: GAP-58--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Uncorroborated Boardroom Legends"
 category: "research"
 topic: "rfc-gap-58-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-58--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-09-30T11:23:22.622Z"
+created_at: "2026-09-27T12:46:00.277Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-65-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-64-cic-kb--cic-kb-open-contradictions-ed.md","wiki/research/rfc-gap-114-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-60-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-62-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-125-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-58--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - 2. Charles Sorensen’s Executive Role
+# RFC: GAP-58--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Uncorroborated Boardroom Legends
 
 ## 1. Problem Statement & Context
-Edsel Ford’s Protector vs. Operational Frustrator)**: **2. Charles Sorensen’s Executive Role: Edsel Ford’s Protector vs. Operational Frustrator**
+)**: **Uncorroborated Boardroom Legends:** Major narrative claims remain single-sourced or unverified in primary corporate files [27], including Ernest Kanzler's assertion that **Clara
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-65-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-65-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-60-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-60-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-64-cic-kb--cic-kb-open-contradictions-ed** (`wiki/research/rfc-gap-64-cic-kb--cic-kb-open-contradictions-ed.md`) [hybrid]:
+- **rfc-gap-62-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-62-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-114-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-114-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-125-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-125-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

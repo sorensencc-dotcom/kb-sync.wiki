@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills"
+title: "RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - The June 1943 Packard Strike"
 category: "research"
 topic: "rfc-gap-26-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-26--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:18.234Z"
+created_at: "2026-09-27T11:39:35.574Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md"]
+citations: ["wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills
+# RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - The June 1943 Packard Strike
 
 ## 1. Problem Statement & Context
-)**: **The Downfall of C. Harold Wills:** Early Ford engineering pioneer Harold Wills grew wealthy, drifted from his work ethic, and built an overly complex luxury car (*Wills Sainte Cl
+)**: **The June 1943 Packard Strike:** Racial tension in the region peaked when **25,000 white workers walked off the line at the Packard plant** (which built B-24 and P-51 engines) to
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

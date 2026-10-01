@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-10--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:26:52.733Z"
+created_at: "2026-09-27T12:49:14.773Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-12-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md"]
+citations: ["wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-national.md","wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
 # RFC: GAP-10--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - 4.)**
@@ -19,12 +19,12 @@ citations: ["wiki/research/rfc-gap-10-cic-research-deltas-living-matrix--cic-res
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
   > 
-- **rfc-gap-12-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-12-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-03-cic-reddit--cic-reddit-follow-up-national** (`wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-national.md`) [hybrid]:
   > 
-- **rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md`) [vector_only]:
-  > --- title: "RFC: GAP-05--willow-run-videos - **Willow Run Videos follow-up - Target Collection" category: "research" topic: "rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t" gap_id: "GAP-05--willow-run-videos" status: "draft" created_at:
+- **rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

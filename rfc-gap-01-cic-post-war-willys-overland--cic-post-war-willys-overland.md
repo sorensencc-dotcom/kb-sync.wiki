@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-01--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-30T11:12:04.765Z"
+created_at: "2026-09-27T12:37:04.951Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-01-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-01--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - The Contradiction
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** Foundational research dossiers assert that Charles E. Sorensen hosted the July 18, 1945 civilian Jeep (CJ-2A) press debut at **CESOR Farm**, his 2,000-acre a
+)**: **The Contradiction:** Foundational dossiers assert that Charles E. Sorensen hosted the July 18, 1945 civilian Jeep (CJ-2A) press debut at **CESOR Farm**, his 2,000-acre agricultur
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

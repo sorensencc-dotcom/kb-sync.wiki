@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-45--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion"
+title: "RFC: GAP-45--willow-run-videos - **Willow Run Videos (under-sourced - Harold Wills' Time-Clock Rejection"
 category: "research"
 topic: "rfc-gap-45-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-45--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:34.632Z"
+created_at: "2026-09-27T11:39:57.738Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-28-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-40-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-66-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-43-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-45--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion
+# RFC: GAP-45--willow-run-videos - **Willow Run Videos (under-sourced - Harold Wills' Time-Clock Rejection
 
 ## 1. Problem Statement & Context
-)**: **The Assertion:** When the first B-24 rolled off the assembly line on May 17, 1942, military inspectors allegedly rejected the aircraft after documenting **exactly 1,847 separate
+)**: **Harold Wills' Time-Clock Rejection:** Early Ford pioneer Harold Wills went broke with his luxury car company (*Wills Sainte Claire*) and turned down a job at Ford because he refu
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-28-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-28-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-47-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-40-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-40-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **rfc-gap-66-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-66-willow-run-videos--willow-run-videos-under-sourc.md`) [vector_only]:
+  > --- title: RFC: GAP-66--willow-run-videos - **Willow Run Videos under-sourced - Harold Wills' Time-Clock Rejection category: research topic: rfc-gap-66-willow-run-videos--willow-run-videos-under-sourc gap_id: GAP-66--willow-run-videos status: draft c
+- **rfc-gap-43-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-43-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-28--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 4.)**"
+title: "RFC: GAP-28--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic"
 category: "research"
 topic: "rfc-gap-28-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-28--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:22.185Z"
+created_at: "2026-09-27T12:50:26.126Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-28-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/rfc-gap-52-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md","trm-research-gaps.md"]
 ---
 
-# RFC: GAP-28--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 4.)**
+# RFC: GAP-28--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic
 
 ## 1. Problem Statement & Context
-4. **Maritime Architecture & Yacht Provenance**
+)**: **The Topic:** Sorensen's custom maritime commissions and personal estate vessels—specifically the 1927 *Helene I* (built by Defoe Shipbuilding) and *Helene II* (built by Bath Iron
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-52-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-52-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-28-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-28-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-80--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland under-sourced - The Claim category: research topic: rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-80--cic-post-war-willys-ov
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
-  > --- title: "RFC: GAP-22--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix adjacent-topics - 2.**" category: "research" topic: "rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-22--ci
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

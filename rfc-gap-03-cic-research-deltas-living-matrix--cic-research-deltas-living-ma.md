@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-03--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:26:34.747Z"
+created_at: "2026-09-27T12:48:43.665Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-18-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-03.md","wiki/research/rfc-gap-07.md"]
 ---
 
 # RFC: GAP-03--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - Research Goal
 
 ## 1. Problem Statement & Context
-)**: **Research Goal:** Query royal award registers and foreign ministry diplomatic records to establish external state confirmation beyond single-sourced family estate papers [1-3].
+)**: **Research Goal:** Search official royal award registers and foreign ministry diplomatic records to move these honors beyond single-sourced family estate papers [1, 3].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-18-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-18-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-03** (`wiki/research/rfc-gap-03.md`) [lexical_only]:
   > 
-- **rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-07** (`wiki/research/rfc-gap-07.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

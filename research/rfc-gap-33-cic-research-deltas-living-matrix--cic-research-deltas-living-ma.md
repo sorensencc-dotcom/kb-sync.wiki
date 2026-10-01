@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets"
+title: "RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 7.)**"
 category: "research"
 topic: "rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-33--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:28.051Z"
+created_at: "2026-09-27T12:50:47.747Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/rfc-gap-24-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-45-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets
+# RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 7.)**
 
 ## 1. Problem Statement & Context
-)**: **Unexplored Facets:** The rationalist alliance between Edsel Ford and Sorensen versus Harry Bennett’s Service Department surveillance network and tax avoidance routing, leading up
+7. **Estate Probate & Post-War Tax Precedents**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-24-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-24-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
   > 
-- **rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
-  > 
-- **rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-24-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-45-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-45-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-20-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-20--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:06.789Z"
+created_at: "2026-09-27T12:49:45.945Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-20-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-08-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-43-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
 # RFC: GAP-20--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic
 
 ## 1. Problem Statement & Context
-)**: **The Topic:** On May 31, 1929, Sorensen personally traveled to Moscow and signed a landmark agreement with Soviet negotiator Valery Mezhlauk to license Ford Model A and Model AA d
+)**: **The Topic:** Sorensen’s personal travel to Moscow and May 31, 1929 agreement with Soviet negotiator Valery Mezhlauk to license Ford Model A and Model AA designs, tooling, and fac
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-20-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-20-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
-  > 
 - **rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-08-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-08-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-43-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-43-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+  > 
+- **rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-92-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

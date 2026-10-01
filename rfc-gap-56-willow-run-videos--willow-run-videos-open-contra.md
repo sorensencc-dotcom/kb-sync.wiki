@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - 2. Setting & Stationery of the Overnight Breakthrough Sketch)**"
+title: "RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - May 17, 1942"
 category: "research"
 topic: "rfc-gap-56-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-56--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:44.320Z"
+created_at: "2026-09-27T11:40:32.109Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-117-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - 2. Setting & Stationery of the Overnight Breakthrough Sketch)**
+# RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - May 17, 1942
 
 ## 1. Problem Statement & Context
-**2. Setting & Stationery of the Overnight Breakthrough Sketch**
+)**: **May 17, 1942:** One script claims an early rollout was flatly rejected by Army inspectors after documenting **1,847 separate defects** [22-24].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-50-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-55-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-38-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-44-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-54-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-117-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-117-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

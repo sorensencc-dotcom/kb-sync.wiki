@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-36--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Unresolved Question"
-category: "research"
-topic: "rfc-gap-36-castironcharlie-facebook--castironcharlie-facebook-open"
-gap_id: "GAP-36--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-09-30T10:42:57.785Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-36--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Open Tension
+category: research
+topic: rfc-gap-36-castironcharlie-facebook--castironcharlie-facebook-open
+gap_id: GAP-36--castironcharlie-facebook
+status: draft
+created_at: 2026-09-26T13:31:04.193Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-38-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-04.md"]
+citations: ["wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-90-willow-run-videos--willow-run-videos-open-contra.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-36--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Unresolved Question
+# RFC: GAP-36--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Open Tension
 
 ## 1. Problem Statement & Context
-)**: **The Unresolved Question:** Historians debate how to interpret Edsel's tone—whether he was scolding Sorensen, mocking his lack of foresight, or engaging in tough executive talk [4
+)**: **The Open Tension:** This creates an ongoing historiographical debate over **whether Willow Run succeeded because of its aggressive automotive mass-production culture or in spite
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-38-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-38-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
-- **rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
-- **rfc-gap-04** (`wiki/research/rfc-gap-04.md`) [lexical_only]:
-  > 
+- **rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  >
+- **rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [lexical_only]:
+  >
+- **rfc-gap-90-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-90-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
+  > --- title: RFC: GAP-90--willow-run-videos - **Willow Run Videos open-contradictions - The Historical Record category: research topic: rfc-gap-90-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-90--willow-run-videos status: draft created_
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

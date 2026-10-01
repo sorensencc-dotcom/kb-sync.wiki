@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-17--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Laurence Sheldrick’s Ousting (September 1943)"
+title: "RFC: GAP-17--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Limited-Access Solution"
 category: "research"
 topic: "rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-17--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-30T11:06:03.828Z"
+created_at: "2026-09-27T12:30:06.614Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-93-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-76-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-07.md","wiki/research/rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-17--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Laurence Sheldrick’s Ousting (September 1943)
+# RFC: GAP-17--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Limited-Access Solution
 
 ## 1. Problem Statement & Context
-)**: **Laurence Sheldrick’s Ousting (September 1943):** The abrupt firing of chief engineer Laurence Sheldrick relies on Sheldrick's own testimony, in which he concluded second-hand tha
+)**: **The Limited-Access Solution:** Michigan State Highway Commissioner G. Donald Kennedy proposed the state's first limited-access expressway connecting Detroit and Dearborn to Willo
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-93-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-93-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-07** (`wiki/research/rfc-gap-07.md`) [lexical_only]:
   > 
-- **rfc-gap-76-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-76-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
-  > 
+- **rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
+  > --- title: RFC: GAP-22--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - The College Takeover Threat category: research topic: rfc-gap-22-cic-willow-run-aviation-engineering--cic-willow-run-aviation-en
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -4,27 +4,27 @@ category: "research"
 topic: "rfc-gap-23-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-23--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:11.087Z"
+created_at: "2026-09-27T12:50:05.480Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-23-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-32-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md","trm-research-gaps.md"]
 ---
 
 # RFC: GAP-23--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic
 
 ## 1. Problem Statement & Context
-)**: **The Topic:** The sources trace a line of continuity in plastic auto body engineering, connecting Lowell Overly's 1941 "Soybean Car" prototype—which featured a tubular steel frame
+)**: **The Topic:** The evolution of composite and plastic auto body engineering, tracing a line from Henry Ford and Lowell Overly’s 1941 "Soybean Car" prototype (tubular steel frame wi
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-23-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-23-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-80--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland under-sourced - The Claim category: research topic: rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-80--cic-post-war-willys-ov
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-32-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-32-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
-  > --- title: "RFC: GAP-32--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix adjacent-topics - The Topic" category: "research" topic: "rfc-gap-32-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-3
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

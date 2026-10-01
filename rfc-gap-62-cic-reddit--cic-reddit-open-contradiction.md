@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-62-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-62--cic-reddit"
 status: "draft"
-created_at: "2026-09-30T10:48:50.522Z"
+created_at: "2026-09-27T12:10:00.843Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []

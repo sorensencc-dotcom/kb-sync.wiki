@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-02--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-30T11:12:07.619Z"
+created_at: "2026-09-27T12:37:08.467Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-02-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-02--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - Target Archival Action
 
 ## 1. Problem Statement & Context
-)**: **Target Archival Action:** Audit the **July 18–19, 1945 *Toledo Blade* press reports** and local history manuscript files at the **Toledo-Lucas County Public Library** (Main Libra
+)**: **Target Archival Action:** Audit the **July 18–19, 1945 *Toledo Blade* press reports** [4, 5] and local history manuscript files at the **Toledo-Lucas County Public Library** [6,
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

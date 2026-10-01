@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-08-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-08--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-09-30T10:53:10.349Z"
+created_at: "2026-09-27T12:14:37.315Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-08-cic-cuban-seizures-retired-assets--cic-cub
 # RFC: GAP-08--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (follow-up - Captive Finance vs. Subrogation Claims
 
 ## 1. Problem Statement & Context
-)**: **Captive Finance vs. Subrogation Claims:** Comparing **Ford Motor Co.’s Credesco** (Claim CU-3072; **\$169,046.42** adjusted net equity certified, \$1.775M bank guarantees denied
+)**: **Captive Finance vs. Subrogation Claims:** Comparing **Ford Motor Co.’s Credesco** (Claim CU-3072; **\$169,046.42** adjusted net equity certified, \$1.775M bank guarantees denied)
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

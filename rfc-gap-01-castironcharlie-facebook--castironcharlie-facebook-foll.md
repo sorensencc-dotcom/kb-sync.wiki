@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-01--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding"
+title: "RFC: GAP-01--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories"
 category: "research"
 topic: "rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll"
 gap_id: "GAP-01--castironcharlie-facebook"
 status: "draft"
-created_at: "2026-09-30T10:41:57.037Z"
+created_at: "2026-09-27T12:03:45.235Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-37-castironcharlie-facebook--castironcharlie-facebook-open.md"]
+citations: ["wiki/research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-27-castironcharlie-facebook--castironcharlie-facebook-foll.md","trm-research-gaps.md"]
 ---
 
-# RFC: GAP-01--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding
+# RFC: GAP-01--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories
 
 ## 1. Problem Statement & Context
-)**: **Primary Source Grounding:** On October 26, 1942, plant manager Mead L. Bricker reported at a Willow Run conference that several B-24 subassemblies shipped to Consolidated Aircraf
+)**: **Target Repositories:** **Benson Ford Research Center** (*Mead L. Bricker Papers*, *Ford Motor Company Non-Automotive Production Records*) and the **National Archives (NARA Record
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
-  > --- title: RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - 3. San Diego Blueprint Translation & Joint Engineering Logs** category: research topic: rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll gap_i
-- **rfc-gap-37-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-37-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
+- **rfc-gap-27-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-27-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+  > 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

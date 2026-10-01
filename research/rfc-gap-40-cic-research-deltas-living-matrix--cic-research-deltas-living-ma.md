@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-40--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 1.)**"
+title: "RFC: GAP-40--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
 category: "research"
 topic: "rfc-gap-40-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-40--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:27:39.906Z"
+created_at: "2026-09-27T12:51:05.511Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-04.md","wiki/research/rfc-gap-87-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-40--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 1.)**
+# RFC: GAP-40--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
 
 ## 1. Problem Statement & Context
-1. **Danish Royal Honors (Order of the Dannebrog)**
+)**: **Evidentiary Status:** **Un-corroborated.** Secondary business analyses suggest Chairman Ward Canaday forced Sorensen out after Sorensen blocked board plans to launch post-war pas
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-04** (`wiki/research/rfc-gap-04.md`) [lexical_only]:
   > 
-- **rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
-  > --- title: "RFC: GAP-36--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix under-sourced - The Claim" category: "research" topic: "rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-36-
+- **rfc-gap-87-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-87-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

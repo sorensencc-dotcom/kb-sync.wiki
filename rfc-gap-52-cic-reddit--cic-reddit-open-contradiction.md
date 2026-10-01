@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - 1. The Origin & True Motive Behind the 90-Degree L-Plan Assembly Turn)**"
+title: "RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance"
 category: "research"
 topic: "rfc-gap-52-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-52--cic-reddit"
 status: "draft"
-created_at: "2026-09-30T10:48:42.175Z"
+created_at: "2026-09-27T12:09:51.737Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-50-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-112-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-08.md"]
+citations: ["wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
-# RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - 1. The Origin & True Motive Behind the 90-Degree L-Plan Assembly Turn)**
+# RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance
 
 ## 1. Problem Statement & Context
-**1. The Origin & True Motive Behind the 90-Degree L-Plan Assembly Turn** The physical existence of a **90-degree bend near Station 20**—where four floor turntables rotated 30-ton
+)**: **Airfield Taxiway Clearance:** Technical layouts and airport summaries show that extending the mile-long assembly line straight east would have cut directly across active airfield
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-50-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-50-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-52-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-112-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-112-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-39-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [vector_only]:
-  > --- title: rfc-gap-08 category: research status: draft sourceRepository: kb-sync --- # RFC: GAP-08  ## Candidate Evidence: Remote Agent Finding 2026-09-25T04:00:21.331Z <!-- finding_id: 534b28df4fea1b4baadce6778423f43c2e8a98efd970cb21175b4bc54eba639a
+- **rfc-gap-48-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
