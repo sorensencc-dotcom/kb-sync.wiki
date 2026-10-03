@@ -1,14 +1,15 @@
 ---
-title: "RFC: GAP-01--cic-reddit - **CIC-Reddit (follow-up - 1. Module 1"
-category: "research"
-topic: "rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-module"
-gap_id: "GAP-01--cic-reddit"
-status: "draft"
-created_at: "2026-09-30T10:47:56.457Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-01--cic-reddit - **CIC-Reddit (follow-up - 1. Module 1
+category: research
+topic: rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-module
+gap_id: GAP-01--cic-reddit
+status: draft
+created_at: 2026-09-26T13:36:19.137Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-module.md","wiki/research/rfc-gap-50-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-52-cic-reddit--cic-reddit-under-sourced-plan.md"]
+citations: ["wiki/research/rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-module.md","wiki/research/rfc-gap-62-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-01--cic-reddit - **CIC-Reddit (follow-up - 1. Module 1
@@ -20,11 +21,11 @@ Station 20 L-Plan Turn & Local Taxability)**: **1. Module 1: Station 20 L-Plan T
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-module** (`wiki/research/rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-module.md`) [hybrid]:
-  > 
-- **rfc-gap-50-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-50-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
-  > 
-- **rfc-gap-52-cic-reddit--cic-reddit-under-sourced-plan** (`wiki/research/rfc-gap-52-cic-reddit--cic-reddit-under-sourced-plan.md`) [vector_only]:
-  > --- title: RFC: GAP-52--cic-reddit - **CIC-Reddit under-sourced - Plant-Wide 1/1,000-Inch Tolerance category: research topic: rfc-gap-52-cic-reddit--cic-reddit-under-sourced-plan gap_id: GAP-52--cic-reddit status: draft created_at: 2026-09-25T10:45:4
+  >
+- **rfc-gap-62-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-62-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  >
+- **rfc-gap-53-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

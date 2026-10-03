@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-35--cic-reddit - **CIC-Reddit (adjacent-topics - ICE Charter Flights"
-category: "research"
-topic: "rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-ic"
-gap_id: "GAP-35--cic-reddit"
-status: "draft"
-created_at: "2026-10-02T10:49:25.245Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-35--cic-reddit - **CIC-Reddit (adjacent-topics - ICE Charter Flights
+category: research
+topic: rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-ic
+gap_id: GAP-35--cic-reddit
+status: draft
+created_at: 2026-09-26T13:36:44.120Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-ic.md","wiki/research/rfc-gap-50-cic-reddit--cic-reddit-adjacent-topics-ic.md","wiki/research/rfc-gap-41-cic-reddit--cic-reddit-adjacent-topics-ic.md"]
+citations: ["wiki/research/rfc-gap-41-cic-reddit--cic-reddit-adjacent-topics-ic.md","wiki/research/rfc-gap-37-cic-reddit--cic-reddit-adjacent-topics-ic.md","wiki/research/rfc-gap-22-cic-reddit--cic-reddit-adjacent-topics-ic.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-35--cic-reddit - **CIC-Reddit (adjacent-topics - ICE Charter Flights
 
 ## 1. Problem Statement & Context
-)**: **ICE Charter Flights:** Flight-tracking records document Willow Run serving as a northern flight hub for 88 outbound ICE deportation flights in 2025 [23].
+)**: **ICE Charter Flights:** Recent airfield tracking shows that in 2025, Willow Run served as a northern hub for 88 outbound ICE deportation flights [14].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-ic** (`wiki/research/rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-ic.md`) [lexical_only]:
-  > 
-- **rfc-gap-50-cic-reddit--cic-reddit-adjacent-topics-ic** (`wiki/research/rfc-gap-50-cic-reddit--cic-reddit-adjacent-topics-ic.md`) [vector_only]:
-  > --- title: "RFC: GAP-50--cic-reddit - **CIC-Reddit adjacent-topics - ICE Charter Flights" category: "research" topic: "rfc-gap-50-cic-reddit--cic-reddit-adjacent-topics-ic" gap_id: "GAP-50--cic-reddit" status: "draft" created_at: "2026-09-30T10:48:40
-- **rfc-gap-41-cic-reddit--cic-reddit-adjacent-topics-ic** (`wiki/research/rfc-gap-41-cic-reddit--cic-reddit-adjacent-topics-ic.md`) [lexical_only]:
-  > 
+- **rfc-gap-41-cic-reddit--cic-reddit-adjacent-topics-ic** (`wiki/research/rfc-gap-41-cic-reddit--cic-reddit-adjacent-topics-ic.md`) [hybrid]:
+  >
+- **rfc-gap-37-cic-reddit--cic-reddit-adjacent-topics-ic** (`wiki/research/rfc-gap-37-cic-reddit--cic-reddit-adjacent-topics-ic.md`) [hybrid]:
+  >
+- **rfc-gap-22-cic-reddit--cic-reddit-adjacent-topics-ic** (`wiki/research/rfc-gap-22-cic-reddit--cic-reddit-adjacent-topics-ic.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

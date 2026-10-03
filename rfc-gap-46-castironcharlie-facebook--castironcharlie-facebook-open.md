@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Henry Ford's Secret Upstream River Corridor"
-category: "research"
-topic: "rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open"
-gap_id: "GAP-46--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-10-02T10:44:44.674Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Sorensen’s Hotel del Coronado Sketch
+category: research
+topic: rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open
+gap_id: GAP-46--castironcharlie-facebook
+status: draft
+created_at: 2026-09-26T13:31:30.904Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-open.md"]
+citations: ["wiki/research/rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Henry Ford's Secret Upstream River Corridor
+# RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Sorensen’s Hotel del Coronado Sketch
 
 ## 1. Problem Statement & Context
-)**: **Henry Ford's Secret Upstream River Corridor:** References to Henry Ford's private electric boat river route along the Rouge River from Fair Lane to the Dahlinger estate rely on *
+)**: **Sorensen’s Hotel del Coronado Sketch:** The story of Sorensen staying up until 4:00 a.m. on January 9, 1941, sketching Willow Run's moving assembly line floor plan on hotel stati
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
-- **rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
-- **rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
+- **rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  >
+- **rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  >
+- **rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

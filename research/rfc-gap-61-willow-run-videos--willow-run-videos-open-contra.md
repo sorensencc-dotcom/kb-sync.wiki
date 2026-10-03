@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - Part Counts"
+title: "RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - Historical Record"
 category: "research"
 topic: "rfc-gap-61-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-61--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:27:02.184Z"
+created_at: "2026-09-27T11:40:35.023Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-73-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-79-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-60-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - Part Counts
+# RFC: GAP-61--willow-run-videos - **Willow Run Videos (open-contradictions - Historical Record
 
 ## 1. Problem Statement & Context
-)**: **Part Counts:** Transcripts fluctuate wildly from **30,000 components** [41-44] to **450,000 parts** [7, 45], **1.2 million parts** [46, 47], **1.225 million parts** [48], **1.25
+)**: **Historical Record:** The Westinghouse campaign preceded Monroe's discovery, and historical photo archives place Naomi Parker Fraley's famous lathe photograph at **Alameda Naval A
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-73-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-73-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-49-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-79-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-79-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-60-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-60-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-61-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-65-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

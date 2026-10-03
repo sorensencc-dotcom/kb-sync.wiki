@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-20--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - Primary Records for Helen and Edith Sorensen"
-category: "research"
-topic: "rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
-gap_id: "GAP-20--cast-iron-charlie-research-logs"
-status: "draft"
-created_at: "2026-10-02T10:32:41.648Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-20--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Undocumented Industry Reaction
+category: research
+topic: rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
+gap_id: GAP-20--cast-iron-charlie-research-logs
+status: draft
+created_at: 2026-09-24T11:58:45.374Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-104-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-28-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-66-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-83-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-20--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - Primary Records for Helen and Edith Sorensen
+# RFC: GAP-20--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Undocumented Industry Reaction
 
 ## 1. Problem Statement & Context
-)**: **Primary Records for Helen and Edith Sorensen:** His first wife Helen Mitchell Sorensen died on March 4, 1959, in Miami [13], but her physical press obituary in the *Miami Herald*
+)**: **Undocumented Industry Reaction:** While contemporary newspaper reviews from 1956–1957 are documented [3, 9], any official public or private response from Henry Ford II or the For
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-104-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-104-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  > 
+- **rfc-gap-28-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-28-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-66-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-66-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-83-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-83-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

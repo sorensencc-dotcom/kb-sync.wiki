@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - The "Flying Coffin" Legacy"
+title: "RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - Systemic Housing Segregation"
 category: "research"
 topic: "rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-25--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:26:32.912Z"
+created_at: "2026-09-27T11:39:35.574Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-31-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-12-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - The "Flying Coffin" Legacy
+# RFC: GAP-25--willow-run-videos - **Willow Run Videos (adjacent-topics - Systemic Housing Segregation
 
 ## 1. Problem Statement & Context
-)**: **The "Flying Coffin" Legacy:** The B-24 Liberator carried a dark reputation among crews as a **"flying coffin"** because its flat bomb bay doors would crush the fuselage if forced
+)**: **Systemic Housing Segregation:** While Willow Run offered equal pay to female riveters [27, 28], local housing authorities refused to integrate primary dormitories, forcing Black
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-31-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-31-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-12-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-12-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
+- **rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

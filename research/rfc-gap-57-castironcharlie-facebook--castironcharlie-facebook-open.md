@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-57--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Contradiction"
-category: "research"
-topic: "rfc-gap-57-castironcharlie-facebook--castironcharlie-facebook-open"
-gap_id: "GAP-57--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-10-01T10:46:36.488Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-57--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Sorensen’s Texas Flying Wing Gamble
+category: research
+topic: rfc-gap-57-castironcharlie-facebook--castironcharlie-facebook-open
+gap_id: GAP-57--castironcharlie-facebook
+status: draft
+created_at: 2026-09-25T10:40:14.759Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-33-castironcharlie-facebook--castironcharlie-facebook-open.md","trm-research-gaps.md","wiki/research/rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-open.md"]
+citations: ["wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-62-cic-daily-research--cic-daily-research-open-contr.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-57--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Contradiction
+# RFC: GAP-57--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Sorensen’s Texas Flying Wing Gamble
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** Production chief Charles Sorensen operated under a monocratic doctrine that difficult manufacturing problems yielded to immediate shop-floor movement, relent
+)**: **Sorensen’s Texas Flying Wing Gamble:** The narrative describing Sorensen receiving a telegram from an anonymous "young man from Texas" [11], hiring him for \$100/week to design a
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-33-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-33-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  > 
-- **rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-open.md`) [vector_only]:
-  > --- title: RFC: GAP-50--castironcharlie-facebook - **CastIronCharlie-Facebook open-contradictions - The Contradiction category: research topic: rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-open gap_id: GAP-50--castironcharlie-faceboo
+- **rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  >
+- **rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  >
+- **rfc-gap-62-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-62-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
+  > --- title: RFC: GAP-62--cic-daily-research - **CIC - Daily Research open-contradictions - The Resolution & Standing category: research topic: rfc-gap-62-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-62--cic-daily-research status: draf
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

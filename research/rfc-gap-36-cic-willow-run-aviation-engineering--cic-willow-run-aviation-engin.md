@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - A. M. Wibel’s Firing (April 1943)"
+title: "RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - William C. Cowling's Forced Exit (1937)"
 category: "research"
 topic: "rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-36--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-10-02T11:11:17.197Z"
+created_at: "2026-09-27T12:31:55.785Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-91-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-13-cic-kb--cic-kb-under-sourced-harry-be.md"]
+citations: ["wiki/research/rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - A. M. Wibel’s Firing (April 1943)
+# RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - William C. Cowling's Forced Exit (1937)
 
 ## 1. Problem Statement & Context
-)**: **A. M. Wibel’s Firing (April 1943):** The claim that purchasing agent A. M. Wibel was dismissed because Harry Bennett poisoned Henry Ford's mind—after Wibel refused Bennett's dema
+)**: **William C. Cowling's Forced Exit (1937):** Sales manager William Cowling's forced resignation is single-sourced to Bennett's memoir, where Bennett claimed he and Henry Ford prese
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-91-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-91-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-92-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-13-cic-kb--cic-kb-under-sourced-harry-be** (`wiki/research/rfc-gap-13-cic-kb--cic-kb-under-sourced-harry-be.md`) [lexical_only]:
+- **rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-75-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

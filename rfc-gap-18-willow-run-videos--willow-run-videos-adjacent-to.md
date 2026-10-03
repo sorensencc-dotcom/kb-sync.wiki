@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-18--willow-run-videos - **Willow Run Videos (adjacent-topics - The John Dodge Office Slap"
+title: "RFC: GAP-18--willow-run-videos - **Willow Run Videos (adjacent-topics - The 1941 Labor Surrender"
 category: "research"
 topic: "rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-18--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:26:29.638Z"
+created_at: "2026-09-27T11:39:30.156Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-08.md"]
 ---
 
-# RFC: GAP-18--willow-run-videos - **Willow Run Videos (adjacent-topics - The John Dodge Office Slap
+# RFC: GAP-18--willow-run-videos - **Willow Run Videos (adjacent-topics - The 1941 Labor Surrender
 
 ## 1. Problem Statement & Context
-)**: **The John Dodge Office Slap:** Early Ford shareholder John Dodge ran over a man's horse and carriage while driving heavily intoxicated through Detroit [7, 8]. When the victim late
+)**: **The 1941 Labor Surrender:** While Henry Ford was publicly portrayed as an unyielding autocrat, his wife **Clara Ford** served as his single most influential advisor [1]. In April
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+  > 
 - **rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

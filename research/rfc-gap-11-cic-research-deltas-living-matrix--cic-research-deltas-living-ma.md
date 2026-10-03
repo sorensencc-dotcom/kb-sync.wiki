@@ -1,47 +1,33 @@
 ---
-title: "RFC: GAP-11--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - Target Issue"
+title: "RFC: GAP-11--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - NARA RG 59 (State Dept.)"
 category: "research"
 topic: "rfc-gap-11-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-11--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-02T11:35:21.458Z"
+created_at: "2026-09-27T12:49:16.873Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
-ast_grounded_symbols: ["consolidate-pack.mjs"]
-citations: ["wiki/research/rfc-gap-12-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","trm-research-gaps.md","wiki/research/rfc-gap-25-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+ast_grounded_symbols: []
+citations: ["wiki/research/rfc-gap-77-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","trm-research-gaps.md","wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-11--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - Target Issue
+# RFC: GAP-11--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - NARA RG 59 (State Dept.)
 
 ## 1. Problem Statement & Context
-)**: **Target Issue:** Mapping post-war foreign asset schedules and tax precedents for the Sorensen family estate [1, 5, 6].
+)**: **NARA RG 59 (State Dept.):** Retrieve Havana Consular Post files for *CESOR S.A.* corporate registrations to fully document the corporate nominee structure under Ralph Oppenheim (
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-12-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-12-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-77-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-77-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
   > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **rfc-gap-25-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-25-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
-
-Static analysis computed via Graft symbol indexing:
-
-#### Symbol: `consolidate-pack.mjs`
-
-* **Callees**: `[graft] tokens saved ≈ 10,610 (98%) — this output ≈ 200 tok vs reading the 7 file(s) it covers whole ≈ 10,810 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".`, `calls ← dispatchMultiNotebook (scripts/notebooklm/dispatch-multi-notebook.mjs:L28-L85) [depth 1]`
-
-```text
-[graft] tokens saved ≈ 10,610 (98%) — this output ≈ 200 tok vs reading the 7 file(s) it covers whole ≈ 10,810 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".
-
-consolidate-pack.mjs · file · scripts/consolidate-pack.mjs:L1-L450
-  imports ← dispatch-multi-notebook.mjs (scripts/notebooklm/dispatch-multi-notebook.mjs:L1-L96) [depth 1]
-  imports ← consolidate-pack-bu
-```
-
+*No static call-graph symbols detected in target codebase for this item.*
 
 ## 4. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.

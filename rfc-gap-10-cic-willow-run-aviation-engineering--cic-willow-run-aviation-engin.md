@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-10--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-10-02T11:09:00.302Z"
+created_at: "2026-09-27T12:29:29.849Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-11.md","wiki/research/rfc-gap-13.md"]
+citations: ["wiki/research/rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/the-henry-ford-sorensen-photographic-accessions.md"]
 ---
 
 # RFC: GAP-10--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Archival Target
@@ -19,11 +19,11 @@ citations: ["trm-research-gaps.md","wiki/research/rfc-gap-11.md","wiki/research/
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+  > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-11** (`wiki/research/rfc-gap-11.md`) [lexical_only]:
-  > 
-- **rfc-gap-13** (`wiki/research/rfc-gap-13.md`) [lexical_only]:
+- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

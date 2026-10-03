@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-36--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Twentieth Century-Fox Film Corporation (Claim CU-2114) & Intercontinental Hotels Corporation (Claim CU-2521)"
+title: "RFC: GAP-36--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Berlanti Construction Company / Mrs. Ilona Gero Rieger (Claims CU-0871 & CU-0657)"
 category: "research"
 topic: "rfc-gap-36-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-36--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-10-02T10:55:40.430Z"
+created_at: "2026-09-27T12:15:53.972Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-36-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-61-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+citations: ["wiki/research/rfc-gap-35-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-96-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-54-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
 ---
 
-# RFC: GAP-36--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Twentieth Century-Fox Film Corporation (Claim CU-2114) & Intercontinental Hotels Corporation (Claim CU-2521)
+# RFC: GAP-36--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Berlanti Construction Company / Mrs. Ilona Gero Rieger (Claims CU-0871 & CU-0657)
 
 ## 1. Problem Statement & Context
-)**: **Twentieth Century-Fox Film Corporation (Claim CU-2114) & Intercontinental Hotels Corporation (Claim CU-2521):** Fox claimed prospective film rentals, and IHC claimed **\$3,138,19
+)**: **Berlanti Construction Company / Mrs. Ilona Gero Rieger (Claims CU-0871 & CU-0657):** The claimants sought **\$1.5 million in lost profits** under a contract to build a \$10 milli
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-36-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-36-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-35-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-35-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-61-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-61-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-96-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-96-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [vector_only]:
-  > --- title: RFC: GAP-98--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets under-sourced - Twentieth Century-Fox Film Corporation Claim CU-2114 category: research topic: rfc-gap-98-cic-cuban-seizures-retired-assets--cic-cuban
+- **rfc-gap-54-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-54-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

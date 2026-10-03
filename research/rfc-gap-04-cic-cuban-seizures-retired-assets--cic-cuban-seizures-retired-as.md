@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-04-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-04--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-10-02T10:54:30.366Z"
+created_at: "2026-09-27T12:14:32.993Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-04-cic-cuban-seizures-retired-assets--cic-cub
 # RFC: GAP-04--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (follow-up - FCSC Full-Text Name Search
 
 ## 1. Problem Statement & Context
-)**: **FCSC Full-Text Name Search:** Searching full FCSC claim files and decision indexes for family nominee names (Charles E., Helen Mitchell, Clifford, or Edith Sorensen) [8, 9] or un
+)**: **FCSC Full-Text Name Search:** Searching full FCSC claim files and decision indexes for family nominee names (Charles E., Helen Mitchell, Clifford, or Edith Sorensen) or unlinked
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

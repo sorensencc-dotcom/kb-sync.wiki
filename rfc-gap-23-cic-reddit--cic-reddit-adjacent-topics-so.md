@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-23-cic-reddit--cic-reddit-adjacent-topics-so"
 gap_id: "GAP-23--cic-reddit"
 status: "draft"
-created_at: "2026-10-02T10:49:12.367Z"
+created_at: "2026-09-27T12:09:39.105Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-22-cic-reddit--cic-reddit-adjacent-topics-so.md","wiki/research/rfc-gap-23-cic-reddit--cic-reddit-adjacent-topics-so.md","wiki/research/rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-so.md"]
+citations: ["wiki/research/rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-so.md","wiki/research/rfc-gap-23-cic-reddit--cic-reddit-adjacent-topics-so.md","wiki/research/rfc-gap-17-cic-reddit--cic-reddit-adjacent-topics-so.md"]
 ---
 
 # RFC: GAP-23--cic-reddit - **CIC-Reddit (adjacent-topics - Social Engineering Experiment
 
 ## 1. Problem Statement & Context
-)**: **Social Engineering Experiment:** Beginning in 1931, Henry Ford utilized farmland on the property for a decade-long "social engineering" experiment bringing inner-city boys to Wil
+)**: **Social Engineering Experiment:** Beginning in 1931, Henry Ford used 975 acres of farmland for a decade-long experiment bringing inner-city boys to Willow Run Farm to learn self-d
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-22-cic-reddit--cic-reddit-adjacent-topics-so** (`wiki/research/rfc-gap-22-cic-reddit--cic-reddit-adjacent-topics-so.md`) [hybrid]:
+- **rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-so** (`wiki/research/rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-so.md`) [hybrid]:
   > 
 - **rfc-gap-23-cic-reddit--cic-reddit-adjacent-topics-so** (`wiki/research/rfc-gap-23-cic-reddit--cic-reddit-adjacent-topics-so.md`) [hybrid]:
   > 
-- **rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-so** (`wiki/research/rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-so.md`) [lexical_only]:
+- **rfc-gap-17-cic-reddit--cic-reddit-adjacent-topics-so** (`wiki/research/rfc-gap-17-cic-reddit--cic-reddit-adjacent-topics-so.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Arnold–Edsel Ford Letters"
+title: "RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Cold-Storage Rivet Thermal Failure Logs"
 category: "research"
 topic: "rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-44--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-10-02T11:11:20.629Z"
+created_at: "2026-09-27T12:31:57.034Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-85-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-43-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Arnold–Edsel Ford Letters
+# RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Cold-Storage Rivet Thermal Failure Logs
 
 ## 1. Problem Statement & Context
-)**: **Arnold–Edsel Ford Letters:** Primary correspondence between General Henry H. "Hap" Arnold and Edsel Ford regarding early 1942 subassembly rejection rates at Fort Worth has not ye
+)**: **Cold-Storage Rivet Thermal Failure Logs:** Constructing a single B-24 Liberator required over 313,000 rivets [1]. High-strength aluminum D-17S "ice-box" rivets required heat trea
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-85-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-85-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-43-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-43-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
+- **rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

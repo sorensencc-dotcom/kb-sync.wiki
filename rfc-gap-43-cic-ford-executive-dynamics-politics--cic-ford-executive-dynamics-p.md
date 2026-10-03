@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-43--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - 4. Sorensen’s "One-Night Sketch" of Willow Run (January 1941))**"
+title: "RFC: GAP-43--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Archival Gap"
 category: "research"
 topic: "rfc-gap-43-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-43--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-10-02T11:31:51.556Z"
+created_at: "2026-09-27T12:44:52.254Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-26-cic-kb--cic-kb-under-sourced-sorensen.md","wiki/research/rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-16-cic-kb--cic-kb-under-sourced-sorensen.md"]
+citations: ["wiki/research/rfc-gap-43-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-43--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - 4. Sorensen’s "One-Night Sketch" of Willow Run (January 1941))**
+# RFC: GAP-43--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Archival Gap
 
 ## 1. Problem Statement & Context
-**4. Sorensen’s "One-Night Sketch" of Willow Run (January 1941)**
+)**: **The Archival Gap:** Contemporary reviewers labeled this claim a prime example of Sorensen’s self-glorifying **"egomania"** [9]. Production records and historical documents demons
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-26-cic-kb--cic-kb-under-sourced-sorensen** (`wiki/research/rfc-gap-26-cic-kb--cic-kb-under-sourced-sorensen.md`) [hybrid]:
+- **rfc-gap-43-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-43-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
+- **rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
   > 
-- **rfc-gap-16-cic-kb--cic-kb-under-sourced-sorensen** (`wiki/research/rfc-gap-16-cic-kb--cic-kb-under-sourced-sorensen.md`) [vector_only]:
-  > --- title: "RFC: GAP-16--cic-kb - **CIC-KB under-sourced - Sorensen’s "One-Night Sketch" of Willow Run**" category: "research" topic: "rfc-gap-16-cic-kb--cic-kb-under-sourced-sorensen" gap_id: "GAP-16--cic-kb" status: "draft" created_at: "2026-10-01T
+- **rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: RFC: GAP-39--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - The Archival Gap category: research topic: rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p gap_id
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

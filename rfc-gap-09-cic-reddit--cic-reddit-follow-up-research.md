@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-09-cic-reddit--cic-reddit-follow-up-research"
 gap_id: "GAP-09--cic-reddit"
 status: "draft"
-created_at: "2026-10-02T10:49:05.541Z"
+created_at: "2026-09-27T12:09:16.360Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-10-cic-reddit--cic-reddit-follow-up-research.md","wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-research.md","wiki/research/rfc-gap-14-cic-reddit--cic-reddit-follow-up-research.md"]
+citations: ["wiki/research/rfc-gap-10-cic-reddit--cic-reddit-follow-up-research.md","wiki/research/rfc-gap-08-cic-reddit--cic-reddit-follow-up-target.md","wiki/research/rfc-gap-03.md"]
 ---
 
 # RFC: GAP-09--cic-reddit - **CIC-Reddit (follow-up - Research Target
@@ -21,9 +21,9 @@ The following related context nodes were retrieved from the local knowledge base
 
 - **rfc-gap-10-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-10-cic-reddit--cic-reddit-follow-up-research.md`) [hybrid]:
   > 
-- **rfc-gap-09-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-research.md`) [hybrid]:
+- **rfc-gap-08-cic-reddit--cic-reddit-follow-up-target** (`wiki/research/rfc-gap-08-cic-reddit--cic-reddit-follow-up-target.md`) [hybrid]:
   > 
-- **rfc-gap-14-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-14-cic-reddit--cic-reddit-follow-up-research.md`) [lexical_only]:
+- **rfc-gap-03** (`wiki/research/rfc-gap-03.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

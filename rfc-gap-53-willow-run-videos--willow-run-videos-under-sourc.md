@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-53--willow-run-videos - **Willow Run Videos (under-sourced - Source Grounding"
-category: "research"
-topic: "rfc-gap-53-willow-run-videos--willow-run-videos-under-sourc"
-gap_id: "GAP-53--willow-run-videos"
-status: "draft"
-created_at: "2026-09-30T10:25:42.340Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-53--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
+category: research
+topic: rfc-gap-53-willow-run-videos--willow-run-videos-under-sourc
+gap_id: GAP-53--willow-run-videos
+status: draft
+created_at: 2026-09-19T20:57:30.956Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-03--castironcharlie-facebook-unde.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-53--willow-run-videos - **Willow Run Videos (under-sourced - Source Grounding
+# RFC: GAP-53--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **Source Grounding:** These colorful anecdotes rely strictly on Charles E. Sorensen's personal autobiography (*My Forty Years with Ford*) [11, 37, 39, 41].
+)**: **The Claim:** One video script (*How a Detroit Car Worker Revolutionized B-17 Bomber Production in 1942*) asserts that Boeing’s **B-17 Flying Fortress** was the primary heavy bomb
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-47-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
-- **rfc-gap-49-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
-  > 
+- **rfc-gap-03--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-03--castironcharlie-facebook-unde.md`) [lexical_only]:
+  >
+- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
+  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
+- **rfc-gap-03--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-56--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
+title: "RFC: GAP-56--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - Status"
 category: "research"
 topic: "rfc-gap-56-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-56--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:28:03.203Z"
+created_at: "2026-09-27T12:52:03.033Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-70-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/2026-09-25/rfc-gap-01.md","trm-research-gaps.md","wiki/research/rfc-gap-65-cic-kb--cic-kb-open-contradictions-so.md"]
 ---
 
-# RFC: GAP-56--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
+# RFC: GAP-56--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - Status
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** Direct individual land and property loss filings registered under the personal name "Charles E. Sorensen" in Foreign Claims Settlement Commission (FCSC) registries [
+)**: **Status:** Under active investigation comparing oral histories against memoir accounts [1].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md`) [vector_only]:
-  > --- title: RFC: GAP-57--willow-run-videos - **Willow Run Videos under-sourced - The Claim category: research topic: rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc gap_id: GAP-57--willow-run-videos status: draft created_at: 2026-09-19T20:
-- **rfc-gap-70-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-70-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-65-cic-kb--cic-kb-open-contradictions-so** (`wiki/research/rfc-gap-65-cic-kb--cic-kb-open-contradictions-so.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

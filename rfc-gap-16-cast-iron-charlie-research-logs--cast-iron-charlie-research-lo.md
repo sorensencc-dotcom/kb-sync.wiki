@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-16--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - "Finca" Estate Titles & Corporate Nominees"
+title: "RFC: GAP-16--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Undocumented Immediate Reaction)**"
 category: "research"
 topic: "rfc-gap-16-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-16--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-10-02T10:32:35.652Z"
+created_at: "2026-09-27T11:50:07.518Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-16-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-28-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-66-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-16--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - "Finca" Estate Titles & Corporate Nominees
+# RFC: GAP-16--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Undocumented Immediate Reaction)**
 
 ## 1. Problem Statement & Context
-)**: **"Finca" Estate Titles & Corporate Nominees:** While FCSC Claim CU-2067 (registered under Ralph Oppenheim) was identified as public stock in *Compañía Litográfica de la Habana, S.
+**Undocumented Immediate Reaction**: While contemporary 1956–1957 newspaper reviews are well-documented [11-14], any official public press release or private correspondence from He
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-16-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-16-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-28-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-28-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-107-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+- **rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-20-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
-  > --- title: RFC: GAP-48--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - Claim CU-2067 & Ralph Oppenheim** category: research topic: rfc-gap-48-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
+- **rfc-gap-66-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-66-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

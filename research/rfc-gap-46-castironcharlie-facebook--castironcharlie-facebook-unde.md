@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim"
-category: "research"
-topic: "rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-unde"
-gap_id: "GAP-46--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-10-01T10:46:22.105Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
+category: research
+topic: rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-unde
+gap_id: GAP-46--castironcharlie-facebook
+status: draft
+created_at: 2026-09-22T14:04:12.152Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-26-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open.md"]
+citations: ["wiki/research/rfc-gap-64-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the.md","wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
+# RFC: GAP-46--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** Charles Sorensen stayed up until 4:00 a.m. on January 9, 1941, at the Hotel del Coronado in San Diego to single-handedly sketch Willow Run's moving assembly line flo
+)**: **The Source Deficit:** Descriptions of these early shop-floor drafting methods rely heavily on **Miller's retrospective personal recollections** ("We made freehand sketches in a l
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-26-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-26-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  > 
-- **rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  > 
-- **rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  > 
+- **rfc-gap-64-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-64-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
+  >
+- **rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the.md`) [vector_only]:
+  > --- title: RFC: GAP-45--cic-reddit - **CIC-Reddit under-sourced - The Claim category: research topic: rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the gap_id: GAP-45--cic-reddit status: draft created_at: 2026-09-19T21:26:07.275Z expansion_method:
+- **rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

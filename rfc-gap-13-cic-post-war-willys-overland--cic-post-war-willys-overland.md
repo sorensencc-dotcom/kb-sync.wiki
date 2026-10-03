@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-13--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-10-02T11:18:47.018Z"
+created_at: "2026-09-27T12:37:54.455Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-118-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open.md"]
 ---
 
 # RFC: GAP-13--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - The Hotel del Coronado Floor Plan Sketch
@@ -21,10 +21,10 @@ The following related context nodes were retrieved from the local knowledge base
 
 - **rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
+- **rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
 - **rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-46-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
   > 
-- **rfc-gap-118-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-118-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
-  > --- title: RFC: GAP-118--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - The "One-Night Sketch" category: research topic: rfc-gap-118-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

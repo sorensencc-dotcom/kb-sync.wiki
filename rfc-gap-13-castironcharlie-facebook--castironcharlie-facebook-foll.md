@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding"
-category: "research"
-topic: "rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll"
-gap_id: "GAP-13--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-10-02T10:43:54.824Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective)**
+category: research
+topic: rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll
+gap_id: GAP-13--castironcharlie-facebook
+status: draft
+created_at: 2026-09-21T12:51:55.131Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open.md"]
+citations: ["wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding
+# RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective)**
 
 ## 1. Problem Statement & Context
-)**: **Primary Source Grounding:** Historical accounts based on John Dahlinger's memoir describe Henry Ford using a private electric boat route along the Rouge River to travel unmonitor
+**Research Objective**: Inspect Custom House sales and licensing registers to verify whether the 33-foot Hacker runabout *Evangeline* was titled under Ford Motor Company corporate
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+  >
 - **rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
-  > 
-- **rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
-- **rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  > 
+  >
+- **rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

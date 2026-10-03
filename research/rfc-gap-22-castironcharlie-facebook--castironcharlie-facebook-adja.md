@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-22--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - 3. IBM Punched-Card Material Logistics (Dept 981) & Heavy Tooling Cadence)**"
-category: "research"
-topic: "rfc-gap-22-castironcharlie-facebook--castironcharlie-facebook-adja"
-gap_id: "GAP-22--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-10-01T10:45:19.439Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-22--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - Fire Suppression & Parking Lot Patrols)**
+category: research
+topic: rfc-gap-22-castironcharlie-facebook--castironcharlie-facebook-adja
+gap_id: GAP-22--castironcharlie-facebook
+status: draft
+created_at: 2026-09-25T10:38:55.606Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-adja.md"]
+citations: ["wiki/research/rfc-gap-23-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-19-castironcharlie-facebook--castironcharlie-facebook-adja.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-22--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - 3. IBM Punched-Card Material Logistics (Dept 981) & Heavy Tooling Cadence)**
+# RFC: GAP-22--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - Fire Suppression & Parking Lot Patrols)**
 
 ## 1. Problem Statement & Context
-**3. IBM Punched-Card Material Logistics (Dept 981) & Heavy Tooling Cadence**
+**Fire Suppression & Parking Lot Patrols**: Fire Chief Dake managed 21,000 feet of hose, 4 crash trucks, 2 primary fire trucks, and 53,452 sprinkler heads discharging 16 gallons pe
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
-  > 
-- **rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-47-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
-  > 
-- **rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-49-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
-  > 
+- **rfc-gap-23-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-23-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
+  >
+- **rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
+  >
+- **rfc-gap-19-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-19-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

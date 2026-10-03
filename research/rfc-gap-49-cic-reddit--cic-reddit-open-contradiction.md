@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-49--cic-reddit - **CIC-Reddit (open-contradictions - County Tax Avoidance / Political Feud"
-category: "research"
-topic: "rfc-gap-49-cic-reddit--cic-reddit-open-contradiction"
-gap_id: "GAP-49--cic-reddit"
-status: "draft"
-created_at: "2026-10-01T10:51:08.442Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-49--cic-reddit - **CIC-Reddit (open-contradictions - Architectural Miscalculation
+category: research
+topic: rfc-gap-49-cic-reddit--cic-reddit-open-contradiction
+gap_id: GAP-49--cic-reddit
+status: draft
+created_at: 2026-09-23T12:36:05.255Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-51-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-31-cic-reddit--cic-reddit-open-contradiction.md"]
+citations: ["wiki/research/rfc-gap-40-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-35-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-47-cic-reddit--cic-reddit-open-contradiction.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-49--cic-reddit - **CIC-Reddit (open-contradictions - County Tax Avoidance / Political Feud
+# RFC: GAP-49--cic-reddit - **CIC-Reddit (open-contradictions - Architectural Miscalculation
 
 ## 1. Problem Statement & Context
-)**: **County Tax Avoidance / Political Feud:** Historical research by Sarah Jo Peterson indicates Ford construction head **Harry B. Hanson** ordered the right-angle turn to keep Wayne
+)**: **Architectural Miscalculation:** An article in *Assembly Magazine* asserts that Albert Kahn's industrial architects simply **miscalculated the assembly line's length during initia
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-53-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  > 
-- **rfc-gap-51-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-51-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  > 
-- **rfc-gap-31-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-31-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  > 
+- **rfc-gap-40-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-40-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  >
+- **rfc-gap-35-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-35-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  >
+- **rfc-gap-47-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-47-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

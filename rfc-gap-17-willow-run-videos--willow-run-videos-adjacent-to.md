@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-17--willow-run-videos - **Willow Run Videos (adjacent-topics - The Ultimatum"
-category: "research"
-topic: "rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to"
-gap_id: "GAP-17--willow-run-videos"
-status: "draft"
-created_at: "2026-10-02T10:26:29.638Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-17--willow-run-videos - **Willow Run Videos (adjacent-topics - The Domestic Leverage
+category: research
+topic: rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to
+gap_id: GAP-17--willow-run-videos
+status: draft
+created_at: 2026-09-25T10:23:23.871Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md","docs/kb/notebooklm-sync/operator-rules.md"]
+citations: ["wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to.md","trm-research-gaps.md","wiki/research/rfc-gap-03.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-17--willow-run-videos - **Willow Run Videos (adjacent-topics - The Ultimatum
+# RFC: GAP-17--willow-run-videos - **Willow Run Videos (adjacent-topics - The Domestic Leverage
 
 ## 1. Problem Statement & Context
-)**: **The Ultimatum:** He unexpectedly surrendered overnight and signed the agreement, giving up the absolute power he had wielded for 38 years [2, 6]. He later confessed to Charles E.
+)**: **The Domestic Leverage:** While Henry Ford was publicly portrayed as an unyielding autocrat, his wife **Clara Ford** served as his single most influential advisor [1, 2].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-17-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
-  > 
-- **rfc-gap-38-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
-  > 
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
+- **rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+  >
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
+- **rfc-gap-03** (`wiki/research/rfc-gap-03.md`) [vector_only]:
+  > # RFC: GAP-03   ## Candidate Evidence: Remote Agent Finding 2026-09-22T19:11:44.905Z  - **Agent Origin**: `grok` - **Verdict**: `PARTIAL` - **Verification Status**:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

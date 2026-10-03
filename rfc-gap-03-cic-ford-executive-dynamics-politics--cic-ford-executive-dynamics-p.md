@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-03--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Key Focus Areas"
+title: "RFC: GAP-03--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Henry Ford's Cognitive Decline"
 category: "research"
 topic: "rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-03--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-10-02T11:30:13.952Z"
+created_at: "2026-09-27T12:42:35.276Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","trm-research-gaps.md","wiki/research/rfc-gap-121-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-03--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Key Focus Areas
+# RFC: GAP-03--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Henry Ford's Cognitive Decline
 
 ## 1. Problem Statement & Context
-)**: **Key Focus Areas:** Quantifying deleted accounts of Henry Ford's post-1938 stroke-induced memory loss, auditing Harry Bennett's office wiretapping ledgers, and verifying exact exe
+)**: **Henry Ford's Cognitive Decline:** Raw accounts detailing Ford's post-1938 stroke-induced memory loss, rants, and paranoia—such as abruptly demanding Sorensen *"get rid of Knudsen
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+- **rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
-  > --- title: "RFC: GAP-09--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics follow-up - Key Focus Areas" category: "research" topic: "rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p" gap_i
-- **rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
+- **rfc-gap-121-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-121-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: RFC: GAP-121--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - Sorensen's Depiction category: research topic: rfc-gap-121-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

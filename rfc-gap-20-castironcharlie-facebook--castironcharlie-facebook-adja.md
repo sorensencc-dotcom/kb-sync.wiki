@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-20--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - The Haughton Non-Magnetic Compass Rose)**"
-category: "research"
-topic: "rfc-gap-20-castironcharlie-facebook--castironcharlie-facebook-adja"
-gap_id: "GAP-20--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-10-01T10:45:16.511Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-20--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - The High-Volume Imperative)**
+category: research
+topic: rfc-gap-20-castironcharlie-facebook--castironcharlie-facebook-adja
+gap_id: GAP-20--castironcharlie-facebook
+status: draft
+created_at: 2026-09-25T10:38:53.777Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-14-castironcharlie-facebook--castironcharlie-facebook-adja.md","docs/kb/notebooklm-sync/operator-rules.md"]
+citations: ["wiki/research/rfc-gap-53-castironcharlie-facebook--castironcharlie-facebook-adja.md","trm-research-gaps.md","wiki/research/rfc-gap-29-cic-reddit--cic-reddit-adjacent-topics-in.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-20--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - The Haughton Non-Magnetic Compass Rose)**
+# RFC: GAP-20--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - The High-Volume Imperative)**
 
 ## 1. Problem Statement & Context
-**The Haughton Non-Magnetic Compass Rose**: To calibrate internal magnetic compasses away from factory structural steel, the Haughton Elevator Company constructed an **85-ton non-m
+**The High-Volume Imperative**: Out of 250,000 aircraft produced nationwide by late 1943, only **23,000 first-line combat planes remained active worldwide** due to rapid combat los
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-45-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
-  > 
-- **rfc-gap-14-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-14-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [lexical_only]:
-  > 
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
+- **rfc-gap-53-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-53-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
+  >
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
+- **rfc-gap-29-cic-reddit--cic-reddit-adjacent-topics-in** (`wiki/research/rfc-gap-29-cic-reddit--cic-reddit-adjacent-topics-in.md`) [vector_only]:
+  > --- title: RFC: GAP-29--cic-reddit - **CIC-Reddit adjacent-topics - In 1947, the federal government sold the airpor...** category: research topic: rfc-gap-29-cic-reddit--cic-reddit-adjacent-topics-in gap_id: GAP-29--cic-reddit status: draft created_a
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

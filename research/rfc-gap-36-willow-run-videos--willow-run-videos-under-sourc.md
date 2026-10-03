@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion"
+title: "RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-36-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-36--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:26:40.154Z"
+created_at: "2026-09-27T11:39:47.093Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-59-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-26-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-36-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-77-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion
+# RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Assertion:** One transcript asserts that the actual lathe operator photographed for the iconic Westinghouse "We Can Do It!" poster was a Willow Run worker named **Naomi Parke
+)**: **The Claim:** In April 1941, Henry Ford fiercely resisted unionization, declaring he would rather shut down his factories and hand the keys to the government than sign a UAW contr
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-59-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-59-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-26-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-26-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-77-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-77-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-36-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-36-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

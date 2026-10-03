@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-30--cic-reddit - **CIC-Reddit (adjacent-topics - University of Michigan Acquisition"
-category: "research"
-topic: "rfc-gap-30-cic-reddit--cic-reddit-adjacent-topics-un"
-gap_id: "GAP-30--cic-reddit"
-status: "draft"
-created_at: "2026-10-02T10:49:18.181Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-30--cic-reddit - **CIC-Reddit (adjacent-topics - University of Michigan Acquisition
+category: research
+topic: rfc-gap-30-cic-reddit--cic-reddit-adjacent-topics-un
+gap_id: GAP-30--cic-reddit
+status: draft
+created_at: 2026-09-26T13:36:39.197Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-44-cic-reddit--cic-reddit-adjacent-topics-un.md","wiki/research/rfc-gap-31-cic-reddit--cic-reddit-adjacent-topics-un.md","wiki/research/rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-un.md"]
+citations: ["wiki/research/rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-un.md","wiki/research/rfc-gap-32-cic-reddit--cic-reddit-adjacent-topics-un.md","wiki/research/rfc-gap-29-cic-reddit--cic-reddit-adjacent-topics-in.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-30--cic-reddit - **CIC-Reddit (adjacent-topics - University of Michigan Acquisition
 
 ## 1. Problem Statement & Context
-)**: **University of Michigan Acquisition:** In 1947, the federal government sold the airport facility to the University of Michigan for \$1.00 [19, 20].
+)**: **University of Michigan Acquisition:** In 1947, the federal government sold the airport facility to the University of Michigan for \$1.00 [13].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-44-cic-reddit--cic-reddit-adjacent-topics-un** (`wiki/research/rfc-gap-44-cic-reddit--cic-reddit-adjacent-topics-un.md`) [hybrid]:
-  > 
-- **rfc-gap-31-cic-reddit--cic-reddit-adjacent-topics-un** (`wiki/research/rfc-gap-31-cic-reddit--cic-reddit-adjacent-topics-un.md`) [lexical_only]:
-  > 
-- **rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-un** (`wiki/research/rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-un.md`) [vector_only]:
-  > --- title: "RFC: GAP-28--cic-reddit - **CIC-Reddit adjacent-topics - University of Michigan Acquisition" category: "research" topic: "rfc-gap-28-cic-reddit--cic-reddit-adjacent-topics-un" gap_id: "GAP-28--cic-reddit" status: "draft" created_at: "2026
+- **rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-un** (`wiki/research/rfc-gap-35-cic-reddit--cic-reddit-adjacent-topics-un.md`) [hybrid]:
+  >
+- **rfc-gap-32-cic-reddit--cic-reddit-adjacent-topics-un** (`wiki/research/rfc-gap-32-cic-reddit--cic-reddit-adjacent-topics-un.md`) [hybrid]:
+  >
+- **rfc-gap-29-cic-reddit--cic-reddit-adjacent-topics-in** (`wiki/research/rfc-gap-29-cic-reddit--cic-reddit-adjacent-topics-in.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

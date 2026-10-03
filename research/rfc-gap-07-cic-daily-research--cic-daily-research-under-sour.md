@@ -1,14 +1,15 @@
 ---
-title: "RFC: GAP-07--cic-daily-research - **CIC - Daily Research (under-sourced - The Litigated Claim"
-category: "research"
-topic: "rfc-gap-07-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-07--cic-daily-research"
-status: "draft"
-created_at: "2026-10-01T10:22:02.680Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-07--cic-daily-research - **CIC - Daily Research (under-sourced - The Litigated Claim
+category: research
+topic: rfc-gap-07-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-07--cic-daily-research
+status: draft
+created_at: 2026-09-24T11:49:29.106Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-32-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-74-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-07-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-74-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-07--cic-daily-research - **CIC - Daily Research (under-sourced - The Litigated Claim
@@ -20,9 +21,9 @@ citations: ["wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-und
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-54-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-32-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-32-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
+  >
+- **rfc-gap-07-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-07-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 - **rfc-gap-74-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-74-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
   > --- title: RFC: GAP-74--cic-daily-research - **CIC - Daily Research under-sourced - The Litigated Claim category: research topic: rfc-gap-74-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-74--cic-daily-research status: draft created_at
 

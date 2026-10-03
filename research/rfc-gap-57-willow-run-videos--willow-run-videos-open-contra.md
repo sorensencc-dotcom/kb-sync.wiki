@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction"
+title: "RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - October 1, 1942"
 category: "research"
 topic: "rfc-gap-57-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-57--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:26:56.960Z"
+created_at: "2026-09-27T11:40:32.109Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-101-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-68-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-70-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction
+# RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - October 1, 1942
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** Many sources celebrate **Rose Will Monroe**, a Willow Run night-shift riveter filmed by actor Walter Pidgeon for a war bond short [32-34]. Conversely, one tr
+)**: **October 1, 1942:** Multiple sources cite October 1, 1942, as the official public rollout of the flight-ready *Spirit of Ypsilanti* [22, 25-27].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-101-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-101-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-70-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-70-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-57-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-56-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-68-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-68-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-45-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

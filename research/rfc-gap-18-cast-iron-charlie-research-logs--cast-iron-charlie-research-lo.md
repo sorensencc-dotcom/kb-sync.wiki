@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-18--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - The Virgin Islands Property"
-category: "research"
-topic: "rfc-gap-18-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
-gap_id: "GAP-18--cast-iron-charlie-research-logs"
-status: "draft"
-created_at: "2026-10-02T10:32:37.787Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-18--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Single Trade Citation
+category: research
+topic: rfc-gap-18-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
+gap_id: GAP-18--cast-iron-charlie-research-logs
+status: draft
+created_at: 2026-09-24T11:58:45.194Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-18-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-64-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-81-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-26-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-18--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - The Virgin Islands Property
+# RFC: GAP-18--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Single Trade Citation
 
 ## 1. Problem Statement & Context
-)**: **The Virgin Islands Property:** Family memory references a potential real estate asset or retirement property in the **U.S. Virgin Islands** alongside his Florida holdings ("anoth
+)**: **Single Trade Citation:** The assertion that Sorensen remained on the Willys-Overland payroll into the 1950s (retaining the vice-chairmanship) after stepping down as an active exe
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-18-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-18-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  > 
-- **rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  > 
+- **rfc-gap-64-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-64-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-81-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-81-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
+- **rfc-gap-26-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-26-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

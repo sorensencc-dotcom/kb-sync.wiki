@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-41--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - D-17S "Ice-Box" Rivet Failure Rates"
+title: "RFC: GAP-41--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - E&L Transport Backchannel Contracts"
 category: "research"
 topic: "rfc-gap-41-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-41--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-10-02T11:11:20.400Z"
+created_at: "2026-09-27T12:31:56.861Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-82-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-41-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-83-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-41--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - D-17S "Ice-Box" Rivet Failure Rates
+# RFC: GAP-41--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - E&L Transport Backchannel Contracts
 
 ## 1. Problem Statement & Context
-)**: **D-17S "Ice-Box" Rivet Failure Rates:** While the metallurgical requirement of storing D-17S aluminum rivets at -20°F and driving them within 30 minutes of freezer removal is well
+)**: **E&L Transport Backchannel Contracts:** The assertion that Bennett's Service Department bypassed War Department competitive bidding to award lucrative haul-away contracts for B-24
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-41-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-41-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-82-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-82-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-83-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-83-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
+- **rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

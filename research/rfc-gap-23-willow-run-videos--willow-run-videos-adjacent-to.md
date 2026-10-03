@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - Systemic Housing Segregation"
+title: "RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills"
 category: "research"
 topic: "rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-23--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:26:31.138Z"
+created_at: "2026-09-27T11:39:33.456Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to.md"]
+citations: ["wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - Systemic Housing Segregation
+# RFC: GAP-23--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills
 
 ## 1. Problem Statement & Context
-)**: **Systemic Housing Segregation:** While Willow Run offered equal pay to female riveters, local housing authorities refused to integrate primary dormitories, forcing Black workers i
+)**: **The Downfall of C. Harold Wills:** Early Ford engineering pioneer Harold Wills grew wealthy, drifted from his work ethic, and built an overly complex luxury car (*Wills Sainte Cl
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

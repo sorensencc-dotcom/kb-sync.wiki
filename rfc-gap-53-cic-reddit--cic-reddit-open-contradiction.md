@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-53--cic-reddit - **CIC-Reddit (open-contradictions - County Tax Avoidance / Political Feud"
+title: "RFC: GAP-53--cic-reddit - **CIC-Reddit (open-contradictions - Land Easement Constraints"
 category: "research"
 topic: "rfc-gap-53-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-53--cic-reddit"
 status: "draft"
-created_at: "2026-10-02T10:49:54.988Z"
+created_at: "2026-09-27T12:09:54.193Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-49-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-31-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-36-cic-reddit--cic-reddit-open-contradiction.md"]
+citations: ["wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-46-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-32-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
-# RFC: GAP-53--cic-reddit - **CIC-Reddit (open-contradictions - County Tax Avoidance / Political Feud
+# RFC: GAP-53--cic-reddit - **CIC-Reddit (open-contradictions - Land Easement Constraints
 
 ## 1. Problem Statement & Context
-)**: **County Tax Avoidance / Political Feud:** Historical research by Sarah Jo Peterson indicates Ford construction head **Harry B. Hanson** ordered the right-angle turn to keep Wayne
+)**: **Land Easement Constraints:** Direct testimony from Charles Sorensen’s 1956 memoir (*My Forty Years With Ford*) states the L-shape was dictated by boundary lines and difficulty se
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-49-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-49-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-53-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-31-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-31-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  > 
-- **rfc-gap-36-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-36-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
+- **rfc-gap-46-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-46-cic-reddit--cic-reddit-open-contradiction.md`) [vector_only]:
+  > --- title: RFC: GAP-46--cic-reddit - **CIC-Reddit open-contradictions - Land Easement & Property Boundary Disputes category: research topic: rfc-gap-46-cic-reddit--cic-reddit-open-contradiction gap_id: GAP-46--cic-reddit status: draft created_at: 202
+- **rfc-gap-32-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-32-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

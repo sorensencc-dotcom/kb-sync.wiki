@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-59--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Contradiction"
-category: "research"
-topic: "rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-open"
-gap_id: "GAP-59--castironcharlie-facebook"
-status: "draft"
-created_at: "2026-10-01T10:46:41.890Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-59--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Sorensen’s Hotel del Coronado Midnight Sketch
+category: research
+topic: rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-open
+gap_id: GAP-59--castironcharlie-facebook
+status: draft
+created_at: 2026-09-25T10:40:16.262Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-109-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-57-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-59--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Contradiction
+# RFC: GAP-59--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Sorensen’s Hotel del Coronado Midnight Sketch
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** At an October 26, 1942 executive meeting at Willow Run, after Mead Bricker reported that B-24 subassemblies shipped to Fort Worth were turned down and return
+)**: **Sorensen’s Hotel del Coronado Midnight Sketch:** Sorensen's story that he stayed up until 4:00 a.m. on January 9, 1941, at the Hotel del Coronado single-handedly sketching Willow
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  > 
-- **rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [lexical_only]:
-  > 
-- **rfc-gap-109-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-109-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
-  > --- title: RFC: GAP-109--willow-run-videos - **Willow Run Videos open-contradictions - The Contradiction category: research topic: rfc-gap-109-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-109--willow-run-videos status: draft created_a
+- **rfc-gap-57-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-57-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  >
+- **rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-63-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  >
+- **rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-60-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
