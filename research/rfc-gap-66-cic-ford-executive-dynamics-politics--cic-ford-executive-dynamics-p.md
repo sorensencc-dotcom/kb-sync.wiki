@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-66--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - 1. Textual Collation of the Sorensen Oral History Transcripts (Censorship & Softening))**
-category: research
-topic: rfc-gap-66-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p
-gap_id: GAP-66--cic-ford-executive-dynamics-politics
-status: draft
-created_at: 2026-09-19T21:19:04.702Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-66--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Paternalistic Counter-Accounts"
+category: "research"
+topic: "rfc-gap-66-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
+gap_id: "GAP-66--cic-ford-executive-dynamics-politics"
+status: "draft"
+created_at: "2026-09-30T11:23:36.232Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-04-cic-reddit--cic-reddit-follow-up-2-integr.md","trm-research-gaps.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-122-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-10.md"]
 ---
 
-# RFC: GAP-66--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - 1. Textual Collation of the Sorensen Oral History Transcripts (Censorship & Softening))**
+# RFC: GAP-66--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Paternalistic Counter-Accounts
 
 ## 1. Problem Statement & Context
-**1. Textual Collation of the Sorensen Oral History Transcripts (Censorship & Softening)**
+)**: **Paternalistic Counter-Accounts:** Contemporary reviews and Greenfield Village records recall a "kindly Henry Ford" who engaged in personal philanthropies, provided lifetime pensi
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-01-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-01-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
-  >
-- **rfc-gap-04-cic-reddit--cic-reddit-follow-up-2-integr** (`wiki/research/rfc-gap-04-cic-reddit--cic-reddit-follow-up-2-integr.md`) [lexical_only]:
-  >
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-08-23" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  > 
+- **rfc-gap-122-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-122-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  > 
+- **rfc-gap-10** (`wiki/research/rfc-gap-10.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

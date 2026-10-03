@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-19--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:30:28.895Z"
+created_at: "2026-10-02T11:09:50.650Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-07-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-05-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
 # RFC: GAP-19--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Delayed Completion
@@ -19,12 +19,12 @@ citations: ["wiki/research/rfc-gap-19-cic-willow-run-aviation-engineering--cic-w
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-07-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-07-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-23--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - Class Discrimination category: research topic: rfc-gap-23-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin gap
+- **rfc-gap-05-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-05-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
+  > --- title: "RFC: GAP-05--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - The Limited-Access Solution" category: "research" topic: "rfc-gap-05-cic-willow-run-aviation-engineering--cic-willow-run-aviati
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

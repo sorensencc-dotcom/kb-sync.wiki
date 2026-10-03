@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-48--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Sorensen vs. Bennett Memoir Discrepancies"
+title: "RFC: GAP-48--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Arnold–Edsel Ford Strategic Correspondence"
 category: "research"
 topic: "rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-48--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:57.229Z"
+created_at: "2026-10-02T11:11:20.851Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-122-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-103-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-35-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-47-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-48--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Sorensen vs. Bennett Memoir Discrepancies
+# RFC: GAP-48--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Arnold–Edsel Ford Strategic Correspondence
 
 ## 1. Problem Statement & Context
-)**: **Sorensen vs. Bennett Memoir Discrepancies:** Retrospective first-person accounts by production chief Charles Sorensen (*My Forty Years with Ford*) and security chief Harry Bennet
+)**: **Arnold–Edsel Ford Strategic Correspondence:** Tensions between military leadership and Ford reached a peak over high rejection rates for subassemblies delivered to Fort Worth, ex
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-105-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-103-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-103-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-122-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-122-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-35-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-35-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-48-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-47-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-47-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

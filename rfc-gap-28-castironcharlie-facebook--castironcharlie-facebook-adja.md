@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-28--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - General Arnold's "Block Concept")**
-category: research
-topic: rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-adja
-gap_id: GAP-28--castironcharlie-facebook
-status: draft
-created_at: 2026-09-25T10:39:13.144Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-28--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - Flight Acceptance Records)**"
+category: "research"
+topic: "rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-adja"
+gap_id: "GAP-28--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-01T10:45:27.309Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-adja.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-12-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-58-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-adja.md"]
 ---
 
-# RFC: GAP-28--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - General Arnold's "Block Concept")**
+# RFC: GAP-28--castironcharlie-facebook - **CastIronCharlie-Facebook (adjacent-topics - Flight Acceptance Records)**
 
 ## 1. Problem Statement & Context
-**General Arnold's "Block Concept"**: To prevent military engineering changes from constantly halting assembly lines, Ford persuaded Gen. Henry "Hap" Arnold to freeze design specif
+**Flight Acceptance Records**: Willow Run logged **21,109 B-24 flights covering over 5.2 million miles**, with an initial flight acceptance rate of 39% [13]. Quality control system
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-28-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
-  >
-- **rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-31-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
-  >
-- **rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [vector_only]:
-  > --- title: RFC: GAP-35--castironcharlie-facebook - **CastIronCharlie-Facebook adjacent-topics - General Arnold's "Block Concept" category: research topic: rfc-gap-35-castironcharlie-facebook--castironcharlie-facebook-adja gap_id: GAP-35--castironchar
+- **rfc-gap-12-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-12-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
+  > 
+- **rfc-gap-58-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-58-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
+  > 
+- **rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-59-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

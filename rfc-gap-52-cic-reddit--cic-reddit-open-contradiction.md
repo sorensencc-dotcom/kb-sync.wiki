@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance"
+title: "RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Puhl / Heritage League Count"
 category: "research"
 topic: "rfc-gap-52-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-52--cic-reddit"
 status: "draft"
-created_at: "2026-09-27T12:09:51.737Z"
+created_at: "2026-10-01T10:51:11.770Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md"]
+citations: ["wiki/research/rfc-gap-57-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-77-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-target.md"]
 ---
 
-# RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance
+# RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Puhl / Heritage League Count
 
 ## 1. Problem Statement & Context
-)**: **Airfield Taxiway Clearance:** Technical layouts and airport summaries show that extending the mile-long assembly line straight east would have cut directly across active airfield
+)**: **Puhl / Heritage League Count:** Historian Steven Puhl records **6,792 completed B-24s built on-site + 1,893 KD kits** shipped to Fort Worth and Tulsa [11-13].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-52-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-57-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-57-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-39-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-77-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-77-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-48-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-05-cic-reddit--cic-reddit-follow-up-target** (`wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-target.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

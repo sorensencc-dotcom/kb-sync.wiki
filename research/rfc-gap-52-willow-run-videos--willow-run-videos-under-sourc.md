@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-52--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
-category: research
-topic: rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc
-gap_id: GAP-52--willow-run-videos
-status: draft
-created_at: 2026-09-19T20:39:55.987Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-52--willow-run-videos - **Willow Run Videos (under-sourced - Henry Ford’s "College Wagon" Lesson"
+category: "research"
+topic: "rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc"
+gap_id: "GAP-52--willow-run-videos"
+status: "draft"
+created_at: "2026-09-30T10:25:42.340Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-01--cic-reddit-follow-up.md","wiki/research/rfc-gap-02--willow-run-videos-open-contra.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-46-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-52--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
+# RFC: GAP-52--willow-run-videos - **Willow Run Videos (under-sourced - Henry Ford’s "College Wagon" Lesson
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** In November 1943, under extreme physical and mental exhaustion from running Willow Run, Sorensen took a rare afternoon off, rowed out onto a quiet northern Michigan
+)**: **Henry Ford’s "College Wagon" Lesson:** Henry Ford paid for a friend's son to attend forestry school, only for the boy to be killed by a wagon shortly after graduating, prompting
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  >
-- **rfc-gap-01--cic-reddit-follow-up** (`wiki/research/rfc-gap-01--cic-reddit-follow-up.md`) [vector_only]:
-  > --- title: RFC: GAP-01 - **CIC-Reddit follow-up** category: research topic: rfc-gap-01--cic-reddit-follow-up gap_id: GAP-01 status: draft created_at: 2026-09-05T03:17:52.686Z expansion_method: heuristic retrieval_mode: hybrid-rrf ast_grounded_symbols
-- **rfc-gap-02--willow-run-videos-open-contra** (`wiki/research/rfc-gap-02--willow-run-videos-open-contra.md`) [lexical_only]:
-  >
+- **rfc-gap-46-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-46-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+  > 
+- **rfc-gap-67-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+  > 
+- **rfc-gap-48-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

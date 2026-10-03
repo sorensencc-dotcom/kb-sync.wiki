@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Bennett's Backchannel Transport Contracts"
+title: "RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - WPB Memos on the Smith-to-Bricker Handover"
 category: "research"
 topic: "rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-46--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:57.229Z"
+created_at: "2026-10-02T11:11:20.851Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-33-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Bennett's Backchannel Transport Contracts
+# RFC: GAP-46--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - WPB Memos on the Smith-to-Bricker Handover
 
 ## 1. Problem Statement & Context
-)**: **Bennett's Backchannel Transport Contracts:** Ford engineered custom 60-foot articulated truck-trailer rigs to ship 1,893 complete B-24 knock-down subassembly kits across the coun
+)**: **WPB Memos on the Smith-to-Bricker Handover:** Plant manager Roscoe Smith's December 1942 removal was precipitated by an August 1942 clash where security chief Harry Bennett punch
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-33-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-33-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-102-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-119-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

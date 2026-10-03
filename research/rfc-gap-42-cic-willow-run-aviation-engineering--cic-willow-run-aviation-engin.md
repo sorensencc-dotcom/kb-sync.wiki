@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-42--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - WPB Handover Memos"
+title: "RFC: GAP-42--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - E&L Transport Backchannel Contracts"
 category: "research"
 topic: "rfc-gap-42-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-42--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:56.861Z"
+created_at: "2026-10-02T11:11:20.400Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-84-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-42-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-83-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-42--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - WPB Handover Memos
+# RFC: GAP-42--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - E&L Transport Backchannel Contracts
 
 ## 1. Problem Statement & Context
-)**: **WPB Handover Memos:** Specific internal War Production Board memos documenting the December 1942 management transition from Roscoe Smith to Mead Bricker remain unlocated in prima
+)**: **E&L Transport Backchannel Contracts:** The assertion that Bennett's Service Department bypassed War Department competitive bidding to award lucrative haul-away contracts for B-24
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-84-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-84-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-42-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-42-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-83-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-83-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-101-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-46-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

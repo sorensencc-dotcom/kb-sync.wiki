@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-46--willow-run-videos - **Willow Run Videos (open-contradictions - December 1942
-category: research
-topic: rfc-gap-46-willow-run-videos--willow-run-videos-open-contra
-gap_id: GAP-46--willow-run-videos
-status: draft
-created_at: 2026-09-26T13:10:20.812Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-46--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction"
+category: "research"
+topic: "rfc-gap-46-willow-run-videos--willow-run-videos-open-contra"
+gap_id: "GAP-46--willow-run-videos"
+status: "draft"
+created_at: "2026-10-02T10:26:51.686Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-99-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-open-contra.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-89-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-109-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-46-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-46--willow-run-videos - **Willow Run Videos (open-contradictions - December 1942
+# RFC: GAP-46--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction
 
 ## 1. Problem Statement & Context
-)**: **December 1942:** Other narratives describe late 1942 rollouts as rattling, crooked mechanical failures requiring extensive rework [39-44, 50].
+)**: **The Contradiction:** One video script explicitly asserts that Boeing's **B-17 Flying Fortress** was the primary heavy bomber manufactured at Willow Run, claiming Ford delivered *
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-57-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
-  >
-- **rfc-gap-99-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-99-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
-  >
-- **rfc-gap-71-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-71-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
-  > --- title: RFC: GAP-71--willow-run-videos - **Willow Run Videos open-contradictions - December 1942 category: research topic: rfc-gap-71-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-71--willow-run-videos status: draft created_at: 2026
+- **rfc-gap-89-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-89-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+  > 
+- **rfc-gap-109-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-109-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+  > 
+- **rfc-gap-46-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-46-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

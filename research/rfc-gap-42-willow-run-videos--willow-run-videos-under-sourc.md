@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
+title: "RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - John Dodge's Office Slap"
 category: "research"
 topic: "rfc-gap-42-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-42--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:47.526Z"
+created_at: "2026-10-02T10:26:49.014Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-83-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-63-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
+# RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - John Dodge's Office Slap
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** In November 1943, under extreme physical and mental exhaustion from running Willow Run, Sorensen took a rare afternoon off, rowed out onto a quiet northern Michigan
+)**: **John Dodge's Office Slap:** A heavily intoxicated John Dodge ran over a man's horse and carriage; when the victim came to Dodge's office demanding payment, Dodge reportedly yelle
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-65-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-83-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-83-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-85-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-63-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-63-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-50-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

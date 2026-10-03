@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-08--cic-reddit - **CIC-Reddit (follow-up - Research Strategy
-category: research
-topic: rfc-gap-08-cic-reddit--cic-reddit-follow-up-research
-gap_id: GAP-08--cic-reddit
-status: draft
-created_at: 2026-09-22T14:08:08.924Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-08--cic-reddit - **CIC-Reddit (follow-up - Research Target"
+category: "research"
+topic: "rfc-gap-08-cic-reddit--cic-reddit-follow-up-research"
+gap_id: "GAP-08--cic-reddit"
+status: "draft"
+created_at: "2026-09-30T10:47:58.909Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-08-cic-reddit--cic-reddit-follow-up-research.md","wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-research.md","wiki/research/rfc-gap-12-cic-reddit--cic-reddit-follow-up-research.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-research.md","wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-target.md","wiki/research/rfc-gap-06-cic-reddit--cic-reddit-follow-up-research.md"]
 ---
 
-# RFC: GAP-08--cic-reddit - **CIC-Reddit (follow-up - Research Strategy
+# RFC: GAP-08--cic-reddit - **CIC-Reddit (follow-up - Research Target
 
 ## 1. Problem Statement & Context
-)**: **Research Strategy:** Utilizing **historical WHOIS domain registration records, DNS history tracking, and Wayback Machine archives** would establish an exact timeline showing when
+)**: **Research Target:** Trace material control systems and subassembly shipments for the verified split of **6,792 completed B-24s + 1,893 KD kits** delivered to Consolidated Aircraft
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-08-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-08-cic-reddit--cic-reddit-follow-up-research.md`) [hybrid]:
-  >
-- **rfc-gap-09-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-research.md`) [hybrid]:
-  >
-- **rfc-gap-12-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-12-cic-reddit--cic-reddit-follow-up-research.md`) [hybrid]:
-  >
+- **rfc-gap-05-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-research.md`) [hybrid]:
+  > 
+- **rfc-gap-05-cic-reddit--cic-reddit-follow-up-target** (`wiki/research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-target.md`) [hybrid]:
+  > 
+- **rfc-gap-06-cic-reddit--cic-reddit-follow-up-research** (`wiki/research/rfc-gap-06-cic-reddit--cic-reddit-follow-up-research.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

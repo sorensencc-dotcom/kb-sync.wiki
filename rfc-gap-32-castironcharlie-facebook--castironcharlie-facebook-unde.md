@@ -1,15 +1,14 @@
 ---
-title: RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
-category: research
-topic: rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-unde
-gap_id: GAP-32--castironcharlie-facebook
-status: draft
-created_at: 2026-09-26T13:30:56.454Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit"
+category: "research"
+topic: "rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-unde"
+gap_id: "GAP-32--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-02T10:44:22.830Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
 ---
 
 # RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
@@ -20,12 +19,12 @@ sourceRepository: kb-sync
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  >
+- **rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

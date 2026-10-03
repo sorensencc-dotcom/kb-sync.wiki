@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
+title: "RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Conflict"
 category: "research"
 topic: "rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-46--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:24.260Z"
+created_at: "2026-10-02T11:36:52.861Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al.md","trm-research-gaps.md","wiki/research/2026-09-25/rfc-gap-01.md"]
+citations: ["wiki/research/rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-66-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
+# RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Conflict
 
 ## 1. Problem Statement & Context
-)**: **Evidentiary Status:** **Under-corroborated / Contradicted.** Al-Toy promotional launch records conflict with the research files, placing the press banquet and demonstration at **
+)**: **The Conflict:** Secondary business analyses indicate Chairman Ward Canaday forced Sorensen out after Sorensen blocked board initiatives to launch post-war passenger cars [1, 3].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al** (`wiki/research/rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al.md`) [lexical_only]:
+- **rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-66-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-66-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
+- **rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

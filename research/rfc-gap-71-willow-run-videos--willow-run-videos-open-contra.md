@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-71--willow-run-videos - **Willow Run Videos (open-contradictions - December 1942
-category: research
-topic: rfc-gap-71-willow-run-videos--willow-run-videos-open-contra
-gap_id: GAP-71--willow-run-videos
-status: draft
-created_at: 2026-09-19T20:40:40.834Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-71--willow-run-videos - **Willow Run Videos (open-contradictions - Floor Contemporaries"
+category: "research"
+topic: "rfc-gap-71-willow-run-videos--willow-run-videos-open-contra"
+gap_id: "GAP-71--willow-run-videos"
+status: "draft"
+created_at: "2026-09-30T10:25:50.579Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-04--willow-run-videos-open-contra.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-63-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-07.md"]
 ---
 
-# RFC: GAP-71--willow-run-videos - **Willow Run Videos (open-contradictions - December 1942
+# RFC: GAP-71--willow-run-videos - **Willow Run Videos (open-contradictions - Floor Contemporaries
 
 ## 1. Problem Statement & Context
-)**: **December 1942:** Other narratives describe late 1942 rollouts as rattling, crooked mechanical failures [17].
+)**: **Floor Contemporaries:** Oral histories from shop-floor contemporaries (such as William "Pa" Klann and Clarence Avery) state Sorensen was confined to foundry core work, did not pa
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-01--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-01--willow-run-videos-under-sourc.md`) [lexical_only]:
-  >
-- **rfc-gap-03--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md`) [vector_only]:
-  > --- title: RFC: GAP-03 - **Willow Run Videos under-sourced** category: research topic: rfc-gap-03--willow-run-videos-under-sourc gap_id: GAP-03 status: draft created_at: 2026-09-05T03:18:15.023Z expansion_method: heuristic retrieval_mode: hybrid-rrf
-- **rfc-gap-04--willow-run-videos-open-contra** (`wiki/research/rfc-gap-04--willow-run-videos-open-contra.md`) [lexical_only]:
-  >
+- **rfc-gap-63-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-63-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+  > 
+- **rfc-gap-67-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+  > 
+- **rfc-gap-07** (`wiki/research/rfc-gap-07.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

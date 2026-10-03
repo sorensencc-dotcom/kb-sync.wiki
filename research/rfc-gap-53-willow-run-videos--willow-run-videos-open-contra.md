@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-53--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction"
+title: "RFC: GAP-53--willow-run-videos - **Willow Run Videos (open-contradictions - May 17, 1942"
 category: "research"
 topic: "rfc-gap-53-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-53--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:40:23.983Z"
+created_at: "2026-10-02T10:26:56.370Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-41-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-113-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-93-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-53-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-64-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-53--willow-run-videos - **Willow Run Videos (open-contradictions - The Contradiction
+# RFC: GAP-53--willow-run-videos - **Willow Run Videos (open-contradictions - May 17, 1942
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** Popular local folklore claims Henry Ford mandated a 90-degree turn at "Frame 141" strictly to keep the building inside Washtenaw County, avoiding Wayne Count
+)**: **May 17, 1942:** One script claims an early rollout was flatly rejected by Army Air Forces inspectors after documenting **1,847 separate defects** [25].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-41-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-41-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-53-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-53-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-113-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-113-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-64-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-64-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-93-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-93-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-44-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

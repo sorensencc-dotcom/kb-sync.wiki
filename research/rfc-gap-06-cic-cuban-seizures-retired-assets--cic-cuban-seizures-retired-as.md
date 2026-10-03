@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-06-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-06--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-09-27T12:14:35.021Z"
+created_at: "2026-10-02T10:54:32.597Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-06-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-46-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+citations: ["wiki/research/rfc-gap-06-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-04-cic-reddit--cic-reddit-follow-up-inspect.md"]
 ---
 
 # RFC: GAP-06--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (follow-up - Augustinian Order Exhibits (CU-3503)
@@ -23,7 +23,7 @@ The following related context nodes were retrieved from the local knowledge base
   > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-46-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-46-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
+- **rfc-gap-04-cic-reddit--cic-reddit-follow-up-inspect** (`wiki/research/rfc-gap-04-cic-reddit--cic-reddit-follow-up-inspect.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

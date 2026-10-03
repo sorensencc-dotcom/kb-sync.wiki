@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-09-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-09--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:37:41.718Z"
+created_at: "2026-10-02T11:18:22.655Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-09-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-09--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - The Archival Gap
 
 ## 1. Problem Statement & Context
-)**: **The Archival Gap:** While the location of the conceptual sketches is resolved as asset **BSA_BR_2537** at the **Milwaukee Art Museum Archives** [25-27], Studebaker President Byer
+)**: **The Archival Gap:** While the physical location of the design sketches is resolved as asset **BSA_BR_2537** at the **Milwaukee Art Museum Archives** [452, 531, 534–535], Studebak
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

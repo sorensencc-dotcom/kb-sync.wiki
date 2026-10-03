@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-52--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
-category: research
-topic: rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde
-gap_id: GAP-52--castironcharlie-facebook
-status: draft
-created_at: 2026-09-22T14:04:19.882Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-52--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - 7. Practical Engineering Impact of the 1920 Ernest Ballot Trade Catalog)**"
+category: "research"
+topic: "rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde"
+gap_id: "GAP-52--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-01T10:46:29.762Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the.md","wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-open.md"]
 ---
 
-# RFC: GAP-52--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
+# RFC: GAP-52--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - 7. Practical Engineering Impact of the 1920 Ernest Ballot Trade Catalog)**
 
 ## 1. Problem Statement & Context
-)**: **The Source Deficit:** Historical reviews note that **how the catalog came into Sorensen's possession remains completely undocumented**, rendering assertions about its practical e
+**7. Practical Engineering Impact of the 1920 Ernest Ballot Trade Catalog**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  >
-- **rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the.md`) [vector_only]:
-  > --- title: RFC: GAP-45--cic-reddit - **CIC-Reddit under-sourced - The Claim category: research topic: rfc-gap-45-cic-reddit--cic-reddit-under-sourced-the gap_id: GAP-45--cic-reddit status: draft created_at: 2026-09-19T21:26:07.275Z expansion_method:
-- **rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [lexical_only]:
-  >
+- **rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
+- **rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

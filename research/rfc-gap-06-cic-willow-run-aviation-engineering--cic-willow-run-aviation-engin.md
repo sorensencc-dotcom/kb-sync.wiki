@@ -4,30 +4,44 @@ category: "research"
 topic: "rfc-gap-06-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-06--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:29:04.502Z"
+created_at: "2026-10-02T11:08:39.115Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
-ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-06-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+ast_grounded_symbols: ["consolidate-pack.mjs"]
+citations: ["wiki/research/rfc-gap-68-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-09-cic-kb--cic-kb-follow-up-b-24-overlan.md","trm-research-gaps.md"]
 ---
 
 # RFC: GAP-06--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (follow-up - Archival Target
 
 ## 1. Problem Statement & Context
-)**: **Archival Target:** Cross-reference **Ford Transportation Archives Accession 390** (Over-the-Road Heavy Logistics Division Records) [2, 6] with **War Production Board Logistics Re
+)**: **Archival Target:** Cross-reference **Ford Transportation Archives Accession 390** (Over-the-Road Heavy Logistics Division Records) [8] with **NARA RG 156** (Ordnance Procurement
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-06-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-06-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-68-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-68-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-09-cic-kb--cic-kb-follow-up-b-24-overlan** (`wiki/research/rfc-gap-09-cic-kb--cic-kb-follow-up-b-24-overlan.md`) [lexical_only]:
   > 
-- **rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-10--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering follow-up - Archival Target category: research topic: rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin gap_id: GAP-10
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
 
 ### 3. AST Call-Graph & Blast Radius Analysis
-*No static call-graph symbols detected in target codebase for this item.*
+
+Static analysis computed via Graft symbol indexing:
+
+#### Symbol: `consolidate-pack.mjs`
+
+* **Callees**: `[graft] tokens saved ≈ 10,610 (98%) — this output ≈ 200 tok vs reading the 7 file(s) it covers whole ≈ 10,810 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".`, `calls ← dispatchMultiNotebook (scripts/notebooklm/dispatch-multi-notebook.mjs:L28-L85) [depth 1]`
+
+```text
+[graft] tokens saved ≈ 10,610 (98%) — this output ≈ 200 tok vs reading the 7 file(s) it covers whole ≈ 10,810 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".
+
+consolidate-pack.mjs · file · scripts/consolidate-pack.mjs:L1-L450
+  imports ← dispatch-multi-notebook.mjs (scripts/notebooklm/dispatch-multi-notebook.mjs:L1-L96) [depth 1]
+  imports ← consolidate-pack-bu
+```
+
 
 ## 4. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.

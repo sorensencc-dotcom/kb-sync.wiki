@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-69--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 6.)**"
+title: "RFC: GAP-69--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Status"
 category: "research"
 topic: "rfc-gap-69-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-69--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:52:40.023Z"
+created_at: "2026-09-30T11:28:16.765Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-106-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-60-cic-daily-research--cic-daily-research-open-contr.md"]
+citations: ["wiki/research/rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-01-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-69--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 6.)**
+# RFC: GAP-69--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Status
 
 ## 1. Problem Statement & Context
-6. **Cuban Asset Seizures & Nominee Shielding (Resolved Discrepancy)**
+)**: **The Status:** These appointments lack external confirmation or corroboration in official Danish state diplomatic registers (*Rigsarkivet*) [1, 4].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-106-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-106-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [vector_only]:
-  > --- title: RFC: GAP-106--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets under-sourced - 6.** category: research topic: rfc-gap-106-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as gap_id: GAP-106--cic-cuba
-- **rfc-gap-60-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-60-cic-daily-research--cic-daily-research-open-contr.md`) [lexical_only]:
+- **rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
+  > --- title: "RFC: GAP-46--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix under-sourced - Evidentiary Status" category: "research" topic: "rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id:
+- **rfc-gap-01-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-01-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

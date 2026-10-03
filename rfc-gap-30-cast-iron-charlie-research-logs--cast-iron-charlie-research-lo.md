@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-30--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Helen Sorensen's Press Obituary
-category: research
-topic: rfc-gap-30-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
-gap_id: GAP-30--cast-iron-charlie-research-logs
-status: draft
-created_at: 2026-09-23T12:18:30.090Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-30--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Helen Sorensen's Press Obituary"
+category: "research"
+topic: "rfc-gap-30-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
+gap_id: "GAP-30--cast-iron-charlie-research-logs"
+status: "draft"
+created_at: "2026-10-02T10:32:49.266Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-85-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-68-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-30-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-33-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-68-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
 # RFC: GAP-30--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Helen Sorensen's Press Obituary
 
 ## 1. Problem Statement & Context
-)**: **Helen Sorensen's Press Obituary:** Her death on March 4, 1959, in Miami appears in family and cemetery records [2, 13], but her physical press obituary in the *Miami Herald*
+)**: **Helen Sorensen's Press Obituary:** Her death on March 4, 1959, in Miami is confirmed by family and cemetery records, but her physical press obituary in the *Miami Herald* has not
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-85-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-85-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-68-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-68-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
+- **rfc-gap-30-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-30-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-33-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-33-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-68-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-68-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

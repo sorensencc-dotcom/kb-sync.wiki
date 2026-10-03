@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-35--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - A. M. Wibel’s Firing (April 1943)"
+title: "RFC: GAP-35--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - 2. Corporate Oustings & Executive Dismissals)**"
 category: "research"
 topic: "rfc-gap-35-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-35--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:55.785Z"
+created_at: "2026-10-02T11:11:17.197Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-35-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-91-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-50-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-90-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-25-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-111-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-35--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - A. M. Wibel’s Firing (April 1943)
+# RFC: GAP-35--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - 2. Corporate Oustings & Executive Dismissals)**
 
 ## 1. Problem Statement & Context
-)**: **A. M. Wibel’s Firing (April 1943):** The claim that purchasing agent A. M. Wibel was dismissed because Harry Bennett poisoned Henry Ford's mind after Wibel refused Bennett's dema
+**2. Corporate Oustings & Executive Dismissals**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-35-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-35-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-90-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-90-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-91-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-91-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-25-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-25-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
   > 
-- **rfc-gap-50-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-50-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
-  > 
+- **rfc-gap-111-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-111-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: RFC: GAP-111--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - Top-Down Executive Claims category: research topic: rfc-gap-111-cic-ford-executive-dynamics-politics--cic-ford-executive-dynami
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

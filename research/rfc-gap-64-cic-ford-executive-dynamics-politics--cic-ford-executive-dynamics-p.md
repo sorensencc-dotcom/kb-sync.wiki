@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-64--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Contested Division of Credit
-category: research
-topic: rfc-gap-64-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p
-gap_id: GAP-64--cic-ford-executive-dynamics-politics
-status: draft
-created_at: 2026-09-19T19:23:37.707Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-64--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - 4. Henry Ford’s Personality"
+category: "research"
+topic: "rfc-gap-64-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
+gap_id: "GAP-64--cic-ford-executive-dynamics-politics"
+status: "draft"
+created_at: "2026-09-30T11:23:34.291Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-03--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-02--cic-ford-executive-dynamics-p.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-120-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-10.md","wiki/research/rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-64--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Contested Division of Credit
+# RFC: GAP-64--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - 4. Henry Ford’s Personality
 
 ## 1. Problem Statement & Context
-)**: Archival records also highlight **Clarence Avery** (Sorensen's assistant) for establishing Highland Park's final assembly and subassembly lines [3], leaving the exact division of c
+Autocratic Tyrant vs. Paternalistic Humanitarian)**: **4. Henry Ford’s Personality: Autocratic Tyrant vs. Paternalistic Humanitarian**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  >
-- **rfc-gap-03--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-03--cic-ford-executive-dynamics-p.md`) [lexical_only]:
-  >
-- **rfc-gap-02--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-02--cic-ford-executive-dynamics-p.md`) [vector_only]:
-  > --- title: RFC: GAP-02 - **CIC - Ford Executive Dynamics & Politics adjacent-topics** category: research topic: rfc-gap-02--cic-ford-executive-dynamics-p gap_id: GAP-02 status: draft created_at: 2026-09-05T03:17:44.749Z expansion_method: heuristic re
+- **rfc-gap-120-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-120-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+  > 
+- **rfc-gap-10** (`wiki/research/rfc-gap-10.md`) [vector_only]:
+  > # RFC: GAP-10   ## Candidate Evidence: Remote Agent Finding 2026-09-27T04:00:24.118Z  - **Agent Origin**: `grok` - **Verdict**: `PARTIAL` - **Verification Status**:
+- **rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-56-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

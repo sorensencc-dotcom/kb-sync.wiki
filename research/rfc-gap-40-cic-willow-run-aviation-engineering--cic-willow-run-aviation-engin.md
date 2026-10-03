@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-40--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - D-17S "Ice-Box" Rivet Failure Rates"
+title: "RFC: GAP-40--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Rose Will Monroe as "Rosie the Riveter""
 category: "research"
 topic: "rfc-gap-40-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-40--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:56.861Z"
+created_at: "2026-10-02T11:11:20.400Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-40-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-82-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-80-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-97-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
-# RFC: GAP-40--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - D-17S "Ice-Box" Rivet Failure Rates
+# RFC: GAP-40--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Rose Will Monroe as "Rosie the Riveter"
 
 ## 1. Problem Statement & Context
-)**: **D-17S "Ice-Box" Rivet Failure Rates:** While the metallurgical requirement of storing D-17S aluminum rivets at -20°F and driving them within 30 minutes of freezer removal is well
+)**: **Rose Will Monroe as "Rosie the Riveter":** While Ford Motor Company officially associated real-life Willow Run riveter Rose Will Monroe with the national "Rosie the Riveter" camp
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-40-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-40-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-80-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-80-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-82-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-82-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-97-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-97-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
+- **rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-27-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

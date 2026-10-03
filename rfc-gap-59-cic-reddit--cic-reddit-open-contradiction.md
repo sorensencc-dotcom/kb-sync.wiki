@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-59--cic-reddit - **CIC-Reddit (open-contradictions - Fundraising Discrepancy"
+title: "RFC: GAP-59--cic-reddit - **CIC-Reddit (open-contradictions - Secondary & Reference Counts"
 category: "research"
 topic: "rfc-gap-59-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-59--cic-reddit"
 status: "draft"
-created_at: "2026-09-27T12:09:59.882Z"
+created_at: "2026-10-02T10:50:07.656Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-59-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-68-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-40-cic-reddit--cic-reddit-under-sourced-1-2.md"]
+citations: ["wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-78-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-85-cic-daily-research--cic-daily-research-under-sour.md"]
 ---
 
-# RFC: GAP-59--cic-reddit - **CIC-Reddit (open-contradictions - Fundraising Discrepancy
+# RFC: GAP-59--cic-reddit - **CIC-Reddit (open-contradictions - Secondary & Reference Counts
 
 ## 1. Problem Statement & Context
-)**: **Fundraising Discrepancy:** Early news snippets cite \$1.2 million, but historical campaign records confirm the Yankee Air Museum had raised **more than \$7 million toward an \$8
+)**: **Secondary & Reference Counts:** Wikipedia records **6,972 complete aircraft + 1,893 KD kits** (totaling 8,865) [14, 15], while the Detroit Historical Society and wartime promotio
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-59-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-59-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-53-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-53-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-68-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-68-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
+- **rfc-gap-78-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-78-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
   > 
-- **rfc-gap-40-cic-reddit--cic-reddit-under-sourced-1-2** (`wiki/research/rfc-gap-40-cic-reddit--cic-reddit-under-sourced-1-2.md`) [vector_only]:
-  > --- title: RFC: GAP-40--cic-reddit - **CIC-Reddit under-sourced - \$1.2 Million Saved the Plant category: research topic: rfc-gap-40-cic-reddit--cic-reddit-under-sourced-1-2 gap_id: GAP-40--cic-reddit status: draft created_at: 2026-09-26T13:36:51.208
+- **rfc-gap-85-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-85-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
+  > --- title: RFC: GAP-85--cic-daily-research - **CIC - Daily Research under-sourced - The Refutation category: research topic: rfc-gap-85-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-85--cic-daily-research status: draft created_at: 202
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

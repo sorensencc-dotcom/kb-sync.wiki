@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-15-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-15--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-09-27T12:14:56.860Z"
+created_at: "2026-10-02T10:55:02.848Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-15-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-14-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-16-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+citations: ["wiki/research/rfc-gap-15-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-16-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b.md"]
 ---
 
 # RFC: GAP-15--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - Law 963 (Currency Annulment, Aug 4, 1961)
@@ -21,10 +21,10 @@ The following related context nodes were retrieved from the local knowledge base
 
 - **rfc-gap-15-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-15-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-14-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-14-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
-  > 
 - **rfc-gap-16-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-16-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
   > 
+- **rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b** (`wiki/research/rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b.md`) [vector_only]:
+  > --- title: RFC: GAP-19--cic-reddit - **CIC-Reddit follow-up - Search **BFRC records outside Accession 65 Box...** category: research topic: rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b gap_id: GAP-19--cic-reddit status: draft created_at: 2026
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

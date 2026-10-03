@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-11--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective"
+title: "RFC: GAP-11--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories"
 category: "research"
 topic: "rfc-gap-11-castironcharlie-facebook--castironcharlie-facebook-foll"
 gap_id: "GAP-11--castironcharlie-facebook"
 status: "draft"
-created_at: "2026-09-27T12:04:14.195Z"
+created_at: "2026-10-02T10:43:49.931Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-11-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
+citations: ["wiki/research/rfc-gap-11-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-03.md","wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
 ---
 
-# RFC: GAP-11--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective
+# RFC: GAP-11--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Target Repositories
 
 ## 1. Problem Statement & Context
-)**: **Research Objective:** Inspect Custom House sales and licensing registers to verify whether the 33-foot Hacker runabout *Evangeline* was titled under Ford Motor Company corporate
+)**: **Target Repositories:** **Bentley Historical Library** (*University of Michigan Department of Aerospace Engineering Archives*) and **Civil Aeronautics Authority (CAA) Registry Fil
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-11-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-11-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [lexical_only]:
+- **rfc-gap-03** (`wiki/research/rfc-gap-03.md`) [lexical_only]:
   > 
-- **rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
-  > --- title: RFC: GAP-15--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Research Objective category: research topic: rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll gap_id: GAP-15--castironcharlie-facebook status:
+- **rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
+  > --- title: RFC: GAP-30--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Target Repositories category: research topic: rfc-gap-30-castironcharlie-facebook--castironcharlie-facebook-foll gap_id: GAP-30--castironcharlie-facebook status
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

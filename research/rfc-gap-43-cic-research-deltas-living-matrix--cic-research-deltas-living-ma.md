@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
+title: "RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Conflict"
 category: "research"
 topic: "rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-43--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:11.893Z"
+created_at: "2026-10-02T11:36:50.593Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","trm-research-gaps.md","wiki/research/rfc-gap-08.md"]
+citations: ["wiki/research/rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
+# RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Conflict
 
 ## 1. Problem Statement & Context
-)**: **Evidentiary Status:** **Under-corroborated and contradicted.** Primary oral history records from Willow Run production manager Logan Miller indicate the floorplan was the result
+)**: **The Conflict:** Al-Toy promotional launch records state that the press banquet and demonstration took place at **Sorensen’s personal estate in Ohio** near the Toledo plant [1, 3]
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [lexical_only]:
+- **rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
+- **rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

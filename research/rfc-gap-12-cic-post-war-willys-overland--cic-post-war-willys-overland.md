@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-12--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-09-27T12:37:54.274Z"
+created_at: "2026-10-02T11:18:36.037Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-12-cic-post-war-willys-overland--cic-post-war
 # RFC: GAP-12--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (follow-up - Target Archival Action
 
 ## 1. Problem Statement & Context
-)**: **Target Archival Action:** Review Ford war production records and contract correspondence in **Accession 65** at the **Benson Ford Research Center** [15, 33] and the **Bentley His
+)**: **Target Archival Action:** Review Ford war production records and contract correspondence in **Accession 65** at the **Benson Ford Research Center** [8] and the **Bentley Historic
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

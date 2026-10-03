@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-06--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
-category: research
-topic: rfc-gap-06-the-sorensen-photographic-archive--the-sorensen-photographic-arc
-gap_id: GAP-06--the-sorensen-photographic-archive
-status: draft
-created_at: 2026-09-25T10:33:30.485Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-06--the-sorensen-photographic-archive - **The Sorensen Photographic Archive"
+category: "research"
+topic: "rfc-gap-06-the-sorensen-photographic-archive--the-sorensen-photographic-arc"
+gap_id: "GAP-06--the-sorensen-photographic-archive"
+status: "draft"
+created_at: "2026-09-30T10:35:38.462Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","trm-research-gaps.md","docs/kb/notebooklm-sync/operator-rules.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-35-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
 # RFC: GAP-06--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (adjacent-topics - Inter-Firm Executive Cooperation & Post-War Plant Conversion)**: **Inter-Firm Executive Cooperation & Post-War Plant Conversion**: The sources document working committees among Ford, Consolidated, Douglas, and the Army Air Corps [15]. Following
+Industrial Giants at Willow Run (follow-up - Air Corps Contract W535-ac-21216 Worksheets)**: **Air Corps Contract W535-ac-21216 Worksheets**: Retrieve primary March 1941 pricing worksheets to resolve the **\$50,000 (25%) cost discrepancy** per airframe between William S. K
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
-  >
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  >
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
+- **rfc-gap-35-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-35-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
+- **rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [lexical_only]:
+  > 
+- **rfc-gap-76-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
+  > --- title: RFC: GAP-76--willow-run-videos - **Willow Run Videos open-contradictions - The Contradiction category: research topic: rfc-gap-76-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-76--willow-run-videos status: draft created_at:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

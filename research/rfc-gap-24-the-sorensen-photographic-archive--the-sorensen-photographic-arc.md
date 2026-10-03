@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-24--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
-category: research
-topic: rfc-gap-24-the-sorensen-photographic-archive--the-sorensen-photographic-arc
-gap_id: GAP-24--the-sorensen-photographic-archive
-status: draft
-created_at: 2026-09-24T12:03:20.052Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-24--the-sorensen-photographic-archive - **The Sorensen Photographic Archive"
+category: "research"
+topic: "rfc-gap-24-the-sorensen-photographic-archive--the-sorensen-photographic-arc"
+gap_id: "GAP-24--the-sorensen-photographic-archive"
+status: "draft"
+created_at: "2026-09-30T10:36:20.560Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-33-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-04--the-sorensen-photographic-arc.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-16-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-04--willow-run-videos-open-contra.md"]
 ---
 
 # RFC: GAP-24--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (open-contradictions - Photographic Evidence vs. Operational Authority (1943 Executive Shift))**: **Photographic Evidence vs. Operational Authority (1943 Executive Shift)**:
+Industrial Giants at Willow Run (under-sourced - Flow Chart Citation Mismatch)**: **Flow Chart Citation Mismatch**: The *Material Control Flow Chart* frequently cited in secondary literature as Object `64.167.38.7` (dated April 1, 1944) is a citation mismatch fo
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-33-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-33-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
-  >
-- **rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
-  >
-- **rfc-gap-04--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-04--the-sorensen-photographic-arc.md`) [vector_only]:
-  > --- title: RFC: GAP-04 - **The Sorensen Photographic Archive category: research topic: rfc-gap-04--the-sorensen-photographic-arc gap_id: GAP-04 status: draft created_at: 2026-08-28T14:43:04.205Z expansion_method: heuristic retrieval_mode: hybrid-rrf
+- **rfc-gap-16-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-16-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
+- **rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [lexical_only]:
+  > 
+- **rfc-gap-04--willow-run-videos-open-contra** (`wiki/research/rfc-gap-04--willow-run-videos-open-contra.md`) [vector_only]:
+  > --- title: RFC: GAP-04 - **Willow Run Videos open-contradictions** category: research topic: rfc-gap-04--willow-run-videos-open-contra gap_id: GAP-04 status: draft created_at: 2026-09-05T03:18:15.023Z expansion_method: heuristic retrieval_mode: hybri
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

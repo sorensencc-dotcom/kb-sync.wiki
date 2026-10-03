@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-49--cic-reddit - **CIC-Reddit (under-sourced - Dodge Brothers Drivetrain Engineering
-category: research
-topic: rfc-gap-49-cic-reddit--cic-reddit-under-sourced-dodg
-gap_id: GAP-49--cic-reddit
-status: draft
-created_at: 2026-09-24T12:13:21.855Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-49--cic-reddit - **CIC-Reddit (under-sourced - Dodge Brothers Drivetrain Engineering"
+category: "research"
+topic: "rfc-gap-49-cic-reddit--cic-reddit-under-sourced-dodg"
+gap_id: "GAP-49--cic-reddit"
+status: "draft"
+created_at: "2026-10-02T10:49:52.787Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-70-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-31-cic-reddit--cic-reddit-under-sourced-the.md","wiki/research/rfc-gap-24-cic-reddit--cic-reddit-under-sourced-the.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-44-cic-reddit--cic-reddit-under-sourced-dodg.md","wiki/research/rfc-gap-47-cic-reddit--cic-reddit-under-sourced-dodg.md","wiki/research/rfc-gap-46-cic-reddit--cic-reddit-under-sourced-dodg.md"]
 ---
 
 # RFC: GAP-49--cic-reddit - **CIC-Reddit (under-sourced - Dodge Brothers Drivetrain Engineering
 
 ## 1. Problem Statement & Context
-)**: **Dodge Brothers Drivetrain Engineering:** A forum comment claims the Dodge brothers "turned out to be Jewish" and engineered the entire Model T drivetrain [17]. Historical documen
+)**: **Dodge Brothers Drivetrain Engineering:** An online forum comment asserts that the Dodge brothers engineered the entire Model T drivetrain.
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-70-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-70-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  >
-- **rfc-gap-31-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-31-cic-reddit--cic-reddit-under-sourced-the.md`) [hybrid]:
-  >
-- **rfc-gap-24-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-24-cic-reddit--cic-reddit-under-sourced-the.md`) [lexical_only]:
-  >
+- **rfc-gap-44-cic-reddit--cic-reddit-under-sourced-dodg** (`wiki/research/rfc-gap-44-cic-reddit--cic-reddit-under-sourced-dodg.md`) [hybrid]:
+  > 
+- **rfc-gap-47-cic-reddit--cic-reddit-under-sourced-dodg** (`wiki/research/rfc-gap-47-cic-reddit--cic-reddit-under-sourced-dodg.md`) [hybrid]:
+  > 
+- **rfc-gap-46-cic-reddit--cic-reddit-under-sourced-dodg** (`wiki/research/rfc-gap-46-cic-reddit--cic-reddit-under-sourced-dodg.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

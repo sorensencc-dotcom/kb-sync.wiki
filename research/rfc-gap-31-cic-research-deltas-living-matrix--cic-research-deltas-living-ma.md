@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 6.)**"
+title: "RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-31-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-31--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:44.192Z"
+created_at: "2026-10-02T11:36:21.022Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t.md"]
+citations: ["wiki/research/rfc-gap-31-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-39-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-42-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 6.)**
+# RFC: GAP-31--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-6. **Pre-War Luxury Engineering: Lincoln Zephyr Monobloc Castings**
+)**: **The Claim:** In his memoir (*My Forty Years with Ford*), Sorensen claims he single-handedly conceptualized and sketched the entire layout for the 2.8 million-square-foot Willow R
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+- **rfc-gap-31-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-31-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-39-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-39-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
-- **rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t.md`) [vector_only]:
-  > --- title: RFC: GAP-40--cic-daily-research - **CIC - Daily Research adjacent-topics - 6.** category: research topic: rfc-gap-40-cic-daily-research--cic-daily-research-adjacent-t gap_id: GAP-40--cic-daily-research status: draft created_at: 2026-09-19T
+- **rfc-gap-42-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-42-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: "RFC: GAP-42--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - The Asserted Claim" category: "research" topic: "rfc-gap-42-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

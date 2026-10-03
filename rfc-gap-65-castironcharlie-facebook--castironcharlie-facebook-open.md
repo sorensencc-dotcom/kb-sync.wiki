@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-65--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Practical Influence of the Ernest Ballot Catalog)**
-category: research
-topic: rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open
-gap_id: GAP-65--castironcharlie-facebook
-status: draft
-created_at: 2026-09-19T21:19:02.704Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-65--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Biomechanical Trade-off"
+category: "research"
+topic: "rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open"
+gap_id: "GAP-65--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-01T10:46:52.545Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-17-castironcharlie-facebook--castironcharlie-facebook-adja.md"]
 ---
 
-# RFC: GAP-65--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - Practical Influence of the Ernest Ballot Catalog)**
+# RFC: GAP-65--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Biomechanical Trade-off
 
 ## 1. Problem Statement & Context
-**Practical Influence of the Ernest Ballot Catalog**: A 1920 trade catalog from French engine manufacturer Ernest Ballot found among Sorensen's papers hints at international design
+)**: **The Biomechanical Trade-off:** Sperry engineers initially hesitated to replace human operators with automated electrical servomechanisms because contradictory or erratic tracking
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  >
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
-- **rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  >
+- **rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
+- **rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
+  > 
+- **rfc-gap-17-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-17-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

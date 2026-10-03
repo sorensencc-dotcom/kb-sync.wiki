@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-20--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
-category: research
-topic: rfc-gap-20-the-sorensen-photographic-archive--the-sorensen-photographic-arc
-gap_id: GAP-20--the-sorensen-photographic-archive
-status: draft
-created_at: 2026-09-24T12:03:12.163Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-20--the-sorensen-photographic-archive - **The Sorensen Photographic Archive"
+category: "research"
+topic: "rfc-gap-20-the-sorensen-photographic-archive--the-sorensen-photographic-arc"
+gap_id: "GAP-20--the-sorensen-photographic-archive"
+status: "draft"
+created_at: "2026-09-30T10:36:16.750Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-34-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-30-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-07-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/.catalog.json"]
 ---
 
 # RFC: GAP-20--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (open-contradictions - March 1941 Airframe Pricing Discrepancy)**: **March 1941 Airframe Pricing Discrepancy**:
+Industrial Giants at Willow Run (under-sourced - Photo 76880 lists **"M Wedge"**, which was reca...)**: Photo 76880 lists **"M Wedge"**, which was recaptioned to Buick Melrose Park with Harlow Curtice and Jimmy Doolittle [2, 5].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
-  >
-- **rfc-gap-34-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-34-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
-  >
-- **rfc-gap-30-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-30-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [lexical_only]:
-  >
+- **rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
+- **rfc-gap-07-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-07-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [lexical_only]:
+  > 
+- **-catalog** (`wiki/research/.catalog.json`) [vector_only]:
+  > {   "generated": "2026-08-22T01:52:02.931Z",   "files":      {       "file": "C:\\dev\\kb-sync\\wiki\\research\\rfc-gap-01--willow-run-videos-under-sourc.md",       "title": "RFC: GAP-01 - **Willow Run Videos under-sourced**",       "description": nu
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

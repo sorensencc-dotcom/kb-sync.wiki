@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-36--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
-category: research
-topic: rfc-gap-36-the-sorensen-photographic-archive--the-sorensen-photographic-arc
-gap_id: GAP-36--the-sorensen-photographic-archive
-status: draft
-created_at: 2026-09-22T13:59:30.279Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-36--the-sorensen-photographic-archive - **The Sorensen Photographic Archive"
+category: "research"
+topic: "rfc-gap-36-the-sorensen-photographic-archive--the-sorensen-photographic-arc"
+gap_id: "GAP-36--the-sorensen-photographic-archive"
+status: "draft"
+created_at: "2026-09-30T10:36:43.417Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-75-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-10-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-30-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md"]
 ---
 
 # RFC: GAP-36--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (open-contradictions - The "505 Program" Designation)**: **The "505 Program" Designation**: While Mead Bricker's extensive offloading strategy—outsourcing subassemblies to outside vendors and Ford branch plants—is fully verified [3, 6, 7
+Industrial Giants at Willow Run (open-contradictions - Competing Cost Figures)**: **Competing Cost Figures**: Internal accounts in secondary literature discuss a **\$50,000 (25%) price discrepancy** between initial B-24 airframe cost estimates and final contract
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-75-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-75-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
-  >
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
-- **rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [lexical_only]:
-  >
+- **rfc-gap-10-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-10-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
+- **rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
+- **rfc-gap-30-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-30-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

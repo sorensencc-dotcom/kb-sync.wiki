@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-52--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
+title: "RFC: GAP-52--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Discrepancy"
 category: "research"
 topic: "rfc-gap-52-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-52--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:54.360Z"
+created_at: "2026-10-02T11:36:59.789Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","trm-research-gaps.md","wiki/research/rfc-gap-09.md"]
+citations: ["wiki/research/rfc-gap-73-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-48-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-38-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-52--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
+# RFC: GAP-52--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Discrepancy
 
 ## 1. Problem Statement & Context
-)**: **Evidentiary Status:** **Under-corroborated under his direct individual name.** The claims were only verified when cross-referenced against corporate nominee shields (*CESOR S.A.*
+)**: **The Discrepancy:** Direct searches for "Charles E. Sorensen" in Foreign Claims Settlement Commission (FCSC) registries return zero land awards, contradicting known family holding
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-73-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-73-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **rfc-gap-09** (`wiki/research/rfc-gap-09.md`) [lexical_only]:
+- **rfc-gap-48-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-48-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
+- **rfc-gap-38-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-38-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

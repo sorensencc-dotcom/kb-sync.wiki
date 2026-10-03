@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-49--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Machinist’s Record"
+title: "RFC: GAP-49--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Archival Gap"
 category: "research"
 topic: "rfc-gap-49-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-49--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-09-27T12:45:06.115Z"
+created_at: "2026-10-02T11:32:07.240Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-49-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-63-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-07.md"]
+citations: ["wiki/research/rfc-gap-47-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-01.md","wiki/research/rfc-gap-124-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-49--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Machinist’s Record
+# RFC: GAP-49--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Archival Gap
 
 ## 1. Problem Statement & Context
-)**: **The Machinist’s Record:** This top-down narrative is directly challenged by machinist **William "Pa" Klann's** 400-page 1955 oral history transcript in BFRC Accession 499 [3-6].
+)**: **The Archival Gap:** Sorensen recorded over 1,000 pages of raw oral history with Dr. Owen Bombard in 1953 (BFRC Accession 65, Boxes 66–69) [1, 9, 24]. Co-author Samuel T. Williams
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-49-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-49-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-47-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-47-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-63-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-63-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-07** (`wiki/research/rfc-gap-07.md`) [lexical_only]:
-  > 
+- **rfc-gap-124-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-124-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: RFC: GAP-124--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - Censorship of the Owen Bombard Transcripts category: research topic: rfc-gap-124-cic-ford-executive-dynamics-politics--cic-ford
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

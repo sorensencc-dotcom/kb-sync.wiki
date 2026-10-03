@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
+title: "RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion"
 category: "research"
 topic: "rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-34--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:47.093Z"
+created_at: "2026-10-02T10:26:37.736Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-75-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
+# RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** During a severe wartime aluminum shortage, Ford buyers allegedly scoured the country and secretly purchased **thousands of aluminum coffins intended for the South Am
+)**: **The Assertion:** In April 1941, Henry Ford fiercely resisted unionization, declaring he would rather shut down his factories and hand the keys to the government than sign a UAW c
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-55-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-75-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-75-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

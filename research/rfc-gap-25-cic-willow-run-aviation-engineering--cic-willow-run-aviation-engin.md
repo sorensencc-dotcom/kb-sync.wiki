@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-25-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-25--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:23.589Z"
+created_at: "2026-10-02T11:10:40.762Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-25-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-18-cic-reddit--cic-reddit-adjacent-topics-3.md","wiki/research/rfc-gap-08.md"]
+citations: ["wiki/research/rfc-gap-13-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-18-cic-reddit--cic-reddit-adjacent-topics-3.md","wiki/research/rfc-gap-08.md"]
 ---
 
 # RFC: GAP-25--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - The Tailless Experiment
@@ -19,7 +19,7 @@ citations: ["wiki/research/rfc-gap-25-cic-willow-run-aviation-engineering--cic-w
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-25-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-25-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-13-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-13-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 - **rfc-gap-18-cic-reddit--cic-reddit-adjacent-topics-3** (`wiki/research/rfc-gap-18-cic-reddit--cic-reddit-adjacent-topics-3.md`) [lexical_only]:
   > 

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Focus"
+title: "RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Key Focus Areas"
 category: "research"
 topic: "rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-12--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-09-27T12:43:02.173Z"
+created_at: "2026-10-02T11:30:46.535Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-07.md","wiki/research/rfc-gap-81-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Focus
+# RFC: GAP-12--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Key Focus Areas
 
 ## 1. Problem Statement & Context
-)**: **Research Focus:** Cross-examine Klann’s 400-page 1955 oral history transcript against Avery’s time-study ledgers and Martin’s superintendency files to establish a precise divisio
+)**: **Key Focus Areas:** Documenting how Bennett's internal intelligence network monitored executive communications and enforced shop-floor discipline prior to the June 1941 UAW contra
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-12-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-07** (`wiki/research/rfc-gap-07.md`) [lexical_only]:
+- **rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-81-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-81-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-81--cic-daily-research - **CIC - Daily Research under-sourced - Father's Trade category: research topic: rfc-gap-81-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-81--cic-daily-research status: draft created_at: 202
+- **rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

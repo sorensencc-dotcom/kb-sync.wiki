@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-32--willow-run-videos - **Willow Run Videos (adjacent-topics - The Pullman Crap Game
-category: research
-topic: rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to
-gap_id: GAP-32--willow-run-videos
-status: draft
-created_at: 2026-09-24T11:54:07.843Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-32--willow-run-videos - **Willow Run Videos (adjacent-topics - Desert Meltdowns"
+category: "research"
+topic: "rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to"
+gap_id: "GAP-32--willow-run-videos"
+status: "draft"
+created_at: "2026-09-30T10:25:27.258Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-35-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-under-sourc.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-28-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-24-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-32--willow-run-videos - **Willow Run Videos (adjacent-topics - The Pullman Crap Game
+# RFC: GAP-32--willow-run-videos - **Willow Run Videos (adjacent-topics - Desert Meltdowns
 
 ## 1. Problem Statement & Context
-)**: **The Pullman Crap Game:** Ford also staged a dice game among Pullman porters using preserve jars and \$50 in small change to teach a quiet lesson after catching his son Edsel play
+)**: **Desert Meltdowns:** The moment World War II ended, military contracts were cancelled immediately, and thousands of brand-new, multi-million-dollar B-24s were flown straight from
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
-  >
-- **rfc-gap-35-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-35-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
-  >
-- **rfc-gap-49-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
-  >
+- **rfc-gap-28-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-28-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+  > 
+- **rfc-gap-24-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-24-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+  > 
+- **rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to.md`) [vector_only]:
+  > --- title: RFC: GAP-51--willow-run-videos - **Willow Run Videos adjacent-topics - Systemic Housing Segregation category: research topic: rfc-gap-51-willow-run-videos--willow-run-videos-adjacent-to gap_id: GAP-51--willow-run-videos status: draft creat
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
