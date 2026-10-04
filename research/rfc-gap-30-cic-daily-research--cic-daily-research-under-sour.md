@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-30--cic-daily-research - **CIC - Daily Research (under-sourced - The Contradiction & Multi-Vocal Record"
-category: "research"
-topic: "rfc-gap-30-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-30--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:54.621Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-30--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
+category: research
+topic: rfc-gap-30-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-30--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:29.107Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-04-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-51-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-29-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-46-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-05-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-71-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-30--cic-daily-research - **CIC - Daily Research (under-sourced - The Contradiction & Multi-Vocal Record
+# RFC: GAP-30--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction & Multi-Vocal Record:** This claim of singular conceptual credit is single-sourced to Sorensen's published autobiography [9-12]. Floor contemporaries—including
+)**: **The Claim:** Secondary family lore and popular summaries claim Sorensen sketched the "mile-long, quarter-mile-wide" Willow Run layout aboard his luxury motor yacht, the ***M/Y He
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-04-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-04-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-51-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-51-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-29-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-29-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
-  > 
+- **rfc-gap-46-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-46-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-05-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-05-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-71-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-71-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

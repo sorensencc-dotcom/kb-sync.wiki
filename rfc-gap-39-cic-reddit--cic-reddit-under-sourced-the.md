@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-39--cic-reddit - **CIC-Reddit (under-sourced - The "800 → 20 → 10" Squawk Curve"
+title: "RFC: GAP-39--cic-reddit - **CIC-Reddit (under-sourced - The "Frame 141" Assembly Bend"
 category: "research"
 topic: "rfc-gap-39-cic-reddit--cic-reddit-under-sourced-the"
 gap_id: "GAP-39--cic-reddit"
 status: "draft"
-created_at: "2026-10-03T10:45:17.269Z"
+created_at: "2026-09-27T12:09:45.767Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-39-cic-reddit--cic-reddit-under-sourced-the.md","wiki/research/rfc-gap-42-cic-reddit--cic-reddit-under-sourced-the.md","wiki/research/rfc-gap-41-cic-reddit--cic-reddit-under-sourced-the.md"]
+citations: ["wiki/research/rfc-gap-41-cic-reddit--cic-reddit-under-sourced-the.md","wiki/research/rfc-gap-39-cic-reddit--cic-reddit-under-sourced-the.md","wiki/research/rfc-gap-08.md"]
 ---
 
-# RFC: GAP-39--cic-reddit - **CIC-Reddit (under-sourced - The "800 → 20 → 10" Squawk Curve
+# RFC: GAP-39--cic-reddit - **CIC-Reddit (under-sourced - The "Frame 141" Assembly Bend
 
 ## 1. Problem Statement & Context
-)**: **The "800 → 20 → 10" Squawk Curve:** Secondary narrative summaries assert that flight-test defects ("squawks") dropped from an early peak of 800 per ship down to under 20 by late
+)**: **The "Frame 141" Assembly Bend:** Secondary narrative summaries frequently cite "Frame 141" as the exact location of the plant's 90-degree assembly line turn [3, 7]. "Frame 141" i
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-41-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-41-cic-reddit--cic-reddit-under-sourced-the.md`) [hybrid]:
+  > 
 - **rfc-gap-39-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-39-cic-reddit--cic-reddit-under-sourced-the.md`) [hybrid]:
   > 
-- **rfc-gap-42-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-42-cic-reddit--cic-reddit-under-sourced-the.md`) [hybrid]:
-  > 
-- **rfc-gap-41-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-41-cic-reddit--cic-reddit-under-sourced-the.md`) [hybrid]:
+- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

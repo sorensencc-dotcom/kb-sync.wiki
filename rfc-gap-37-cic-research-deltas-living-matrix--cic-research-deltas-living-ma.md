@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
+title: "RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
 category: "research"
 topic: "rfc-gap-37-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-37--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-03T11:32:11.623Z"
+created_at: "2026-09-27T12:50:54.042Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-37-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-56-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-73-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md","wiki/research/trm-drive-transport-adapter-spec.md"]
 ---
 
-# RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
+# RFC: GAP-37--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** Direct individual land and property loss filings registered under the personal name "Charles E. Sorensen" in Foreign Claims Settlement Commission (FCSC) registries [
+)**: **Evidentiary Status:** Explicitly flagged as **single-sourced**, deriving strictly from internal family legal accessions and private estate papers [1, 2]. They currently lack exte
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-37-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-37-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-56-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-56-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
-  > 
-- **rfc-gap-73-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-73-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-03--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-03--willow-run-videos-under-sourc.md`) [vector_only]:
+  > --- title: RFC: GAP-03 - **Willow Run Videos under-sourced** category: research topic: rfc-gap-03--willow-run-videos-under-sourc gap_id: GAP-03 status: draft created_at: 2026-09-05T03:18:15.023Z expansion_method: heuristic retrieval_mode: hybrid-rrf
+- **trm-drive-transport-adapter-spec** (`wiki/research/trm-drive-transport-adapter-spec.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

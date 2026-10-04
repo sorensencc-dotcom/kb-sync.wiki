@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-37--cic-daily-research - **CIC - Daily Research (under-sourced - Emigration Year & Age"
-category: "research"
-topic: "rfc-gap-37-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-37--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:19:02.731Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-37--cic-daily-research - **CIC - Daily Research (under-sourced - Father's Trade
+category: research
+topic: rfc-gap-37-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-37--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:35.967Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-11-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-36-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-58-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-12-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-81-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-56-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-37--cic-daily-research - **CIC - Daily Research (under-sourced - Emigration Year & Age
+# RFC: GAP-37--cic-daily-research - **CIC - Daily Research (under-sourced - Father's Trade
 
 ## 1. Problem Statement & Context
-)**: **Emigration Year & Age:** Secondary sources cite conflicting arrival years: **1883** (making him two years old) in publisher author bios [39-41], **1885** (age four) in BFRC Acces
+)**: **Father's Trade:** Popular web accounts describe his father Søren as a **blacksmith** (*smed*), whereas primary Danish parish registers and oral transcripts identify him as a ***m
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-11-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-11-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-36-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-36-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-58-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-58-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
+- **rfc-gap-12-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-12-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-81-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-81-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-56-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-56-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

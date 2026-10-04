@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-41--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Asserted Claim"
+title: "RFC: GAP-41--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Archival Gap"
 category: "research"
 topic: "rfc-gap-41-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-41--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-10-03T11:25:55.828Z"
+created_at: "2026-09-27T12:44:38.826Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-44-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-26-cic-kb--cic-kb-under-sourced-sorensen.md","wiki/research/rfc-gap-01.md"]
+citations: ["wiki/research/rfc-gap-41-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-10.md","wiki/research/rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-41--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Asserted Claim
+# RFC: GAP-41--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (under-sourced - The Archival Gap
 
 ## 1. Problem Statement & Context
-)**: **The Asserted Claim:** Sorensen asserts in his 1956 memoir (*My Forty Years with Ford*) that he single-handedly roughed out the complete, mile-long pencil floor plan of the Willow
+)**: **The Archival Gap:** This foundational narrative rests entirely on a single source: Marquis’s 1923 book, *Henry Ford: An Interpretation* [5]. Independent contemporary letters, par
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-44-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-44-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-41-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-41-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-26-cic-kb--cic-kb-under-sourced-sorensen** (`wiki/research/rfc-gap-26-cic-kb--cic-kb-under-sourced-sorensen.md`) [lexical_only]:
+- **rfc-gap-10** (`wiki/research/rfc-gap-10.md`) [lexical_only]:
   > 
-- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [vector_only]:
-  > --- title: rfc-gap-01 category: research status: draft sourceRepository: kb-sync --- # RFC: GAP-01  ## Candidate Evidence: Remote Agent Finding 2026-09-22T19:00:11.404Z <!-- finding_id: 45df4587190c857a4e344d58521ceef32ab233445b593d0316bf8c6e94510aa9
+- **rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: RFC: GAP-39--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - The Archival Gap category: research topic: rfc-gap-39-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p gap_id
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

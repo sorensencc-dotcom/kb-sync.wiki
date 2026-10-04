@@ -1,14 +1,15 @@
 ---
-title: "RFC: GAP-14--cic-daily-research - **CIC - Daily Research (adjacent-topics - The Floating Sawmill"
-category: "research"
-topic: "rfc-gap-14-cic-daily-research--cic-daily-research-adjacent-t"
-gap_id: "GAP-14--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:43.401Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-14--cic-daily-research - **CIC - Daily Research (adjacent-topics - The Floating Sawmill
+category: research
+topic: rfc-gap-14-cic-daily-research--cic-daily-research-adjacent-t
+gap_id: GAP-14--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:13.748Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-26-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-14-cic-daily-research--cic-daily-research-adjacent-t.md"]
+citations: ["wiki/research/rfc-gap-26-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-14-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-01-cic-daily-research--cic-daily-research-open-contr.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-14--cic-daily-research - **CIC - Daily Research (adjacent-topics - The Floating Sawmill
@@ -20,11 +21,11 @@ citations: ["wiki/research/rfc-gap-26-cic-daily-research--cic-daily-research-adj
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-26-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-26-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  > 
-- **rfc-gap-02-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  > 
+  >
 - **rfc-gap-14-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-14-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  > 
+  >
+- **rfc-gap-01-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-01-cic-daily-research--cic-daily-research-open-contr.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

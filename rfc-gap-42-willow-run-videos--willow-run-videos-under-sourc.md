@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality"
+title: "RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-42-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-42--willow-run-videos"
 status: "draft"
-created_at: "2026-10-03T10:24:29.041Z"
+created_at: "2026-09-27T11:39:47.526Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-41-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-64-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-84-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-83-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-63-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality
+# RFC: GAP-42--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **Source Reality:** This intimate emotional moment relies entirely on a single video narrative [10, 47-50].
+)**: **The Claim:** In November 1943, under extreme physical and mental exhaustion from running Willow Run, Sorensen took a rare afternoon off, rowed out onto a quiet northern Michigan
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-41-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-41-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-64-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-64-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-83-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-83-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-84-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-84-willow-run-videos--willow-run-videos-under-sourc.md`) [vector_only]:
-  > --- title: RFC: GAP-84--willow-run-videos - **Willow Run Videos under-sourced - Historical Reality category: research topic: rfc-gap-84-willow-run-videos--willow-run-videos-under-sourc gap_id: GAP-84--willow-run-videos status: draft created_at: 2026-
+- **rfc-gap-63-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-63-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-08-cic-reddit--cic-reddit-follow-up-quality"
 gap_id: "GAP-08--cic-reddit"
 status: "draft"
-created_at: "2026-10-03T10:44:43.927Z"
+created_at: "2026-09-27T12:09:16.360Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-08-cic-reddit--cic-reddit-follow-up-quality.md","wiki/research/rfc-gap-12-cic-reddit--cic-reddit-follow-up-quality.md","wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-document.md"]
+citations: ["wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-document.md","wiki/research/rfc-gap-63-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-74-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
 # RFC: GAP-08--cic-reddit - **CIC-Reddit (follow-up - Quality Baseline
@@ -19,11 +19,11 @@ citations: ["wiki/research/rfc-gap-08-cic-reddit--cic-reddit-follow-up-quality.m
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-08-cic-reddit--cic-reddit-follow-up-quality** (`wiki/research/rfc-gap-08-cic-reddit--cic-reddit-follow-up-quality.md`) [hybrid]:
-  > 
-- **rfc-gap-12-cic-reddit--cic-reddit-follow-up-quality** (`wiki/research/rfc-gap-12-cic-reddit--cic-reddit-follow-up-quality.md`) [hybrid]:
-  > 
 - **rfc-gap-09-cic-reddit--cic-reddit-follow-up-document** (`wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-document.md`) [hybrid]:
+  > 
+- **rfc-gap-63-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-63-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  > 
+- **rfc-gap-74-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-74-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

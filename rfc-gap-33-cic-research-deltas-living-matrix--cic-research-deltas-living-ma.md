@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
+title: "RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 7.)**"
 category: "research"
 topic: "rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-33--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-03T11:32:08.768Z"
+created_at: "2026-09-27T12:50:47.747Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md"]
+citations: ["wiki/research/rfc-gap-24-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-45-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
+# RFC: GAP-33--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 7.)**
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** Foundational research files assert the public press demonstration and debut of the civilian CJ-2A Jeep occurred at Sorensen's 2,000-acre **CESOR Farm in New Hudson,
+7. **Estate Probate & Post-War Tax Precedents**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-33-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-24-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-24-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
   > 
-- **rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-42-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-45-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-45-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
   > 
-- **rfc-gap-45-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
-  > --- title: RFC: GAP-45--cic-daily-research - **CIC - Daily Research open-contradictions - The Resolution in Dictation category: research topic: rfc-gap-45-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-45--cic-daily-research status: dr
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

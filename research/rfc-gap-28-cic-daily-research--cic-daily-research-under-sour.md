@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-28--cic-daily-research - **CIC - Daily Research (under-sourced - The Under-Corroborated Status"
-category: "research"
-topic: "rfc-gap-28-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-28--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:52.164Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-28--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
+category: research
+topic: rfc-gap-28-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-28--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:27.046Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-66-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-68-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-28--cic-daily-research - **CIC - Daily Research (under-sourced - The Under-Corroborated Status
+# RFC: GAP-28--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Under-Corroborated Status:** Dave Cole's archival audit in *Who Designed the Ford V-8 Engine?* confirmed that while master draftsman **Don Sullivan's** role on the V-8 is ind
+)**: **The Claim:** In his 1956 memoir *My Forty Years with Ford*, Charles E. Sorensen asserts that he personally conceived the moving final assembly line during a Sunday trial at Pique
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-41-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-02-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-66-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-66-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
+- **rfc-gap-03-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-43-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-68-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-68-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

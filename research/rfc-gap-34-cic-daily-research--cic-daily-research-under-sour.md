@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-34--cic-daily-research - **CIC - Daily Research (under-sourced - The Refutation"
-category: "research"
-topic: "rfc-gap-34-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-34--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:19:02.514Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-34--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
+category: research
+topic: rfc-gap-34-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-34--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:33.919Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-75-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-55-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-33-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-52-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-77-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-09-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-34--cic-daily-research - **CIC - Daily Research (under-sourced - The Refutation
+# RFC: GAP-34--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Refutation:** Sorensen's unedited Accession 65 dictations refute this as a legal fiction [25, 27]. Sorensen documents that Ferguson was **"not a graduate engineer," had "no p
+)**: **The Claim:** Family research logs and legal recovery treatments assert that Charles E. Sorensen personally owned extensive agricultural estates (*fincas*) in pre-revolutionary Cu
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-75-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-75-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-55-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-55-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-33-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-33-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
+- **rfc-gap-52-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-52-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-77-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-77-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-09-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-09-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

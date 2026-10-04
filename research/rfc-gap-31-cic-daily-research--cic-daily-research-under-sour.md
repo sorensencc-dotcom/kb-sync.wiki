@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-31--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim"
-category: "research"
-topic: "rfc-gap-31-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-31--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:57.379Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-31--cic-daily-research - **CIC - Daily Research (under-sourced - The Primary Account
+category: research
+topic: rfc-gap-31-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-31--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:31.516Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-52-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-46-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-05-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-47-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-72-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-06-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-31--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
+# RFC: GAP-31--cic-daily-research - **CIC - Daily Research (under-sourced - The Primary Account
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** Secondary family lore and early project summaries claim Sorensen sketched the "mile-long, quarter-mile-wide" Willow Run layout aboard his luxury motor yacht, the ***
+)**: **The Primary Account:** Sorensen’s raw dictations (Accession 65) and period notes confirm he sequestered himself in his **Coronado Hotel room** in San Diego, sketching the nine-un
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-52-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-52-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-46-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-46-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-46--cic-daily-research - **CIC - Daily Research under-sourced - The Claim category: research topic: rfc-gap-46-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-46--cic-daily-research status: draft created_at: 2026-09-
-- **rfc-gap-05-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-05-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
-  > 
+- **rfc-gap-47-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-47-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-72-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-72-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-06-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-06-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

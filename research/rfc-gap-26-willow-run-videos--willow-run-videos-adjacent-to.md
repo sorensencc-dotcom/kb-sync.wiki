@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - Desert Meltdowns"
+title: "RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - The June 1943 Packard Strike"
 category: "research"
 topic: "rfc-gap-26-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-26--willow-run-videos"
 status: "draft"
-created_at: "2026-10-03T10:24:20.419Z"
+created_at: "2026-09-27T11:39:35.574Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-26-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to.md","trm-research-gaps.md"]
+citations: ["wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - Desert Meltdowns
+# RFC: GAP-26--willow-run-videos - **Willow Run Videos (adjacent-topics - The June 1943 Packard Strike
 
 ## 1. Problem Statement & Context
-)**: **Desert Meltdowns:** The moment World War II ended, military contracts were cancelled immediately, and thousands of brand-new, multi-million-dollar B-24s were flown straight from
+)**: **The June 1943 Packard Strike:** Racial tension in the region peaked when **25,000 white workers walked off the line at the Packard plant** (which built B-24 and P-51 engines) to
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-26-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-26-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-25-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-32-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

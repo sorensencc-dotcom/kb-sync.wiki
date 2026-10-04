@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - The Open Legal Question"
+title: "RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance"
 category: "research"
 topic: "rfc-gap-52-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-52--cic-reddit"
 status: "draft"
-created_at: "2026-10-03T10:45:25.326Z"
+created_at: "2026-09-27T12:09:51.737Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-60-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-71-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-national.md"]
+citations: ["wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
-# RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - The Open Legal Question
+# RFC: GAP-52--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance
 
 ## 1. Problem Statement & Context
-)**: **The Open Legal Question:** The plant operated under Defense Plant Corporation (DPC) title as **Air Force Plant 31** (provisional Plancor 151) after Ford sold the land to the RFC–
+)**: **Airfield Taxiway Clearance:** Technical layouts and airport summaries show that extending the mile-long assembly line straight east would have cut directly across active airfield
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-60-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-60-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-52-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-52-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-71-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-71-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-39-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-03-cic-reddit--cic-reddit-follow-up-national** (`wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-national.md`) [lexical_only]:
+- **rfc-gap-48-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-48-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

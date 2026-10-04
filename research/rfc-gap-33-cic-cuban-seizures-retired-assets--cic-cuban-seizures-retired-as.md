@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Warren and Arthur Smadbeck, Inc. (Varadero Real Estate — Claim CU-2465)"
+title: "RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Archibald S. Abbey / Estate of Chester E. Abbey (Claim CU-0352)"
 category: "research"
 topic: "rfc-gap-33-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-33--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-10-03T10:51:13.904Z"
+created_at: "2026-09-27T12:15:53.740Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-94-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-33-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-37-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
+citations: ["wiki/research/rfc-gap-91-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-32-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-34-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
-# RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Warren and Arthur Smadbeck, Inc. (Varadero Real Estate — Claim CU-2465)
+# RFC: GAP-33--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Archibald S. Abbey / Estate of Chester E. Abbey (Claim CU-0352)
 
 ## 1. Problem Statement & Context
-)**: **Warren and Arthur Smadbeck, Inc. (Varadero Real Estate — Claim CU-2465):** Smadbeck claimed **\$70,600.00** for Havana apartments and Varadero Beach lots based merely on "being a
+)**: **Archibald S. Abbey / Estate of Chester E. Abbey (Claim CU-0352):** Abbey asserted that the El Cupey concessions contained **58 million tons of ore** [25]. However, records reveal
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-94-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-94-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-91-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-91-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-33-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-33-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-32-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-32-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-37-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-37-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
+- **rfc-gap-34-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-34-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

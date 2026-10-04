@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-21--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills"
+title: "RFC: GAP-21--willow-run-videos - **Willow Run Videos (adjacent-topics - The \$105 Million Stock Buyout Bluff"
 category: "research"
 topic: "rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-21--willow-run-videos"
 status: "draft"
-created_at: "2026-10-03T10:24:17.728Z"
+created_at: "2026-09-27T11:39:33.176Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md"]
+citations: ["wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-21--willow-run-videos - **Willow Run Videos (adjacent-topics - The Downfall of C. Harold Wills
+# RFC: GAP-21--willow-run-videos - **Willow Run Videos (adjacent-topics - The \$105 Million Stock Buyout Bluff
 
 ## 1. Problem Statement & Context
-)**: **The Downfall of C. Harold Wills:** Early Ford engineering pioneer Harold Wills grew wealthy, drifted from his work ethic, and built an overly complex luxury car (*Wills Sainte Cl
+)**: **The \$105 Million Stock Buyout Bluff:** When the Dodge brothers successfully sued Henry Ford to force dividend payouts rather than factory expansion [9, 10], an infuriated Ford l
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-47-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-49-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-16-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-69-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+- **rfc-gap-67-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

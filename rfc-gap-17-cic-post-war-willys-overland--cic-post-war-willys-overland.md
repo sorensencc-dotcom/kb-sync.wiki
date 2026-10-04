@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-17--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - Beyond the December 1963 LCMV concept [525–526,...)**"
+title: "RFC: GAP-17--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Contradiction"
 category: "research"
 topic: "rfc-gap-17-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-17--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-10-03T11:13:46.278Z"
+created_at: "2026-09-27T12:37:56.817Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-17-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-08-cic-kb--cic-kb-adjacent-topics-post-w.md","wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md"]
+citations: ["wiki/research/rfc-gap-31-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-83-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-19-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-17--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (adjacent-topics - Beyond the December 1963 LCMV concept [525–526,...)**
+# RFC: GAP-17--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland (under-sourced - The Contradiction
 
 ## 1. Problem Statement & Context
-Beyond the December 1963 LCMV concept [525–526, 546], the sources link to Brooks Stevens' wider styling portfolio for Studebaker (including the **Gran Turismo Hawk**, the **Sceptre
+)**: **The Contradiction:** One foundational research dossier asserts that Charles E. Sorensen hosted the national **July 18, 1945 "Jeep Day"** press demonstration debuting the civilian
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-17-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-17-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **rfc-gap-31-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-31-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-08-cic-kb--cic-kb-adjacent-topics-post-w** (`wiki/research/rfc-gap-08-cic-kb--cic-kb-adjacent-topics-post-w.md`) [lexical_only]:
+- **rfc-gap-83-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-83-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
   > 
-- **rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to.md`) [vector_only]:
-  > --- title: RFC: GAP-72--willow-run-videos - **Willow Run Videos adjacent-topics - The June 1943 Packard Strike category: research topic: rfc-gap-72-willow-run-videos--willow-run-videos-adjacent-to gap_id: GAP-72--willow-run-videos status: draft creat
+- **rfc-gap-19-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-19-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

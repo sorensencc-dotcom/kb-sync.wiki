@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-17--the-sorensen-photographic-archive - **The Sorensen Photographic Archive"
-category: "research"
-topic: "rfc-gap-17-the-sorensen-photographic-archive--the-sorensen-photographic-arc"
-gap_id: "GAP-17--the-sorensen-photographic-archive"
-status: "draft"
-created_at: "2026-09-30T10:36:11.002Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-17--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
+category: research
+topic: rfc-gap-17-the-sorensen-photographic-archive--the-sorensen-photographic-arc
+gap_id: GAP-17--the-sorensen-photographic-archive
+status: draft
+created_at: 2026-09-24T12:03:07.674Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","trm-research-gaps.md","wiki/research/rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md"]
+citations: ["wiki/research/rfc-gap-20-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-27-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/the-henry-ford-sorensen-photographic-accessions.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-17--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (adjacent-topics - Federal War Finance, Tax Policy, & County Line Architecture)**: **Federal War Finance, Tax Policy, & County Line Architecture**: Treasury Secretary Henry Morgenthau Jr. made two tarmac visits on **April 6, 1943** and **September 2, 1943** [3].
+Industrial Giants at Willow Run (open-contradictions - Unverified Groundbreaking ID)**: **Unverified Groundbreaking ID**: Object ID `64.167.833.P.74367.A` cited for a September 17, 1940 groundbreaking is unverified in public digital records, whereas official museum si
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
-  > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  > 
-- **rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [vector_only]:
-  > --- title: RFC: GAP-04--the-sorensen-photographic-archive - **The Sorensen Photographic Archive category: research topic: rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc gap_id: GAP-04--the-sorensen-photographic-archive st
+- **rfc-gap-20-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-20-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  >
+- **rfc-gap-27-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-27-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  >
+- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

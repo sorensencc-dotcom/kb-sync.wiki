@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-08--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-10-03T10:29:34.832Z"
+created_at: "2026-09-27T11:49:39.629Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-04-cic-kb--cic-kb-follow-up-cuban-proper.md","wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md"]
+citations: ["wiki/research/rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","trm-research-gaps.md","wiki/research/rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu.md"]
 ---
 
 # RFC: GAP-08--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - NARA Diplomatic & Claims Records
@@ -19,12 +19,12 @@ citations: ["wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-04-cic-kb--cic-kb-follow-up-cuban-proper** (`wiki/research/rfc-gap-04-cic-kb--cic-kb-follow-up-cuban-proper.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md`) [vector_only]:
-  > --- title: "RFC: GAP-05--willow-run-videos - **Willow Run Videos follow-up - Target Collection" category: "research" topic: "rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t" gap_id: "GAP-05--willow-run-videos" status: "draft" created_at:
+- **rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu** (`wiki/research/rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu.md`) [vector_only]:
+  > --- title: RFC: GAP-10--cic-kb - **CIC-KB follow-up - Village Industry Labor Policy & Wage Parity GAP-15** category: research topic: rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu gap_id: GAP-10--cic-kb status: draft created_at: 2026-09-19T20:27:10
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

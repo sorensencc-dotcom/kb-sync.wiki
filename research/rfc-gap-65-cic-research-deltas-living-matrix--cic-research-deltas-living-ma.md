@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-65--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction"
+title: "RFC: GAP-65--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - Status"
 category: "research"
 topic: "rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-65--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:28:12.866Z"
+created_at: "2026-09-27T12:52:29.649Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-61-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-39-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-49-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/2026-09-25/closed-loop-pipeline-adversarial.md"]
 ---
 
-# RFC: GAP-65--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction
+# RFC: GAP-65--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - Status
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** In his memoir, Sorensen claims he voluntarily stepped down as CEO of Willys-Overland to become Vice Chairman after pivoting the company toward the Utility Li
+)**: **Status:** Single-sourced; lacks external confirmation from official Danish state diplomatic registers (*Rigsarkivet*) [1, 3].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-61-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-61-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-39-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-39-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-49-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-49-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
+  > --- title: RFC: GAP-49--cic-daily-research - **CIC - Daily Research open-contradictions - 3.** category: research topic: rfc-gap-49-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-49--cic-daily-research status: draft created_at: 2026-09
+- **trm** (`wiki/research/2026-09-25/closed-loop-pipeline-adversarial.md`) [lexical_only]:
   > 
-- **rfc-gap-76-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
-  > --- title: RFC: GAP-76--willow-run-videos - **Willow Run Videos open-contradictions - The Contradiction category: research topic: rfc-gap-76-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-76--willow-run-videos status: draft created_at:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

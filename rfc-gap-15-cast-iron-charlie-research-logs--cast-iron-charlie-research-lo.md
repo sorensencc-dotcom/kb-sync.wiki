@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-15--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - The 1931 Gillespie/Bennett Correspondence"
+title: "RFC: GAP-15--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Unverified Family Memory)**"
 category: "research"
 topic: "rfc-gap-15-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-15--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-10-03T10:29:56.420Z"
+created_at: "2026-09-27T11:50:03.304Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-15-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","trm-research-gaps.md"]
+citations: ["wiki/research/rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-45-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-19-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-15--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (adjacent-topics - The 1931 Gillespie/Bennett Correspondence
+# RFC: GAP-15--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Unverified Family Memory)**
 
 ## 1. Problem Statement & Context
-)**: **The 1931 Gillespie/Bennett Correspondence:** A February 1931 letter in the Kroll Archive hints at early Ford-era business ties to Cuba involving Harry Bennett, pointing to unexpl
+**Unverified Family Memory**: Mentions of a retirement location or real estate asset in the U.S. Virgin Islands alongside his Florida residence stem solely from secondary reference
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-15-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-15-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-27-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-45-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-45-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+- **rfc-gap-19-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-19-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

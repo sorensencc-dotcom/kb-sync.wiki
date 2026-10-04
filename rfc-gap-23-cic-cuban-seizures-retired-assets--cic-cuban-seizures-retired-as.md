@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-23--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - The Detroit, Toledo & Ironton (DT&I) Railroad"
+title: "RFC: GAP-23--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - Post-Ford Career at Willys-Overland (1944–1953)"
 category: "research"
 topic: "rfc-gap-23-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-23--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-10-03T10:51:05.749Z"
+created_at: "2026-09-27T12:15:40.865Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-23-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-33-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-07-cic-reddit--cic-reddit-follow-up-the-obje.md"]
+citations: ["wiki/research/rfc-gap-23-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","trm-research-gaps.md","wiki/research/rfc-gap-02--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-23--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - The Detroit, Toledo & Ironton (DT&I) Railroad
+# RFC: GAP-23--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (adjacent-topics - Post-Ford Career at Willys-Overland (1944–1953)
 
 ## 1. Problem Statement & Context
-)**: **The Detroit, Toledo & Ironton (DT&I) Railroad:** Henry Ford's \$7.5M purchase of the DT&I railroad, construction of the 13.6-mile Flat Rock cutoff directly into the Rouge plant y
+)**: **Post-Ford Career at Willys-Overland (1944–1953):** Sources clarify that Charles E. Sorensen's post-Ford career was governed by an executive employment and IP assignment contract
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-23-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-23-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-33-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-33-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-07-cic-reddit--cic-reddit-follow-up-the-obje** (`wiki/research/rfc-gap-07-cic-reddit--cic-reddit-follow-up-the-obje.md`) [vector_only]:
-  > --- title: RFC: GAP-07--cic-reddit - **CIC-Reddit follow-up - The Objective category: research topic: rfc-gap-07-cic-reddit--cic-reddit-follow-up-the-obje gap_id: GAP-07--cic-reddit status: draft created_at: 2026-09-19T21:24:17.497Z expansion_method:
+- **rfc-gap-02--cic-post-war-willys-overland** (`wiki/research/rfc-gap-02--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-02 - **CIC - Post-War & Willys-Overland adjacent-topics** category: research topic: rfc-gap-02--cic-post-war-willys-overland gap_id: GAP-02 status: draft created_at: 2026-09-05T03:17:49.443Z expansion_method: heuristic retrieval_m
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

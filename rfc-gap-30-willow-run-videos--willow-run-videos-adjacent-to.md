@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-30--willow-run-videos - **Willow Run Videos (adjacent-topics - The "College Wagon" Lesson"
+title: "RFC: GAP-30--willow-run-videos - **Willow Run Videos (adjacent-topics - The Train Wreck Hoaxes"
 category: "research"
 topic: "rfc-gap-30-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-30--willow-run-videos"
 status: "draft"
-created_at: "2026-10-03T10:24:20.631Z"
+created_at: "2026-09-27T11:39:46.473Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-87-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-34-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-31-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/the-henry-ford-sorensen-photographic-accessions.md"]
 ---
 
-# RFC: GAP-30--willow-run-videos - **Willow Run Videos (adjacent-topics - The "College Wagon" Lesson
+# RFC: GAP-30--willow-run-videos - **Willow Run Videos (adjacent-topics - The Train Wreck Hoaxes
 
 ## 1. Problem Statement & Context
-)**: **The "College Wagon" Lesson:** Sorensen's memoir recounts Henry Ford paying for a friend's son to attend forestry school, only for the boy to be killed by a wagon shortly after gr
+)**: **The Train Wreck Hoaxes:** During an inspection trip on the line, Ford pulled a prank on traffic manager Bill Cowling by sending a fake telegram claiming the Dearborn tractor plan
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-67-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-34-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-34-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-87-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-87-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-31-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-31-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

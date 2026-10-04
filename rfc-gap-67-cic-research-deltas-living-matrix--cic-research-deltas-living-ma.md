@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-67--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 4.)**"
+title: "RFC: GAP-67--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction"
 category: "research"
 topic: "rfc-gap-67-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-67--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:28:14.865Z"
+created_at: "2026-09-27T12:52:36.347Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/rfc-gap-08.md","wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/2026-09-25/rfc-gap-01.md"]
 ---
 
-# RFC: GAP-67--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 4.)**
+# RFC: GAP-67--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction
 
 ## 1. Problem Statement & Context
-4. **Danish Royal Honors (Order of the Dannebrog)**
+)**: **The Contradiction:** Historical records clash over whether moving assembly line breakthroughs—such as dropping chassis assembly cycle time from 12.5 hours to 93 minutes—were the
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-63-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [lexical_only]:
   > 
-- **rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
-  > 
-- **rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-76-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
+  > --- title: RFC: GAP-76--willow-run-videos - **Willow Run Videos open-contradictions - The Contradiction category: research topic: rfc-gap-76-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-76--willow-run-videos status: draft created_at:
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

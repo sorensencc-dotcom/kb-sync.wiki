@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-13--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic"
+title: "RFC: GAP-13--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - 5.)**"
 category: "research"
 topic: "rfc-gap-13-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-13--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-03T11:31:21.092Z"
+created_at: "2026-09-27T12:49:29.309Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-13-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-43-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al.md","trm-research-gaps.md","wiki/research/rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
 ---
 
-# RFC: GAP-13--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic
+# RFC: GAP-13--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - 5.)**
 
 ## 1. Problem Statement & Context
-)**: **The Topic:** On May 31, 1929, Sorensen personally traveled to Moscow and signed a landmark agreement with Soviet negotiator Valery Mezhlauk to license Ford Model A and Model AA d
+5. **County Land Deed Audits for "Jeep Day" (July 18, 1945)**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-13-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-13-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al** (`wiki/research/rfc-gap-31-cic-kb--cic-kb-adjacent-topics-the-al.md`) [hybrid]:
   > 
-- **rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-74-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
   > 
-- **rfc-gap-43-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-43-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
-  > --- title: RFC: GAP-43--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland adjacent-topics - The agreement licensed Ford **Model A** and **M...** category: research topic: rfc-gap-43-cic-post-war-willys-overland--cic-post-war-willys-ov
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

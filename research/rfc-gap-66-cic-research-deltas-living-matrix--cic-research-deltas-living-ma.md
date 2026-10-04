@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-66--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Conflict"
+title: "RFC: GAP-66--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 5.)**"
 category: "research"
 topic: "rfc-gap-66-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-66--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:28:14.730Z"
+created_at: "2026-09-27T12:52:31.407Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-40-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-49-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-66--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Conflict
+# RFC: GAP-66--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 5.)**
 
 ## 1. Problem Statement & Context
-)**: **The Conflict:** Secondary business analyses suggest Chairman Ward Canaday forced Sorensen out after Sorensen blocked board initiatives to launch post-war passenger cars [1, 4]. O
+5. **Assembly Line Genius vs. Collaborative Engineering**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-40-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-40-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
-- **rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-49-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-49-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
+  > --- title: RFC: GAP-49--cic-daily-research - **CIC - Daily Research open-contradictions - 3.** category: research topic: rfc-gap-49-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-49--cic-daily-research status: draft created_at: 2026-09
+- **rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
-- **rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [vector_only]:
-  > --- title: "RFC: GAP-30--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix adjacent-topics - The Topic" category: "research" topic: "rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma" gap_id: "GAP-3
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-39--cic-daily-research - **CIC - Daily Research (under-sourced - First Meeting with Henry Ford"
-category: "research"
-topic: "rfc-gap-39-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-39--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:19:05.179Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-39--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
+category: research
+topic: rfc-gap-39-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-39--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:35.999Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-38-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-60-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-82-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-14-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-59-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-39--cic-daily-research - **CIC - Daily Research (under-sourced - First Meeting with Henry Ford
+# RFC: GAP-39--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **First Meeting with Henry Ford:** Secondary articles claim they met while Sorensen was a floor hand in a custom Detroit foundry (1900–1904) [51]. BFRC Accession 38 finding aids an
+)**: **The Claim:** Certain secondary media transcripts mistakenly state that Willow Run manufactured Boeing B-17 Flying Fortresses [32].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-38-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-38-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-60-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-60-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-82-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-82-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-82--cic-daily-research - **CIC - Daily Research under-sourced - First Meeting with Henry Ford category: research topic: rfc-gap-82-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-82--cic-daily-research status: draft
+- **rfc-gap-14-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-14-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-59-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-59-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-84-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

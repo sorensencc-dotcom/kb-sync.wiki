@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-07--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding"
+title: "RFC: GAP-07--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective"
 category: "research"
 topic: "rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll"
 gap_id: "GAP-07--castironcharlie-facebook"
 status: "draft"
-created_at: "2026-10-03T10:39:09.214Z"
+created_at: "2026-09-27T12:04:00.053Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-71-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
+citations: ["wiki/research/rfc-gap-06-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-34-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
 ---
 
-# RFC: GAP-07--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding
+# RFC: GAP-07--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective
 
 ## 1. Problem Statement & Context
-)**: **Primary Source Grounding:** In March 1941, Ford dispatched 200 engineers to San Diego, including Logan Miller, who spent months studying floor operations and making freehand sket
+)**: **Research Objective:** Examine March–July 1941 joint engineering correspondence and drawing room logs to cross-verify retrospective shop-floor recollections against official admin
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
+- **rfc-gap-06-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-06-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-71-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-71-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
+- **rfc-gap-34-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-34-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
   > 
-- **rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
-  > --- title: "RFC: GAP-01--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Primary Source Grounding" category: "research" topic: "rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll" gap_id: "GAP-01--castironcharlie-fac
+- **rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
+  > --- title: RFC: GAP-02--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - Research Objective category: research topic: rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll gap_id: GAP-02--castironcharlie-facebook status:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-20--cic-daily-research - **CIC - Daily Research (adjacent-topics - Enabling Knock-Down (KD) Kits"
-category: "research"
-topic: "rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t"
-gap_id: "GAP-20--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:48.867Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-20--cic-daily-research - **CIC - Daily Research (adjacent-topics - Forming Detroit's Largest Park
+category: research
+topic: rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t
+gap_id: GAP-20--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:20.269Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-plan.md","wiki/research/rfc-gap-33-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-41-cic-reddit--cic-reddit-under-sourced-plan.md"]
+citations: ["wiki/research/rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-35-cic-daily-research--cic-daily-research-adjacent-t.md","trm-research-gaps.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-20--cic-daily-research - **CIC - Daily Research (adjacent-topics - Enabling Knock-Down (KD) Kits
+# RFC: GAP-20--cic-daily-research - **CIC - Daily Research (adjacent-topics - Forming Detroit's Largest Park
 
 ## 1. Problem Statement & Context
-)**: **Enabling Knock-Down (KD) Kits:** Holding tolerances to **1/32 of an inch over the entire 55-foot wing span** (and .0002 inches on precision borings), it eliminated line-side hand
+)**: **Forming Detroit's Largest Park:** Designed by John Kasurin in 1916 and expanded with a billiard room by Leonard B. Willeke in 1919–1920 [21-23], the home was nicknamed **"The Whi
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-45-cic-reddit--cic-reddit-under-sourced-plan** (`wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-plan.md`) [lexical_only]:
-  > 
-- **rfc-gap-33-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-33-cic-daily-research--cic-daily-research-adjacent-t.md`) [vector_only]:
-  > --- title: RFC: GAP-33--cic-daily-research - **CIC - Daily Research adjacent-topics - Microscopic Tolerances category: research topic: rfc-gap-33-cic-daily-research--cic-daily-research-adjacent-t gap_id: GAP-33--cic-daily-research status: draft creat
-- **rfc-gap-41-cic-reddit--cic-reddit-under-sourced-plan** (`wiki/research/rfc-gap-41-cic-reddit--cic-reddit-under-sourced-plan.md`) [lexical_only]:
-  > 
+- **rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  >
+- **rfc-gap-35-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-35-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  >
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

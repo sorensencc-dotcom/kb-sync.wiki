@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-16--willow-run-videos - **Willow Run Videos (follow-up - Impact on Findings"
-category: "research"
-topic: "rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-i"
-gap_id: "GAP-16--willow-run-videos"
-status: "draft"
-created_at: "2026-09-30T10:25:12.967Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-16--willow-run-videos - **Willow Run Videos (follow-up - Impact
+category: research
+topic: rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-i
+gap_id: GAP-16--willow-run-videos
+status: draft
+created_at: 2026-09-26T13:09:26.718Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-i.md","wiki/research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-i.md","wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-i.md"]
+citations: ["wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-i.md","wiki/research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-i.md","wiki/research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-i.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-16--willow-run-videos - **Willow Run Videos (follow-up - Impact on Findings
+# RFC: GAP-16--willow-run-videos - **Willow Run Videos (follow-up - Impact
 
 ## 1. Problem Statement & Context
-)**: **Impact on Findings:** Evaluates whether any contemporary written reflection corroborates Charles E. Sorensen’s famous memoir account of her **high-stakes union ultimatum**—where
+)**: **Impact:** Evaluates whether any contemporary written reflection corroborates Charles E. Sorensen’s famous memoir account of her **high-stakes union ultimatum** to Henry Ford [15-
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-i** (`wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-i.md`) [hybrid]:
-  > 
+  >
+- **rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-i** (`wiki/research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-i.md`) [hybrid]:
+  >
 - **rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-i** (`wiki/research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-i.md`) [hybrid]:
-  > 
-- **rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-i** (`wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-i.md`) [hybrid]:
-  > 
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-51--cic-reddit - **CIC-Reddit (open-contradictions - Secondary & Reference Counts"
+title: "RFC: GAP-51--cic-reddit - **CIC-Reddit (open-contradictions - Construction Management Tax Avoidance"
 category: "research"
 topic: "rfc-gap-51-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-51--cic-reddit"
 status: "draft"
-created_at: "2026-10-03T10:45:24.995Z"
+created_at: "2026-09-27T12:09:51.558Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-59-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-78-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-85-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-51-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-31-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-36-cic-reddit--cic-reddit-open-contradiction.md"]
 ---
 
-# RFC: GAP-51--cic-reddit - **CIC-Reddit (open-contradictions - Secondary & Reference Counts
+# RFC: GAP-51--cic-reddit - **CIC-Reddit (open-contradictions - Construction Management Tax Avoidance
 
 ## 1. Problem Statement & Context
-)**: **Secondary & Reference Counts:** Wikipedia records **6,972 complete aircraft + 1,893 KD kits** (totaling 8,865) [16, 18], while the Detroit Historical Society and wartime promotio
+)**: **Construction Management Tax Avoidance:** Historical analysis by Sarah Jo Peterson indicates Ford construction manager **Harry B. Hanson** ordered the right-angle turn to keep Way
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-59-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-59-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-51-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-51-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-78-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-78-cic-reddit--cic-reddit-open-contradiction.md`) [lexical_only]:
+- **rfc-gap-31-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-31-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-85-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-85-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-85--cic-daily-research - **CIC - Daily Research under-sourced - The Refutation category: research topic: rfc-gap-85-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-85--cic-daily-research status: draft created_at: 202
+- **rfc-gap-36-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-36-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-03-willow-run-videos--willow-run-videos-follow-up-r"
 gap_id: "GAP-03--willow-run-videos"
 status: "draft"
-created_at: "2026-09-30T10:25:08.406Z"
+created_at: "2026-09-27T11:39:22.661Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -14,7 +14,7 @@ citations: ["wiki/research/rfc-gap-03-willow-run-videos--willow-run-videos-follo
 # RFC: GAP-03--willow-run-videos - **Willow Run Videos (follow-up - Research Objective
 
 ## 1. Problem Statement & Context
-)**: **Research Objective:** Inspect master Drawing Record Cards, site plot plans, and structural grid sheets specifically for **"Frame 141"** [3-5].
+)**: **Research Objective:** Inspect master Drawing Record Cards, plot maps, and mid-hall structural grid sheets specifically for **"Frame 141"** [3, 4].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:

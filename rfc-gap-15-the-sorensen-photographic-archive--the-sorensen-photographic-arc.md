@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-15--the-sorensen-photographic-archive - **The Sorensen Photographic Archive"
-category: "research"
-topic: "rfc-gap-15-the-sorensen-photographic-archive--the-sorensen-photographic-arc"
-gap_id: "GAP-15--the-sorensen-photographic-archive"
-status: "draft"
-created_at: "2026-09-30T10:36:03.278Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-15--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
+category: research
+topic: rfc-gap-15-the-sorensen-photographic-archive--the-sorensen-photographic-arc
+gap_id: GAP-15--the-sorensen-photographic-archive
+status: draft
+created_at: 2026-09-24T12:03:05.499Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-19-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","docs/kb/notebooklm-sync/architecture.md","wiki/research/rfc-gap-02.md"]
+citations: ["wiki/research/rfc-gap-25-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-21-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/the-henry-ford-sorensen-photographic-accessions.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-15--the-sorensen-photographic-archive - **The Sorensen Photographic Archive
 
 ## 1. Problem Statement & Context
-Industrial Giants at Willow Run (adjacent-topics - International Operations & Technology Transfers (Amtorg & Europe))**: **International Operations & Technology Transfers (Amtorg & Europe)**: Ford conducted over **\$40 million in business** with Amtorg up to World War II [25], built the AutoStroy / N
+Industrial Giants at Willow Run (open-contradictions - Series Conflation)**: **Series Conflation**: Secondary literature frequently conflates manuscript collection **Acc. 38** (Charles E. Sorensen Office Files) with the **64.167** photograph accession prefi
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-19-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-19-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
-  > 
-- **architecture** (`docs/kb/notebooklm-sync/architecture.md`) [vector_only]:
-  > --- title: "architecture" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Architecture  This document describes the architectural layout and component flow for the deterministic synchronization loop bet
-- **rfc-gap-02** (`wiki/research/rfc-gap-02.md`) [lexical_only]:
-  > 
+- **rfc-gap-25-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-25-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  >
+- **rfc-gap-21-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-21-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  >
+- **the-henry-ford-sorensen-photographic-accessions** (`wiki/research/the-henry-ford-sorensen-photographic-accessions.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

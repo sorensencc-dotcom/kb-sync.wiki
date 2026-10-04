@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-21--cic-daily-research - **CIC - Daily Research (adjacent-topics - Forming Detroit's Largest Park"
-category: "research"
-topic: "rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t"
-gap_id: "GAP-21--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:48.867Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-21--cic-daily-research - **CIC - Daily Research (adjacent-topics - USO Center & Landscape Ruins
+category: research
+topic: rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t
+gap_id: GAP-21--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:20.291Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-35-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t.md"]
+citations: ["wiki/research/rfc-gap-36-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-21--cic-daily-research - **CIC - Daily Research (adjacent-topics - Forming Detroit's Largest Park
+# RFC: GAP-21--cic-daily-research - **CIC - Daily Research (adjacent-topics - USO Center & Landscape Ruins
 
 ## 1. Problem Statement & Context
-)**: **Forming Detroit's Largest Park:** Designed by John Kasurin in 1916 and expanded with a billiard room by Leonard B. Willeke in 1919–1920, the home was nicknamed **"The White House
+)**: **USO Center & Landscape Ruins:** The estate served as a WWII USO servicemen's clubhouse ("Sorensen Recreation Center") [22, 29] before burning down in July 1984 [27, 30]. The phys
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-08-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  > 
-- **rfc-gap-35-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-35-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  > 
-- **rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-20-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  > 
+- **rfc-gap-36-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-36-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  >
+- **rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  >
+- **rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

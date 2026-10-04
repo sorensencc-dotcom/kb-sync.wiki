@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-51--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Operational Frustrator"
+title: "RFC: GAP-51--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Executive Alliance"
 category: "research"
 topic: "rfc-gap-51-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-51--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-10-03T11:26:07.714Z"
+created_at: "2026-09-27T12:45:10.625Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-54-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-116-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-53-cic-daily-research--cic-daily-research-open-contr.md"]
+citations: ["wiki/research/rfc-gap-52-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-06.md","wiki/research/rfc-gap-46-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-51--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Operational Frustrator
+# RFC: GAP-51--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Executive Alliance
 
 ## 1. Problem Statement & Context
-)**: **The Operational Frustrator:** Conversely, revisionist analyses and contemporary reviews observe that Sorensen was simultaneously Henry Ford's primary operational weapon, executin
+)**: **The Executive Alliance:** Sorensen portrayed himself in his 1956 memoir (*My Forty Years with Ford*) and oral histories as Edsel Ford's loyal corporate protector against Harry Be
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-54-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-54-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-52-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-52-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-116-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-116-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+- **rfc-gap-06** (`wiki/research/rfc-gap-06.md`) [lexical_only]:
   > 
-- **rfc-gap-53-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-53-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
-  > --- title: RFC: GAP-53--cic-daily-research - **CIC - Daily Research open-contradictions - The Contradiction category: research topic: rfc-gap-53-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-53--cic-daily-research status: draft create
+- **rfc-gap-46-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-46-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: RFC: GAP-46--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics under-sourced - The Asserted Claim category: research topic: rfc-gap-46-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p gap_
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-60--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Evidence"
+title: "RFC: GAP-60--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 3.)**"
 category: "research"
 topic: "rfc-gap-60-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-60--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-30T11:28:08.925Z"
+created_at: "2026-09-27T12:52:16.907Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-55-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-67-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-88-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/2026-09-25/rfc-gap-01.md"]
 ---
 
-# RFC: GAP-60--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Evidence
+# RFC: GAP-60--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - 3.)**
 
 ## 1. Problem Statement & Context
-)**: **The Evidence:** Production manager Logan Miller’s primary oral history contradicts this narrative, indicating that the floorplan developed out of multi-day collaborative engineer
+3. **1946 Willys-Overland Boardroom Ouster**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-55-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-55-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-67-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-67-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
   > 
-- **rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-88-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-88-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-88--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland open-contradictions - 3.** category: research topic: rfc-gap-88-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-88--cic-post-war-willys-o
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-76-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
-  > --- title: RFC: GAP-76--willow-run-videos - **Willow Run Videos open-contradictions - The Contradiction category: research topic: rfc-gap-76-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-76--willow-run-videos status: draft created_at:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

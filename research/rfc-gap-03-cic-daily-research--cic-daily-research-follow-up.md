@@ -1,14 +1,15 @@
 ---
-title: "RFC: GAP-03--cic-daily-research - **CIC - Daily Research (follow-up - The Target"
-category: "research"
-topic: "rfc-gap-03-cic-daily-research--cic-daily-research-follow-up"
-gap_id: "GAP-03--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:26.181Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-03--cic-daily-research - **CIC - Daily Research (follow-up - The Target
+category: research
+topic: rfc-gap-03-cic-daily-research--cic-daily-research-follow-up
+gap_id: GAP-03--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:36:48.920Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md","wiki/research/rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-17-cic-daily-research--cic-daily-research-follow-up.md"]
+citations: ["wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md","trm-research-gaps.md","wiki/research/rfc-gap-17-cic-daily-research--cic-daily-research-follow-up.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-03--cic-daily-research - **CIC - Daily Research (follow-up - The Target
@@ -20,9 +21,9 @@ citations: ["wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-fol
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-03-cic-daily-research--cic-daily-research-follow-up** (`wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md`) [hybrid]:
-  > 
-- **rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
-  > 
+  >
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  >
 - **rfc-gap-17-cic-daily-research--cic-daily-research-follow-up** (`wiki/research/rfc-gap-17-cic-daily-research--cic-daily-research-follow-up.md`) [vector_only]:
   > --- title: RFC: GAP-17--cic-daily-research - **CIC - Daily Research follow-up - The Target category: research topic: rfc-gap-17-cic-daily-research--cic-daily-research-follow-up gap_id: GAP-17--cic-daily-research status: draft created_at: 2026-09-19T2
 

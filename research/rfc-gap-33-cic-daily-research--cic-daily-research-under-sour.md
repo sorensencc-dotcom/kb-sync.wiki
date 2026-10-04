@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-33--cic-daily-research - **CIC - Daily Research (under-sourced - The Litigated Claim"
-category: "research"
-topic: "rfc-gap-33-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-33--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:19:02.298Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-33--cic-daily-research - **CIC - Daily Research (under-sourced - The Refutation
+category: research
+topic: rfc-gap-33-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-33--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:31.549Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-32-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-74-cic-daily-research--cic-daily-research-under-sour.md"]
+citations: ["wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-75-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-50-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-33--cic-daily-research - **CIC - Daily Research (under-sourced - The Litigated Claim
+# RFC: GAP-33--cic-daily-research - **CIC - Daily Research (under-sourced - The Refutation
 
 ## 1. Problem Statement & Context
-)**: **The Litigated Claim:** In paragraph 27 of his 1947 lawsuit against Ford Motor Company (civil action 44,482), Harry Ferguson asserted that Ford produced the 9N tractor under his d
+)**: **The Refutation:** Sorensen's unedited Accession 65 dictations refute this as a legal fiction [19]. Sorensen documents that Ferguson was **"not a graduate engineer," had "no produ
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-54-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-32-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-32-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-74-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-74-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-74--cic-daily-research - **CIC - Daily Research under-sourced - The Litigated Claim category: research topic: rfc-gap-74-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-74--cic-daily-research status: draft created_at
+- **rfc-gap-08-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-75-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-75-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-50-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-50-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

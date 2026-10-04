@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-07--willow-run-videos - **Willow Run Videos (follow-up - Research Objective"
-category: "research"
-topic: "rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r"
-gap_id: "GAP-07--willow-run-videos"
-status: "draft"
-created_at: "2026-09-30T10:25:08.819Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-07--willow-run-videos - **Willow Run Videos (follow-up - Research Objective
+category: research
+topic: rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r
+gap_id: GAP-07--willow-run-videos
+status: draft
+created_at: 2026-09-26T13:09:13.508Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-r.md","wiki/research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-o.md","wiki/research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r.md"]
+citations: ["wiki/research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r.md","wiki/research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-o.md","wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-r.md"]
+sourceRepository: kb-sync
 ---
 
 # RFC: GAP-07--willow-run-videos - **Willow Run Videos (follow-up - Research Objective
 
 ## 1. Problem Statement & Context
-)**: **Research Objective:** Audit daily plant inspector logs and acceptance rejection sheets for May 1942 [11, 13].
+)**: **Research Objective:** Audit daily plant inspector logs and acceptance rejection sheets for May 1942 [7, 9].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
-  > 
+- **rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
+  >
 - **rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-o** (`wiki/research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-o.md`) [hybrid]:
-  > 
-- **rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-r.md`) [lexical_only]:
-  > 
+  >
+- **rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

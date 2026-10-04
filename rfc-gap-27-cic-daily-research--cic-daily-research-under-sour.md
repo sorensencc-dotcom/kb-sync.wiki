@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-27--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim"
-category: "research"
-topic: "rfc-gap-27-cic-daily-research--cic-daily-research-under-sour"
-gap_id: "GAP-27--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:18:51.960Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-27--cic-daily-research - **CIC - Daily Research (under-sourced - The Under-Corroborated Status
+category: research
+topic: rfc-gap-27-cic-daily-research--cic-daily-research-under-sour
+gap_id: GAP-27--cic-daily-research
+status: draft
+created_at: 2026-09-21T12:37:24.351Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-65-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-26-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-53-cic-daily-research--cic-daily-research-open-contr.md"]
+citations: ["wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-66-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-under-sour.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-27--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
+# RFC: GAP-27--cic-daily-research - **CIC - Daily Research (under-sourced - The Under-Corroborated Status
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** A 1974 *Automobile Quarterly* article by Mike Mueller asserts that engineers **Lew Walters and Bob Heime** were secret design contributors to the 1932 Ford Flathead
+)**: **The Under-Corroborated Status:** Dave Cole's archival audit in *Who Designed the Ford V-8 Engine?* confirmed that while master draftsman **Don Sullivan's** role on the V-8 is ind
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-65-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-65-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  > 
-- **rfc-gap-26-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-26-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
-  > 
-- **rfc-gap-53-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-53-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
-  > --- title: RFC: GAP-53--cic-daily-research - **CIC - Daily Research open-contradictions - The Contradiction category: research topic: rfc-gap-53-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-53--cic-daily-research status: draft create
+- **rfc-gap-41-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-66-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-66-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
+- **rfc-gap-02-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

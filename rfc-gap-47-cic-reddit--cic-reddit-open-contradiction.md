@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-47--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance"
-category: "research"
-topic: "rfc-gap-47-cic-reddit--cic-reddit-open-contradiction"
-gap_id: "GAP-47--cic-reddit"
-status: "draft"
-created_at: "2026-10-03T10:45:22.493Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-47--cic-reddit - **CIC-Reddit (open-contradictions - The Political Feud & \$2 Delivery Tax
+category: research
+topic: rfc-gap-47-cic-reddit--cic-reddit-open-contradiction
+gap_id: GAP-47--cic-reddit
+status: draft
+created_at: 2026-09-23T12:36:05.109Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-50-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-54-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md"]
+citations: ["wiki/research/rfc-gap-45-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-38-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-33-cic-reddit--cic-reddit-open-contradiction.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-47--cic-reddit - **CIC-Reddit (open-contradictions - Airfield Taxiway Clearance
+# RFC: GAP-47--cic-reddit - **CIC-Reddit (open-contradictions - The Political Feud & \$2 Delivery Tax
 
 ## 1. Problem Statement & Context
-)**: **Airfield Taxiway Clearance:** Technical layouts and airport historical summaries indicate that extending the mile-long assembly line straight east would have cut directly across
+)**: **The Political Feud & \$2 Delivery Tax:** Local oral histories describe Henry Ford retaliating against the Wayne County Board of Commissioners after they refused to fund a freeway
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-50-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-50-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  > 
-- **rfc-gap-54-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-54-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  > 
-- **rfc-gap-39-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-39-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
-  > 
+- **rfc-gap-45-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-45-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  >
+- **rfc-gap-38-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-38-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  >
+- **rfc-gap-33-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-33-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

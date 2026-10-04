@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-49--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution"
-category: "research"
-topic: "rfc-gap-49-cic-daily-research--cic-daily-research-open-contr"
-gap_id: "GAP-49--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:19:08.748Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-49--cic-daily-research - **CIC - Daily Research (open-contradictions - 3.)**
+category: research
+topic: rfc-gap-49-cic-daily-research--cic-daily-research-open-contr
+gap_id: GAP-49--cic-daily-research
+status: draft
+created_at: 2026-09-19T20:33:35.331Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-82-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-06-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-13.md"]
+citations: ["trm-research-gaps.md","wiki/research/.catalog.json","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-49--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution
+# RFC: GAP-49--cic-daily-research - **CIC - Daily Research (open-contradictions - 3.)**
 
 ## 1. Problem Statement & Context
-)**: **The Primary Resolution:** BFRC Accession 38 finding aids establish that they met in **1904** while Sorensen was drafting master wooden patterns for an experimental two-cylinder r
+3. Moving Assembly Line Date (July 1908 vs. 1910) & Conceptual Credit
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-82-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-82-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
-  > 
-- **rfc-gap-06-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-06-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
-  > 
-- **rfc-gap-13** (`wiki/research/rfc-gap-13.md`) [lexical_only]:
-  > 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+  >
+- **-catalog** (`wiki/research/.catalog.json`) [lexical_only]:
+  >
+- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [vector_only]:
+  > --- title: RFC: GAP-04 - **CIC - Daily Research open-contradictions** category: research topic: rfc-gap-04--cic-daily-research-open-contr gap_id: GAP-04 status: draft created_at: 2026-09-05T03:18:17.607Z expansion_method: heuristic retrieval_mode: hy
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

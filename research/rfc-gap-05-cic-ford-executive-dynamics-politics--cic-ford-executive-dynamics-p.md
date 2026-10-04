@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-05--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Objective"
+title: "RFC: GAP-05--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Executive Compensation"
 category: "research"
 topic: "rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-05--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-10-03T11:24:54.696Z"
+created_at: "2026-09-27T12:42:53.423Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-92-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-13-cic-reddit--cic-reddit-follow-up-3-module.md"]
+citations: ["wiki/research/rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","trm-research-gaps.md","wiki/research/rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-05--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Research Objective
+# RFC: GAP-05--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (follow-up - Executive Compensation
 
 ## 1. Problem Statement & Context
-)**: **Research Objective:** Analyze private administrative memos from late 1945 detailing John Bugas's systematic dismantling of Harry Bennett's 3,000-man Service Department [14, 15].
+)**: **Executive Compensation:** Internal salary ledgers documenting Sorensen’s 1941 compensation (**\$220,004.96**, out-earning Edsel Ford) and internal squabbles over executive bonus
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-92-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-92-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-13-cic-reddit--cic-reddit-follow-up-3-module** (`wiki/research/rfc-gap-13-cic-reddit--cic-reddit-follow-up-3-module.md`) [vector_only]:
-  > --- title: "RFC: GAP-13--cic-reddit - **CIC-Reddit follow-up - 3. Module 3" category: "research" topic: "rfc-gap-13-cic-reddit--cic-reddit-follow-up-3-module" gap_id: "GAP-13--cic-reddit" status: "draft" created_at: "2026-09-30T10:48:08.122Z" expansi
+- **rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [vector_only]:
+  > --- title: RFC: GAP-03--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics follow-up - Henry Ford's Cognitive Decline category: research topic: rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamic
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

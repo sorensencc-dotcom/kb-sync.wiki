@@ -1,47 +1,33 @@
 ---
-title: "RFC: GAP-21--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic"
+title: "RFC: GAP-21--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets"
 category: "research"
 topic: "rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-21--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-03T11:31:38.702Z"
+created_at: "2026-09-27T12:49:48.079Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
-ast_grounded_symbols: ["scripts/notebooklm/ingest-notebooklm.sh"]
-citations: ["wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-06.md","wiki/research/rfc-gap-04-dodge-brothers-vs-henry-ford-g.md"]
+ast_grounded_symbols: []
+citations: ["wiki/research/rfc-gap-02.md","trm-research-gaps.md","wiki/research/2026-09-25/rfc-gap-01.md"]
 ---
 
-# RFC: GAP-21--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic
+# RFC: GAP-21--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets
 
 ## 1. Problem Statement & Context
-)**: **The Topic:** Internal political dynamics and executive friction at Ford during the late 1930s and early 1940s [7, 8].
+)**: **Unexplored Facets:** Unedited diaries, Amtorg transcripts, and trade negotiation files in Benson Ford Research Center Accession 65 (Box 66-4) remain flagged for further auditing
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-21-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-02** (`wiki/research/rfc-gap-02.md`) [lexical_only]:
   > 
-- **rfc-gap-06** (`wiki/research/rfc-gap-06.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-04-dodge-brothers-vs-henry-ford-g** (`wiki/research/rfc-gap-04-dodge-brothers-vs-henry-ford-g.md`) [vector_only]:
-  > --- title: "RFC: GAP-04 - Dodge brothers vs Henry Ford governance and profit reinvestment" category: "research" topic: "rfc-gap-04-dodge-brothers-vs-henry-ford-g" gap_id: "GAP-04" status: "draft" created_at: "2026-08-23T01:58:16.715Z" citations: "doc
 
 ### 3. AST Call-Graph & Blast Radius Analysis
-
-Static analysis computed via Graft symbol indexing:
-
-#### Symbol: `scripts/notebooklm/ingest-notebooklm.sh`
-
-* **Callees**: `[graft] tokens saved ≈ 6,476 (99%) — this output ≈ 83 tok vs reading the 1 file(s) it covers whole ≈ 6,559 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".`, `calls ← loadModelSelection (scripts/run-closed-loop-research-v2.mjs:L88-L115) [depth 1]`, `calls ← run (scripts/run-closed-loop-research-v2.mjs:L129-L592) [depth 1]`, `calls ← run-closed-loop-research-v2.mjs (scripts/run-closed-loop-research-v2.mjs:L1-L600) [depth 2]`
-
-```text
-[graft] tokens saved ≈ 6,476 (99%) — this output ≈ 83 tok vs reading the 1 file(s) it covers whole ≈ 6,559 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".
-
-sh · function · scripts/run-closed-loop-research-v2.mjs:L74-L77
-  calls ← loadModelSelection (scripts/run-closed-loop-research-v2.mjs:L88-L115) [depth 1]
-  calls ← run (scripts/run-closed-loop-research-v2.mj
-```
-
+*No static call-graph symbols detected in target codebase for this item.*
 
 ## 4. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.

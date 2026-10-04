@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-40--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (open-contradictions - The Bentley "Box 14" Misattribution"
+title: "RFC: GAP-40--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Union Light and Power Company of Cuba (Claim CU-0330)"
 category: "research"
 topic: "rfc-gap-40-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-40--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-10-03T10:51:23.371Z"
+created_at: "2026-09-27T12:15:57.021Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-40-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-25-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md"]
+citations: ["wiki/research/rfc-gap-102-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-39-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md","wiki/research/rfc-gap-82-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md"]
 ---
 
-# RFC: GAP-40--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (open-contradictions - The Bentley "Box 14" Misattribution
+# RFC: GAP-40--cic-cuban-seizures-retired-assets - **CIC - Cuban Seizures & Retired Assets (under-sourced - Union Light and Power Company of Cuba (Claim CU-0330)
 
 ## 1. Problem Statement & Context
-)**: **The Bentley "Box 14" Misattribution:** Early dossiers claim original deeds for Sorensen's citrus and cattle tracts in Matanzas and Pinar del Río are held in "Box 14 of the Charle
+)**: **Union Light and Power Company of Cuba (Claim CU-0330):** The company asserted **\$1.5 million** for "intangibles, franchises, and licenses" [42]. The FCSC disallowed these items
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-40-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-40-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+- **rfc-gap-102-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-102-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-25-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-25-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [lexical_only]:
+- **rfc-gap-39-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-39-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
   > 
-- **rfc-gap-45-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
-  > --- title: RFC: GAP-45--cic-daily-research - **CIC - Daily Research open-contradictions - The Resolution in Dictation category: research topic: rfc-gap-45-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-45--cic-daily-research status: dr
+- **rfc-gap-82-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as** (`wiki/research/rfc-gap-82-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction"
+title: "RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
 category: "research"
 topic: "rfc-gap-43-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-43--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-03T11:32:16.306Z"
+created_at: "2026-09-27T12:51:11.893Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
+citations: ["wiki/research/2026-09-25/rfc-gap-01.md","trm-research-gaps.md","wiki/research/rfc-gap-08.md"]
 ---
 
-# RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction
+# RFC: GAP-43--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** In his memoir, Sorensen claims he voluntarily stepped down as CEO of Willys-Overland to become Vice Chairman after pivoting the company toward the Utility Li
+)**: **Evidentiary Status:** **Under-corroborated and contradicted.** Primary oral history records from Willow Run production manager Logan Miller indicate the floorplan was the result
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-65-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
   > 
-- **rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
-  > 
-- **rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

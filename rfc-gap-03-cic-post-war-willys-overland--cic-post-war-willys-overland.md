@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland"
 gap_id: "GAP-03--cic-post-war-willys-overland"
 status: "draft"
-created_at: "2026-10-03T11:12:50.368Z"
+created_at: "2026-09-27T12:37:10.780Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []

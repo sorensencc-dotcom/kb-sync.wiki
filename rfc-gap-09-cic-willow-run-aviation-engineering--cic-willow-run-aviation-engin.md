@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-09-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-09--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-10-03T11:04:38.327Z"
+created_at: "2026-09-27T12:29:15.415Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
@@ -21,7 +21,7 @@ The following related context nodes were retrieved from the local knowledge base
 
 - **rfc-gap-09-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-09-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
-- **rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-28-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
   > 
 - **rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to.md`) [vector_only]:
   > --- title: RFC: GAP-52--willow-run-videos - **Willow Run Videos adjacent-topics - The June 1943 Packard Strike category: research topic: rfc-gap-52-willow-run-videos--willow-run-videos-adjacent-to gap_id: GAP-52--willow-run-videos status: draft creat

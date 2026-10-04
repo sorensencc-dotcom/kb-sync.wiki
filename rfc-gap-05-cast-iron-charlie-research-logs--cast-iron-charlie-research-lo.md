@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
 gap_id: "GAP-05--cast-iron-charlie-research-logs"
 status: "draft"
-created_at: "2026-10-03T10:29:20.702Z"
+created_at: "2026-09-27T11:49:26.263Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-24-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
+citations: ["wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
 # RFC: GAP-05--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (follow-up - Brooks Stevens Archive (Milwaukee Art Museum)
@@ -19,9 +19,9 @@ citations: ["wiki/research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+- **rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
   > 
-- **rfc-gap-24-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-24-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+- **rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-58-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
 - **rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
   > --- title: RFC: GAP-93--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - Unexplored Primary Archive category: research topic: rfc-gap-93-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo gap_id:

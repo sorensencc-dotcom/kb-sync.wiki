@@ -1,30 +1,31 @@
 ---
-title: "RFC: GAP-47--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution"
-category: "research"
-topic: "rfc-gap-47-cic-daily-research--cic-daily-research-open-contr"
-gap_id: "GAP-47--cic-daily-research"
-status: "draft"
-created_at: "2026-10-03T10:19:08.558Z"
-expansion_method: "heuristic"
-retrieval_mode: "hybrid-rrf"
+title: RFC: GAP-47--cic-daily-research - **CIC - Daily Research (open-contradictions - The Contradiction
+category: research
+topic: rfc-gap-47-cic-daily-research--cic-daily-research-open-contr
+gap_id: GAP-47--cic-daily-research
+status: draft
+created_at: 2026-09-19T20:33:31.435Z
+expansion_method: heuristic
+retrieval_mode: hybrid-rrf
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-80-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-04-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-48-cic-daily-research--cic-daily-research-open-contr.md"]
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md","wiki/research/rfc-gap-05-websocket-heartbeat-throttling.md"]
+sourceRepository: kb-sync
 ---
 
-# RFC: GAP-47--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution
+# RFC: GAP-47--cic-daily-research - **CIC - Daily Research (open-contradictions - The Contradiction
 
 ## 1. Problem Statement & Context
-)**: **The Primary Resolution:** Danish parish registers, census records, and Sorensen’s raw dictations confirm his father went to Copenhagen as an apprentice, studied technical draftin
+)**: **The Contradiction:** Popular web summaries and project sites label his father, Søren Sørensen, as a **blacksmith** (*smed*) [9, 10].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-80-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-80-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
-  > 
-- **rfc-gap-04-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
-  > 
-- **rfc-gap-48-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-48-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
-  > 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
+  >
+- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [hybrid]:
+  >
+- **rfc-gap-05-websocket-heartbeat-throttling** (`wiki/research/rfc-gap-05-websocket-heartbeat-throttling.md`) [lexical_only]:
+  >
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-10--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - Research Goal"
+title: "RFC: GAP-10--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - 4.)**"
 category: "research"
 topic: "rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-10--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-03T11:31:08.960Z"
+created_at: "2026-09-27T12:49:14.773Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-84-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
+citations: ["wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-national.md","wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-10--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - Research Goal
+# RFC: GAP-10--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (follow-up - 4.)**
 
 ## 1. Problem Statement & Context
-)**: **Research Goal:** Cross-reference property deeds and event logs in **Oakland County, MI** (CESOR Farm in New Hudson) against **Lucas County, OH** (Sorensen's Ohio estate near Tole
+4. **National Archives (NARA) Record Retrievals (RG 59 & RG 179)**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-10-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
   > 
-- **rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-44-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **rfc-gap-03-cic-reddit--cic-reddit-follow-up-national** (`wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-national.md`) [hybrid]:
   > 
-- **rfc-gap-84-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-84-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
+- **rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-32--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality"
+title: "RFC: GAP-32--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-32-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-32--willow-run-videos"
 status: "draft"
-created_at: "2026-10-03T10:24:20.818Z"
+created_at: "2026-09-27T11:39:46.801Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-54-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-74-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-21-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-36-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-89-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-109-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-32--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality
+# RFC: GAP-32--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **Source Reality:** This assertion is single-sourced to a single video script [2-4]. All other sources, production ledgers, and War Production Board summaries confirm that Willow R
+)**: **The Claim:** One video script in the collection explicitly asserts that Boeing’s **B-17 Flying Fortress** was the primary heavy bomber built at Willow Run, claiming Ford delivere
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-54-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-54-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-36-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-36-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-74-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-74-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-89-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-89-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-21-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-21-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **rfc-gap-109-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-109-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

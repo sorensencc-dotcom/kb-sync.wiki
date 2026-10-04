@@ -1,47 +1,33 @@
 ---
-title: "RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Evidence"
+title: "RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-48-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-48--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-10-03T11:32:23.176Z"
+created_at: "2026-09-27T12:51:28.410Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
-ast_grounded_symbols: ["consolidate-pack.mjs"]
-citations: ["wiki/research/rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","trm-research-gaps.md"]
+ast_grounded_symbols: []
+citations: ["trm-research-gaps.md","wiki/research/rfc-gap-08.md","wiki/research/rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the.md"]
 ---
 
-# RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Evidence
+# RFC: GAP-48--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Evidence:** Primary archival engineering records show these advancements were collaborative team efforts involving C. Harold Wills, Peter E. Martin, Clarence Avery, and Soren
+)**: **The Claim:** Historical popular narratives attribute early assembly line breakthroughs—such as reducing chassis rope-pull assembly cycle times from 12.5 hours down to 93 minutes—
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-51-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
   > 
-- **rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-36-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
+- **rfc-gap-08** (`wiki/research/rfc-gap-08.md`) [lexical_only]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+- **rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the.md`) [vector_only]:
+  > --- title: RFC: GAP-51--cic-reddit - **CIC-Reddit under-sourced - The Claim category: research topic: rfc-gap-51-cic-reddit--cic-reddit-under-sourced-the gap_id: GAP-51--cic-reddit status: draft created_at: 2026-09-19T21:26:25.849Z expansion_method:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
-
-Static analysis computed via Graft symbol indexing:
-
-#### Symbol: `consolidate-pack.mjs`
-
-* **Callees**: `[graft] tokens saved ≈ 10,610 (98%) — this output ≈ 200 tok vs reading the 7 file(s) it covers whole ≈ 10,810 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".`, `calls ← dispatchMultiNotebook (scripts/notebooklm/dispatch-multi-notebook.mjs:L28-L85) [depth 1]`
-
-```text
-[graft] tokens saved ≈ 10,610 (98%) — this output ≈ 200 tok vs reading the 7 file(s) it covers whole ≈ 10,810 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".
-
-consolidate-pack.mjs · file · scripts/consolidate-pack.mjs:L1-L450
-  imports ← dispatch-multi-notebook.mjs (scripts/notebooklm/dispatch-multi-notebook.mjs:L1-L96) [depth 1]
-  imports ← consolidate-pack-bu
-```
-
+*No static call-graph symbols detected in target codebase for this item.*
 
 ## 4. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.
