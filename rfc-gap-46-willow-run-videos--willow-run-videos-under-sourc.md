@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-46--willow-run-videos - **Willow Run Videos (under-sourced - Henry Ford’s "College Wagon" Lesson"
+title: "RFC: GAP-46--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality"
 category: "research"
 topic: "rfc-gap-46-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-46--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:40:05.496Z"
+created_at: "2026-10-03T10:24:32.342Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-87-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-46--willow-run-videos - **Willow Run Videos (under-sourced - Henry Ford’s "College Wagon" Lesson
+# RFC: GAP-46--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality
 
 ## 1. Problem Statement & Context
-)**: **Henry Ford’s "College Wagon" Lesson:** Henry Ford paid for a friend's son to attend forestry school, only for the boy to be killed by a wagon shortly after graduating, prompting
+)**: **Source Reality:** These colorful anecdotes rely strictly on Charles E. Sorensen's personal autobiography (*My Forty Years with Ford*) [10, 51-54, 60].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-45-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-48-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-48-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-87-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-87-willow-run-videos--willow-run-videos-under-sourc.md`) [vector_only]:
-  > --- title: RFC: GAP-87--willow-run-videos - **Willow Run Videos under-sourced - Henry Ford’s "College Wagon" Lesson category: research topic: rfc-gap-87-willow-run-videos--willow-run-videos-under-sourc gap_id: GAP-87--willow-run-videos status: draft
+- **rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc.md`) [vector_only]:
+  > --- title: RFC: GAP-78--willow-run-videos - **Willow Run Videos under-sourced - Historical Reality category: research topic: rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc gap_id: GAP-78--willow-run-videos status: draft created_at: 2026-
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-41--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
-category: research
-topic: rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-unde
-gap_id: GAP-41--castironcharlie-facebook
-status: draft
-created_at: 2026-09-25T10:39:35.237Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-41--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-unde"
+gap_id: "GAP-41--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-01T10:46:10.068Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-51-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-21-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
 ---
 
 # RFC: GAP-41--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** A 1920 trade catalog from French engine manufacturer Ernest Ballot found among Sorensen's papers is cited as evidence of pre-war international design connections [15
+)**: **The Claim:** In July 1942, Charles Sorensen received a telegram from an anonymous young man in Texas, hired him for \$100/week, set him up in Van Ranst's office, and pursued a se
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-51-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-51-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  >
+- **rfc-gap-21-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-21-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-41-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
+  > 
+- **rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [vector_only]:
+  > --- title: RFC: GAP-48--castironcharlie-facebook - **CastIronCharlie-Facebook under-sourced - The Claim category: research topic: rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde gap_id: GAP-48--castironcharlie-facebook status: draf
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

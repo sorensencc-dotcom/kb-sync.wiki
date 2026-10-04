@@ -4,22 +4,22 @@ category: "research"
 topic: "rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-44--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:57.034Z"
+created_at: "2026-10-03T11:07:06.374Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-117-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
 # RFC: GAP-44--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (open-contradictions - Cold-Storage Rivet Thermal Failure Logs
 
 ## 1. Problem Statement & Context
-)**: **Cold-Storage Rivet Thermal Failure Logs:** Constructing a single B-24 Liberator required over 313,000 rivets [1]. High-strength aluminum D-17S "ice-box" rivets required heat trea
+)**: **Cold-Storage Rivet Thermal Failure Logs:** Constructing a single B-24 Liberator required thousands of rivets [1]. High-strength aluminum D-17S "ice-box" rivets required heat trea
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-44-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-45-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 - **rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-100-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 

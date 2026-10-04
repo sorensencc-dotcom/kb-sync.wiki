@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-25--cic-daily-research - **CIC - Daily Research (adjacent-topics - Ferris Wheel Mold
-category: research
-topic: rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t
-gap_id: GAP-25--cic-daily-research
-status: draft
-created_at: 2026-09-21T12:37:24.320Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-25--cic-daily-research - **CIC - Daily Research (adjacent-topics - Late-Life Innovation"
+category: "research"
+topic: "rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t"
+gap_id: "GAP-25--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:18:49.329Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-42-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-77-cic-post-war-willys-overland--cic-post-war-willys-overland.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-12-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t.md"]
 ---
 
-# RFC: GAP-25--cic-daily-research - **CIC - Daily Research (adjacent-topics - Ferris Wheel Mold
+# RFC: GAP-25--cic-daily-research - **CIC - Daily Research (adjacent-topics - Late-Life Innovation
 
 ## 1. Problem Statement & Context
-)**: **Ferris Wheel Mold:** Sorensen proposed a Low Cost Molded Vehicle (LCMV) featuring a unitized fiberglass body and devised a "Ferris Wheel-style" molding machine to mold four body
+)**: **Late-Life Innovation:** In December 1963, at age 82, Sorensen met with industrial designer Brooks Stevens in Florida following Studebaker's decision to close its South Bend plant
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-42-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-42-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
-- **rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-25-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
-- **rfc-gap-77-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-77-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [lexical_only]:
-  >
+- **rfc-gap-41-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
+- **rfc-gap-12-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-12-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
+- **rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

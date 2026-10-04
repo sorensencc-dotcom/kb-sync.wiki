@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-40--cic-daily-research - **CIC - Daily Research (under-sourced - The Refutation
-category: research
-topic: rfc-gap-40-cic-daily-research--cic-daily-research-under-sour
-gap_id: GAP-40--cic-daily-research
-status: draft
-created_at: 2026-09-21T12:37:37.224Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-40--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-40-cic-daily-research--cic-daily-research-under-sour"
+gap_id: "GAP-40--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:19:05.395Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-15-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-85-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-60-cic-daily-research--cic-daily-research-under-sour.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-39-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-61-cic-daily-research--cic-daily-research-under-sour.md"]
 ---
 
-# RFC: GAP-40--cic-daily-research - **CIC - Daily Research (under-sourced - The Refutation
+# RFC: GAP-40--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Refutation:** War Production Board and Ford plant records confirm that Willow Run produced **8,685 B-24 Liberators** (6,792 complete aircraft plus 1,893 knock-down kits) and
+)**: **The Claim:** Certain secondary media transcripts mistakenly state that Willow Run manufactured Boeing B-17 Flying Fortresses [57].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-15-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-15-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
-- **rfc-gap-85-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-85-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
-- **rfc-gap-60-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-60-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
+- **rfc-gap-84-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **rfc-gap-39-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-39-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
+  > 
+- **rfc-gap-61-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-61-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

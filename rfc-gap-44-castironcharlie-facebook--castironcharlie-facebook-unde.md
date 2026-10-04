@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-44--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
-category: research
-topic: rfc-gap-44-castironcharlie-facebook--castironcharlie-facebook-unde
-gap_id: GAP-44--castironcharlie-facebook
-status: draft
-created_at: 2026-09-25T10:39:38.536Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-44--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-44-castironcharlie-facebook--castironcharlie-facebook-unde"
+gap_id: "GAP-44--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-01T10:46:15.993Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-44-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-43-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-01.md"]
 ---
 
-# RFC: GAP-44--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
+# RFC: GAP-44--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Source Deficit:** Corporate records show this press framing overstated his sole authority, as Edsel Ford maintained ultimate executive decision-making and actively challenged
+)**: **The Claim:** Henry Ford regularly commuted half a mile upstream along the Rouge River in an electric boat from his Fairlane estate boathouse to the Dahlinger estate boathouse for
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-44-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-44-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-43-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-43-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
+- **rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
+  > 
+- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [vector_only]:
+  > --- title: rfc-gap-01 category: research status: draft sourceRepository: kb-sync --- # RFC: GAP-01  ## Candidate Evidence: Remote Agent Finding 2026-09-22T19:00:11.404Z <!-- finding_id: 45df4587190c857a4e344d58521ceef32ab233445b593d0316bf8c6e94510aa9
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

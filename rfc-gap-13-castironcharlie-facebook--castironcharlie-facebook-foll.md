@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective)**
-category: research
-topic: rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll
-gap_id: GAP-13--castironcharlie-facebook
-status: draft
-created_at: 2026-09-21T12:51:55.131Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding"
+category: "research"
+topic: "rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll"
+gap_id: "GAP-13--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-03T10:39:22.684Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md","wiki/research/rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-14-cic-kb--cic-kb-under-sourced-henry-fo.md"]
 ---
 
-# RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Research Objective)**
+# RFC: GAP-13--castironcharlie-facebook - **CastIronCharlie-Facebook (follow-up - Primary Source Grounding
 
 ## 1. Problem Statement & Context
-**Research Objective**: Inspect Custom House sales and licensing registers to verify whether the 33-foot Hacker runabout *Evangeline* was titled under Ford Motor Company corporate
+)**: **Primary Source Grounding:** Historical accounts based on John Dahlinger's memoir describe Henry Ford using a private electric boat route along the Rouge River to travel unmonitor
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-15-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
-  >
 - **rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-13-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
-  >
-- **rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-40-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [hybrid]:
-  >
+  > 
+- **rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-69-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
+- **rfc-gap-14-cic-kb--cic-kb-under-sourced-henry-fo** (`wiki/research/rfc-gap-14-cic-kb--cic-kb-under-sourced-henry-fo.md`) [vector_only]:
+  > --- title: "RFC: GAP-14--cic-kb - **CIC-KB under-sourced - Henry Ford’s Secret Upstream Electric Boat Corridor**" category: "research" topic: "rfc-gap-14-cic-kb--cic-kb-under-sourced-henry-fo" gap_id: "GAP-14--cic-kb" status: "draft" created_at: "202
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

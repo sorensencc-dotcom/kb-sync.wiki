@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - May 17, 1942"
+title: "RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - December 1942"
 category: "research"
 topic: "rfc-gap-56-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-56--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:40:32.109Z"
+created_at: "2026-10-03T10:24:49.793Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-117-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-66-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-119-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - May 17, 1942
+# RFC: GAP-56--willow-run-videos - **Willow Run Videos (open-contradictions - December 1942
 
 ## 1. Problem Statement & Context
-)**: **May 17, 1942:** One script claims an early rollout was flatly rejected by Army inspectors after documenting **1,847 separate defects** [22-24].
+)**: **December 1942:** Other narratives describe late 1942 rollouts as rattling, crooked mechanical failures requiring extensive rework [27].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-66-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-66-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+  > 
 - **rfc-gap-55-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-44-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-44-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
-  > 
-- **rfc-gap-117-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-117-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-119-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-119-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

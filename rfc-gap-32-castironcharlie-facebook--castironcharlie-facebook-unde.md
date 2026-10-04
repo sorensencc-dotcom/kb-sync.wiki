@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
-category: research
-topic: rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-unde
-gap_id: GAP-32--castironcharlie-facebook
-status: draft
-created_at: 2026-09-26T13:30:56.454Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-unde"
+gap_id: "GAP-32--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-03T10:39:52.963Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-33-castironcharlie-facebook--castironcharlie-facebook-unde.md","trm-research-gaps.md"]
 ---
 
-# RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Source Deficit
+# RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Source Deficit:** Historical reviews note that **how the catalog came into Sorensen's possession remains completely undocumented**, rendering assertions about its practical e
+)**: **The Claim:** 1942 national press profiles (*Fortune*, *Newsweek*) portrayed Willow Run as an extension of Sorensen's individual industrial genius [17].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-65-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  >
+- **rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-55-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-33-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-33-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

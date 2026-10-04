@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - October 1, 1942"
+title: "RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - Primary Context"
 category: "research"
 topic: "rfc-gap-57-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-57--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:40:32.109Z"
+created_at: "2026-10-03T10:24:49.793Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-70-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-29-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - October 1, 1942
+# RFC: GAP-57--willow-run-videos - **Willow Run Videos (open-contradictions - Primary Context
 
 ## 1. Problem Statement & Context
-)**: **October 1, 1942:** Multiple sources cite October 1, 1942, as the official public rollout of the flight-ready *Spirit of Ypsilanti* [22, 25-27].
+)**: **Primary Context:** Plant construction logs record that the May 17 rollout was an educational mockup and hard-die testbed built to analyze stamping variations, whereas October 1 m
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-70-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-70-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
-  > 
 - **rfc-gap-56-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-45-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-45-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-67-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+  > 
+- **rfc-gap-29-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-29-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

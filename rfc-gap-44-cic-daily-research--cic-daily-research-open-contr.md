@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-44--cic-daily-research - **CIC - Daily Research (open-contradictions - The Contradiction
-category: research
-topic: rfc-gap-44-cic-daily-research--cic-daily-research-open-contr
-gap_id: GAP-44--cic-daily-research
-status: draft
-created_at: 2026-09-19T20:33:27.552Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-44--cic-daily-research - **CIC - Daily Research (open-contradictions - The Contradiction"
+category: "research"
+topic: "rfc-gap-44-cic-daily-research--cic-daily-research-open-contr"
+gap_id: "GAP-44--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:19:08.382Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-04--cast-iron-charlie-research-lo.md","trm-research-gaps.md","wiki/research/rfc-gap-04--cic-reddit-open-contradiction.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-44-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-77-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-01-cic-daily-research--cic-daily-research-open-contr.md"]
 ---
 
 # RFC: GAP-44--cic-daily-research - **CIC - Daily Research (open-contradictions - The Contradiction
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** Secondary biographies cite conflicting arrival years: **1883** (making him two years old) in publisher author bios [1-3], **1885** (age four) in BFRC Accessi
+)**: **The Contradiction:** Secondary biographies, publisher author notes, and web entries cite conflicting arrival years: **1883** (making him two years old) in publisher biographical
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-04--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-04--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  >
-- **rfc-gap-04--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-04--cic-reddit-open-contradiction.md`) [vector_only]:
-  > --- title: RFC: GAP-04 - **CIC-Reddit open-contradictions** category: research topic: rfc-gap-04--cic-reddit-open-contradiction gap_id: GAP-04 status: draft created_at: 2026-09-05T03:17:52.704Z expansion_method: heuristic retrieval_mode: hybrid-rrf a
+- **rfc-gap-44-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-44-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-77-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-77-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-01-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-01-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

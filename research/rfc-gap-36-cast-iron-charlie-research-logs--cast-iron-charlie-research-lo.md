@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-36--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 3. Contested Mass Production Pedigree & Taylorism)**
-category: research
-topic: rfc-gap-36-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
-gap_id: GAP-36--cast-iron-charlie-research-logs
-status: draft
-created_at: 2026-09-23T12:18:38.851Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-36--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Unretrieved Marriage & Press Records)**"
+category: "research"
+topic: "rfc-gap-36-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
+gap_id: "GAP-36--cast-iron-charlie-research-logs"
+status: "draft"
+created_at: "2026-09-30T10:31:05.591Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-50-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-52-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-33-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-44-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-106-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-36--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 3. Contested Mass Production Pedigree & Taylorism)**
+# RFC: GAP-36--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Unretrieved Marriage & Press Records)**
 
 ## 1. Problem Statement & Context
-**3. Contested Mass Production Pedigree & Taylorism**
+**Unretrieved Marriage & Press Records**: Sorensen married **Edith Thompson Montgomery** on **January 16, 1960**, in Palm Beach, Florida [5, 7]. While confirmed by newspaper weddin
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-50-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-50-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-52-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-52-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  >
-- **rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll** (`wiki/research/rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll.md`) [vector_only]:
-  > --- title: RFC: GAP-32--castironcharlie-facebook - **CastIronCharlie-Facebook follow-up - 3. San Diego Blueprint Translation & Joint Engineering Logs** category: research topic: rfc-gap-32-castironcharlie-facebook--castironcharlie-facebook-foll gap_i
+- **rfc-gap-33-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-33-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-44-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-44-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-106-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-106-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
+  > --- title: RFC: GAP-106--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - FOIA Denials vs. Seizure Narrative category: research topic: rfc-gap-106-cast-iron-charlie-research-logs--cast-iron-charlie-research-
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

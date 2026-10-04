@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-22--cic-daily-research - **CIC - Daily Research (adjacent-topics - Commercial Breeding
-category: research
-topic: rfc-gap-22-cic-daily-research--cic-daily-research-adjacent-t
-gap_id: GAP-22--cic-daily-research
-status: draft
-created_at: 2026-09-21T12:37:22.425Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-22--cic-daily-research - **CIC - Daily Research (adjacent-topics - USO Center & Landscape Ruins"
+category: "research"
+topic: "rfc-gap-22-cic-daily-research--cic-daily-research-adjacent-t"
+gap_id: "GAP-22--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:18:49.095Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-38-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-22-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-37-cic-daily-research--cic-daily-research-adjacent-t.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-36-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-09-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t.md"]
 ---
 
-# RFC: GAP-22--cic-daily-research - **CIC - Daily Research (adjacent-topics - Commercial Breeding
+# RFC: GAP-22--cic-daily-research - **CIC - Daily Research (adjacent-topics - USO Center & Landscape Ruins
 
 ## 1. Problem Statement & Context
-)**: **Commercial Breeding:** Impressed by Perry’s organized pig-breeding operation during a June 2, 1933 visit [34, 35], Sorensen established a commercial Hampshire pig breeding progra
+)**: **USO Center & Landscape Ruins:** The estate served as a WWII USO servicemen's clubhouse ("Sorensen Recreation Center") before burning down in July 1984 [18, 22-24]. The physical s
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-38-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-38-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
-- **rfc-gap-22-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-22-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
-- **rfc-gap-37-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-37-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
+- **rfc-gap-36-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-36-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
+- **rfc-gap-09-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-09-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
+- **rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-21-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -4,7 +4,7 @@ category: "research"
 topic: "rfc-gap-13-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as"
 gap_id: "GAP-13--cic-cuban-seizures-retired-assets"
 status: "draft"
-created_at: "2026-09-27T12:14:54.805Z"
+created_at: "2026-10-03T10:50:19.722Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []

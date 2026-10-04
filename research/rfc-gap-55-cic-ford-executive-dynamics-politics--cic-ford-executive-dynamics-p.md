@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-55--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Autocratic Depiction"
+title: "RFC: GAP-55--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Paternalistic Counter-Accounts"
 category: "research"
 topic: "rfc-gap-55-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p"
 gap_id: "GAP-55--cic-ford-executive-dynamics-politics"
 status: "draft"
-created_at: "2026-09-27T12:45:56.503Z"
+created_at: "2026-10-03T11:26:08.175Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-57-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-10.md","wiki/research/rfc-gap-44-cic-kb--cic-kb-under-sourced-clara-fo.md"]
+citations: ["wiki/research/rfc-gap-66-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-58-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md","wiki/research/rfc-gap-122-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
 ---
 
-# RFC: GAP-55--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - The Autocratic Depiction
+# RFC: GAP-55--cic-ford-executive-dynamics-politics - **CIC - Ford Executive Dynamics & Politics (open-contradictions - Paternalistic Counter-Accounts
 
 ## 1. Problem Statement & Context
-)**: **The Autocratic Depiction:** Sorensen's memoir, Rev. Samuel Marquis's 1923 book, and NLRB trial records depict Henry Ford as an autocrat whose post-stroke years were marked by jea
+)**: **Paternalistic Counter-Accounts:** Contemporary reviews and Greenfield Village records recall a "kindly Henry Ford" who engaged in personal philanthropies, provided lifetime pensi
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-57-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-57-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
+- **rfc-gap-66-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-66-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-10** (`wiki/research/rfc-gap-10.md`) [lexical_only]:
+- **rfc-gap-58-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-58-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [hybrid]:
   > 
-- **rfc-gap-44-cic-kb--cic-kb-under-sourced-clara-fo** (`wiki/research/rfc-gap-44-cic-kb--cic-kb-under-sourced-clara-fo.md`) [vector_only]:
-  > --- title: RFC: GAP-44--cic-kb - **CIC-KB under-sourced - Clara Ford's 1944 Succession Ultimatum & The Gillespie Gambit** category: research topic: rfc-gap-44-cic-kb--cic-kb-under-sourced-clara-fo gap_id: GAP-44--cic-kb status: draft created_at: 2026
+- **rfc-gap-122-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-122-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
+title: "RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality"
 category: "research"
 topic: "rfc-gap-34-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-34--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:47.093Z"
+created_at: "2026-10-03T10:24:21.031Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-75-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-33-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
+# RFC: GAP-34--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** During a severe wartime aluminum shortage, Ford buyers allegedly scoured the country and secretly purchased **thousands of aluminum coffins intended for the South Am
+)**: **Source Reality:** This sensational anecdote appears in only a single video transcript [10-13], which itself notes that *"no one outside the purchasing department ever knows"* [10
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-55-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-55-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-33-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-33-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-75-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-75-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-23-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-23-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-56-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-56-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -4,22 +4,22 @@ category: "research"
 topic: "rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-37--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:55.969Z"
+created_at: "2026-10-03T11:07:05.033Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-93-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-76-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-38-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-93-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","wiki/research/rfc-gap-76-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
 # RFC: GAP-37--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (under-sourced - Laurence Sheldrick’s Ousting (September 1943)
 
 ## 1. Problem Statement & Context
-)**: **Laurence Sheldrick’s Ousting (September 1943):** The abrupt firing of engineer Laurence Sheldrick relies on Sheldrick's own testimony, in which he concluded second-hand that Henr
+)**: **Laurence Sheldrick’s Ousting (September 1943):** The abrupt firing of chief engineer Laurence Sheldrick relies on Sheldrick's own testimony, in which he concluded second-hand tha
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-37-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
+- **rfc-gap-38-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-38-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 
 - **rfc-gap-93-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-93-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [hybrid]:
   > 

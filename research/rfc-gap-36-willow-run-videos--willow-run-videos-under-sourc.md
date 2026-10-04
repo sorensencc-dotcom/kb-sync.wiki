@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - The Claim"
+title: "RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality"
 category: "research"
 topic: "rfc-gap-36-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-36--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:47.093Z"
+created_at: "2026-10-03T10:24:23.493Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-77-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-35-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - The Claim
+# RFC: GAP-36--willow-run-videos - **Willow Run Videos (under-sourced - Source Reality
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** In April 1941, Henry Ford fiercely resisted unionization, declaring he would rather shut down his factories and hand the keys to the government than sign a UAW contr
+)**: **Source Reality:** This personal drama is single-sourced exclusively to Charles E. Sorensen's 1956 memoir (*My Forty Years with Ford*) [17, 19, 20, 23], recounting a private, firs
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-57-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-35-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-35-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-77-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-77-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-58-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-24-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
-  > 
+- **rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc.md`) [vector_only]:
+  > --- title: RFC: GAP-78--willow-run-videos - **Willow Run Videos under-sourced - Historical Reality category: research topic: rfc-gap-78-willow-run-videos--willow-run-videos-under-sourc gap_id: GAP-78--willow-run-videos status: draft created_at: 2026-
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

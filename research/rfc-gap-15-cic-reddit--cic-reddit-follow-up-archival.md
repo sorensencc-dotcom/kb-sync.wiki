@@ -1,15 +1,14 @@
 ---
-title: RFC: GAP-15--cic-reddit - **CIC-Reddit (follow-up - Archival Repositories & Documents
-category: research
-topic: rfc-gap-15-cic-reddit--cic-reddit-follow-up-archival
-gap_id: GAP-15--cic-reddit
-status: draft
-created_at: 2026-09-25T10:45:03.603Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-15--cic-reddit - **CIC-Reddit (follow-up - Archival Repositories & Documents"
+category: "research"
+topic: "rfc-gap-15-cic-reddit--cic-reddit-follow-up-archival"
+gap_id: "GAP-15--cic-reddit"
+status: "draft"
+created_at: "2026-09-30T10:48:10.064Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-archival.md","wiki/research/rfc-gap-14-cic-reddit--cic-reddit-follow-up-archival.md","wiki/research/rfc-gap-37-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-07-cic-reddit--cic-reddit-follow-up-archival.md","wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-archival.md","wiki/research/rfc-gap-15-cic-reddit--cic-reddit-follow-up-archival.md"]
 ---
 
 # RFC: GAP-15--cic-reddit - **CIC-Reddit (follow-up - Archival Repositories & Documents
@@ -20,12 +19,12 @@ sourceRepository: kb-sync
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-09-cic-reddit--cic-reddit-follow-up-archival** (`wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-archival.md`) [lexical_only]:
-  >
-- **rfc-gap-14-cic-reddit--cic-reddit-follow-up-archival** (`wiki/research/rfc-gap-14-cic-reddit--cic-reddit-follow-up-archival.md`) [vector_only]:
-  > --- title: "RFC: GAP-14--cic-reddit - **CIC-Reddit follow-up - Archival Strategy" category: "research" topic: "rfc-gap-14-cic-reddit--cic-reddit-follow-up-archival" gap_id: "GAP-14--cic-reddit" status: "draft" created_at: "2026-09-24T12:12:51.973Z" e
-- **rfc-gap-37-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-37-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [lexical_only]:
-  >
+- **rfc-gap-07-cic-reddit--cic-reddit-follow-up-archival** (`wiki/research/rfc-gap-07-cic-reddit--cic-reddit-follow-up-archival.md`) [hybrid]:
+  > 
+- **rfc-gap-03-cic-reddit--cic-reddit-follow-up-archival** (`wiki/research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-archival.md`) [lexical_only]:
+  > 
+- **rfc-gap-15-cic-reddit--cic-reddit-follow-up-archival** (`wiki/research/rfc-gap-15-cic-reddit--cic-reddit-follow-up-archival.md`) [vector_only]:
+  > --- title: RFC: GAP-15--cic-reddit - **CIC-Reddit follow-up - Archival Repositories & Documents category: research topic: rfc-gap-15-cic-reddit--cic-reddit-follow-up-archival gap_id: GAP-15--cic-reddit status: draft created_at: 2026-09-25T10:45:03.60
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 5.)**"
+title: "RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction"
 category: "research"
 topic: "rfc-gap-47-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-47--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:51:26.404Z"
+created_at: "2026-10-03T11:32:20.736Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-follow-up.md","wiki/research/rfc-gap-63-cic-kb--cic-kb-open-contradictions-mo.md"]
+citations: ["wiki/research/rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-71-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-50-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - 5.)**
+# RFC: GAP-47--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (open-contradictions - The Contradiction
 
 ## 1. Problem Statement & Context
-5. **"Singular Genius" Assembly Line Attribution**
+)**: **The Contradiction:** Popular historical accounts credit Sorensen as an isolated "singular genius" for moving assembly line breakthroughs, such as reducing chassis rope-pull assem
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-84-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-open-contr.md`) [lexical_only]:
+- **rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-35-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-13-cic-daily-research--cic-daily-research-follow-up** (`wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-follow-up.md`) [vector_only]:
-  > --- title: RFC: GAP-13--cic-daily-research - **CIC - Daily Research follow-up - 5.** category: research topic: rfc-gap-13-cic-daily-research--cic-daily-research-follow-up gap_id: GAP-13--cic-daily-research status: draft created_at: 2026-09-19T20:32:4
-- **rfc-gap-63-cic-kb--cic-kb-open-contradictions-mo** (`wiki/research/rfc-gap-63-cic-kb--cic-kb-open-contradictions-mo.md`) [lexical_only]:
+- **rfc-gap-71-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-71-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
+- **rfc-gap-50-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-50-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

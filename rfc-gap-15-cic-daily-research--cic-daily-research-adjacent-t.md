@@ -1,15 +1,14 @@
 ---
-title: RFC: GAP-15--cic-daily-research - **CIC - Daily Research (adjacent-topics - The High-Value Passenger
-category: research
-topic: rfc-gap-15-cic-daily-research--cic-daily-research-adjacent-t
-gap_id: GAP-15--cic-daily-research
-status: draft
-created_at: 2026-09-21T12:37:13.764Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-15--cic-daily-research - **CIC - Daily Research (adjacent-topics - The High-Value Passenger"
+category: "research"
+topic: "rfc-gap-15-cic-daily-research--cic-daily-research-adjacent-t"
+gap_id: "GAP-15--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:18:43.401Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-15-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-15-cic-daily-research--cic-daily-research-adjacent-t.md"]
 ---
 
 # RFC: GAP-15--cic-daily-research - **CIC - Daily Research (adjacent-topics - The High-Value Passenger
@@ -21,11 +20,11 @@ sourceRepository: kb-sync
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-28-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
+  > 
+- **rfc-gap-03-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
 - **rfc-gap-15-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-15-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
-- **rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [lexical_only]:
-  >
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

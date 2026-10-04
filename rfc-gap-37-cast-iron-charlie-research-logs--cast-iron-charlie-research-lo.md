@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-37--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Invention Myth vs. Collaborative Engineering)**
-category: research
-topic: rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
-gap_id: GAP-37--cast-iron-charlie-research-logs
-status: draft
-created_at: 2026-09-23T12:18:39.039Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-37--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - The Virgin Islands Asset)**"
+category: "research"
+topic: "rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
+gap_id: "GAP-37--cast-iron-charlie-research-logs"
+status: "draft"
+created_at: "2026-09-30T10:31:05.760Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-94-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-51-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-98-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-115-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-37--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Invention Myth vs. Collaborative Engineering)**
+# RFC: GAP-37--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - The Virgin Islands Asset)**
 
 ## 1. Problem Statement & Context
-**Invention Myth vs. Collaborative Engineering**: In *My Forty Years with Ford*, Sorensen claimed he and Charles Lewis single-handedly conceived the moving assembly line during sec
+**The Virgin Islands Asset**: Family memory and reference entries mention a retirement property in the **U.S. Virgin Islands** alongside his Florida residence ("another big secret"
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-94-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-94-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-51-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-51-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
+- **rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-98-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-98-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-115-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-115-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

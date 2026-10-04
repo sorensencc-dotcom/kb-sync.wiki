@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-39--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 5. Studebaker Episode & Unexamined Primary Archives)**
-category: research
-topic: rfc-gap-39-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
-gap_id: GAP-39--cast-iron-charlie-research-logs
-status: draft
-created_at: 2026-09-23T12:18:40.968Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-39--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 3. Contested Mass Production Pedigree & Taylorism)**"
+category: "research"
+topic: "rfc-gap-39-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
+gap_id: "GAP-39--cast-iron-charlie-research-logs"
+status: "draft"
+created_at: "2026-09-30T10:31:07.587Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-57-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-36-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-50-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-52-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-39--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 5. Studebaker Episode & Unexamined Primary Archives)**
+# RFC: GAP-39--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 3. Contested Mass Production Pedigree & Taylorism)**
 
 ## 1. Problem Statement & Context
-**5. Studebaker Episode & Unexamined Primary Archives**
+**3. Contested Mass Production Pedigree & Taylorism**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-57-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-57-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
+- **rfc-gap-36-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-36-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-50-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-50-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-52-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-52-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

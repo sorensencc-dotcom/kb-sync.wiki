@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 4.)**"
+title: "RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-27--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:19.171Z"
+created_at: "2026-10-03T11:31:56.926Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-63-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/2026-09-25/closed-loop-pipeline-adversarial.md"]
+citations: ["wiki/research/rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md","wiki/research/rfc-gap-68-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 4.)**
+# RFC: GAP-27--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-4. **Maritime Architecture & Yacht Provenance**
+)**: **The Claim:** Assertions that King Christian X of Denmark appointed Sorensen a **Knight (1930)** and elevated him to **Commander (1937)** of the Order of the Dannebrog [1, 2].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-27-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-63-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-63-cic-daily-research--cic-daily-research-open-contr.md`) [vector_only]:
-  > --- title: RFC: GAP-63--cic-daily-research - **CIC - Daily Research open-contradictions - 8.** category: research topic: rfc-gap-63-cic-daily-research--cic-daily-research-open-contr gap_id: GAP-63--cic-daily-research status: draft created_at: 2026-09
-- **trm** (`wiki/research/2026-09-25/closed-loop-pipeline-adversarial.md`) [lexical_only]:
+- **rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland** (`wiki/research/rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland.md`) [vector_only]:
+  > --- title: RFC: GAP-80--cic-post-war-willys-overland - **CIC - Post-War & Willys-Overland under-sourced - The Claim category: research topic: rfc-gap-80-cic-post-war-willys-overland--cic-post-war-willys-overland gap_id: GAP-80--cic-post-war-willys-ov
+- **rfc-gap-68-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-68-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

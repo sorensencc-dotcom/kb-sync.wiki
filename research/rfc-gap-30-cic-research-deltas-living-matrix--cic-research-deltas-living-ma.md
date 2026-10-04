@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-30--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic"
+title: "RFC: GAP-30--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status"
 category: "research"
 topic: "rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-30--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:29.725Z"
+created_at: "2026-10-03T11:32:01.844Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-06.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/2026-09-25/rfc-gap-01.md"]
+citations: ["wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-66-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md"]
 ---
 
-# RFC: GAP-30--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - The Topic
+# RFC: GAP-30--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - Evidentiary Status
 
 ## 1. Problem Statement & Context
-)**: **The Topic:** The internal power struggles at Ford during the late 1930s and early 1940s, specifically the rationalist alliance between Edsel Ford and Sorensen versus Harry Bennet
+)**: **Evidentiary Status:** **Un-corroborated.** Secondary business analyses indicate Chairman Ward Canaday forced Sorensen out after Sorensen blocked board initiatives to launch post-
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-06** (`wiki/research/rfc-gap-06.md`) [lexical_only]:
+- **rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-30-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-66-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-66-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
+  > 
+- **rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-46-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

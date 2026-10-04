@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-t"
 gap_id: "GAP-13--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:26:24.120Z"
+created_at: "2026-10-03T10:24:11.081Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-17-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-follow-up-t.md"]
+citations: ["wiki/research/rfc-gap-17-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-follow-up-t.md","wiki/research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-t.md"]
 ---
 
 # RFC: GAP-13--willow-run-videos - **Willow Run Videos (follow-up - Target Collection
 
 ## 1. Problem Statement & Context
-)**: **Target Collection:** **Library of Congress Prints & Photographs Division** & NARA RG 208 press photo cataloging [14, 16].
+)**: **Target Collection:** **Library of Congress Prints & Photographs Division** & NARA RG 208 press photo cataloging [17, 31-33].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
-  > 
 - **rfc-gap-17-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-17-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
   > 
 - **rfc-gap-18-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-18-willow-run-videos--willow-run-videos-follow-up-t.md`) [hybrid]:
+  > 
+- **rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-t** (`wiki/research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-t.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-16-cic-reddit--cic-reddit-follow-up-bfrc-rec"
 gap_id: "GAP-16--cic-reddit"
 status: "draft"
-created_at: "2026-09-27T12:09:38.566Z"
+created_at: "2026-10-03T10:44:52.452Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b.md","wiki/research/rfc-gap-14-cic-reddit--cic-reddit-follow-up-archival.md","wiki/research/rfc-gap-01.md"]
+citations: ["wiki/research/rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b.md","wiki/research/rfc-gap-16-cic-reddit--cic-reddit-follow-up-bfrc-rec.md","wiki/research/rfc-gap-26-cic-reddit--cic-reddit-follow-up-bfrc-rec.md"]
 ---
 
 # RFC: GAP-16--cic-reddit - **CIC-Reddit (follow-up - BFRC Records
 
 ## 1. Problem Statement & Context
-)**: **BFRC Records:** Search boxes outside Accession 65 (Boxes 66–69) for daily QC defect sheets, flight-test rejection tags, and Ford Training Department completion logs [21, 22].
+)**: **BFRC Records:** Search Accession 65 production boxes (Boxes 66–69) for daily QC defect sheets, flight-test rejection tags, and Ford Training Department completion logs [5, 22].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
 - **rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b** (`wiki/research/rfc-gap-19-cic-reddit--cic-reddit-follow-up-search-b.md`) [hybrid]:
   > 
-- **rfc-gap-14-cic-reddit--cic-reddit-follow-up-archival** (`wiki/research/rfc-gap-14-cic-reddit--cic-reddit-follow-up-archival.md`) [hybrid]:
+- **rfc-gap-16-cic-reddit--cic-reddit-follow-up-bfrc-rec** (`wiki/research/rfc-gap-16-cic-reddit--cic-reddit-follow-up-bfrc-rec.md`) [hybrid]:
   > 
-- **rfc-gap-01** (`wiki/research/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-26-cic-reddit--cic-reddit-follow-up-bfrc-rec** (`wiki/research/rfc-gap-26-cic-reddit--cic-reddit-follow-up-bfrc-rec.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

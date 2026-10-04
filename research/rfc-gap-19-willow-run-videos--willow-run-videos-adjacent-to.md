@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-19--willow-run-videos - **Willow Run Videos (adjacent-topics - The Ultimatum"
+title: "RFC: GAP-19--willow-run-videos - **Willow Run Videos (adjacent-topics - The \$105 Million Stock Buyout Bluff"
 category: "research"
 topic: "rfc-gap-19-willow-run-videos--willow-run-videos-adjacent-to"
 gap_id: "GAP-19--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:33.176Z"
+created_at: "2026-10-03T10:24:17.728Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md","docs/kb/notebooklm-sync/operator-rules.md","wiki/research/rfc-gap-04.md"]
+citations: ["wiki/research/rfc-gap-19-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-adjacent-to.md","wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-adjacent-to.md"]
 ---
 
-# RFC: GAP-19--willow-run-videos - **Willow Run Videos (adjacent-topics - The Ultimatum
+# RFC: GAP-19--willow-run-videos - **Willow Run Videos (adjacent-topics - The \$105 Million Stock Buyout Bluff
 
 ## 1. Problem Statement & Context
-)**: **The Ultimatum:** He unexpectedly surrendered overnight and signed the agreement, giving up the absolute power he had wielded for 38 years [2, 4, 5]. He later confessed to Charles
+)**: **The \$105 Million Stock Buyout Bluff:** When the Dodge brothers successfully sued Henry Ford to force dividend payouts rather than factory expansion, an infuriated Ford launched
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-38-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
+- **rfc-gap-19-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-19-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
-- **operator-rules** (`docs/kb/notebooklm-sync/operator-rules.md`) [vector_only]:
-  > --- title: "operator rules" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Operator Rules  This document defines the rules, triggers, and prerequisites for operators managing the NotebookLM synchroniza
-- **rfc-gap-04** (`wiki/research/rfc-gap-04.md`) [lexical_only]:
+- **rfc-gap-47-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-47-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
+  > 
+- **rfc-gap-67-willow-run-videos--willow-run-videos-adjacent-to** (`wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-adjacent-to.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

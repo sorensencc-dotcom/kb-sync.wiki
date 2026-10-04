@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-42--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Biomechanical Trade-off
-category: research
-topic: rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open
-gap_id: GAP-42--castironcharlie-facebook
-status: draft
-created_at: 2026-09-26T13:31:20.673Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-42--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The October 26, 1942 Spoken Exchange"
+category: "research"
+topic: "rfc-gap-42-castironcharlie-facebook--castironcharlie-facebook-open"
+gap_id: "GAP-42--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-03T10:40:04.620Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-adja.md","wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-open.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-43-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-open.md","wiki/research/rfc-gap-67-castironcharlie-facebook--castironcharlie-facebook-open.md"]
 ---
 
-# RFC: GAP-42--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The Biomechanical Trade-off
+# RFC: GAP-42--castironcharlie-facebook - **CastIronCharlie-Facebook (open-contradictions - The October 26, 1942 Spoken Exchange
 
 ## 1. Problem Statement & Context
-)**: **The Biomechanical Trade-off:** Sperry engineers initially hesitated to replace human operators with automated electrical servomechanisms because erratic tracking inputs ("data no
+)**: **The October 26, 1942 Spoken Exchange:** The exact verbal dialogue between Edsel Ford and Charles Sorensen (*"But a lot of people told us it was"*) rests entirely on **Charles Lin
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-54-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  >
-- **rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-adja** (`wiki/research/rfc-gap-24-castironcharlie-facebook--castironcharlie-facebook-adja.md`) [hybrid]:
-  >
-- **rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-52-castironcharlie-facebook--castironcharlie-facebook-open.md`) [lexical_only]:
-  >
+- **rfc-gap-43-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-43-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
+- **rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-56-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
+- **rfc-gap-67-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-67-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

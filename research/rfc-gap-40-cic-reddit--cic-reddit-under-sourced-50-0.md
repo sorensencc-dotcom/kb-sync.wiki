@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-40-cic-reddit--cic-reddit-under-sourced-50-0"
 gap_id: "GAP-40--cic-reddit"
 status: "draft"
-created_at: "2026-10-01T10:51:05.997Z"
+created_at: "2026-10-03T10:45:17.562Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-43-cic-reddit--cic-reddit-under-sourced-50-0.md","wiki/research/rfc-gap-51-cic-reddit--cic-reddit-under-sourced-50-0.md","wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-50-0.md"]
+citations: ["wiki/research/rfc-gap-40-cic-reddit--cic-reddit-under-sourced-50-0.md","wiki/research/rfc-gap-43-cic-reddit--cic-reddit-under-sourced-50-0.md","wiki/research/rfc-gap-51-cic-reddit--cic-reddit-under-sourced-50-0.md"]
 ---
 
 # RFC: GAP-40--cic-reddit - **CIC-Reddit (under-sourced - 50,000 Willow Run School Graduates
@@ -19,11 +19,11 @@ citations: ["wiki/research/rfc-gap-43-cic-reddit--cic-reddit-under-sourced-50-0.
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
+- **rfc-gap-40-cic-reddit--cic-reddit-under-sourced-50-0** (`wiki/research/rfc-gap-40-cic-reddit--cic-reddit-under-sourced-50-0.md`) [hybrid]:
+  > 
 - **rfc-gap-43-cic-reddit--cic-reddit-under-sourced-50-0** (`wiki/research/rfc-gap-43-cic-reddit--cic-reddit-under-sourced-50-0.md`) [hybrid]:
   > 
 - **rfc-gap-51-cic-reddit--cic-reddit-under-sourced-50-0** (`wiki/research/rfc-gap-51-cic-reddit--cic-reddit-under-sourced-50-0.md`) [hybrid]:
-  > 
-- **rfc-gap-45-cic-reddit--cic-reddit-under-sourced-50-0** (`wiki/research/rfc-gap-45-cic-reddit--cic-reddit-under-sourced-50-0.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

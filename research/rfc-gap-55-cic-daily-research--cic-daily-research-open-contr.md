@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-55--cic-daily-research - **CIC - Daily Research (open-contradictions - 5.)**
-category: research
-topic: rfc-gap-55-cic-daily-research--cic-daily-research-open-contr
-gap_id: GAP-55--cic-daily-research
-status: draft
-created_at: 2026-09-19T20:33:47.758Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-55--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution"
+category: "research"
+topic: "rfc-gap-55-cic-daily-research--cic-daily-research-open-contr"
+gap_id: "GAP-55--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:19:12.587Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-04--cic-daily-research-open-contr.md","trm-research-gaps.md","wiki/research/rfc-gap-04--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-88-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-65-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-17-cic-daily-research--cic-daily-research-open-contr.md"]
 ---
 
-# RFC: GAP-55--cic-daily-research - **CIC - Daily Research (open-contradictions - 5.)**
+# RFC: GAP-55--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution
 
 ## 1. Problem Statement & Context
-5. Willow Run Concept Sketch Setting (Coronado Hotel vs. Yacht)
+)**: **The Primary Resolution:** Primary family registries (FamilySearch) and cemetery records verify he passed away on **August 11, 1968**, at the National Naval Medical Center in Beth
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [hybrid]:
-  >
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
-  >
-- **rfc-gap-04--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-04--cast-iron-charlie-research-lo.md`) [vector_only]:
-  > --- title: RFC: GAP-04 - **Cast Iron Charlie - Research Logs open-contradictions** category: research topic: rfc-gap-04--cast-iron-charlie-research-lo gap_id: GAP-04 status: draft created_at: 2026-09-05T03:18:07.627Z expansion_method: heuristic retri
+- **rfc-gap-88-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-88-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-65-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-65-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-17-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-17-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

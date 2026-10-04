@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-43--cic-daily-research - **CIC - Daily Research (open-contradictions - 1.)**
-category: research
-topic: rfc-gap-43-cic-daily-research--cic-daily-research-open-contr
-gap_id: GAP-43--cic-daily-research
-status: draft
-created_at: 2026-09-19T20:33:25.460Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-43--cic-daily-research - **CIC - Daily Research (open-contradictions - Attribution Controversy"
+category: "research"
+topic: "rfc-gap-43-cic-daily-research--cic-daily-research-open-contr"
+gap_id: "GAP-43--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:19:08.382Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-04--cic-daily-research-open-contr.md","trm-research-gaps.md","wiki/research/rfc-gap-01--cic-daily-research-follow-up.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-51-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-open-contr.md"]
 ---
 
-# RFC: GAP-43--cic-daily-research - **CIC - Daily Research (open-contradictions - 1.)**
+# RFC: GAP-43--cic-daily-research - **CIC - Daily Research (open-contradictions - Attribution Controversy
 
 ## 1. Problem Statement & Context
-1. Transatlantic Emigration Year and Age at Arrival
+)**: **Attribution Controversy:** Sorensen’s 1956 memoir (*My Forty Years with Ford*) claims singular conceptual credit for moving work past static workstations [cite: 218, 277]. In con
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [hybrid]:
-  >
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  >
-- **rfc-gap-01--cic-daily-research-follow-up** (`wiki/research/rfc-gap-01--cic-daily-research-follow-up.md`) [lexical_only]:
-  >
+- **rfc-gap-51-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-51-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-84-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-84-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-08-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-08-cic-daily-research--cic-daily-research-open-contr.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

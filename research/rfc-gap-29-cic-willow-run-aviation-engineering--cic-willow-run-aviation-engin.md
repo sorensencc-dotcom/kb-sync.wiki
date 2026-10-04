@@ -4,11 +4,11 @@ category: "research"
 topic: "rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin"
 gap_id: "GAP-29--cic-willow-run-aviation-engineering"
 status: "draft"
-created_at: "2026-09-27T12:31:50.781Z"
+created_at: "2026-10-03T11:06:57.001Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
+citations: ["wiki/research/rfc-gap-29-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md","trm-research-gaps.md","wiki/research/rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md"]
 ---
 
 # RFC: GAP-29--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering (adjacent-topics - Ypsilanti's First Black Alderman
@@ -23,8 +23,8 @@ The following related context nodes were retrieved from the local knowledge base
   > 
 - **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
   > 
-- **rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
-  > --- title: RFC: GAP-31--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering adjacent-topics - Bovine Air Passenger category: research topic: rfc-gap-31-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin gap
+- **rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin** (`wiki/research/rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md`) [vector_only]:
+  > --- title: "RFC: GAP-36--cic-willow-run-aviation-engineering - **CIC - Willow Run & Aviation Engineering under-sourced - A. M. Wibel’s Firing April 1943" category: "research" topic: "rfc-gap-36-cic-willow-run-aviation-engineering--cic-willow-run-avia
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

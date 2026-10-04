@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-44--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Second Marriage Record)**
-category: research
-topic: rfc-gap-44-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
-gap_id: GAP-44--cast-iron-charlie-research-logs
-status: draft
-created_at: 2026-09-22T13:56:03.536Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-44--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 6. Willys-Overland Financial & Payroll Terms)**"
+category: "research"
+topic: "rfc-gap-44-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
+gap_id: "GAP-44--cast-iron-charlie-research-logs"
+status: "draft"
+created_at: "2026-09-30T10:31:07.909Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-105-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-38-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-41-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-12-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-60-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-44--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Second Marriage Record)**
+# RFC: GAP-44--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 6. Willys-Overland Financial & Payroll Terms)**
 
 ## 1. Problem Statement & Context
-**Second Marriage Record**: Sorensen married **Edith Thompson Montgomery** on **January 16, 1960**, in Palm Beach, Florida [2], but an official Florida marriage certificate image/p
+**6. Willys-Overland Financial & Payroll Terms**
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-105-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-105-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-38-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-38-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  >
+- **rfc-gap-41-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-41-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-12-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-12-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-60-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-60-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

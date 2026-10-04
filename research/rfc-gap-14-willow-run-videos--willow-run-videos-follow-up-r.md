@@ -4,26 +4,26 @@ category: "research"
 topic: "rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-r"
 gap_id: "GAP-14--willow-run-videos"
 status: "draft"
-created_at: "2026-10-02T10:26:24.120Z"
+created_at: "2026-10-03T10:24:11.081Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-r.md","wiki/research/rfc-gap-19-willow-run-videos--willow-run-videos-follow-up-r.md","wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-r.md"]
+citations: ["wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-r.md","wiki/research/rfc-gap-19-willow-run-videos--willow-run-videos-follow-up-r.md","wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-r.md"]
 ---
 
 # RFC: GAP-14--willow-run-videos - **Willow Run Videos (follow-up - Research Objective
 
 ## 1. Problem Statement & Context
-)**: **Research Objective:** Trace original press caption sheets for the 1942 Naomi Parker Fraley lathe photograph [14, 16].
+)**: **Research Objective:** Trace original press caption sheets for the 1942 Naomi Parker Fraley lathe photograph [31, 32].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
+- **rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
   > 
 - **rfc-gap-19-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-19-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
   > 
-- **rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
+- **rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-r** (`wiki/research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-r.md`) [hybrid]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

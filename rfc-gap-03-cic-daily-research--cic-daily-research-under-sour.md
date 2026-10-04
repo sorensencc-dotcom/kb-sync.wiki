@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-03--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
-category: research
-topic: rfc-gap-03-cic-daily-research--cic-daily-research-under-sour
-gap_id: GAP-03--cic-daily-research
-status: draft
-created_at: 2026-09-24T11:49:18.862Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-03--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-03-cic-daily-research--cic-daily-research-under-sour"
+gap_id: "GAP-03--cic-daily-research"
+status: "draft"
+created_at: "2026-10-01T10:21:48.500Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-50-cic-daily-research--cic-daily-research-under-sour.md"]
 ---
 
 # RFC: GAP-03--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Claim:** In his 1956 memoir *My Forty Years with Ford*, Charles E. Sorensen asserts that he personally conceived the moving final assembly line during a Sunday trial at Pique
+)**: **The Claim:** In his 1956 memoir *My Forty Years with Ford*, Charles E. Sorensen asserts that he personally conceived and conducted the moving final assembly line during a Sunday
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-03-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
-- **rfc-gap-28-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
-  >
-- **rfc-gap-43-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
-  > --- title: RFC: GAP-43--cic-daily-research - **CIC - Daily Research under-sourced - The Claim category: research topic: rfc-gap-43-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-43--cic-daily-research status: draft created_at: 2026-09-
+- **rfc-gap-28-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **rfc-gap-43-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **rfc-gap-50-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-50-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

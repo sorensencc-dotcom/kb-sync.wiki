@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-40--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Unexamined Primary Archive)**
-category: research
-topic: rfc-gap-40-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
-gap_id: GAP-40--cast-iron-charlie-research-logs
-status: draft
-created_at: 2026-09-23T12:18:41.128Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-40--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Invention Myth vs. Collaborative Engineering)**"
+category: "research"
+topic: "rfc-gap-40-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
+gap_id: "GAP-40--cast-iron-charlie-research-logs"
+status: "draft"
+created_at: "2026-09-30T10:31:07.747Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-63-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-94-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-40--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Unexamined Primary Archive)**
+# RFC: GAP-40--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - Invention Myth vs. Collaborative Engineering)**
 
 ## 1. Problem Statement & Context
-**Unexamined Primary Archive**: Primary validation—auditing Brooks Stevens' personal appointment diaries, meeting notes, and original LCMV sketches from December 1963—remains unexa
+**Invention Myth vs. Collaborative Engineering**: In *My Forty Years with Ford* (1956), Sorensen claimed he and Charles Lewis single-handedly conceived the moving assembly line dur
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-34-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-59-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-63-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-63-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  >
+- **rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-37-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-94-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-94-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-111-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

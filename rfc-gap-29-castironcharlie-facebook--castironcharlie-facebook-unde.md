@@ -1,15 +1,14 @@
 ---
-title: RFC: GAP-29--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
-category: research
-topic: rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde
-gap_id: GAP-29--castironcharlie-facebook
-status: draft
-created_at: 2026-09-26T13:30:50.784Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-29--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde"
+gap_id: "GAP-29--castironcharlie-facebook"
+status: "draft"
+created_at: "2026-10-03T10:39:42.764Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-61-castironcharlie-facebook--castironcharlie-facebook-open.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde.md","wiki/research/rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-unde.md","trm-research-gaps.md"]
 ---
 
 # RFC: GAP-29--castironcharlie-facebook - **CastIronCharlie-Facebook (under-sourced - The Claim
@@ -20,12 +19,12 @@ sourceRepository: kb-sync
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-48-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-39-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
-  >
-- **rfc-gap-61-castironcharlie-facebook--castironcharlie-facebook-open** (`wiki/research/rfc-gap-61-castironcharlie-facebook--castironcharlie-facebook-open.md`) [hybrid]:
-  >
+- **rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-29-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-unde** (`wiki/research/rfc-gap-50-castironcharlie-facebook--castironcharlie-facebook-unde.md`) [hybrid]:
+  > 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

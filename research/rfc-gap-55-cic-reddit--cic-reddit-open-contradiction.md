@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-55--cic-reddit - **CIC-Reddit (open-contradictions - 2. Discrepancies in B-24 Production & Knock-Down Kit Totals)**"
+title: "RFC: GAP-55--cic-reddit - **CIC-Reddit (open-contradictions - Verified Quality Baseline"
 category: "research"
 topic: "rfc-gap-55-cic-reddit--cic-reddit-open-contradiction"
 gap_id: "GAP-55--cic-reddit"
 status: "draft"
-created_at: "2026-09-27T12:09:56.942Z"
+created_at: "2026-10-03T10:45:30.651Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-55-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-76-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-75-cic-reddit--cic-reddit-open-contradiction.md"]
+citations: ["wiki/research/rfc-gap-62-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-74-cic-reddit--cic-reddit-open-contradiction.md","wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-document.md"]
 ---
 
-# RFC: GAP-55--cic-reddit - **CIC-Reddit (open-contradictions - 2. Discrepancies in B-24 Production & Knock-Down Kit Totals)**
+# RFC: GAP-55--cic-reddit - **CIC-Reddit (open-contradictions - Verified Quality Baseline
 
 ## 1. Problem Statement & Context
-**2. Discrepancies in B-24 Production & Knock-Down Kit Totals** Production statistics vary across sources depending on whether completed aircraft are counted alongside subassembly
+)**: **Verified Quality Baseline:** The documented early quality baseline comes from **Charles Lindbergh’s May 1942 inspection at Douglas in Tulsa**, where Douglas inspectors flagged "h
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-55-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-55-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-62-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-62-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-76-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-76-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
+- **rfc-gap-74-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-74-cic-reddit--cic-reddit-open-contradiction.md`) [hybrid]:
   > 
-- **rfc-gap-75-cic-reddit--cic-reddit-open-contradiction** (`wiki/research/rfc-gap-75-cic-reddit--cic-reddit-open-contradiction.md`) [vector_only]:
-  > --- title: RFC: GAP-75--cic-reddit - **CIC-Reddit open-contradictions - 5. Discrepancies in B-24 Output Totals** category: research topic: rfc-gap-75-cic-reddit--cic-reddit-open-contradiction gap_id: GAP-75--cic-reddit status: draft created_at: 2026-
+- **rfc-gap-09-cic-reddit--cic-reddit-follow-up-document** (`wiki/research/rfc-gap-09-cic-reddit--cic-reddit-follow-up-document.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

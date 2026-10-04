@@ -1,29 +1,29 @@
 ---
-title: "RFC: GAP-39--willow-run-videos - **Willow Run Videos (under-sourced - Historical Reality"
+title: "RFC: GAP-39--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion"
 category: "research"
 topic: "rfc-gap-39-willow-run-videos--willow-run-videos-under-sourc"
 gap_id: "GAP-39--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:39:47.340Z"
+created_at: "2026-10-03T10:24:23.711Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-27-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-60-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-37-willow-run-videos--willow-run-videos-under-sourc.md"]
+citations: ["wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-28-willow-run-videos--willow-run-videos-under-sourc.md","wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc.md"]
 ---
 
-# RFC: GAP-39--willow-run-videos - **Willow Run Videos (under-sourced - Historical Reality
+# RFC: GAP-39--willow-run-videos - **Willow Run Videos (under-sourced - The Assertion
 
 ## 1. Problem Statement & Context
-)**: **Historical Reality:** This claim is single-sourced to one video transcript [23, 25]. Historical photo archives place Naomi Parker Fraley's lathe photograph at **Alameda Naval Air
+)**: **The Assertion:** When the first B-24 rolled off the assembly line on May 17, 1942, military inspectors allegedly rejected the aircraft after documenting **exactly 1,847 separate
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-27-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-27-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-38-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-60-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-60-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
+- **rfc-gap-28-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-28-willow-run-videos--willow-run-videos-under-sourc.md`) [hybrid]:
   > 
-- **rfc-gap-37-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-37-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
+- **rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc** (`wiki/research/rfc-gap-61-willow-run-videos--willow-run-videos-under-sourc.md`) [lexical_only]:
   > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis

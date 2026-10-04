@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-35--cic-daily-research - **CIC - Daily Research (under-sourced - The Under-Corroborated Status
-category: research
-topic: rfc-gap-35-cic-daily-research--cic-daily-research-under-sour
-gap_id: GAP-35--cic-daily-research
-status: draft
-created_at: 2026-09-21T12:37:33.935Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-35--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-35-cic-daily-research--cic-daily-research-under-sour"
+gap_id: "GAP-35--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:19:02.514Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-78-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-53-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-10-cic-daily-research--cic-daily-research-under-sour.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-77-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-34-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-09-cic-daily-research--cic-daily-research-under-sour.md"]
 ---
 
-# RFC: GAP-35--cic-daily-research - **CIC - Daily Research (under-sourced - The Under-Corroborated Status
+# RFC: GAP-35--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Under-Corroborated Status:** **No Foreign Claims Settlement Commission (FCSC) claims are registered directly under the personal name *"Charles E. Sorensen"*** [9, 24, 26]. Be
+)**: **The Claim:** Family research logs and legal recovery treatments assert that Charles E. Sorensen personally owned extensive agricultural estates (*fincas*) in pre-revolutionary Cu
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-78-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-78-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
-- **rfc-gap-53-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-53-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
-- **rfc-gap-10-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-10-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
+- **rfc-gap-77-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-77-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **rfc-gap-34-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-34-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **rfc-gap-09-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-09-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

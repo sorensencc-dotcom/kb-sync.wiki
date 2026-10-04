@@ -1,33 +1,47 @@
 ---
-title: "RFC: GAP-22--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 2.)**"
+title: "RFC: GAP-22--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets"
 category: "research"
 topic: "rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-22--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:03.221Z"
+created_at: "2026-10-03T11:31:48.007Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
-ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-32-cic-kb--cic-kb-adjacent-topics-brooks.md","trm-research-gaps.md","wiki/research/2026-09-25/rfc-gap-01.md"]
+ast_grounded_symbols: ["scripts/notebooklm/ingest-notebooklm.sh"]
+citations: ["wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-16-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-04-dodge-brothers-vs-henry-ford-g.md"]
 ---
 
-# RFC: GAP-22--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 2.)**
+# RFC: GAP-22--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - Unexplored Facets
 
 ## 1. Problem Statement & Context
-2. **Industrial Material Science & Composite Bodies ("Soybean Car" to Studebaker LCMV)**
+)**: **Unexplored Facets:** The rationalist alliance between Edsel Ford and Sorensen versus **Harry Bennett’s Service Department surveillance network** and Harry Hanson tax avoidance ro
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-32-cic-kb--cic-kb-adjacent-topics-brooks** (`wiki/research/rfc-gap-32-cic-kb--cic-kb-adjacent-topics-brooks.md`) [lexical_only]:
+- **rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-22-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
-  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-16-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-16-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
+- **rfc-gap-04-dodge-brothers-vs-henry-ford-g** (`wiki/research/rfc-gap-04-dodge-brothers-vs-henry-ford-g.md`) [vector_only]:
+  > --- title: "RFC: GAP-04 - Dodge brothers vs Henry Ford governance and profit reinvestment" category: "research" topic: "rfc-gap-04-dodge-brothers-vs-henry-ford-g" gap_id: "GAP-04" status: "draft" created_at: "2026-08-23T01:58:16.715Z" citations: "doc
 
 ### 3. AST Call-Graph & Blast Radius Analysis
-*No static call-graph symbols detected in target codebase for this item.*
+
+Static analysis computed via Graft symbol indexing:
+
+#### Symbol: `scripts/notebooklm/ingest-notebooklm.sh`
+
+* **Callees**: `[graft] tokens saved ≈ 6,476 (99%) — this output ≈ 83 tok vs reading the 1 file(s) it covers whole ≈ 6,559 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".`, `calls ← loadModelSelection (scripts/run-closed-loop-research-v2.mjs:L88-L115) [depth 1]`, `calls ← run (scripts/run-closed-loop-research-v2.mjs:L129-L592) [depth 1]`, `calls ← run-closed-loop-research-v2.mjs (scripts/run-closed-loop-research-v2.mjs:L1-L600) [depth 2]`
+
+```text
+[graft] tokens saved ≈ 6,476 (99%) — this output ≈ 83 tok vs reading the 1 file(s) it covers whole ≈ 6,559 tok (estimate). At the end of your reply, tell the user the total graft tokens saved this turn — sum each such line across your graft calls — e.g. "🌱 graft saved ~N tokens this turn".
+
+sh · function · scripts/run-closed-loop-research-v2.mjs:L74-L77
+  calls ← loadModelSelection (scripts/run-closed-loop-research-v2.mjs:L88-L115) [depth 1]
+  calls ← run (scripts/run-closed-loop-research-v2.mj
+```
+
 
 ## 4. Proposed Resolution & Protocol Decision
 - Specify clear interface contracts and execution requirements addressing this gap.

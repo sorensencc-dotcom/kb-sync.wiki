@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-29--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 5.)**"
+title: "RFC: GAP-29--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim"
 category: "research"
 topic: "rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma"
 gap_id: "GAP-29--cic-research-deltas-living-matrix"
 status: "draft"
-created_at: "2026-09-27T12:50:27.929Z"
+created_at: "2026-10-03T11:32:01.844Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/2026-09-25/rfc-gap-01.md","wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-follow-up.md","wiki/research/rfc-gap-92-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md"]
+citations: ["wiki/research/rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md","wiki/research/rfc-gap-23-cic-reddit--cic-reddit-under-sourced-the.md"]
 ---
 
-# RFC: GAP-29--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (adjacent-topics - 5.)**
+# RFC: GAP-29--cic-research-deltas-living-matrix - **CIC - Research Deltas & Living Matrix (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-5. **Ford Executive Politics, Internal Surveillance & Harry Bennett**
+)**: **The Claim:** Sorensen’s memoir asserts that he voluntarily relinquished the role of CEO at Willys-Overland to become Vice Chairman after pivoting the company toward the Utility L
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **trm** (`wiki/research/2026-09-25/rfc-gap-01.md`) [lexical_only]:
+- **rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-29-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [hybrid]:
   > 
-- **rfc-gap-13-cic-daily-research--cic-daily-research-follow-up** (`wiki/research/rfc-gap-13-cic-daily-research--cic-daily-research-follow-up.md`) [vector_only]:
-  > --- title: RFC: GAP-13--cic-daily-research - **CIC - Daily Research follow-up - 5.** category: research topic: rfc-gap-13-cic-daily-research--cic-daily-research-follow-up gap_id: GAP-13--cic-daily-research status: draft created_at: 2026-09-19T20:32:4
-- **rfc-gap-92-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p** (`wiki/research/rfc-gap-92-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md`) [lexical_only]:
+- **rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma** (`wiki/research/rfc-gap-45-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md`) [lexical_only]:
   > 
+- **rfc-gap-23-cic-reddit--cic-reddit-under-sourced-the** (`wiki/research/rfc-gap-23-cic-reddit--cic-reddit-under-sourced-the.md`) [vector_only]:
+  > --- title: RFC: GAP-23--cic-reddit - **CIC-Reddit under-sourced - The Claim category: research topic: rfc-gap-23-cic-reddit--cic-reddit-under-sourced-the gap_id: GAP-23--cic-reddit status: draft created_at: 2026-09-20T11:05:48.228Z expansion_method:
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

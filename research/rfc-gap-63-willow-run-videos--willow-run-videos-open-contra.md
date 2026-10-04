@@ -1,30 +1,30 @@
 ---
-title: "RFC: GAP-63--willow-run-videos - **Willow Run Videos (open-contradictions - Floor Contemporaries"
+title: "RFC: GAP-63--willow-run-videos - **Willow Run Videos (open-contradictions - Rivet Counts"
 category: "research"
 topic: "rfc-gap-63-willow-run-videos--willow-run-videos-open-contra"
 gap_id: "GAP-63--willow-run-videos"
 status: "draft"
-created_at: "2026-09-27T11:40:35.023Z"
+created_at: "2026-10-03T10:24:56.079Z"
 expansion_method: "heuristic"
 retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-62-willow-run-videos--willow-run-videos-open-contra.md"]
+citations: ["wiki/research/rfc-gap-106-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-74-willow-run-videos--willow-run-videos-open-contra.md","wiki/research/rfc-gap-80-willow-run-videos--willow-run-videos-open-contra.md"]
 ---
 
-# RFC: GAP-63--willow-run-videos - **Willow Run Videos (open-contradictions - Floor Contemporaries
+# RFC: GAP-63--willow-run-videos - **Willow Run Videos (open-contradictions - Rivet Counts
 
 ## 1. Problem Statement & Context
-)**: **Floor Contemporaries:** Oral histories from shop-floor contemporaries (William "Pa" Klann and Clarence Avery) state Sorensen was confined to foundry core work, did not participat
+)**: **Rivet Counts:** Figures vary from **360,000 rivets** [42] to **550,000 rivets** [49], **700,000 rivets** [47], and **1.25 million rivets** [43, 51].
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-67-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-67-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-106-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-106-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
   > 
-- **rfc-gap-51-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-51-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
+- **rfc-gap-74-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-74-willow-run-videos--willow-run-videos-open-contra.md`) [lexical_only]:
   > 
-- **rfc-gap-62-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-62-willow-run-videos--willow-run-videos-open-contra.md`) [hybrid]:
-  > 
+- **rfc-gap-80-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-80-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
+  > --- title: RFC: GAP-80--willow-run-videos - **Willow Run Videos open-contradictions - Rivet Counts category: research topic: rfc-gap-80-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-80--willow-run-videos status: draft created_at: 2026-
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

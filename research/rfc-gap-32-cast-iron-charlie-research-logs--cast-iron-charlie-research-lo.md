@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-32--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 1. Biographical Discrepancies & Date Conflicts)**
-category: research
-topic: rfc-gap-32-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo
-gap_id: GAP-32--cast-iron-charlie-research-logs
-status: draft
-created_at: 2026-09-23T12:18:32.061Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-32--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Contested Death Date"
+category: "research"
+topic: "rfc-gap-32-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo"
+gap_id: "GAP-32--cast-iron-charlie-research-logs"
+status: "draft"
+created_at: "2026-09-30T10:31:01.743Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-01-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-04--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-41-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-21-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-29-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md","wiki/research/rfc-gap-84-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
 ---
 
-# RFC: GAP-32--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (open-contradictions - 1. Biographical Discrepancies & Date Conflicts)**
+# RFC: GAP-32--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs (under-sourced - Contested Death Date
 
 ## 1. Problem Statement & Context
-**1. Biographical Discrepancies & Date Conflicts**
+)**: **Contested Death Date:** Published secondary biographies list August 28, 1968, while cemetery/genealogy records list August 11, 1968, and *The New York Times* obituary establishes
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-01-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-01-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
-  >
-- **rfc-gap-04--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-04--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  >
-- **rfc-gap-41-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-41-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [vector_only]:
-  > --- title: "RFC: GAP-41--cast-iron-charlie-research-logs - **Cast Iron Charlie - Research Logs open-contradictions - 1. Biographical & Personal Contradictions**" category: "research" topic: "rfc-gap-41-cast-iron-charlie-research-logs--cast-iron-charl
+- **rfc-gap-21-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-21-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-29-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-29-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
+- **rfc-gap-84-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-84-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

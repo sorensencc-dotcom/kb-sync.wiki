@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-24--cic-daily-research - **CIC - Daily Research (adjacent-topics - Late-Life Innovation
-category: research
-topic: rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t
-gap_id: GAP-24--cic-daily-research
-status: draft
-created_at: 2026-09-21T12:37:22.453Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-24--cic-daily-research - **CIC - Daily Research (adjacent-topics - The Champion Boar"
+category: "research"
+topic: "rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t"
+gap_id: "GAP-24--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:18:49.095Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-39-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-11-cic-daily-research--cic-daily-research-adjacent-t.md","wiki/research/rfc-gap-23-cic-daily-research--cic-daily-research-adjacent-t.md"]
 ---
 
-# RFC: GAP-24--cic-daily-research - **CIC - Daily Research (adjacent-topics - Late-Life Innovation
+# RFC: GAP-24--cic-daily-research - **CIC - Daily Research (adjacent-topics - The Champion Boar
 
 ## 1. Problem Statement & Context
-)**: **Late-Life Innovation:** In December 1963, at age 82, Sorensen met with industrial designer Brooks Stevens in Florida following Studebaker's decision to close its South Bend plant
+)**: **The Champion Boar:** Sorensen acquired a legendary boar named **"High Roarer,"** whose offspring won top honors across national show rings and commanded up to **\$2,500 each** fo
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-41-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
-- **rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-24-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
-  >
-- **rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo** (`wiki/research/rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md`) [lexical_only]:
-  >
+- **rfc-gap-39-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-39-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
+- **rfc-gap-11-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-11-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
+- **rfc-gap-23-cic-daily-research--cic-daily-research-adjacent-t** (`wiki/research/rfc-gap-23-cic-daily-research--cic-daily-research-adjacent-t.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-45--cic-daily-research - **CIC - Daily Research (open-contradictions - The Resolution in Dictation
-category: research
-topic: rfc-gap-45-cic-daily-research--cic-daily-research-open-contr
-gap_id: GAP-45--cic-daily-research
-status: draft
-created_at: 2026-09-19T20:33:29.506Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-45--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution"
+category: "research"
+topic: "rfc-gap-45-cic-daily-research--cic-daily-research-open-contr"
+gap_id: "GAP-45--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:19:08.382Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-04--cic-daily-research-open-contr.md","docs/kb/notebooklm-sync/error-boundaries.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-78-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-open-contr.md"]
 ---
 
-# RFC: GAP-45--cic-daily-research - **CIC - Daily Research (open-contradictions - The Resolution in Dictation
+# RFC: GAP-45--cic-daily-research - **CIC - Daily Research (open-contradictions - The Primary Resolution
 
 ## 1. Problem Statement & Context
-)**: **The Resolution in Dictation:** In his raw Accession 65 oral history dictation, Sorensen clarifies the sequence: his father, Søren, emigrated alone in **1883**, and sent for the f
+)**: **The Primary Resolution:** In his raw Accession 65 oral history dictation and memoir, Sorensen clarifies the exact sequence: his father, Søren, emigrated alone in **1883**, leavin
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  >
-- **rfc-gap-04--cic-daily-research-open-contr** (`wiki/research/rfc-gap-04--cic-daily-research-open-contr.md`) [lexical_only]:
-  >
-- **error-boundaries** (`docs/kb/notebooklm-sync/error-boundaries.md`) [vector_only]:
-  > --- title: "error boundaries" category: "master-kb" tags: "notebooklm-sync" status: "active" ---  # NotebookLM Sync Pipeline: Error Boundaries  This document defines handling rules and troubleshooting guides for potential failures in the synchronizat
+- **rfc-gap-45-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-45-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-78-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-78-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-02-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-02-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

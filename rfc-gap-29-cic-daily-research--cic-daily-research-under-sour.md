@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-29--cic-daily-research - **CIC - Daily Research (under-sourced - The Contradiction
-category: research
-topic: rfc-gap-29-cic-daily-research--cic-daily-research-under-sour
-gap_id: GAP-29--cic-daily-research
-status: draft
-created_at: 2026-09-21T12:37:29.090Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-29--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim"
+category: "research"
+topic: "rfc-gap-29-cic-daily-research--cic-daily-research-under-sour"
+gap_id: "GAP-29--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:18:54.621Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["wiki/research/rfc-gap-44-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-69-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-under-sour.md","wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md"]
 ---
 
-# RFC: GAP-29--cic-daily-research - **CIC - Daily Research (under-sourced - The Contradiction
+# RFC: GAP-29--cic-daily-research - **CIC - Daily Research (under-sourced - The Claim
 
 ## 1. Problem Statement & Context
-)**: **The Contradiction:** This claim of singular conceptual credit is single-sourced to Sorensen's published autobiography [4-6]. Floor-level contemporaries—including motor assembly s
+)**: **The Claim:** In his 1956 memoir *My Forty Years with Ford*, Charles E. Sorensen asserts that he personally conceived and conducted the moving final assembly line during a Sunday
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **rfc-gap-44-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-44-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
-- **rfc-gap-69-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-69-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
-  >
-- **rfc-gap-76-willow-run-videos--willow-run-videos-open-contra** (`wiki/research/rfc-gap-76-willow-run-videos--willow-run-videos-open-contra.md`) [vector_only]:
-  > --- title: RFC: GAP-76--willow-run-videos - **Willow Run Videos open-contradictions - The Contradiction category: research topic: rfc-gap-76-willow-run-videos--willow-run-videos-open-contra gap_id: GAP-76--willow-run-videos status: draft created_at:
+- **rfc-gap-03-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-03-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **rfc-gap-28-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-28-cic-daily-research--cic-daily-research-under-sour.md`) [hybrid]:
+  > 
+- **rfc-gap-43-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-43-cic-daily-research--cic-daily-research-under-sour.md`) [vector_only]:
+  > --- title: RFC: GAP-43--cic-daily-research - **CIC - Daily Research under-sourced - The Claim category: research topic: rfc-gap-43-cic-daily-research--cic-daily-research-under-sour gap_id: GAP-43--cic-daily-research status: draft created_at: 2026-09-
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*

@@ -1,31 +1,30 @@
 ---
-title: RFC: GAP-51--cic-daily-research - **CIC - Daily Research (open-contradictions - Attribution Controversy
-category: research
-topic: rfc-gap-51-cic-daily-research--cic-daily-research-open-contr
-gap_id: GAP-51--cic-daily-research
-status: draft
-created_at: 2026-09-19T20:33:39.571Z
-expansion_method: heuristic
-retrieval_mode: hybrid-rrf
+title: "RFC: GAP-51--cic-daily-research - **CIC - Daily Research (open-contradictions - The Resolution"
+category: "research"
+topic: "rfc-gap-51-cic-daily-research--cic-daily-research-open-contr"
+gap_id: "GAP-51--cic-daily-research"
+status: "draft"
+created_at: "2026-10-03T10:19:08.748Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
 ast_grounded_symbols: []
-citations: ["trm-research-gaps.md","wiki/research/rfc-gap-07-ford-5-day-wage-increase-impac.md","wiki/research/rfc-gap-01--willow-run-videos-follow-up.md"]
-sourceRepository: kb-sync
+citations: ["wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-10-cic-daily-research--cic-daily-research-open-contr.md","wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-under-sour.md"]
 ---
 
-# RFC: GAP-51--cic-daily-research - **CIC - Daily Research (open-contradictions - Attribution Controversy
+# RFC: GAP-51--cic-daily-research - **CIC - Daily Research (open-contradictions - The Resolution
 
 ## 1. Problem Statement & Context
-)**: **Attribution Controversy:** Sorensen’s 1956 memoir (*My Forty Years with Ford*) claims singular conceptual credit [16-18]. However, floor-level contemporaries—including motor asse
+)**: **The Resolution:** Dave Cole's archival audit in *Who Designed the Ford V-8 Engine?* confirmed that **no internal Ford ledger, drawing-board signature, or payroll entry exists in
 
 ## 2. Evidence Grounding & Cache Findings
 The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
 
-- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [hybrid]:
-  >
-- **rfc-gap-07-ford-5-day-wage-increase-impac** (`wiki/research/rfc-gap-07-ford-5-day-wage-increase-impac.md`) [lexical_only]:
-  >
-- **rfc-gap-01--willow-run-videos-follow-up** (`wiki/research/rfc-gap-01--willow-run-videos-follow-up.md`) [vector_only]:
-  > --- title: RFC: GAP-01 - **Willow Run Videos follow-up** category: research topic: rfc-gap-01--willow-run-videos-follow-up gap_id: GAP-01 status: draft created_at: 2026-09-05T03:18:10.094Z expansion_method: heuristic retrieval_mode: hybrid-rrf ast_gr
+- **rfc-gap-54-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-54-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-10-cic-daily-research--cic-daily-research-open-contr** (`wiki/research/rfc-gap-10-cic-daily-research--cic-daily-research-open-contr.md`) [hybrid]:
+  > 
+- **rfc-gap-41-cic-daily-research--cic-daily-research-under-sour** (`wiki/research/rfc-gap-41-cic-daily-research--cic-daily-research-under-sour.md`) [lexical_only]:
+  > 
 
 ### 3. AST Call-Graph & Blast Radius Analysis
 *No static call-graph symbols detected in target codebase for this item.*
