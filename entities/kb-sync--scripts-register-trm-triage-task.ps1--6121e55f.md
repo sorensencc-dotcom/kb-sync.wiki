@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-register-trm-triage-task.ps1--6121e55f
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 2e7450dea3fb3b4d2629f5b0278ca44e28aae9788e5a9169fd6a81fd88834d96
-sha256: b0e0eb94b8c819b8fc3525845ac624d3308065f0dcdecff3cf12a3877d515d72
-lastCommit: 2026-09-29T21:14:24-04:00
-summary: Metadata inventory for scripts/register-trm-triage-task.ps1 in kb-sync (98 lines).
+inputHash: fc95b4d4e768ffde34ace054539edc9e1410af951f838e089235e0d8f8cd2f3f
+sha256: ca7ab1b16f34e35da5550416129d0e171d00fc2e3660b98c40a08498b4e0bfba
+lastCommit: 2026-10-17T12:50:31-04:00
+summary: Metadata inventory for scripts/register-trm-triage-task.ps1 in kb-sync (103 lines).
 ---
 
 # register-trm-triage-task.ps1
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/register-trm-triage-task.ps1 in kb-sync 
 Metadata inventory for `scripts/register-trm-triage-task.ps1` in **kb-sync**.
 
 - **File Path:** `scripts/register-trm-triage-task.ps1`
-- **Lines of Code:** 98
-- **Last Modified:** `2026-09-29T21:14:24-04:00`
-- **SHA-256:** `b0e0eb94b8c819b8fc3525845ac624d3308065f0dcdecff3cf12a3877d515d72`
+- **Lines of Code:** 103
+- **Last Modified:** `2026-10-17T12:50:31-04:00`
+- **SHA-256:** `ca7ab1b16f34e35da5550416129d0e171d00fc2e3660b98c40a08498b4e0bfba`
 
 ## Source Citations
 - Source: `scripts/register-trm-triage-task.ps1`

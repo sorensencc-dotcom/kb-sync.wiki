@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-setup-master-schedule.ps1--b0307ded
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 324212c4234a2bc8d6a511710b85095b3e16847f3940afe83a3cfad8976bf257
-sha256: 779ac984259c894d1e4d6037d71d7c13f648cc72ee3fa6f9a940e50f1cfdf866
-lastCommit: 2026-09-29T21:14:24-04:00
-summary: Metadata inventory for scripts/setup-master-schedule.ps1 in kb-sync (104 lines).
+inputHash: 523dd65ef9a0adb741b9bdbe6731bbd3690416ff2c715eff6ca59ab1a82eeb2d
+sha256: b170dc70be8716e9377b55d0441ac2b3fac0fd1687d215a1cbfca33135049b4e
+lastCommit: 2026-10-17T12:50:31-04:00
+summary: Metadata inventory for scripts/setup-master-schedule.ps1 in kb-sync (109 lines).
 ---
 
 # setup-master-schedule.ps1
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/setup-master-schedule.ps1 in kb-sync (10
 Metadata inventory for `scripts/setup-master-schedule.ps1` in **kb-sync**.
 
 - **File Path:** `scripts/setup-master-schedule.ps1`
-- **Lines of Code:** 104
-- **Last Modified:** `2026-09-29T21:14:24-04:00`
-- **SHA-256:** `779ac984259c894d1e4d6037d71d7c13f648cc72ee3fa6f9a940e50f1cfdf866`
+- **Lines of Code:** 109
+- **Last Modified:** `2026-10-17T12:50:31-04:00`
+- **SHA-256:** `b170dc70be8716e9377b55d0441ac2b3fac0fd1687d215a1cbfca33135049b4e`
 
 ## Source Citations
 - Source: `scripts/setup-master-schedule.ps1`

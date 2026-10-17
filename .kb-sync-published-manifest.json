@@ -1750,7 +1750,7 @@
       "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "e9b836f802fb79ca0cc49720b3c17227b142c70d6994b696ba1bbfac660a9dfb"
+      "sha256": "ced6b98302b89b6f98aaa99ed03a7ac93391ebff9ac52b4e9be7eb083a50d6ee"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -1810,7 +1810,7 @@
       "sha256": "93647143731010faa4c592a86939036bffb7b5b905e312949c6db0208bfee0f0"
     },
     "entities/kb-sync--scripts-register-trm-triage-task.ps1--6121e55f.md": {
-      "sha256": "c99a1439d9714094369e3cf4eedf679be7eda7951c3de97933c7d1a3decb0c02"
+      "sha256": "d83ee4109266bc5b6fabc97ca4c0b61b77683fcaefb3e281c4508fe1454eb0fa"
     },
     "entities/kb-sync--scripts-run-closed-loop-research-v2.mjs--97f95973.md": {
       "sha256": "1c21cb89cfa7452054f8fd539d451de2440489d6b1f4a8d5c5c457f577c0a9ed"
@@ -1843,7 +1843,7 @@
       "sha256": "d67dcaf9d9130a6f617e7a9b50631a66310165b54b6923f50affdf3403070f4c"
     },
     "entities/kb-sync--scripts-setup-master-schedule.ps1--b0307ded.md": {
-      "sha256": "030b90b39823f6b276683b23f5c2cc5d838c308b4c4e497a9960333e5314d156"
+      "sha256": "bd64b05ca407e17b1ba7da9007dcca8850b102dae3faec627873940ef21be5a7"
     },
     "entities/kb-sync--scripts-setup-scheduled-tasks.ps1--7af351cd.md": {
       "sha256": "b2ae55179e28d97402406d05f1bc80d2fd57d5b872523dd24534c627e89d2cb5"
@@ -2050,7 +2050,7 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "0f183a248ccf0e5adc036cacbb6e6d9901445b06459d2d0e8ba8c3b620a5ee63"
+      "sha256": "652ad57776da2857d8f1383076f6ad87340a8733fd6a48be0da6774e42975cc7"
     },
     "entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
       "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
@@ -3493,7 +3493,7 @@
       "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "e9b836f802fb79ca0cc49720b3c17227b142c70d6994b696ba1bbfac660a9dfb"
+      "sha256": "ced6b98302b89b6f98aaa99ed03a7ac93391ebff9ac52b4e9be7eb083a50d6ee"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -3553,7 +3553,7 @@
       "sha256": "93647143731010faa4c592a86939036bffb7b5b905e312949c6db0208bfee0f0"
     },
     "kb-sync--scripts-register-trm-triage-task.ps1--6121e55f.md": {
-      "sha256": "c99a1439d9714094369e3cf4eedf679be7eda7951c3de97933c7d1a3decb0c02"
+      "sha256": "d83ee4109266bc5b6fabc97ca4c0b61b77683fcaefb3e281c4508fe1454eb0fa"
     },
     "kb-sync--scripts-run-closed-loop-research-v2.mjs--97f95973.md": {
       "sha256": "1c21cb89cfa7452054f8fd539d451de2440489d6b1f4a8d5c5c457f577c0a9ed"
@@ -3586,7 +3586,7 @@
       "sha256": "d67dcaf9d9130a6f617e7a9b50631a66310165b54b6923f50affdf3403070f4c"
     },
     "kb-sync--scripts-setup-master-schedule.ps1--b0307ded.md": {
-      "sha256": "030b90b39823f6b276683b23f5c2cc5d838c308b4c4e497a9960333e5314d156"
+      "sha256": "bd64b05ca407e17b1ba7da9007dcca8850b102dae3faec627873940ef21be5a7"
     },
     "kb-sync--scripts-setup-scheduled-tasks.ps1--7af351cd.md": {
       "sha256": "b2ae55179e28d97402406d05f1bc80d2fd57d5b872523dd24534c627e89d2cb5"
@@ -3793,7 +3793,7 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "0f183a248ccf0e5adc036cacbb6e6d9901445b06459d2d0e8ba8c3b620a5ee63"
+      "sha256": "652ad57776da2857d8f1383076f6ad87340a8733fd6a48be0da6774e42975cc7"
     },
     "kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
       "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
