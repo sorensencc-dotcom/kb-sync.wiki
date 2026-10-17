@@ -8,9 +8,9 @@ entityId: kb-sync--modules-notebooklm-ingest-notebooklm.sh--da452df9
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 15d2600b84945753fb9e45dc296aa9acf202c01e39bb1d55ae12d07a3f73d5f5
-sha256: 9ea3750cbcc17b0911e725eaa7d3017115a7148e48cf4bdb8f1835c31bb5a6fd
-lastCommit: 2026-10-16T09:46:20-04:00
+inputHash: 98502d034b2b0ec30283fb22c9e8357663d7a5fc653bdd174d97e90f964dbdc0
+sha256: 19f010dd16d8f24e8aff9f201a74836952422ba0c64424a954b85a4132bc5e3f
+lastCommit: 2026-10-17T09:30:29-04:00
 summary: Metadata inventory for modules/notebooklm/ingest-notebooklm.sh in kb-sync (727 lines).
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `modules/notebooklm/ingest-notebooklm.sh` in **kb-sync**.
 
 - **File Path:** `modules/notebooklm/ingest-notebooklm.sh`
 - **Lines of Code:** 727
-- **Last Modified:** `2026-10-16T09:46:20-04:00`
-- **SHA-256:** `9ea3750cbcc17b0911e725eaa7d3017115a7148e48cf4bdb8f1835c31bb5a6fd`
+- **Last Modified:** `2026-10-17T09:30:29-04:00`
+- **SHA-256:** `19f010dd16d8f24e8aff9f201a74836952422ba0c64424a954b85a4132bc5e3f`
 
 ## Source Citations
 - Source: `modules/notebooklm/ingest-notebooklm.sh`

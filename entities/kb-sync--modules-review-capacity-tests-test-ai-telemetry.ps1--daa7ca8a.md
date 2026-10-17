@@ -8,8 +8,8 @@ entityId: kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: f34727df14b9c37fd0cf8fc76f1838f6d317d0067d802de67f4268caa186e676
-sha256: 21bb10842b462f7021b2b6c8ee3d7e2939b0e7bb7bb588f29ae332fad66353f2
+inputHash: 1a130961a378d7117925401cfc957c48bb5d6aad4eaac74135a448e506f4d7ec
+sha256: 9f348d00260924eb98a8fcd52f4e864501f5a78d7dbacac465989a0654c643c8
 lastCommit: 2026-08-09T03:53:33-04:00
 summary: Metadata inventory for modules/review-capacity/tests/test-ai-telemetry.ps1 in kb-sync (648 lines).
 ---
@@ -27,7 +27,7 @@ Metadata inventory for `modules/review-capacity/tests/test-ai-telemetry.ps1` in 
 - **File Path:** `modules/review-capacity/tests/test-ai-telemetry.ps1`
 - **Lines of Code:** 648
 - **Last Modified:** `2026-08-09T03:53:33-04:00`
-- **SHA-256:** `21bb10842b462f7021b2b6c8ee3d7e2939b0e7bb7bb588f29ae332fad66353f2`
+- **SHA-256:** `9f348d00260924eb98a8fcd52f4e864501f5a78d7dbacac465989a0654c643c8`
 
 ## Source Citations
 - Source: `modules/review-capacity/tests/test-ai-telemetry.ps1`

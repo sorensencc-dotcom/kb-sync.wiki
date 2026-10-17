@@ -8,8 +8,8 @@ entityId: kb-sync--tests-synthesize-worker-verification.ts--6194af24
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 851cacc768eaed33f9ec4824a16c52389c30d90532037edf33f0f12024980ebd
-sha256: f7b1ebb98230e81ef365f91abe0505b4737c9904ff0b8b264da6aac92b86d5c3
+inputHash: d841ec0e4f287ee7dd0b7a0d0fd4ba069a8e77cd669c1abb33cd8a045ce2f99a
+sha256: b9b4c58a7ba7f12be7077f67eedcbf133ceeff3dddd4100f33aa7f1ab95cacf9
 lastCommit: 2026-08-08T21:32:41-04:00
 summary: Metadata inventory for tests/synthesize-worker-verification.ts in kb-sync (411 lines).
 ---
@@ -27,7 +27,7 @@ Metadata inventory for `tests/synthesize-worker-verification.ts` in **kb-sync**.
 - **File Path:** `tests/synthesize-worker-verification.ts`
 - **Lines of Code:** 411
 - **Last Modified:** `2026-08-08T21:32:41-04:00`
-- **SHA-256:** `f7b1ebb98230e81ef365f91abe0505b4737c9904ff0b8b264da6aac92b86d5c3`
+- **SHA-256:** `b9b4c58a7ba7f12be7077f67eedcbf133ceeff3dddd4100f33aa7f1ab95cacf9`
 
 ## Source Citations
 - Source: `tests/synthesize-worker-verification.ts`

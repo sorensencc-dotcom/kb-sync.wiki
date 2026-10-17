@@ -8,10 +8,10 @@ entityId: kb-sync--tests-pipeline-freshness.test.ts--716166f2
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 7b6284e2cbc51bbff33fa0ab6d84a8a5d0f42ff0c8132e4ed0deee2b5b4d6a39
-sha256: ff22bec91b8ec92c5d8dc4d549d08abaa834cec04cbba74c23459f658d4427be
-lastCommit: 2026-10-17T01:15:33-04:00
-summary: Metadata inventory for tests/pipeline-freshness.test.ts in kb-sync (659 lines). Exports: login, charge, logout, extra, a, b, d, logoutEverywhere.
+inputHash: 7292409d1d103cac80f56b62118cab038991e47c125b2e01b4b2f35cad0cf990
+sha256: b91e54dbae584d1d1bdbbc4442fa51f05c1b6415e663619062299035bb055518
+lastCommit: 2026-10-17T09:38:09-04:00
+summary: Metadata inventory for tests/pipeline-freshness.test.ts in kb-sync (701 lines). Exports: login, charge, logout, extra, a, b, d, logoutEverywhere.
 ---
 
 # pipeline-freshness.test.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/pipeline-freshness.test.ts in kb-sync (659
 Metadata inventory for `tests/pipeline-freshness.test.ts` in **kb-sync**.
 
 - **File Path:** `tests/pipeline-freshness.test.ts`
-- **Lines of Code:** 659
-- **Last Modified:** `2026-10-17T01:15:33-04:00`
-- **SHA-256:** `ff22bec91b8ec92c5d8dc4d549d08abaa834cec04cbba74c23459f658d4427be`
+- **Lines of Code:** 701
+- **Last Modified:** `2026-10-17T09:38:09-04:00`
+- **SHA-256:** `b91e54dbae584d1d1bdbbc4442fa51f05c1b6415e663619062299035bb055518`
 
 ## Exported Symbols & API
 - `login`

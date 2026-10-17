@@ -10,7 +10,7 @@ generationKind: metadata-inventory
 semanticContent: false
 inputHash: 1bf02bf6b1f29134627bbc5c0bd6b8324e460f6f9ea6b4af6cd916f475bcd634
 sha256: a7769ff1e24afb344260642351aaff5dfba1ef4df0bda936df020167a1d69716
-lastCommit: 2026-10-17T04:46:19.001Z
+lastCommit: 2026-10-17T09:38:09-04:00
 summary: Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (93 lines).
 ---
 
@@ -26,7 +26,7 @@ Metadata inventory for `tests/stale-lock-sweeper.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/stale-lock-sweeper.test.mjs`
 - **Lines of Code:** 93
-- **Last Modified:** `2026-10-17T04:46:19.001Z`
+- **Last Modified:** `2026-10-17T09:38:09-04:00`
 - **SHA-256:** `a7769ff1e24afb344260642351aaff5dfba1ef4df0bda936df020167a1d69716`
 
 ## Source Citations

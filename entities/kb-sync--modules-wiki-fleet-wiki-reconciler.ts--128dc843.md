@@ -10,7 +10,7 @@ generationKind: metadata-inventory
 semanticContent: false
 inputHash: e113449a6dcb0ae07acfe781a45a9807e2efe39845863df0ad87e930d80a5d81
 sha256: 7cd5d44264baa1f309a7ff6995cab9bac3422704bdc7234138b62d66966ac7a0
-lastCommit: 2026-10-17T01:15:33-04:00
+lastCommit: 2026-10-17T09:38:09-04:00
 summary: Metadata inventory for modules/wiki/fleet-wiki-reconciler.ts in kb-sync (708 lines). Exports: PRODUCT_SIDEBAR_ALLOWLISTS, KB_SYNC_ONLY_SIDEBAR_TARGETS, FleetRepoSyncResult, FleetReconcileReport, deriveRepoWikiUrl, extractSidebarLinkTarget, listExistingWikiPageSlugs, isForeignSidebarFragment, sanitizeSidebarContent, applyGuardedSidebar, DocCopyResult, copyDocsCollisionSafe.
 ---
 
@@ -26,7 +26,7 @@ Metadata inventory for `modules/wiki/fleet-wiki-reconciler.ts` in **kb-sync**.
 
 - **File Path:** `modules/wiki/fleet-wiki-reconciler.ts`
 - **Lines of Code:** 708
-- **Last Modified:** `2026-10-17T01:15:33-04:00`
+- **Last Modified:** `2026-10-17T09:38:09-04:00`
 - **SHA-256:** `7cd5d44264baa1f309a7ff6995cab9bac3422704bdc7234138b62d66966ac7a0`
 
 ## Exported Symbols & API

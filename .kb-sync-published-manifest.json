@@ -63,36 +63,6 @@
     "2026-09-20.json.md": {
       "sha256": "38ff147315e4fb34f9617a594a6964c87b412d0067ee171ce1fa7eea61769216"
     },
-    "2026-09-28.json.md": {
-      "sha256": "ef8fa741a78ff7045895d261abe90ee2257e4addcc652017d0ae4a5ea28f9945"
-    },
-    "2026-09-29.json.md": {
-      "sha256": "5e1e368320262f92311491a69c3b0841f1f6556cfb06215dda1ee75659ba9615"
-    },
-    "2026-09-30.json.md": {
-      "sha256": "e1d0362da64df7692d11acc908d023d1d2293fd77f1359b54786d74d0debec8d"
-    },
-    "2026-10-01.json.md": {
-      "sha256": "a809f4cd2e9312e3925612c9c33615c7855f7009ee4c444a7f7826a173ffaf76"
-    },
-    "2026-10-03.json.md": {
-      "sha256": "05c81a2b20910a8fd93ada341e22bc64e2d26a5b329f42bc5bbdecdd61102a32"
-    },
-    "2026-10-04.json.md": {
-      "sha256": "6dff2f74e14e4675f5c590e072394234394594a697793c6ba43f35142dbb44dd"
-    },
-    "2026-10-05.json.md": {
-      "sha256": "10ba6002b6965da7da11b880504430c7e2aedfda73d67e5561eaee209f5163a8"
-    },
-    "2026-10-06.json.md": {
-      "sha256": "9a08503c961404003120548c28d500115ea073e3d201dd06cb4a6c9ff27bda6b"
-    },
-    "2026-10-07.json.md": {
-      "sha256": "856dc01c8bdf42feb919848cd8e3a4c28ee86454f2f3eac53942a79b7f5675c6"
-    },
-    "2026-10-08.json.md": {
-      "sha256": "492935c09f5966b1241ae1f280b9b0ab0e8509110ad8906924d4496bcd371fbf"
-    },
     "202607152134.md": {
       "sha256": "1215064b9a5a2d6618c5d0c2ecb3852202ad610c20fdec10bd4cee0fd423b905"
     },
@@ -645,8 +615,17 @@
     "adversarial-compactor.test.mjs.md": {
       "sha256": "998f7f0476747d2dd2d18c38d11e407b6533cefdd43f6258ade822fcdfe9c8bd"
     },
+    "agent-harness.md": {
+      "sha256": "8b22b070ac195f1f7a98062a308ed8790893a58c18b27a9095cb76f57211c692"
+    },
+    "ai-news.md": {
+      "sha256": "039beb5f3aafc56f49cb3946254f50843638670ef0f6faa4d87fc742b5e6a09c"
+    },
     "anthropicProvider.ts.md": {
       "sha256": "266498af5fc19175a63e744477a996a281990daab170332b34703e8d8b48a4aa"
+    },
+    "assembly-line.md": {
+      "sha256": "d438823e6de317540af8fc6e5ac6661357a80325d3da8d9e2fdf0697d94060d0"
     },
     "ast-grounding.mjs.md": {
       "sha256": "0f6a710adc291dadf2b6aa21d9091346c2fab050a7f30e2d88ebad8f3c503c6f"
@@ -723,11 +702,11 @@
     "cluster-sync-runner.mjs.md": {
       "sha256": "0ecb71c6b450287a38f25789af0512d49af4c9d30ab003ecbfef149133e24731"
     },
+    "cluster-sync-staging.test.mjs.md": {
+      "sha256": "d5cd6bdeefed3b4db1c3ccb06ef0fe31852115cd8f9fa091ef326324a00720c8"
+    },
     "compactor-integration.test.mjs.md": {
       "sha256": "76134ecb591f21d6a516652c95e39df06b14285482aa64576c1e7d2a25ca3db9"
-    },
-    "competitor_watchlist.json.md": {
-      "sha256": "3a009bb8a80dcda428c8ae38588e0a94ecd28b20ba1606f60b2e91499f943d13"
     },
     "compute-weekly-metrics.ps1.md": {
       "sha256": "8f9a90843e7a2fabef2e0541a72a7de0b12e5848c7f2057b18b015f34b803eab"
@@ -864,90 +843,6 @@
     "conversations/2026-10-09/willys-overland.md": {
       "sha256": "e1d519c145cf2c07b932de74613ed2fce9e516c70c776b671b8abc85dea6bac5"
     },
-    "conversations/2026-10-10/agent-harness.md": {
-      "sha256": "6a688646c9cb8074e70f3053968f7b2d6a71ad76965110c4f76de1721a4ac612"
-    },
-    "conversations/2026-10-10/ai-news.md": {
-      "sha256": "fdd40407901f23ad3d736b3e21a0367246338ffada72c3b92a349203fb76b412"
-    },
-    "conversations/2026-10-10/assembly-line.md": {
-      "sha256": "d27ea1bb01d19465a31ec4b12461e17d4489c38448f7e0afa48c48227651faa4"
-    },
-    "conversations/2026-10-10/cuba-claims.md": {
-      "sha256": "4e97fd5dada80abb3df35032942e419e720d388e255ea83cf22b63036078624a"
-    },
-    "conversations/2026-10-10/daily.md": {
-      "sha256": "489d2cbfd6ce7a0cd3cc67ae5271d85a030d668a205f85694f5a47f489ab697e"
-    },
-    "conversations/2026-10-10/dev-triage.md": {
-      "sha256": "3ed3204f24f5432ad17595a1a11a5a12b2c918b35d8a626258471a8038504ee8"
-    },
-    "conversations/2026-10-10/ford-politics.md": {
-      "sha256": "29fc56be12a4f8cf04995c470b17af33212b39b2690efbb549d35cb918f2a0a4"
-    },
-    "conversations/2026-10-10/grok-bot.md": {
-      "sha256": "d3c362085017b240bf783fe3a8e72385e781fe9cf83f9e3141c66d234d7d80c9"
-    },
-    "conversations/2026-10-10/ironledger.md": {
-      "sha256": "4f12cd824948942324e1050155e2657eeba68725f159f527055b5b9cecaa3965"
-    },
-    "conversations/2026-10-10/kb-governance.md": {
-      "sha256": "02711b64121201aa299ef844c5539cfe53fc0fc64a1c0b675913d421fda80da5"
-    },
-    "conversations/2026-10-10/kb-meta.md": {
-      "sha256": "920701064ac38d7c63f8fa2d6b4ab0e61425ad7997cb757e213992e5d6d501cf"
-    },
-    "conversations/2026-10-10/kb-modules.md": {
-      "sha256": "991f2a4a96de02da8105c4226e19e617e3aefd443b404c92b1e11cb3a340e451"
-    },
-    "conversations/2026-10-10/kb-operations.md": {
-      "sha256": "cb852e9ea3f19647031aab7a1addcf092370acacc1c93466f1afda041898a911"
-    },
-    "conversations/2026-10-10/kb-skills.md": {
-      "sha256": "2ba9066111001d4640e79ee922dc7e59f7e121e452f492318679fcd5a5b35599"
-    },
-    "conversations/2026-10-10/kb-superpowers.md": {
-      "sha256": "08330dc7bff48935a488f17fa8978042090dccba044f4971db6204b05c219cab"
-    },
-    "conversations/2026-10-10/kb-targets.md": {
-      "sha256": "b2aafab2b458c393b54c56bfd59b182b7c34d180154634bec47ab9be06b187f7"
-    },
-    "conversations/2026-10-10/master-kb.md": {
-      "sha256": "9ad71df4356f776338855c399251bc1bb93d342bcddc727fbd2f2c6cd45c970f"
-    },
-    "conversations/2026-10-10/miami-estate.md": {
-      "sha256": "5dc5e160c3af37054fedfd4cf7686f948277ee07b7bb7b1c13cd6b8130638d02"
-    },
-    "conversations/2026-10-10/personal-os.md": {
-      "sha256": "9d0c3bcf15f6b72c442bddc09aab14b036433b8f4ea5e32b938a78a97099f242"
-    },
-    "conversations/2026-10-10/post-war.md": {
-      "sha256": "857ff933fcecdb3c0c81e7e2a56749f962ca377d5f08724a885692b50e3c82e6"
-    },
-    "conversations/2026-10-10/rewrite-labs.md": {
-      "sha256": "75170139008830a0f9ed4e0b9e9726ce1b1eee532bb18eb3092627eea834bc8b"
-    },
-    "conversations/2026-10-10/sigil.md": {
-      "sha256": "a87a3268617b979017cb45fa6e3c0e530438ffb0f97484dba1a34e5ed38cda92"
-    },
-    "conversations/2026-10-10/toolforge-eco.md": {
-      "sha256": "11efe938ff9472175cc535650b795f3a21d659783d7f03ce537a5b388fc8ab5d"
-    },
-    "conversations/2026-10-10/willow-run.md": {
-      "sha256": "5c7baef34ac4b9cbe18b8bbfe57234138231d91707cbae8b32622bc5dff11ec5"
-    },
-    "conversations/2026-10-10/willys-overland.md": {
-      "sha256": "cd50283494411b5dfece30cd5b2889482f74635d45f61982a9ff910720a3524e"
-    },
-    "conversations/2026-10-12/ironledger.md": {
-      "sha256": "22b21c8b867fd394a9c44e19f4baac51b0215e5c42b3a406d623268d34624734"
-    },
-    "conversations/2026-10-12/kb-superpowers.md": {
-      "sha256": "ed1686b4958b8ad0490d25abb4c59336aa1543a5063c801de2d1ee7b0f9e72d9"
-    },
-    "conversations/2026-10-12/toolforge-eco.md": {
-      "sha256": "21f1cddfc29dbb098453375c65e113b1c281ff64e84db591a9eee5ee2ef22c1b"
-    },
     "core-scripts-verification.ts.md": {
       "sha256": "692264067797fd8bf9cad8d8a447fb9e24c81a3faf54dbbd7c63d0b7a248b4f9"
     },
@@ -966,6 +861,9 @@
     "cross-repo-drift-scanner.ts.md": {
       "sha256": "ac1597748bb19873b4b58c915fa08773c34a40ab09c373e82242bb804ad62bd4"
     },
+    "cuba-claims.md": {
+      "sha256": "b3003beea8876a42d009f999811d80b38b97d05ae32ce3da97c06d654013be7c"
+    },
     "dag-builder.test.mjs.md": {
       "sha256": "90593059074ad54ad6a0d8d9a0b2558fe78dc73f47fdfeac2508f4b78158fd16"
     },
@@ -974,6 +872,9 @@
     },
     "dag.mjs.md": {
       "sha256": "e4617dd8b781df429f97710b21333e2182622d785905bf935a74ebd820cb15e9"
+    },
+    "daily.md": {
+      "sha256": "235a4d224b4bba9964c47f0de7daad4bae0d2c80ebfdac551dad8fef984b8193"
     },
     "daily_status.json.md": {
       "sha256": "a27507a12bdeeced74ae6158ac64f7bb480b8b5183f423f1c9f200653b7b8e24"
@@ -998,6 +899,9 @@
     },
     "deterministic-sync-pipeline.md": {
       "sha256": "bc81d6bf5d75c0fa72ae22cef3608ffe61a1d70806f41d5c98f977b6ee13afdb"
+    },
+    "dev-triage.md": {
+      "sha256": "8e74a46226c3fccb027979e76454f4945c073c76eea432dc375b433d679b01fa"
     },
     "drift-classify.test.ts.md": {
       "sha256": "731963053ff984d1fafbf208b64fa6c158c342a0ae8f6cf67bae9f568740be5b"
@@ -1034,36 +938,6 @@
     },
     "entities/2026-09-20.json.md": {
       "sha256": "38ff147315e4fb34f9617a594a6964c87b412d0067ee171ce1fa7eea61769216"
-    },
-    "entities/2026-09-28.json.md": {
-      "sha256": "ef8fa741a78ff7045895d261abe90ee2257e4addcc652017d0ae4a5ea28f9945"
-    },
-    "entities/2026-09-29.json.md": {
-      "sha256": "5e1e368320262f92311491a69c3b0841f1f6556cfb06215dda1ee75659ba9615"
-    },
-    "entities/2026-09-30.json.md": {
-      "sha256": "e1d0362da64df7692d11acc908d023d1d2293fd77f1359b54786d74d0debec8d"
-    },
-    "entities/2026-10-01.json.md": {
-      "sha256": "a809f4cd2e9312e3925612c9c33615c7855f7009ee4c444a7f7826a173ffaf76"
-    },
-    "entities/2026-10-03.json.md": {
-      "sha256": "05c81a2b20910a8fd93ada341e22bc64e2d26a5b329f42bc5bbdecdd61102a32"
-    },
-    "entities/2026-10-04.json.md": {
-      "sha256": "6dff2f74e14e4675f5c590e072394234394594a697793c6ba43f35142dbb44dd"
-    },
-    "entities/2026-10-05.json.md": {
-      "sha256": "10ba6002b6965da7da11b880504430c7e2aedfda73d67e5561eaee209f5163a8"
-    },
-    "entities/2026-10-06.json.md": {
-      "sha256": "9a08503c961404003120548c28d500115ea073e3d201dd06cb4a6c9ff27bda6b"
-    },
-    "entities/2026-10-07.json.md": {
-      "sha256": "856dc01c8bdf42feb919848cd8e3a4c28ee86454f2f3eac53942a79b7f5675c6"
-    },
-    "entities/2026-10-08.json.md": {
-      "sha256": "492935c09f5966b1241ae1f280b9b0ab0e8509110ad8906924d4496bcd371fbf"
     },
     "entities/LocalFileAdapterTransport.mjs.md": {
       "sha256": "70220fc184c8fcfbd63ce9d03b748671f4a1942cf59daa94bb928ba05bed7731"
@@ -1155,11 +1029,11 @@
     "entities/cluster-sync-runner.mjs.md": {
       "sha256": "0ecb71c6b450287a38f25789af0512d49af4c9d30ab003ecbfef149133e24731"
     },
+    "entities/cluster-sync-staging.test.mjs.md": {
+      "sha256": "d5cd6bdeefed3b4db1c3ccb06ef0fe31852115cd8f9fa091ef326324a00720c8"
+    },
     "entities/compactor-integration.test.mjs.md": {
       "sha256": "76134ecb591f21d6a516652c95e39df06b14285482aa64576c1e7d2a25ca3db9"
-    },
-    "entities/competitor_watchlist.json.md": {
-      "sha256": "3a009bb8a80dcda428c8ae38588e0a94ecd28b20ba1606f60b2e91499f943d13"
     },
     "entities/compute-weekly-metrics.ps1.md": {
       "sha256": "8f9a90843e7a2fabef2e0541a72a7de0b12e5848c7f2057b18b015f34b803eab"
@@ -1425,9 +1299,6 @@
     "entities/kb-sync--core-chunk.sh--9bed1c1f.md": {
       "sha256": "632b4a22552dfeefff8786b673d2521f46557dcf276ca1ad15df823fc44a1fbc"
     },
-    "entities/kb-sync--core-competitor_watchlist.json--9d57c0d4.md": {
-      "sha256": "89ab5d8ea7cb91edd0ffe053a826d6941be678d96a4457159638432507d71068"
-    },
     "entities/kb-sync--core-config-loader.mjs--c76876d2.md": {
       "sha256": "1a83f2fb0cffb7e96dafcb6c00ab6a37ba7eec037bf4e1dabbe71fa38a992e86"
     },
@@ -1495,7 +1366,7 @@
       "sha256": "82212f51cdc3957126e20767aacf75bbd837dfc6d56b56c5e22a42397fd5aef2"
     },
     "entities/kb-sync--modules-cache-sync-cache.mjs--292b1907.md": {
-      "sha256": "2218547afd17e14071e8b411ea3cd5321ac02d8d35c4749c867096b5bceb9169"
+      "sha256": "4d7a3566928543e78c3eed93eb7a3de3f83f27239a8e2f5e8381c09fa9d94fdb"
     },
     "entities/kb-sync--modules-cache-vector-store.mjs--3d0a2094.md": {
       "sha256": "643be41604e2e8d687d14683b615b967ffb3a726e885259be39783a40b3a3f4c"
@@ -1567,7 +1438,7 @@
       "sha256": "77e87388f5187491dc864fa5913fd00749f876b00233848ae4e90c6bb32e0d11"
     },
     "entities/kb-sync--modules-notebooklm-ingest-notebooklm.sh--da452df9.md": {
-      "sha256": "4b4b11975b8162810b6aa95f965076e26c7534de5579b27feb24bcfcb6a03a12"
+      "sha256": "e8e2bb31fae438cbac26f6d3e0df0e3e4b3649e18218dbebc2bc38d5701a141d"
     },
     "entities/kb-sync--modules-notebooklm-lib-bash-resolver.mjs--63bd8339.md": {
       "sha256": "ebbb4e87b350e8dec8b7c3e732b8a0e1ce198200a289caa5b8030e8c7fb9ec11"
@@ -1591,22 +1462,22 @@
       "sha256": "b296a02d88e816443a8a425a90e9015e9e1f49ffbbc014df8783e4fb38a0c6b4"
     },
     "entities/kb-sync--modules-obsidian-providers-anthropicProvider.ts--d4de665a.md": {
-      "sha256": "a027e322809154debed2f019003f9eb53ae78e62ff93c8342e909cfca56cd433"
+      "sha256": "cf5012956070ceba965c3ec7db42dcb54408fc1693a64ca0664ef7c67ecc91e9"
     },
     "entities/kb-sync--modules-obsidian-providers-index.ts--57f292cc.md": {
-      "sha256": "5cac9d89afdb4a34a34d26941a3af9458b569af16da842f7c7559ae8185a10e4"
+      "sha256": "0af407014d292133c4790f7f43ee8680623ab9f7a3adafe4f220f4759d53e35a"
     },
     "entities/kb-sync--modules-obsidian-providers-localProvider.ts--0442308d.md": {
-      "sha256": "0617bf24212bb96ced4fbc33402e3d8240e641c5f7b8e1a249a5e7f70fe5a74b"
+      "sha256": "9f534cdcf46ed3a64db00e58dc68a0636703184c8aec1ffa605e510a9b436692"
     },
     "entities/kb-sync--modules-obsidian-providers-offlineTemplateProvider.ts--39c465cb.md": {
-      "sha256": "1284652ca4922a61e1c1e1760e22af45fecca426d09fc8f26cf904291b890fc7"
+      "sha256": "1b81742d5893871331a1ea7f8763cb31ea476886ddbcd421e32694b919d4bf1a"
     },
     "entities/kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md": {
       "sha256": "99cc8352270d1779a0161d545bf57d34f1d9489c2155c72ca69478ea7fbb026b"
     },
     "entities/kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md": {
-      "sha256": "5c0d3bc7a5b7635e0b007949f3035c60592a6ed6c10b2247d95bc7867f0c3efb"
+      "sha256": "0b82ea36b01b16ab0ee3557da7762edbbcf3f32ac9047e9d6a7d909703d4be58"
     },
     "entities/kb-sync--modules-review-capacity-scripts-extract-ai-telemetry.ps1--fdf2f780.md": {
       "sha256": "b29ff6c9cf775bb9a880b50df85fe8b4fc68ef3d8378768904f9568d1e4a90fc"
@@ -1615,10 +1486,10 @@
       "sha256": "fdc916e973436a37f9748d79e578a2e4da61df59a214f7e36fbdc230c11800db"
     },
     "entities/kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md": {
-      "sha256": "a238b55afc9d6e060358e888788545f9d8e1917dd04b9b1b5573137ed1a46435"
+      "sha256": "04815f77e86c8be44cc33654bea180f90f0a3e377ec7ec077f34a96fd43d0925"
     },
     "entities/kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md": {
-      "sha256": "663ce1ba2a88c15e23eb288941848c4de5b3e24c7ff7bb2dd02d08684c747910"
+      "sha256": "d8a0022a039f91baad4d997f385c2ab810b929218d5be3af9aa72f2e12a3ad67"
     },
     "entities/kb-sync--modules-trm-ast-grounding.mjs--f23d898e.md": {
       "sha256": "1ff1621866d0449e26c0ed9a8f86cdc88a88fba8e8fcbfefccb2b841e2480c2b"
@@ -1678,10 +1549,10 @@
       "sha256": "8cebffa9872fe31f55198217dc0679db5afcdf460d1cdac29553a6f5ca524c48"
     },
     "entities/kb-sync--modules-wiki-cross-repo-drift-scanner.ts--70aa4aad.md": {
-      "sha256": "5aa8f36731b283ebf00ec91bfbcd9b3c4b310a88c7abbff5003d167f6e824863"
+      "sha256": "bc29e44b0dc38f41cecb2ff2029b25e92741847014e9b3a886197187cff8bd1e"
     },
     "entities/kb-sync--modules-wiki-daily_status.json--40ba5737.md": {
-      "sha256": "d8e47f814bc6be7f872a64177ebbd59c7c954e7eff8a4acd9c7608d703cd6eb5"
+      "sha256": "fcd7e49dc1127d01803b19aa88d589c0d450989487c40ccb0f2359aace740ab0"
     },
     "entities/kb-sync--modules-wiki-detect-drift.js--ff10e9c4.md": {
       "sha256": "289264230e8b2d0e291a286abc5331d84a35852cf0f7f8063085cb9da8698124"
@@ -1690,10 +1561,10 @@
       "sha256": "16d2374d51b07a3706100730b3e1dd7a5ed72d7bea57f730e4189273745fa533"
     },
     "entities/kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md": {
-      "sha256": "86d804d095ea5b442629b79f2616ff215244c003776c2c09b19b9b7f326d52f2"
+      "sha256": "2dbbf3164eec2e939c4dcd5fea30a9c65d4d45fec72966d72abf2a21a0e96434"
     },
     "entities/kb-sync--modules-wiki-fleet-wiki-reconciler.ts--128dc843.md": {
-      "sha256": "f8e338a183819452e76f9daa8645e6dda412ed7875bf37141d734e37c5ed3939"
+      "sha256": "6a15a0c08eac00b894c23c82e330e0353c6fcf3700419a9be4291177458941a9"
     },
     "entities/kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md": {
       "sha256": "f4898bf2d5971b75d8a4036f117bedc3351ac0b1ceffdd64f0aafe03b6339542"
@@ -1705,7 +1576,7 @@
       "sha256": "6fb6b05ae8b2f446fadc85fa4603c3c2e38e119f51165bcafbd626e2a36bfdf5"
     },
     "entities/kb-sync--modules-wiki-generated-ownership.mjs--660354f4.md": {
-      "sha256": "781e15ed64eaa36617f87616d8d220fd1446a69836b7ce8300b4ad067477d799"
+      "sha256": "f4669d32b6d13dd847a929aba7c9a16b0b9d95acce94fb9583e3326dabd47c9d"
     },
     "entities/kb-sync--modules-wiki-ingest-wiki.sh--41eee419.md": {
       "sha256": "bf2ba24a11c0a7c3dc7331a994f2a74c8206a1bb73620f15ddab92b04b7fb534"
@@ -1719,12 +1590,6 @@
     "entities/kb-sync--modules-wiki-materialize-approved-result.mjs--ca70ac23.md": {
       "sha256": "c314667b91f088c2a8188537f2f3c78ae2c8241547f19a04897c4dfaef9e0191"
     },
-    "entities/kb-sync--modules-wiki-mental-model-generator.mjs--7d41d6f1.md": {
-      "sha256": "39a43aa72eff64a13b5da957ffb3ff976a788c58ed8df56418025ca42a1152ad"
-    },
-    "entities/kb-sync--modules-wiki-mental-model-generator.test.mjs--c7e56822.md": {
-      "sha256": "13b429bb347cb97cbd5b3341faee27a4e8e46bcdbb7d401934262d734bb960e2"
-    },
     "entities/kb-sync--modules-wiki-normalized-diff-guard.mjs--6372c63b.md": {
       "sha256": "80678b4766ada1f3abab73b35af299bf81296cc54414aefb417cf1c856f5f8e5"
     },
@@ -1732,7 +1597,7 @@
       "sha256": "3f14b612c2206e5d79bd639ce1e60e24182e600e988fc6450030503777fc90bc"
     },
     "entities/kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md": {
-      "sha256": "cb8426c9aa7a9eac2f239cf6805ad6dc3b215b6739ec7901961925abe3bbb38f"
+      "sha256": "4e9b909c47f2fa56787ddbf9137c5641ad17a127de9a346a8faabc4ab8566576"
     },
     "entities/kb-sync--modules-wiki-repair-provider.mjs--2950c184.md": {
       "sha256": "5223696b8743070ad9a7868e201b2fb645709e7968f49da898d7aff0c0308cdd"
@@ -1770,9 +1635,6 @@
     "entities/kb-sync--modules-wiki-trm-source-resolver.mjs--b5c8d39b.md": {
       "sha256": "51f2f3da7453d7fc5b07b504607e771d42355557684d4ac359a3454cd1b95ea9"
     },
-    "entities/kb-sync--modules-wiki-trm-source-resolver.test.mjs--cb0df935.md": {
-      "sha256": "e5a25c0e1a9cba13f733099ea9a4af0d41300bdf563f7273d9f991f20ce63c34"
-    },
     "entities/kb-sync--modules-wiki-trm_history-2026-09-17.json--c03c1df3.md": {
       "sha256": "5b56823a1cdc4b42211d2e549f8d49b097dbc220a2f5ecc7b54ef3e8dd6bb845"
     },
@@ -1784,36 +1646,6 @@
     },
     "entities/kb-sync--modules-wiki-trm_history-2026-09-20.json--f281032b.md": {
       "sha256": "3be3202b7f7a8905bbca61adabe07f7273bc3a6b2bfa1106c38b32da54ee04ee"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-09-28.json--e7151a7e.md": {
-      "sha256": "02af36ef6f0f5f9f44f1d8fdc101b23fc7eac6dc6d89c044817f114d53f9f775"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-09-29.json--af9640e0.md": {
-      "sha256": "8e765cfc5d984b707ea82de83282ed9a6b58243ae9c49065a007ded05f3b5d7e"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-09-30.json--a6908f0e.md": {
-      "sha256": "5139918bd694358603b495f241cd579f7ec57015cf08cc190857c3609d0c7395"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-10-01.json--ff6db0ff.md": {
-      "sha256": "d369e0fba7b283b5b502861ba52844b96b0f21b98f45af11f108eb10dcafed4a"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-10-03.json--7adb11bb.md": {
-      "sha256": "e7d90432d2a3105caab7c28561d6bacc557d0f89e44f46fa31c14a22d066b105"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-10-04.json--539fb8dd.md": {
-      "sha256": "79d314809eccba5bd42c84d33e55050719a73eb7eb5a353c54b96a68db855ced"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-10-05.json--b355db38.md": {
-      "sha256": "cb7bd610d4f83874de0da19dcf1daafb880fb43f6f3decac485590dab0bc690b"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-10-06.json--f4a7b5a0.md": {
-      "sha256": "aca43b5aed2fca803dfb9555f8658c222033e965851e0c733f4492bf3c9f5493"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-10-07.json--a6c75b28.md": {
-      "sha256": "9c3bfdbf1abebbf779bdad03bfd9fdd35421dacd125a88218ad3e7de2a069a5b"
-    },
-    "entities/kb-sync--modules-wiki-trm_history-2026-10-08.json--87e63d2b.md": {
-      "sha256": "fcdf4769526d9922ea6cacb81bd52ed90fc7478adb67017a29158468581a3bc4"
     },
     "entities/kb-sync--modules-wiki-update-rules.md--af6df14a.md": {
       "sha256": "af2d8096ec1ec8a57919e7dfdd759d9cb3fc590850365ed6eae5da2832e984da"
@@ -1827,12 +1659,6 @@
     "entities/kb-sync--modules-wiki-validate-trm-semantics.mjs--c1922eae.md": {
       "sha256": "53cdb7700f5e3dd587ddcfdd7988205491592ee9e04a00236cf196f3ff3828de"
     },
-    "entities/kb-sync--modules-wiki-vane-infra.mjs--a14a0b6e.md": {
-      "sha256": "7d3468a25f75c32241fb7718fd58c8ebe507b9831213d582a84da186f16f24f5"
-    },
-    "entities/kb-sync--modules-wiki-vane-trm-fallback-adapter.mjs--5d49e8e1.md": {
-      "sha256": "fd6ce3d83d57637b6d33df9e0085a875125da18c52c609019591531074b346ef"
-    },
     "entities/kb-sync--modules-wiki-verify-frontmatter.mjs--1d86e897.md": {
       "sha256": "ded5fd54a71de3c70c43e645b752a54e2b1e8e0852140edcf452d1751ceb3857"
     },
@@ -1841,12 +1667,6 @@
     },
     "entities/kb-sync--modules-wiki-weekly-reporting-dashboard.mjs--4f21a448.md": {
       "sha256": "bd39de4ac9d3af54de85d884ec25ff9882c86c69c77a84948a60254c555487de"
-    },
-    "entities/kb-sync--modules-wiki-why-verifier.mjs--f4677974.md": {
-      "sha256": "7bac381b42eca31e7a92ce0b30f43e4df4a6b506214eeea45ac57b572cd2e5eb"
-    },
-    "entities/kb-sync--modules-wiki-why-verifier.test.mjs--757c24ba.md": {
-      "sha256": "a740240d6da8890dfcf12390a975b25982314b4a26e22b5888d03fe3795b445f"
     },
     "entities/kb-sync--scripts-build-dag.mjs--5465d38b.md": {
       "sha256": "cd080a1074caa0fc4fe6ece7f62c094bf96218cbac8a98a75fabaf73d4deb169"
@@ -1858,7 +1678,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "1e8e97514265390c334a30586971cc0c919fc81d9cf9bfd26cb63f2855c951f9"
+      "sha256": "18ac5570e8d6135fad597352f7d142b3f909c724e0bf3715b5a8df70e9231732"
     },
     "entities/kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -1918,13 +1738,13 @@
       "sha256": "8be0c8110397435cf55a90ca6012fe0ac5be7bb13330f6983fed8e969b71cbd3"
     },
     "entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "217238b06e4b59e4dd829eb99669838302aaa03e2dc8017460508e752a78e283"
+      "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "f5c5ce091998b2400521c1059838d9fce9182502016c7e1c364c85cb1538c802"
+      "sha256": "e9b836f802fb79ca0cc49720b3c17227b142c70d6994b696ba1bbfac660a9dfb"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
-      "sha256": "b9cd5402cdd1eebdd747aa98d8ad45aeb1975a3d22ae5b3e9ef1996c13a841d4"
+      "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
     },
     "entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md": {
       "sha256": "635849d2f9314478e8fc95c9cfc16195ebfbf7d7084658d879aaf9bf3cba914d"
@@ -1960,7 +1780,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "7553f0a996869654c165de5b9bea936a35f5cbaf1dcc2b3c4f50f605c41fbf28"
+      "sha256": "49f28bbccd69a575b5666ab2cc6d501923c86d049a235966017e39fbb6fbb279"
     },
     "entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -1972,7 +1792,7 @@
       "sha256": "fc90cd0e189967d9f2cca9578df898e1cd1531c5b9376a001fe066163235c488"
     },
     "entities/kb-sync--scripts-reconciler-stale-lock-sweeper.mjs--89ab2301.md": {
-      "sha256": "ac94620d03ef035221add3c540cb1588f30cdf3d20b2eb59ae19fb100276f571"
+      "sha256": "9beaa178dadabc8a4fd5629e82a2148adca9ef72b558e795d0e3cf7a0440f604"
     },
     "entities/kb-sync--scripts-register-dashboard-server-task.ps1--c178cbb0.md": {
       "sha256": "17662313336d224557b2614b5453d4b5bcb3e270b604ba271a21efd54072b4fc"
@@ -1992,26 +1812,11 @@
     "entities/kb-sync--scripts-run-closed-loop-research.py--392c6b33.md": {
       "sha256": "421c24e559d25c631b2954c14524bc55724ba62c4a776a8152873f026d241d59"
     },
-    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md": {
-      "sha256": "c1c41d377a23c9e9f6c427b69e496423cf2cdf2def9a785da1a3ea90ac3151ff"
-    },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
-      "sha256": "95f40486380d622ed242c4c05e8739ab8bd361945ac66dd7e1a571967df22ee4"
+      "sha256": "1a57398af02fc50b0c89d0b117b829f5cf0be9ffd42514310c91480032fb28d1"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md": {
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"
-    },
-    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops-Audit.ps1--f061b351.md": {
-      "sha256": "0111493ee7d760bb93ba692081d9e3e8228fcb5d82ae8ecdcceb9365172c4294"
-    },
-    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops.ps1--6e5e04d4.md": {
-      "sha256": "5170f90f078fc1480cf02afa8f894a182f2cd50addd053d13286aaa26b573184"
-    },
-    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research-Audit.ps1--44709308.md": {
-      "sha256": "9f41ec86395ea8127a904564612a39603195b1007b6c2959ab1ebd7a170350b4"
-    },
-    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md": {
-      "sha256": "17187dcc38e118124dd0a41cd0d490297d71b00dd25ae9f37aef5d1978acb056"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1--3e9c82e3.md": {
       "sha256": "588e03284f8e53a749a704a959bf6aadd253ada1d0b0398da5b314d2421dad24"
@@ -2035,7 +1840,7 @@
       "sha256": "b2ae55179e28d97402406d05f1bc80d2fd57d5b872523dd24534c627e89d2cb5"
     },
     "entities/kb-sync--scripts-sync-github-wiki.mjs--dfcb36ad.md": {
-      "sha256": "a71b1d9d7845724730d8fc6f25b4ab515db9ebf1e56239de029a756f597f1fa6"
+      "sha256": "1528a4c7c92852a4faa89937e1488d4afe9092c2cc0e36369ae1b8072de06233"
     },
     "entities/kb-sync--scripts-sync-kb-cache.mjs--cc4d9d96.md": {
       "sha256": "5154a55448d8446fb349950ead209cfab7559292e0362dd61b5a187587a8bef4"
@@ -2050,7 +1855,7 @@
       "sha256": "474fc20400b82dbd3f7725bd4ae00dd52a0a9de6501592eee39afbcce19a05ec"
     },
     "entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "d39ea587515a43e631258fc287e457c50de06fff0a0d616ad6daa90681576b16"
+      "sha256": "d01c88cb24d805af08eb11fe57c5bde80cf0d2688ad5378beafe3206a4e83774"
     },
     "entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -2095,10 +1900,13 @@
       "sha256": "1af39dd82fee5cf2a0c690f93fcb2aacf8e7f2286df4a8e2dfada2d51ba8caf4"
     },
     "entities/kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md": {
-      "sha256": "5a1a00cf497d46d5e70eeea1c46149b00aa8d242af9f29747852a82dca5e93c6"
+      "sha256": "ba12e896b7343c168ea75f4d606a815f45a28198099403dc16cee989e5b3e0f2"
     },
     "entities/kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md": {
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
+    },
+    "entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
+      "sha256": "fbaa79738080892ac8af828f6d19ea7a8bfa8ae4d8afd952261e411ef2e545c9"
     },
     "entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -2122,10 +1930,10 @@
       "sha256": "9bc45538bec0ce39e478ac4a3b6fcf03242ce7ad543018de22a2beaa9c0f76bb"
     },
     "entities/kb-sync--tests-dag-builder.test.mjs--ffba9598.md": {
-      "sha256": "4a8868310c319313ebc201449f9401f050c5011356994a37b081cfaf721e19a7"
+      "sha256": "ebae38d7f2c64f2553febe8a5dac5486d175e0f7ba54366dd53509a1b44a46e3"
     },
     "entities/kb-sync--tests-dag-core.test.mjs--182752a6.md": {
-      "sha256": "11d45fae68b46213e04dec54e4f0144c184ed360e812f7878221d797191ef7c3"
+      "sha256": "661b560c282f46fd38dbafc44f2c0457b62158a53994a2160f3d208aad696f01"
     },
     "entities/kb-sync--tests-delta-summary.test.ts--307e8ec1.md": {
       "sha256": "9c51ac5008c29174d7698ed3be8c1f99bb15fdfdd7a1c0603116f8b21bd8c1a0"
@@ -2140,7 +1948,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "entities/kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "52d2f3296b66b0ec8d41a3464370dd59d2f74b2204fd2aa56525460bce244735"
+      "sha256": "72a01a74d678cb4b3c2aac326f388641dae53924ce0a45f23ddd8aa2d50e64f3"
     },
     "entities/kb-sync--tests-fact-extraction-pack.test.mjs--5c878e45.md": {
       "sha256": "041262984b8ca850a6a1f538e6f1d1c6ebb984fe8f3c790bba1f647c7a8b2239"
@@ -2149,16 +1957,16 @@
       "sha256": "dc807c1034992ef42f5044dd1b5ae490bc515d3f320208e8751bec8f6a6dcd52"
     },
     "entities/kb-sync--tests-fleet-wiki-reconciler.test.ts--0dc1dc5c.md": {
-      "sha256": "2fc80dfbca7ee9f91915f39c81cfee87cc5bbdc4f782a347a63732b2bb12907a"
+      "sha256": "ec4996caef9761f26e6566677159439dd32c6a2f79cb3dfbb6b26abaa31d0ab1"
     },
     "entities/kb-sync--tests-gap-normalizer.test.mjs--4c620266.md": {
       "sha256": "7a5269f8acd3f470531ec6dfb7b1ac7ea8c6c3a6a7ba5e603e9c43d489106654"
     },
     "entities/kb-sync--tests-gated-climb-lock-security.test.js--d7bc42fb.md": {
-      "sha256": "4cfe435567fe628ba1ea8f090e42d5c36214dd2abe1becefa4a2f26f9f48f018"
+      "sha256": "01e5f2794d8a75756be3684a4e4e0aaef21b4ed8f76251a32c2850e297839ea6"
     },
     "entities/kb-sync--tests-gated-climb-pipeline.test.js--f5412016.md": {
-      "sha256": "17c4340a50c43b8d3ef9a20a7f39fbbfdf152f9b92224d811e2466bd93607249"
+      "sha256": "4861a22b6f35b1d59a3d75c1c77cba5e2796d75efc23031218a21908e41150c7"
     },
     "entities/kb-sync--tests-gated-climb-repair-lessons.test.mjs--35f07a14.md": {
       "sha256": "762abdd46e294d50c82d783334bb4ac1c7d4f618f62877e1a6ea2a7947b24041"
@@ -2173,7 +1981,7 @@
       "sha256": "cef701f5f6a85133ed0ae19be4f10493756e9176584cf9a389d9f1fa314495b4"
     },
     "entities/kb-sync--tests-incremental-delta-sync.test.ts--d7f41d79.md": {
-      "sha256": "45d8acc0dfb91e8ad92d5e458904b90e440cf5fa9ea4714a543880cf9ac806c8"
+      "sha256": "5f19043bafcb2a7c6060ec53d8c11641e35336f93107726fbaf826669c020bee"
     },
     "entities/kb-sync--tests-ingest-nlm-reconciliation.test.mjs--e56ee7f3.md": {
       "sha256": "2b28167b9fe35170dbdcd62f10ad5020fa0f1e85f35968d4ee62774623f7f666"
@@ -2233,10 +2041,10 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "745d433ebdf2d35ad1c8f0d19e01a4c1ae1817e515b47b1559320305985382dd"
+      "sha256": "0f183a248ccf0e5adc036cacbb6e6d9901445b06459d2d0e8ba8c3b620a5ee63"
     },
     "entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
-      "sha256": "e00f71ca7c114652546805ebbad85b15dcf6e883e10749a18dc442ee87adc606"
+      "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
     },
     "entities/kb-sync--tests-notebooklm-chat-timestamp.test.mjs--b1a84ce1.md": {
       "sha256": "1c549351b10f1bc46cfc468b63802819c0227c1433c4a223e826828db873d28c"
@@ -2266,7 +2074,7 @@
       "sha256": "afaefcb44c666af95fa98d4711587b8b852c6ca9f4f2b6588b675ab6027a054f"
     },
     "entities/kb-sync--tests-path-normalizer-verification.ts--4e501233.md": {
-      "sha256": "39900e1d21c53417442278e8124edfa54d4a31d6c5bf9d9525949897786eca7f"
+      "sha256": "4d9541e8886110a691a29fdf41885a48e188bb05886995b6f5e191849fa9eff3"
     },
     "entities/kb-sync--tests-performance-benchmark-harness.mjs--3748e3b1.md": {
       "sha256": "14dad2a9a1062cc352287c71586ed9d69151968abcd2bb331ce6405d93b4d195"
@@ -2278,7 +2086,7 @@
       "sha256": "f1181058263bcc63eaab00fbe6d53adfa72d0c2719f8d9284372518d50e32360"
     },
     "entities/kb-sync--tests-pipeline-freshness.test.ts--716166f2.md": {
-      "sha256": "2dcde8c7fed5dde83ae7f7454e8f379df97af932db51199c4cffa991ae9bd69f"
+      "sha256": "2b92b12da314428980e6c9c44330a156314abcb1f806acafd3a02bcec8669a6a"
     },
     "entities/kb-sync--tests-query-expander.test.mjs--e9ce2121.md": {
       "sha256": "395bda1d4f001876dd99a5c65403d5d747bb63e887b3e71da1d0026798f5d47d"
@@ -2287,10 +2095,10 @@
       "sha256": "d04de1848cc755799701e8f3795d814edab0cf923169e61c55bde1f1d8c37bac"
     },
     "entities/kb-sync--tests-schema-validation.test.mjs--33de216e.md": {
-      "sha256": "29aeed0f0c3b2f98b025b2b9f0e89beac7768ea179ed728b260b956e97ec454c"
+      "sha256": "be2a2ea0166fec4986fc788105cbb0ebf598af128774fc49d6f557aec161a475"
     },
     "entities/kb-sync--tests-schema-validation.test.ts--e6db9ef6.md": {
-      "sha256": "93258dfd120f1d47c80628b68c8b15e552ffdea058a430ebdd18ccb83c19df58"
+      "sha256": "706c60eb35b0f86d0d435c91c0dc2a95082a1e10213c953bbef1af0a210a5782"
     },
     "entities/kb-sync--tests-sibling-checking-verification.test.ts--7a1e244f.md": {
       "sha256": "87d7b791afae973110ad88022bed2168dc504a6ac0d67fe78539a38a68a256f3"
@@ -2299,16 +2107,16 @@
       "sha256": "d4ecb9df5deba250557cdf5675932e262c8a7c1561eacef99ce16968e2b2b6d4"
     },
     "entities/kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37.md": {
-      "sha256": "b7fc2e6452b9fe85fb8255d0bec5cd7c9ad700e57f33f96f8a4ec7addeb2cc2f"
+      "sha256": "dbb2276299c739441bfd48c5510c51d0f800b2947d258310900afba4ea185a45"
     },
     "entities/kb-sync--tests-sync-cache-prefix.test.mjs--5fa9979e.md": {
       "sha256": "0b9819934743a6a2ee3b0463dfc30288b7cc23f92e6f0fb74e3daaf8830e6c05"
     },
     "entities/kb-sync--tests-synthesize-lessons-enrichment.test.ts--21b650ee.md": {
-      "sha256": "2bec422a2ebe7ea9fda0d6c96be3036679c838cdb37f55d662ea9c5ea8f4ff92"
+      "sha256": "2201ce11f77ad871532470369c3c1f743549c30cf57e0cee92f615143eb30532"
     },
     "entities/kb-sync--tests-synthesize-worker-verification.ts--6194af24.md": {
-      "sha256": "5d12b86ae354a388ceaa0f53c8fbf1ac1b7318e2692f556873ae2c1261662657"
+      "sha256": "6741e3c3d022f7dd58ddb7a3c139a26e8e42ed97caadc3f4f2b8fe0e1fd52597"
     },
     "entities/kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md": {
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
@@ -2398,7 +2206,7 @@
       "sha256": "d715d0ace8ed87970840e3bb0bcfe8e4ba852ec4ff757f8d45ba91cf2ff1b54f"
     },
     "entities/kb-sync--tests-validate-staging-v12-features.ts--6c9da47a.md": {
-      "sha256": "69cca8ad97a1c7962c2b1e47ca86330f958e046d5418280a8dc6a23357241689"
+      "sha256": "cda81373ad709e0f2c652c9eedef3f1c9275db0e24d30537d5fa9fd0337a1e7f"
     },
     "entities/kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md": {
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
@@ -2422,10 +2230,10 @@
       "sha256": "9d8723c4755f83728857358dc050f14ffc70aedb481580282d437ef625b99596"
     },
     "entities/kb-sync--tests-weekly-review-capacity-workflow.test.ts--71e5d4c9.md": {
-      "sha256": "604732ea2d2c689d4edb527f81e5cccb4b78a49cf6c02f0ac131a18945898787"
+      "sha256": "e1b3dd456447727446c008000592568eba46b110ced0907dccb0c7c6894122b3"
     },
     "entities/kb-sync--tests-wiki-contract-cleanup-verification.ts--b5ffd7f0.md": {
-      "sha256": "5bd47ec448406d2ea11eb093635a884a1cc851881a4177554b49af2847eec415"
+      "sha256": "11f9fc37c067328dac85b24af31956f03386c782957c02259cfc81b615f02336"
     },
     "entities/kb-sync--tests-wiki-dashboard-cli.test.mjs--e1ed2b44.md": {
       "sha256": "58de656d8529008139a39d76181252a590f8106253a014b4d814d91e1e62ffe8"
@@ -2504,12 +2312,6 @@
     },
     "entities/mcp-memory-server.mjs.md": {
       "sha256": "76014d9e4a54c80b8f586acaa5f370fc0c5681daa480eeb516f412e47c196b8a"
-    },
-    "entities/mental-model-generator.mjs.md": {
-      "sha256": "4c4286f09747b8126f7ce10b9a90206815fae2fe9b307e931c42f0961ae0a12a"
-    },
-    "entities/mental-model-generator.test.mjs.md": {
-      "sha256": "3307d58ec6f2563dc1ce970bc69f74a1c5c0f770d83c9f1a75eb61ef14e9dad5"
     },
     "entities/migrate-categories-schema.mjs.md": {
       "sha256": "f799225f92c0abb62c487c9ef9776d16a707852953e3821c5d47351876aff5f5"
@@ -2682,26 +2484,11 @@
     "entities/schedule-task-wrapper-Autoheal.ps1.md": {
       "sha256": "a1571440a2cc701c79f37df46cce3d5d6e1a2d6d0e2d15df7529a0aa00ec1f82"
     },
-    "entities/schedule-task-wrapper-KB-Sync-Catchup.ps1.md": {
-      "sha256": "2f87c86913449912e164f7f9b3f1080a1c1cfb1c0871b3ec36b96dcf939d3760"
-    },
     "entities/schedule-task-wrapper-KB-Sync-Master.ps1.md": {
       "sha256": "5903d0df9ff32258cc7c932f5422c88b7e970b77aec0cf326a95869139c2c2e5"
     },
     "entities/schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1.md": {
       "sha256": "0a2a3b429dc79a55e0833fea3eadef4a8acb744bf2762ec0f2e3726a23dc0405"
-    },
-    "entities/schedule-task-wrapper-KB-Sync-Ops-Audit.ps1.md": {
-      "sha256": "2be1c36199e86f84571ca872a5d02c23ccc85e5498a79e2d8c8307a595af4bbd"
-    },
-    "entities/schedule-task-wrapper-KB-Sync-Ops.ps1.md": {
-      "sha256": "511f6751785d90e3f78b2c83f20b684bcbcf1c604d96348b94f3b55f15efab0e"
-    },
-    "entities/schedule-task-wrapper-KB-Sync-Research-Audit.ps1.md": {
-      "sha256": "f471cdd176f05f6267154538809ad8761538b960da1fe605c0d99fd716bc39ec"
-    },
-    "entities/schedule-task-wrapper-KB-Sync-Research.ps1.md": {
-      "sha256": "167b3f25c444f1070698ccf79045a4fc3638fdbe90cb659f7b9db66bd248a141"
     },
     "entities/schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1.md": {
       "sha256": "8b68bcaabdbd97ede3645c5d4bca2d2f54c61170c97d5ada7d5218e55daca4f9"
@@ -2893,7 +2680,7 @@
       "sha256": "5bd43e5e7c1137ae8ba6d9984984da6b1c8920a4c7f20e122e206acbc4521e49"
     },
     "entities/trm-source-resolver.test.mjs.md": {
-      "sha256": "095734843ea5430984ab48612e72c81b1d166a1b9bd2328812ada6039bb2e915"
+      "sha256": "8598905a21575cc692b60700563d1d8b12b799969580cdecb4df6256e626018a"
     },
     "entities/trm-triage.mjs.md": {
       "sha256": "facec179678235f669722878e72cc3c630ac4d89a6a71e25a67aa81fa96484ef"
@@ -2936,12 +2723,6 @@
     },
     "entities/validation-gate-autoheal.test.mjs.md": {
       "sha256": "55671e4d0de927af7060cc56da96f33711ad1509644722f7149d39edac808aaa"
-    },
-    "entities/vane-infra.mjs.md": {
-      "sha256": "edaedb4a33b65e12206b18dc13b96bf45c90c3c0f4991dc95adf8943237ae103"
-    },
-    "entities/vane-trm-fallback-adapter.mjs.md": {
-      "sha256": "091267be86a1da15ff28150dc7c414bc1ce5b246ef8b3a06dcec9de748d1e7f3"
     },
     "entities/vector-store.mjs.md": {
       "sha256": "c5815845bb473fc5b4174208d47af99ed36cf7dc59bd0364bc687fea628e6bc2"
@@ -3008,12 +2789,6 @@
     },
     "entities/weekly-review-capacity-workflow.test.ts.md": {
       "sha256": "59977fdf3aa63acfd60d4fb66a7aa274062043166bf1e3665e7e5ef8350cdc3d"
-    },
-    "entities/why-verifier.mjs.md": {
-      "sha256": "1b3fdf757d177c0aed92eab364d6e669155c1cf60eed43824b777e834f6df1ed"
-    },
-    "entities/why-verifier.test.mjs.md": {
-      "sha256": "956595b4cccbd63a7340bf8b1b51571093f9826f9230687fa16c4a20e01a418a"
     },
     "entities/wiki-contract-backfill.mjs.md": {
       "sha256": "6c93a462a5882ddfdd0184ae99dc6d109f370b54539b91d53da99e5c908b2833"
@@ -3093,6 +2868,9 @@
     "fleet-wiki-reconciler.ts.md": {
       "sha256": "6e24c580c6f16a41696447bfd7cb3a2d2fa46efb4a7c3f5f66a29ea8bee7afbb"
     },
+    "ford-politics.md": {
+      "sha256": "526c1dc0694de11ea6528a987d11b3a86a75b7dc6c9c1087ba19313ec1c518d9"
+    },
     "frontmatter.mjs.md": {
       "sha256": "f94415d1fa81f8c80767dbbf5d200e8c164979fcc318499b940a6b888e784bd5"
     },
@@ -3152,6 +2930,9 @@
     },
     "git-sync-preflight.ps1.md": {
       "sha256": "7d510541619defe43c63702be282e96f8be7f5aa7d8c3605110407e12716cabf"
+    },
+    "grok-bot.md": {
+      "sha256": "2ce37510f3b5de83958597030f0d21efb064d5ebc844447b04d05846a5b72722"
     },
     "grounding-citations.mjs.md": {
       "sha256": "4ba1185de36b7d9b37df78c176fc4cf8ea752ac8834cfc56ffffbd1917a99267"
@@ -3222,6 +3003,9 @@
     "ironbot-task-monitor.test.mjs.md": {
       "sha256": "354affd46143d13a39575ad479a76e13eafe4b86cb350b59775ca6490f87a162"
     },
+    "ironledger.md": {
+      "sha256": "2f30abe334ba794f4cbf3372db6849cb66a9bf6d2a35d97661ec48cb0c83ebab"
+    },
     "jev-filter.mjs.md": {
       "sha256": "b23087914237d652328536567e1057e559fdc2cf7fa2be5e3ee79c626f51fe34"
     },
@@ -3231,14 +3015,29 @@
     "karpathy-llm-wiki-pattern.md": {
       "sha256": "aff056aeb0dab2cdf7d94f91c03ae4924329c087cdabd1b407f4c83e5f3133dd"
     },
+    "kb-governance.md": {
+      "sha256": "80209a01a56f1725a85612c301d025512e8a8c4d6df718cd149ddd140a8db199"
+    },
+    "kb-meta.md": {
+      "sha256": "1650ffbaccf0246447c0713b4170114dfd44f23bb02afe1fb83eab7882a10be4"
+    },
+    "kb-modules.md": {
+      "sha256": "b52ade6e3ec07940d6fa5176b7fcc568bb95250ca28d962e7b5a3480c530c54b"
+    },
+    "kb-operations.md": {
+      "sha256": "fc33180b97896607f2c5e94d1eb5d231c97c253de4949dbf5fd85508e842eae1"
+    },
+    "kb-skills.md": {
+      "sha256": "6e1028f849262944cd81744aa389cf9ab861571247562b43b988185353f40964"
+    },
+    "kb-superpowers.md": {
+      "sha256": "ed1203e9416fc6b040635a18b763ebb6a0fd9bdd1dee408d318f5a332753c2d7"
+    },
     "kb-sync--core-categories.json--639163bf.md": {
       "sha256": "56ffa1c696ad514a2e872a91599039d274995ea8f5872b5668641ccbbe349a69"
     },
     "kb-sync--core-chunk.sh--9bed1c1f.md": {
       "sha256": "632b4a22552dfeefff8786b673d2521f46557dcf276ca1ad15df823fc44a1fbc"
-    },
-    "kb-sync--core-competitor_watchlist.json--9d57c0d4.md": {
-      "sha256": "89ab5d8ea7cb91edd0ffe053a826d6941be678d96a4457159638432507d71068"
     },
     "kb-sync--core-config-loader.mjs--c76876d2.md": {
       "sha256": "1a83f2fb0cffb7e96dafcb6c00ab6a37ba7eec037bf4e1dabbe71fa38a992e86"
@@ -3307,7 +3106,7 @@
       "sha256": "82212f51cdc3957126e20767aacf75bbd837dfc6d56b56c5e22a42397fd5aef2"
     },
     "kb-sync--modules-cache-sync-cache.mjs--292b1907.md": {
-      "sha256": "2218547afd17e14071e8b411ea3cd5321ac02d8d35c4749c867096b5bceb9169"
+      "sha256": "4d7a3566928543e78c3eed93eb7a3de3f83f27239a8e2f5e8381c09fa9d94fdb"
     },
     "kb-sync--modules-cache-vector-store.mjs--3d0a2094.md": {
       "sha256": "643be41604e2e8d687d14683b615b967ffb3a726e885259be39783a40b3a3f4c"
@@ -3379,7 +3178,7 @@
       "sha256": "77e87388f5187491dc864fa5913fd00749f876b00233848ae4e90c6bb32e0d11"
     },
     "kb-sync--modules-notebooklm-ingest-notebooklm.sh--da452df9.md": {
-      "sha256": "4b4b11975b8162810b6aa95f965076e26c7534de5579b27feb24bcfcb6a03a12"
+      "sha256": "e8e2bb31fae438cbac26f6d3e0df0e3e4b3649e18218dbebc2bc38d5701a141d"
     },
     "kb-sync--modules-notebooklm-lib-bash-resolver.mjs--63bd8339.md": {
       "sha256": "ebbb4e87b350e8dec8b7c3e732b8a0e1ce198200a289caa5b8030e8c7fb9ec11"
@@ -3403,22 +3202,22 @@
       "sha256": "b296a02d88e816443a8a425a90e9015e9e1f49ffbbc014df8783e4fb38a0c6b4"
     },
     "kb-sync--modules-obsidian-providers-anthropicProvider.ts--d4de665a.md": {
-      "sha256": "a027e322809154debed2f019003f9eb53ae78e62ff93c8342e909cfca56cd433"
+      "sha256": "cf5012956070ceba965c3ec7db42dcb54408fc1693a64ca0664ef7c67ecc91e9"
     },
     "kb-sync--modules-obsidian-providers-index.ts--57f292cc.md": {
-      "sha256": "5cac9d89afdb4a34a34d26941a3af9458b569af16da842f7c7559ae8185a10e4"
+      "sha256": "0af407014d292133c4790f7f43ee8680623ab9f7a3adafe4f220f4759d53e35a"
     },
     "kb-sync--modules-obsidian-providers-localProvider.ts--0442308d.md": {
-      "sha256": "0617bf24212bb96ced4fbc33402e3d8240e641c5f7b8e1a249a5e7f70fe5a74b"
+      "sha256": "9f534cdcf46ed3a64db00e58dc68a0636703184c8aec1ffa605e510a9b436692"
     },
     "kb-sync--modules-obsidian-providers-offlineTemplateProvider.ts--39c465cb.md": {
-      "sha256": "1284652ca4922a61e1c1e1760e22af45fecca426d09fc8f26cf904291b890fc7"
+      "sha256": "1b81742d5893871331a1ea7f8763cb31ea476886ddbcd421e32694b919d4bf1a"
     },
     "kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md": {
       "sha256": "99cc8352270d1779a0161d545bf57d34f1d9489c2155c72ca69478ea7fbb026b"
     },
     "kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md": {
-      "sha256": "5c0d3bc7a5b7635e0b007949f3035c60592a6ed6c10b2247d95bc7867f0c3efb"
+      "sha256": "0b82ea36b01b16ab0ee3557da7762edbbcf3f32ac9047e9d6a7d909703d4be58"
     },
     "kb-sync--modules-review-capacity-scripts-extract-ai-telemetry.ps1--fdf2f780.md": {
       "sha256": "b29ff6c9cf775bb9a880b50df85fe8b4fc68ef3d8378768904f9568d1e4a90fc"
@@ -3427,10 +3226,10 @@
       "sha256": "fdc916e973436a37f9748d79e578a2e4da61df59a214f7e36fbdc230c11800db"
     },
     "kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md": {
-      "sha256": "a238b55afc9d6e060358e888788545f9d8e1917dd04b9b1b5573137ed1a46435"
+      "sha256": "04815f77e86c8be44cc33654bea180f90f0a3e377ec7ec077f34a96fd43d0925"
     },
     "kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md": {
-      "sha256": "663ce1ba2a88c15e23eb288941848c4de5b3e24c7ff7bb2dd02d08684c747910"
+      "sha256": "d8a0022a039f91baad4d997f385c2ab810b929218d5be3af9aa72f2e12a3ad67"
     },
     "kb-sync--modules-trm-ast-grounding.mjs--f23d898e.md": {
       "sha256": "1ff1621866d0449e26c0ed9a8f86cdc88a88fba8e8fcbfefccb2b841e2480c2b"
@@ -3490,10 +3289,10 @@
       "sha256": "8cebffa9872fe31f55198217dc0679db5afcdf460d1cdac29553a6f5ca524c48"
     },
     "kb-sync--modules-wiki-cross-repo-drift-scanner.ts--70aa4aad.md": {
-      "sha256": "5aa8f36731b283ebf00ec91bfbcd9b3c4b310a88c7abbff5003d167f6e824863"
+      "sha256": "bc29e44b0dc38f41cecb2ff2029b25e92741847014e9b3a886197187cff8bd1e"
     },
     "kb-sync--modules-wiki-daily_status.json--40ba5737.md": {
-      "sha256": "d8e47f814bc6be7f872a64177ebbd59c7c954e7eff8a4acd9c7608d703cd6eb5"
+      "sha256": "fcd7e49dc1127d01803b19aa88d589c0d450989487c40ccb0f2359aace740ab0"
     },
     "kb-sync--modules-wiki-detect-drift.js--ff10e9c4.md": {
       "sha256": "289264230e8b2d0e291a286abc5331d84a35852cf0f7f8063085cb9da8698124"
@@ -3502,10 +3301,10 @@
       "sha256": "16d2374d51b07a3706100730b3e1dd7a5ed72d7bea57f730e4189273745fa533"
     },
     "kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md": {
-      "sha256": "86d804d095ea5b442629b79f2616ff215244c003776c2c09b19b9b7f326d52f2"
+      "sha256": "2dbbf3164eec2e939c4dcd5fea30a9c65d4d45fec72966d72abf2a21a0e96434"
     },
     "kb-sync--modules-wiki-fleet-wiki-reconciler.ts--128dc843.md": {
-      "sha256": "f8e338a183819452e76f9daa8645e6dda412ed7875bf37141d734e37c5ed3939"
+      "sha256": "6a15a0c08eac00b894c23c82e330e0353c6fcf3700419a9be4291177458941a9"
     },
     "kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md": {
       "sha256": "f4898bf2d5971b75d8a4036f117bedc3351ac0b1ceffdd64f0aafe03b6339542"
@@ -3517,7 +3316,7 @@
       "sha256": "6fb6b05ae8b2f446fadc85fa4603c3c2e38e119f51165bcafbd626e2a36bfdf5"
     },
     "kb-sync--modules-wiki-generated-ownership.mjs--660354f4.md": {
-      "sha256": "781e15ed64eaa36617f87616d8d220fd1446a69836b7ce8300b4ad067477d799"
+      "sha256": "f4669d32b6d13dd847a929aba7c9a16b0b9d95acce94fb9583e3326dabd47c9d"
     },
     "kb-sync--modules-wiki-ingest-wiki.sh--41eee419.md": {
       "sha256": "bf2ba24a11c0a7c3dc7331a994f2a74c8206a1bb73620f15ddab92b04b7fb534"
@@ -3531,12 +3330,6 @@
     "kb-sync--modules-wiki-materialize-approved-result.mjs--ca70ac23.md": {
       "sha256": "c314667b91f088c2a8188537f2f3c78ae2c8241547f19a04897c4dfaef9e0191"
     },
-    "kb-sync--modules-wiki-mental-model-generator.mjs--7d41d6f1.md": {
-      "sha256": "39a43aa72eff64a13b5da957ffb3ff976a788c58ed8df56418025ca42a1152ad"
-    },
-    "kb-sync--modules-wiki-mental-model-generator.test.mjs--c7e56822.md": {
-      "sha256": "13b429bb347cb97cbd5b3341faee27a4e8e46bcdbb7d401934262d734bb960e2"
-    },
     "kb-sync--modules-wiki-normalized-diff-guard.mjs--6372c63b.md": {
       "sha256": "80678b4766ada1f3abab73b35af299bf81296cc54414aefb417cf1c856f5f8e5"
     },
@@ -3544,7 +3337,7 @@
       "sha256": "3f14b612c2206e5d79bd639ce1e60e24182e600e988fc6450030503777fc90bc"
     },
     "kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md": {
-      "sha256": "cb8426c9aa7a9eac2f239cf6805ad6dc3b215b6739ec7901961925abe3bbb38f"
+      "sha256": "4e9b909c47f2fa56787ddbf9137c5641ad17a127de9a346a8faabc4ab8566576"
     },
     "kb-sync--modules-wiki-repair-provider.mjs--2950c184.md": {
       "sha256": "5223696b8743070ad9a7868e201b2fb645709e7968f49da898d7aff0c0308cdd"
@@ -3582,9 +3375,6 @@
     "kb-sync--modules-wiki-trm-source-resolver.mjs--b5c8d39b.md": {
       "sha256": "51f2f3da7453d7fc5b07b504607e771d42355557684d4ac359a3454cd1b95ea9"
     },
-    "kb-sync--modules-wiki-trm-source-resolver.test.mjs--cb0df935.md": {
-      "sha256": "e5a25c0e1a9cba13f733099ea9a4af0d41300bdf563f7273d9f991f20ce63c34"
-    },
     "kb-sync--modules-wiki-trm_history-2026-09-17.json--c03c1df3.md": {
       "sha256": "5b56823a1cdc4b42211d2e549f8d49b097dbc220a2f5ecc7b54ef3e8dd6bb845"
     },
@@ -3596,36 +3386,6 @@
     },
     "kb-sync--modules-wiki-trm_history-2026-09-20.json--f281032b.md": {
       "sha256": "3be3202b7f7a8905bbca61adabe07f7273bc3a6b2bfa1106c38b32da54ee04ee"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-09-28.json--e7151a7e.md": {
-      "sha256": "02af36ef6f0f5f9f44f1d8fdc101b23fc7eac6dc6d89c044817f114d53f9f775"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-09-29.json--af9640e0.md": {
-      "sha256": "8e765cfc5d984b707ea82de83282ed9a6b58243ae9c49065a007ded05f3b5d7e"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-09-30.json--a6908f0e.md": {
-      "sha256": "5139918bd694358603b495f241cd579f7ec57015cf08cc190857c3609d0c7395"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-10-01.json--ff6db0ff.md": {
-      "sha256": "d369e0fba7b283b5b502861ba52844b96b0f21b98f45af11f108eb10dcafed4a"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-10-03.json--7adb11bb.md": {
-      "sha256": "e7d90432d2a3105caab7c28561d6bacc557d0f89e44f46fa31c14a22d066b105"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-10-04.json--539fb8dd.md": {
-      "sha256": "79d314809eccba5bd42c84d33e55050719a73eb7eb5a353c54b96a68db855ced"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-10-05.json--b355db38.md": {
-      "sha256": "cb7bd610d4f83874de0da19dcf1daafb880fb43f6f3decac485590dab0bc690b"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-10-06.json--f4a7b5a0.md": {
-      "sha256": "aca43b5aed2fca803dfb9555f8658c222033e965851e0c733f4492bf3c9f5493"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-10-07.json--a6c75b28.md": {
-      "sha256": "9c3bfdbf1abebbf779bdad03bfd9fdd35421dacd125a88218ad3e7de2a069a5b"
-    },
-    "kb-sync--modules-wiki-trm_history-2026-10-08.json--87e63d2b.md": {
-      "sha256": "fcdf4769526d9922ea6cacb81bd52ed90fc7478adb67017a29158468581a3bc4"
     },
     "kb-sync--modules-wiki-update-rules.md--af6df14a.md": {
       "sha256": "af2d8096ec1ec8a57919e7dfdd759d9cb3fc590850365ed6eae5da2832e984da"
@@ -3639,12 +3399,6 @@
     "kb-sync--modules-wiki-validate-trm-semantics.mjs--c1922eae.md": {
       "sha256": "53cdb7700f5e3dd587ddcfdd7988205491592ee9e04a00236cf196f3ff3828de"
     },
-    "kb-sync--modules-wiki-vane-infra.mjs--a14a0b6e.md": {
-      "sha256": "7d3468a25f75c32241fb7718fd58c8ebe507b9831213d582a84da186f16f24f5"
-    },
-    "kb-sync--modules-wiki-vane-trm-fallback-adapter.mjs--5d49e8e1.md": {
-      "sha256": "fd6ce3d83d57637b6d33df9e0085a875125da18c52c609019591531074b346ef"
-    },
     "kb-sync--modules-wiki-verify-frontmatter.mjs--1d86e897.md": {
       "sha256": "ded5fd54a71de3c70c43e645b752a54e2b1e8e0852140edcf452d1751ceb3857"
     },
@@ -3653,12 +3407,6 @@
     },
     "kb-sync--modules-wiki-weekly-reporting-dashboard.mjs--4f21a448.md": {
       "sha256": "bd39de4ac9d3af54de85d884ec25ff9882c86c69c77a84948a60254c555487de"
-    },
-    "kb-sync--modules-wiki-why-verifier.mjs--f4677974.md": {
-      "sha256": "7bac381b42eca31e7a92ce0b30f43e4df4a6b506214eeea45ac57b572cd2e5eb"
-    },
-    "kb-sync--modules-wiki-why-verifier.test.mjs--757c24ba.md": {
-      "sha256": "a740240d6da8890dfcf12390a975b25982314b4a26e22b5888d03fe3795b445f"
     },
     "kb-sync--scripts-build-dag.mjs--5465d38b.md": {
       "sha256": "cd080a1074caa0fc4fe6ece7f62c094bf96218cbac8a98a75fabaf73d4deb169"
@@ -3670,7 +3418,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "1e8e97514265390c334a30586971cc0c919fc81d9cf9bfd26cb63f2855c951f9"
+      "sha256": "18ac5570e8d6135fad597352f7d142b3f909c724e0bf3715b5a8df70e9231732"
     },
     "kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -3730,13 +3478,13 @@
       "sha256": "8be0c8110397435cf55a90ca6012fe0ac5be7bb13330f6983fed8e969b71cbd3"
     },
     "kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "217238b06e4b59e4dd829eb99669838302aaa03e2dc8017460508e752a78e283"
+      "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "f5c5ce091998b2400521c1059838d9fce9182502016c7e1c364c85cb1538c802"
+      "sha256": "e9b836f802fb79ca0cc49720b3c17227b142c70d6994b696ba1bbfac660a9dfb"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
-      "sha256": "b9cd5402cdd1eebdd747aa98d8ad45aeb1975a3d22ae5b3e9ef1996c13a841d4"
+      "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
     },
     "kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md": {
       "sha256": "635849d2f9314478e8fc95c9cfc16195ebfbf7d7084658d879aaf9bf3cba914d"
@@ -3772,7 +3520,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "7553f0a996869654c165de5b9bea936a35f5cbaf1dcc2b3c4f50f605c41fbf28"
+      "sha256": "49f28bbccd69a575b5666ab2cc6d501923c86d049a235966017e39fbb6fbb279"
     },
     "kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -3784,7 +3532,7 @@
       "sha256": "fc90cd0e189967d9f2cca9578df898e1cd1531c5b9376a001fe066163235c488"
     },
     "kb-sync--scripts-reconciler-stale-lock-sweeper.mjs--89ab2301.md": {
-      "sha256": "ac94620d03ef035221add3c540cb1588f30cdf3d20b2eb59ae19fb100276f571"
+      "sha256": "9beaa178dadabc8a4fd5629e82a2148adca9ef72b558e795d0e3cf7a0440f604"
     },
     "kb-sync--scripts-register-dashboard-server-task.ps1--c178cbb0.md": {
       "sha256": "17662313336d224557b2614b5453d4b5bcb3e270b604ba271a21efd54072b4fc"
@@ -3804,26 +3552,11 @@
     "kb-sync--scripts-run-closed-loop-research.py--392c6b33.md": {
       "sha256": "421c24e559d25c631b2954c14524bc55724ba62c4a776a8152873f026d241d59"
     },
-    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md": {
-      "sha256": "c1c41d377a23c9e9f6c427b69e496423cf2cdf2def9a785da1a3ea90ac3151ff"
-    },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
-      "sha256": "95f40486380d622ed242c4c05e8739ab8bd361945ac66dd7e1a571967df22ee4"
+      "sha256": "1a57398af02fc50b0c89d0b117b829f5cf0be9ffd42514310c91480032fb28d1"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md": {
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"
-    },
-    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops-Audit.ps1--f061b351.md": {
-      "sha256": "0111493ee7d760bb93ba692081d9e3e8228fcb5d82ae8ecdcceb9365172c4294"
-    },
-    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops.ps1--6e5e04d4.md": {
-      "sha256": "5170f90f078fc1480cf02afa8f894a182f2cd50addd053d13286aaa26b573184"
-    },
-    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research-Audit.ps1--44709308.md": {
-      "sha256": "9f41ec86395ea8127a904564612a39603195b1007b6c2959ab1ebd7a170350b4"
-    },
-    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md": {
-      "sha256": "17187dcc38e118124dd0a41cd0d490297d71b00dd25ae9f37aef5d1978acb056"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1--3e9c82e3.md": {
       "sha256": "588e03284f8e53a749a704a959bf6aadd253ada1d0b0398da5b314d2421dad24"
@@ -3847,7 +3580,7 @@
       "sha256": "b2ae55179e28d97402406d05f1bc80d2fd57d5b872523dd24534c627e89d2cb5"
     },
     "kb-sync--scripts-sync-github-wiki.mjs--dfcb36ad.md": {
-      "sha256": "a71b1d9d7845724730d8fc6f25b4ab515db9ebf1e56239de029a756f597f1fa6"
+      "sha256": "1528a4c7c92852a4faa89937e1488d4afe9092c2cc0e36369ae1b8072de06233"
     },
     "kb-sync--scripts-sync-kb-cache.mjs--cc4d9d96.md": {
       "sha256": "5154a55448d8446fb349950ead209cfab7559292e0362dd61b5a187587a8bef4"
@@ -3862,7 +3595,7 @@
       "sha256": "474fc20400b82dbd3f7725bd4ae00dd52a0a9de6501592eee39afbcce19a05ec"
     },
     "kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "d39ea587515a43e631258fc287e457c50de06fff0a0d616ad6daa90681576b16"
+      "sha256": "d01c88cb24d805af08eb11fe57c5bde80cf0d2688ad5378beafe3206a4e83774"
     },
     "kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -3907,10 +3640,13 @@
       "sha256": "1af39dd82fee5cf2a0c690f93fcb2aacf8e7f2286df4a8e2dfada2d51ba8caf4"
     },
     "kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md": {
-      "sha256": "5a1a00cf497d46d5e70eeea1c46149b00aa8d242af9f29747852a82dca5e93c6"
+      "sha256": "ba12e896b7343c168ea75f4d606a815f45a28198099403dc16cee989e5b3e0f2"
     },
     "kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md": {
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
+    },
+    "kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
+      "sha256": "fbaa79738080892ac8af828f6d19ea7a8bfa8ae4d8afd952261e411ef2e545c9"
     },
     "kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -3934,10 +3670,10 @@
       "sha256": "9bc45538bec0ce39e478ac4a3b6fcf03242ce7ad543018de22a2beaa9c0f76bb"
     },
     "kb-sync--tests-dag-builder.test.mjs--ffba9598.md": {
-      "sha256": "4a8868310c319313ebc201449f9401f050c5011356994a37b081cfaf721e19a7"
+      "sha256": "ebae38d7f2c64f2553febe8a5dac5486d175e0f7ba54366dd53509a1b44a46e3"
     },
     "kb-sync--tests-dag-core.test.mjs--182752a6.md": {
-      "sha256": "11d45fae68b46213e04dec54e4f0144c184ed360e812f7878221d797191ef7c3"
+      "sha256": "661b560c282f46fd38dbafc44f2c0457b62158a53994a2160f3d208aad696f01"
     },
     "kb-sync--tests-delta-summary.test.ts--307e8ec1.md": {
       "sha256": "9c51ac5008c29174d7698ed3be8c1f99bb15fdfdd7a1c0603116f8b21bd8c1a0"
@@ -3952,7 +3688,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "52d2f3296b66b0ec8d41a3464370dd59d2f74b2204fd2aa56525460bce244735"
+      "sha256": "72a01a74d678cb4b3c2aac326f388641dae53924ce0a45f23ddd8aa2d50e64f3"
     },
     "kb-sync--tests-fact-extraction-pack.test.mjs--5c878e45.md": {
       "sha256": "041262984b8ca850a6a1f538e6f1d1c6ebb984fe8f3c790bba1f647c7a8b2239"
@@ -3961,16 +3697,16 @@
       "sha256": "dc807c1034992ef42f5044dd1b5ae490bc515d3f320208e8751bec8f6a6dcd52"
     },
     "kb-sync--tests-fleet-wiki-reconciler.test.ts--0dc1dc5c.md": {
-      "sha256": "2fc80dfbca7ee9f91915f39c81cfee87cc5bbdc4f782a347a63732b2bb12907a"
+      "sha256": "ec4996caef9761f26e6566677159439dd32c6a2f79cb3dfbb6b26abaa31d0ab1"
     },
     "kb-sync--tests-gap-normalizer.test.mjs--4c620266.md": {
       "sha256": "7a5269f8acd3f470531ec6dfb7b1ac7ea8c6c3a6a7ba5e603e9c43d489106654"
     },
     "kb-sync--tests-gated-climb-lock-security.test.js--d7bc42fb.md": {
-      "sha256": "4cfe435567fe628ba1ea8f090e42d5c36214dd2abe1becefa4a2f26f9f48f018"
+      "sha256": "01e5f2794d8a75756be3684a4e4e0aaef21b4ed8f76251a32c2850e297839ea6"
     },
     "kb-sync--tests-gated-climb-pipeline.test.js--f5412016.md": {
-      "sha256": "17c4340a50c43b8d3ef9a20a7f39fbbfdf152f9b92224d811e2466bd93607249"
+      "sha256": "4861a22b6f35b1d59a3d75c1c77cba5e2796d75efc23031218a21908e41150c7"
     },
     "kb-sync--tests-gated-climb-repair-lessons.test.mjs--35f07a14.md": {
       "sha256": "762abdd46e294d50c82d783334bb4ac1c7d4f618f62877e1a6ea2a7947b24041"
@@ -3985,7 +3721,7 @@
       "sha256": "cef701f5f6a85133ed0ae19be4f10493756e9176584cf9a389d9f1fa314495b4"
     },
     "kb-sync--tests-incremental-delta-sync.test.ts--d7f41d79.md": {
-      "sha256": "45d8acc0dfb91e8ad92d5e458904b90e440cf5fa9ea4714a543880cf9ac806c8"
+      "sha256": "5f19043bafcb2a7c6060ec53d8c11641e35336f93107726fbaf826669c020bee"
     },
     "kb-sync--tests-ingest-nlm-reconciliation.test.mjs--e56ee7f3.md": {
       "sha256": "2b28167b9fe35170dbdcd62f10ad5020fa0f1e85f35968d4ee62774623f7f666"
@@ -4045,10 +3781,10 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "745d433ebdf2d35ad1c8f0d19e01a4c1ae1817e515b47b1559320305985382dd"
+      "sha256": "0f183a248ccf0e5adc036cacbb6e6d9901445b06459d2d0e8ba8c3b620a5ee63"
     },
     "kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
-      "sha256": "e00f71ca7c114652546805ebbad85b15dcf6e883e10749a18dc442ee87adc606"
+      "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
     },
     "kb-sync--tests-notebooklm-chat-timestamp.test.mjs--b1a84ce1.md": {
       "sha256": "1c549351b10f1bc46cfc468b63802819c0227c1433c4a223e826828db873d28c"
@@ -4078,7 +3814,7 @@
       "sha256": "afaefcb44c666af95fa98d4711587b8b852c6ca9f4f2b6588b675ab6027a054f"
     },
     "kb-sync--tests-path-normalizer-verification.ts--4e501233.md": {
-      "sha256": "39900e1d21c53417442278e8124edfa54d4a31d6c5bf9d9525949897786eca7f"
+      "sha256": "4d9541e8886110a691a29fdf41885a48e188bb05886995b6f5e191849fa9eff3"
     },
     "kb-sync--tests-performance-benchmark-harness.mjs--3748e3b1.md": {
       "sha256": "14dad2a9a1062cc352287c71586ed9d69151968abcd2bb331ce6405d93b4d195"
@@ -4090,7 +3826,7 @@
       "sha256": "f1181058263bcc63eaab00fbe6d53adfa72d0c2719f8d9284372518d50e32360"
     },
     "kb-sync--tests-pipeline-freshness.test.ts--716166f2.md": {
-      "sha256": "2dcde8c7fed5dde83ae7f7454e8f379df97af932db51199c4cffa991ae9bd69f"
+      "sha256": "2b92b12da314428980e6c9c44330a156314abcb1f806acafd3a02bcec8669a6a"
     },
     "kb-sync--tests-query-expander.test.mjs--e9ce2121.md": {
       "sha256": "395bda1d4f001876dd99a5c65403d5d747bb63e887b3e71da1d0026798f5d47d"
@@ -4099,10 +3835,10 @@
       "sha256": "d04de1848cc755799701e8f3795d814edab0cf923169e61c55bde1f1d8c37bac"
     },
     "kb-sync--tests-schema-validation.test.mjs--33de216e.md": {
-      "sha256": "29aeed0f0c3b2f98b025b2b9f0e89beac7768ea179ed728b260b956e97ec454c"
+      "sha256": "be2a2ea0166fec4986fc788105cbb0ebf598af128774fc49d6f557aec161a475"
     },
     "kb-sync--tests-schema-validation.test.ts--e6db9ef6.md": {
-      "sha256": "93258dfd120f1d47c80628b68c8b15e552ffdea058a430ebdd18ccb83c19df58"
+      "sha256": "706c60eb35b0f86d0d435c91c0dc2a95082a1e10213c953bbef1af0a210a5782"
     },
     "kb-sync--tests-sibling-checking-verification.test.ts--7a1e244f.md": {
       "sha256": "87d7b791afae973110ad88022bed2168dc504a6ac0d67fe78539a38a68a256f3"
@@ -4111,16 +3847,16 @@
       "sha256": "d4ecb9df5deba250557cdf5675932e262c8a7c1561eacef99ce16968e2b2b6d4"
     },
     "kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37.md": {
-      "sha256": "b7fc2e6452b9fe85fb8255d0bec5cd7c9ad700e57f33f96f8a4ec7addeb2cc2f"
+      "sha256": "dbb2276299c739441bfd48c5510c51d0f800b2947d258310900afba4ea185a45"
     },
     "kb-sync--tests-sync-cache-prefix.test.mjs--5fa9979e.md": {
       "sha256": "0b9819934743a6a2ee3b0463dfc30288b7cc23f92e6f0fb74e3daaf8830e6c05"
     },
     "kb-sync--tests-synthesize-lessons-enrichment.test.ts--21b650ee.md": {
-      "sha256": "2bec422a2ebe7ea9fda0d6c96be3036679c838cdb37f55d662ea9c5ea8f4ff92"
+      "sha256": "2201ce11f77ad871532470369c3c1f743549c30cf57e0cee92f615143eb30532"
     },
     "kb-sync--tests-synthesize-worker-verification.ts--6194af24.md": {
-      "sha256": "5d12b86ae354a388ceaa0f53c8fbf1ac1b7318e2692f556873ae2c1261662657"
+      "sha256": "6741e3c3d022f7dd58ddb7a3c139a26e8e42ed97caadc3f4f2b8fe0e1fd52597"
     },
     "kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md": {
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
@@ -4210,7 +3946,7 @@
       "sha256": "d715d0ace8ed87970840e3bb0bcfe8e4ba852ec4ff757f8d45ba91cf2ff1b54f"
     },
     "kb-sync--tests-validate-staging-v12-features.ts--6c9da47a.md": {
-      "sha256": "69cca8ad97a1c7962c2b1e47ca86330f958e046d5418280a8dc6a23357241689"
+      "sha256": "cda81373ad709e0f2c652c9eedef3f1c9275db0e24d30537d5fa9fd0337a1e7f"
     },
     "kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md": {
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
@@ -4234,10 +3970,10 @@
       "sha256": "9d8723c4755f83728857358dc050f14ffc70aedb481580282d437ef625b99596"
     },
     "kb-sync--tests-weekly-review-capacity-workflow.test.ts--71e5d4c9.md": {
-      "sha256": "604732ea2d2c689d4edb527f81e5cccb4b78a49cf6c02f0ac131a18945898787"
+      "sha256": "e1b3dd456447727446c008000592568eba46b110ced0907dccb0c7c6894122b3"
     },
     "kb-sync--tests-wiki-contract-cleanup-verification.ts--b5ffd7f0.md": {
-      "sha256": "5bd47ec448406d2ea11eb093635a884a1cc851881a4177554b49af2847eec415"
+      "sha256": "11f9fc37c067328dac85b24af31956f03386c782957c02259cfc81b615f02336"
     },
     "kb-sync--tests-wiki-dashboard-cli.test.mjs--e1ed2b44.md": {
       "sha256": "58de656d8529008139a39d76181252a590f8106253a014b4d814d91e1e62ffe8"
@@ -4830,6 +4566,9 @@
     "kb-sync__act-fix-notebooklm-chat-injection-staleness.md": {
       "sha256": "9cdb288771a65bbf7f9df7c6b081ae5e3b56ff56639b925244afb109a8cc665c"
     },
+    "kb-targets.md": {
+      "sha256": "cce0c7ffba7c644d2afdf87d793e26d3a7a889d6458703c792752ddf03a3d9be"
+    },
     "kb-testing-sandbox.test.mjs.md": {
       "sha256": "8f5bf4cc6996464b8f117d2c0c5b92eb07396701e9a7aaa46f54f5d9afebd041"
     },
@@ -4866,6 +4605,9 @@
     "manifest-runner.test.mjs.md": {
       "sha256": "13686e71ea082b5a902e8fc7e5bdcdf301d20c3e5c1a2ff98b04f6d8f36ae0bc"
     },
+    "master-kb.md": {
+      "sha256": "cad2fc8e0d638d79f987099d75c79672d9c8921deeb9ca66e0eaaaefdbb7b053"
+    },
     "materialize-approved-result-cli.test.mjs.md": {
       "sha256": "ceb07e0d6f92796c8715ee96585f1c49f7051a1e18794dde37c4c0d67f5400ac"
     },
@@ -4893,11 +4635,8 @@
     "mcp-stream-transports.md": {
       "sha256": "b24a32e20c145f4f5b3de2af27a6bd6a0d9b15a85e099b1aca7c83bb79493fdd"
     },
-    "mental-model-generator.mjs.md": {
-      "sha256": "4c4286f09747b8126f7ce10b9a90206815fae2fe9b307e931c42f0961ae0a12a"
-    },
-    "mental-model-generator.test.mjs.md": {
-      "sha256": "3307d58ec6f2563dc1ce970bc69f74a1c5c0f770d83c9f1a75eb61ef14e9dad5"
+    "miami-estate.md": {
+      "sha256": "2de5b425d7bd1c0692e2530b62a5f3fd2c405347551d6f62d046eb49f70d95f8"
     },
     "migrate-categories-schema.mjs.md": {
       "sha256": "f799225f92c0abb62c487c9ef9776d16a707852953e3821c5d47351876aff5f5"
@@ -4992,6 +4731,9 @@
     "performance-benchmark.ts.md": {
       "sha256": "4f33b3a78077cb7f70f9e2ee56808d01a181e251df606bd9d19cb372477739f2"
     },
+    "personal-os.md": {
+      "sha256": "445b697d3553492692686fb8280f32dde59c07e75294578ecf1b96ba0b7db08f"
+    },
     "pipeline-fallback.test.mjs.md": {
       "sha256": "9cecfcac435319c91a1b686bbf325647bbcff7f64a5345a23254b282781b1688"
     },
@@ -5003,6 +4745,9 @@
     },
     "post-commit-hook-example.sh.md": {
       "sha256": "9b338d0ef972c186af1af73062b93d94abe57021e4dd8a1c89ed6d871f8151d6"
+    },
+    "post-war.md": {
+      "sha256": "0cb0309759235eb3f942b4c493f19178d2be830e0f5276af5a472f2efd1e2e6e"
     },
     "process-sigil-approvals.mjs.md": {
       "sha256": "102b1b05e1729f08483e80bd4a6837a40077295f77a27d7c728283d7c51809b6"
@@ -5061,12 +4806,6 @@
     "research/2026-09-25/rfc-gap-01.md": {
       "sha256": "ce6569d3068f709f5f87afd841677b163ba7a80491f3176b114252cf2e878f8b"
     },
-    "research/2026-10-05/fifo-week-qa.md": {
-      "sha256": "0faa4a535696cfcd019cf7aaf9c3826d44cd47e23742da964f68c9d67ac9e847"
-    },
-    "research/2026-10-12/fifo-week-qa.md": {
-      "sha256": "9e38a9be142a2b8e1a71796ac4cbf7356c15ff20b8e3fae86735a70eebcd2904"
-    },
     "research/historical-revocation-verification.md": {
       "sha256": "e9b31562cb3d3db4fc179f91154a6891e70f32b316707636ba4b28739a4c73ad"
     },
@@ -5124,9 +4863,6 @@
     "research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "f6b78742a507a0ca9f352ee1668440bf4f5da8ca03ca72045d81b52c94edfb7f"
     },
-    "research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-open.md": {
-      "sha256": "665ed0c75b7472ee50923ffef09f45496b838a12f459b1ea1f9a0e770a664e37"
-    },
     "research/rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "dcb95a12b2a3b065df04906f5f355c29276d505f1aa67603e383979c4b3bcef0"
     },
@@ -5135,9 +4871,6 @@
     },
     "research/rfc-gap-01-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "02a0b7c32631a0283af6344d413ec5b42659c1b428e3ccfd1373b19bd49f1b83"
-    },
-    "research/rfc-gap-01-cic-daily-research--cic-daily-research-non-obviou.md": {
-      "sha256": "82456a62f3a95a52c3f3b1e24a96b136ddd25405bcf685911438be4dd5063d90"
     },
     "research/rfc-gap-01-cic-daily-research--cic-daily-research-open-contr.md": {
       "sha256": "a9849b154359e7d2928c670faafaa3c65b54980466db373828341ae176c4d16a"
@@ -5153,9 +4886,6 @@
     },
     "research/rfc-gap-01-cic-kb--cic-kb-follow-up-1-software-a.md": {
       "sha256": "6245131a57b0277531f031ed1bab8c1ca0f41c8b95185160a3d419cb84e4b752"
-    },
-    "research/rfc-gap-01-cic-kb--cic-kb-non-obvious-connection.md": {
-      "sha256": "65db04a6e5ecae384f6bff1b0bec0192544ec93850aa892b98ed4fb90eeecb44"
     },
     "research/rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "41ffd23568f8a047df28643407eca51269e55ca06c3fffca229f2620ce1e083d"
@@ -5201,12 +4931,6 @@
     },
     "research/rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "e6314b743ae8214c9f5be5672dc777c0571a9204ef896d7be0b839c5006dc1d3"
-    },
-    "research/rfc-gap-01-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "0ff825d83b3ed0432107e14ee0acc22a5b619279f3b34146ba700f9daf626870"
-    },
-    "research/rfc-gap-01-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "2a17511a5855cfa35b349c7d1b385e25caeea62f2fa5d2e30240f70a26ec4873"
     },
     "research/rfc-gap-01.md": {
       "sha256": "26ea62161313fb206714f05917461a0bc8d52a1c808940a6fbb8397d02b209fd"
@@ -5262,9 +4986,6 @@
     "research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "fed3c4583f57c7721f4d91c38904ecde7c69a3eb7c33f8e7f1b01f75839c4303"
     },
-    "research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-open.md": {
-      "sha256": "41014255736dd8a425dd779773f26ea028d558567431e45496e5a75838d90dd5"
-    },
     "research/rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "2f04d671a3eb535ff09f6abaf5287d5fb26de0cbfefac765ee05b977c6cf5576"
     },
@@ -5273,9 +4994,6 @@
     },
     "research/rfc-gap-02-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "3a5268b1a753b5382f91d953ad6d29324bf807f0be1e8f5cc63b631227df6e90"
-    },
-    "research/rfc-gap-02-cic-daily-research--cic-daily-research-non-obviou.md": {
-      "sha256": "d633bab8fead05477b40fa4ce3211df3e55ebff52ef90a31cb97e01c21e92958"
     },
     "research/rfc-gap-02-cic-daily-research--cic-daily-research-open-contr.md": {
       "sha256": "3dd035f335235ef7a6a61c07c4d11b5401d5ab4565bc438503cc73f3d1b40055"
@@ -5294,9 +5012,6 @@
     },
     "research/rfc-gap-02-cic-kb--cic-kb-follow-up-empirical-pe.md": {
       "sha256": "b30793c77457956a1dabc444077a0f56a3294fdf460e4790a7e730716395c21d"
-    },
-    "research/rfc-gap-02-cic-kb--cic-kb-non-obvious-connection.md": {
-      "sha256": "1c1b05f7fecca422d24fba3777470c357c39084c661192c304499ec80eb87096"
     },
     "research/rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "726a24faab2af1f3ba3d706f4165debb0b9f983f5e33bf1b768e976a43d9bb1f"
@@ -5328,9 +5043,6 @@
     "research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "fd5e6fdaef80ebc3d73103534882e14ea4bf4a4013d8887a3c93cd691d12b8de"
     },
-    "research/rfc-gap-02-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "b77ca169ad0cd0da19e4d296f6c97780657c94bdb7f11728b7fb5e6656f6e2fb"
-    },
     "research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-o.md": {
       "sha256": "9b61f6633c9eea354e0d7b06a62726d6af4038849b09ef9b85ae5fce7807a458"
     },
@@ -5342,9 +5054,6 @@
     },
     "research/rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "a929fd34228f439a71292dde7b104c25eca8488de66c6cec455bff0c1020c831"
-    },
-    "research/rfc-gap-02-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "ff61df6425604fb41e63bab01f053dc247b7c8bff74a12c05d92438f0e28b038"
     },
     "research/rfc-gap-02.md": {
       "sha256": "4de5193a065f8a8546a82cc14f27e095cb4d5b23e45bfa5aad276257cead54e2"
@@ -5391,9 +5100,6 @@
     "research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "28b924f3e8622779614ad99fa0194b303f2d9b1cadf87f2e387b7bdb870230d2"
     },
-    "research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-open.md": {
-      "sha256": "696cb54638d3a7428c5a7a99f12648890a717f8a40ea834f9edcf5bcbec7c7cd"
-    },
     "research/rfc-gap-03-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "5c54bf74596250d6a69b909bdcb889b1cd985742d1cd15634619594f4a9b9482"
     },
@@ -5402,9 +5108,6 @@
     },
     "research/rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "e77b2645536f2261fb483d50400a4a40d73580684e23a2da39aeebfba5f5cfd4"
-    },
-    "research/rfc-gap-03-cic-daily-research--cic-daily-research-non-obviou.md": {
-      "sha256": "81ed6f167802a3a2c43997a917bc175d381f228834385eabc9490ba986f42fd6"
     },
     "research/rfc-gap-03-cic-daily-research--cic-daily-research-open-contr.md": {
       "sha256": "0f557dd14fe5428e0a7396e928b5cddacc0028b383d810c5152ded0a9339fbaf"
@@ -5423,9 +5126,6 @@
     },
     "research/rfc-gap-03-cic-kb--cic-kb-follow-up-sigil-protoc.md": {
       "sha256": "32a8bd2c914b26469b946270a1c4f2f4dd9ee222cc81dbb341fe212f1ac8f11a"
-    },
-    "research/rfc-gap-03-cic-kb--cic-kb-non-obvious-connection.md": {
-      "sha256": "e6c764671a127911a7772d7f9e5607a99af3bd3601ec100a3ddd79b72de7b38a"
     },
     "research/rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "22fe27e49ee5ec9ef0965483c52c54f294fc7d7c7244f13ef90eb4cf62345ec4"
@@ -5463,9 +5163,6 @@
     "research/rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "13d62fb5a7594ca5ab6a6404ea386568b28b288fdaa2f7479e52d72e836de0bd"
     },
-    "research/rfc-gap-03-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "de0fc12d2e8b4cbf0a7dc0a2fc90f2be513b30e34a734406f845f0c3ae6d5e35"
-    },
     "research/rfc-gap-03-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "89ab9d87f553fb4debf9d5491a293d6fa93dc172119e47642ddba005acb589fc"
     },
@@ -5477,9 +5174,6 @@
     },
     "research/rfc-gap-03-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "93e4464dc8df17b19212dc2fe16d82a94358fddb8077cb2b7253e2d34be5fcda"
-    },
-    "research/rfc-gap-03-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "3fed0d570affe7944e2008f3e87317c5509ed6d515d9267106ca68e8b69286b2"
     },
     "research/rfc-gap-03.md": {
       "sha256": "8660124323444bbca4379005b4986fe3129ce4d43778558bf106b4cb2a812fc6"
@@ -5538,14 +5232,8 @@
     "research/rfc-gap-04-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "6e17b0ae7a28a9fe4552cbe2162cc9877d48b18334711e5d0969ae341619bd16"
     },
-    "research/rfc-gap-04-cic-kb--cic-kb-adjacent-topics-govern.md": {
-      "sha256": "ff2e2549266c8b5aea134e4c51b08ab2eb92f593e1471878c7176768cee090f7"
-    },
     "research/rfc-gap-04-cic-kb--cic-kb-adjacent-topics-real-t.md": {
       "sha256": "1ad071d7582dbf47533d4c32d0e121cc655032d2d3cdce225791dbb2768d6533"
-    },
-    "research/rfc-gap-04-cic-kb--cic-kb-follow-up-1.md": {
-      "sha256": "b39f304b3fb1d6e95989dddb957efccd33873c29c87868151e58a3e5a656c9b2"
     },
     "research/rfc-gap-04-cic-kb--cic-kb-follow-up-multi-agent.md": {
       "sha256": "1e67870928bdebff513f63893829d4630513f01c13499fc2ab8248b1c5e80b1a"
@@ -5589,9 +5277,6 @@
     "research/rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "545831e71434c5b73765ccebb366f0f66a32792f104fc1eb74e9cd1790580221"
     },
-    "research/rfc-gap-04-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "e122187072243ac26a6d8978b496e19ac5ce8a60bb33af2958fadc2d5b08d312"
-    },
     "research/rfc-gap-04-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "e5bd427e9c78106b44518b1279bc17ca4d86f4df9c4ab40d20770a929c79aec9"
     },
@@ -5634,14 +5319,8 @@
     "research/rfc-gap-05-cic-kb--cic-kb-adjacent-topics-3-dedi.md": {
       "sha256": "30e9c7293d8498e78b1922aa981487613f05a72782021530e39f1a33f9939dde"
     },
-    "research/rfc-gap-05-cic-kb--cic-kb-adjacent-topics-a-comm.md": {
-      "sha256": "10c7cf3de86a702c6be4df692a43b26db2031d8a023a3eb75688b504c9292486"
-    },
     "research/rfc-gap-05-cic-kb--cic-kb-follow-up-hardware-awa.md": {
       "sha256": "cf8e118b14f6eb35dc9dee474fd66f57d768c3c43ee60614de1dd4f6dd73a132"
-    },
-    "research/rfc-gap-05-cic-kb--cic-kb-follow-up-three-tier-c.md": {
-      "sha256": "4fa40283fd15642272b46afeeac916304295a47fad4ed7fe58b53153acca7d13"
     },
     "research/rfc-gap-05-cic-kb--cic-kb-under-sourced-2-histor.md": {
       "sha256": "5df2e892cc133aa4e14240ea0ff185837c651eca336f84db75bb5ec2aed8b55c"
@@ -5685,9 +5364,6 @@
     "research/rfc-gap-05-websocket-heartbeat-throttling.md": {
       "sha256": "44b393c206c9c0df62fa517d0e264ba2960ecdada2372dc9bcde52c96e169a4e"
     },
-    "research/rfc-gap-05-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "84af4f57089d42456439fd9745c142ca27e65ef3e507501c699e696a353af9b0"
-    },
     "research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-2.md": {
       "sha256": "f8128bc2ec21d78856c372414d981db856fa0d0862524357eabb459e1c381ee5"
     },
@@ -5702,9 +5378,6 @@
     },
     "research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "2f734e553e13fab6b1a6bd4f1c2c766efc5e13952be0201a7c59e7d2a3fe8995"
-    },
-    "research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-w.md": {
-      "sha256": "534c6b60f1b934d0541009a08d128d6170818bf940c3901e47ed216a88cf6b6d"
     },
     "research/rfc-gap-05.md": {
       "sha256": "db61b9fb8072581f3b38eb6af60df832215cc419cc3ca935db254baf249121b0"
@@ -5736,14 +5409,8 @@
     "research/rfc-gap-06-cic-kb--cic-kb-adjacent-topics-open-c.md": {
       "sha256": "b0d75918d4957751b8c517bdd4181dd631e25748abd213dc5cf4beb48423f46d"
     },
-    "research/rfc-gap-06-cic-kb--cic-kb-adjacent-topics-the-cl.md": {
-      "sha256": "f1d4dc01e9b5421c48e655cfdf001bbe6e165500d7901696724e8a63bc08449d"
-    },
     "research/rfc-gap-06-cic-kb--cic-kb-follow-up-2-archival-b.md": {
       "sha256": "db3b9b9ad279825cc34c20b623249f53d0fa3b718b09378f46c485ca8423ad43"
-    },
-    "research/rfc-gap-06-cic-kb--cic-kb-follow-up-source-cover.md": {
-      "sha256": "3ada5440ff495870909a8bfd333a05b258b96f575cefe0e40899aa00cc4871b9"
     },
     "research/rfc-gap-06-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "fa9e16cdce563226681662cff628fda9e0ef314d2743ac40cf8f74f9198dac85"
@@ -5774,9 +5441,6 @@
     },
     "research/rfc-gap-06-willow-run-b-24-knock-down-kit.md": {
       "sha256": "33272cfe5fd484f0d0c48f576e36b0fe7248a19a68b6d5504816e05478543748"
-    },
-    "research/rfc-gap-06-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "a8080a2e8865bf51d4e1fbbfe31d0dea553fee84e7f06ba51e3fd336fa0c63fa"
     },
     "research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "87e3ce36c70f6bf956470b95da07d2117f4ad640b4c71ba28703b4fff2a97832"
@@ -5817,17 +5481,11 @@
     "research/rfc-gap-07-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "0d4c5ac94e210455e96a415c854dceba0f0bbe89da81fef2c82e8030ab7a4689"
     },
-    "research/rfc-gap-07-cic-kb--cic-kb-adjacent-topics-1.md": {
-      "sha256": "26d5d26d6b4e52980c9ffdcf383d5c7fbe8edbac02f3a009e91d01ddde3fa71a"
-    },
     "research/rfc-gap-07-cic-kb--cic-kb-follow-up-fcsc-cuban-c.md": {
       "sha256": "2a8c98929e751a21fb304b1e2506ad312bb21a76dde9b1636cc34abd62ed0fd2"
     },
     "research/rfc-gap-07-cic-kb--cic-kb-under-sourced-1-softwa.md": {
       "sha256": "c709d91a4ad1209c8996efe14ad23a56bf470db6633405f475d043b78de5df83"
-    },
-    "research/rfc-gap-07-cic-kb--cic-kb-under-sourced-1.md": {
-      "sha256": "d51fecc50ce31c343e57c7a94798329cd14f45de4bb4cc9bc18850d67b8915e1"
     },
     "research/rfc-gap-07-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "9f024683da0e63f58d456d061d765f5abc2b76952eca939d5050a9a0321926bf"
@@ -5867,12 +5525,6 @@
     },
     "research/rfc-gap-07-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "f224479389cd28a4054e41960047d00e2b7cd0be0a6bb9dd433945afd10af566"
-    },
-    "research/rfc-gap-07-willow-run-videos--willow-run-videos-adjacent-to.md": {
-      "sha256": "a2092883ffdb3cf37234d929b41f08531301f3863d62ee41aa78d37c855363f5"
-    },
-    "research/rfc-gap-07-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "ca3492ae06b422bcf2704aa91022e83fd8003ef10c9fa69ed351e17832f88268"
     },
     "research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "9c6e4293aa5cd67985c7256ef4b1d342216b31f9640a1b01799b8af379ecfddc"
@@ -5919,17 +5571,11 @@
     "research/rfc-gap-08-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "850becdb3ae1b0d7e82774ff7e908fb66e96394bf390bd656140c75a3cf7ec63"
     },
-    "research/rfc-gap-08-cic-kb--cic-kb-adjacent-topics-foreig.md": {
-      "sha256": "3af5b56b4586c8e82e103c70b07812508c6298740df92aff9efe5413a6cfea9e"
-    },
     "research/rfc-gap-08-cic-kb--cic-kb-follow-up-precision-en.md": {
       "sha256": "3485b446e23c21c0d0cefce53d8ca47bc45e8a5031919fbf06eebefde527d97b"
     },
     "research/rfc-gap-08-cic-kb--cic-kb-under-sourced-2-histor.md": {
       "sha256": "1af3404992f18a63fcd2d4f0293aa5ad51884ac5025630d351d11d1f61f8c0a8"
-    },
-    "research/rfc-gap-08-cic-kb--cic-kb-under-sourced-rejectio.md": {
-      "sha256": "63dafac8770b0dd29c5d1833acfc0304eaf23afb5837446520fe105b40ecb056"
     },
     "research/rfc-gap-08-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "92ca467c715016ca67c6feb5896bb21e5ffd3cec79ba39f01896ea88fa8385e3"
@@ -5960,12 +5606,6 @@
     },
     "research/rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "0e3a21e59f6c07a695e69200d5558e420c878f0d0b0034fc6951d120755942b8"
-    },
-    "research/rfc-gap-08-willow-run-videos--willow-run-videos-adjacent-to.md": {
-      "sha256": "f5e54eae8bd81858a0278a16154c33a11817944a44e652c06396df78545b41f3"
-    },
-    "research/rfc-gap-08-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "7b12cb1cac49677730b4dd89493bed333ea0de41d889adf3bade798aaa504d06"
     },
     "research/rfc-gap-08-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "e0491349b24526abe2456e7cb48987f994a854dedbf6be5dcd07d38d66f9f339"
@@ -6009,14 +5649,8 @@
     "research/rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "651181c6e5051656100c155a3e517dcd6ba3486319e0e0bbce90623211c72abf"
     },
-    "research/rfc-gap-09-cic-kb--cic-kb-adjacent-topics-2.md": {
-      "sha256": "70d817340862a1c5d78a9f0d12c5fc9051c5ac877be87daa4c2b482487404e6b"
-    },
     "research/rfc-gap-09-cic-kb--cic-kb-follow-up-executive-dy.md": {
       "sha256": "4cad1efb1c0f80f7ab02a2b14dcd94dc3b5f2eba32c53f7a289f38f3e8e54778"
-    },
-    "research/rfc-gap-09-cic-kb--cic-kb-under-sourced-temporal.md": {
-      "sha256": "5cb2cead435b0080bafa386c4b217be0a0e6dbdb9f8c1edd62e54d5c397c89c1"
     },
     "research/rfc-gap-09-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "76e0073375f11dd850191ff69b51fac51dd50d9a43ec6fe5cf1989a1dfc00f43"
@@ -6044,12 +5678,6 @@
     },
     "research/rfc-gap-09-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "66f0253f79f9c3de063e4549b4c1cfa59a8f56bc70f675848e4548b06810f479"
-    },
-    "research/rfc-gap-09-willow-run-videos--willow-run-videos-adjacent-to.md": {
-      "sha256": "c13027ecca9d7c4ae427d88b69e51fc29bdc7b62375c985303195dacde4b7a43"
-    },
-    "research/rfc-gap-09-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "4b8888f9fd8e197f75f190f1d5fb5ab3b0523f9245f9501073888df05f1096f6"
     },
     "research/rfc-gap-09-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "6dfeedf5abe7191e2f9d8e8f9375786eb6e4420c1ed3aabe50054031f02c603b"
@@ -6096,12 +5724,6 @@
     "research/rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu.md": {
       "sha256": "454ec18f54575e219f6326638eeb281d3dd2fa96ee66cc513844b394cb148232"
     },
-    "research/rfc-gap-10-cic-kb--cic-kb-open-contradictions-1.md": {
-      "sha256": "a6db0f2d3071e9954e8dd6a64d6a20c6cb8128f3c58fef882ff472d7e043fb48"
-    },
-    "research/rfc-gap-10-cic-kb--cic-kb-under-sourced-1.md": {
-      "sha256": "2aaa61e645999c031800401287f5a7e1b9f113483f3628a870cdb5f0c534d25a"
-    },
     "research/rfc-gap-10-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "4013488f9f4ffb499c373770f69301b090cb2624b255fd5c39f9782416b32f35"
     },
@@ -6132,9 +5754,6 @@
     "research/rfc-gap-10-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "f30da42578319dfcf4de4b6f37dac835c49af90bea4ff38ea9d2efff297aa2b1"
     },
-    "research/rfc-gap-10-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "74486f1bdf39fad70e0a3c2e5484fb801c3977e7e3571daab1d55b23f5d3bd38"
-    },
     "research/rfc-gap-10-willow-run-videos--willow-run-videos-follow-up-4.md": {
       "sha256": "2a94ef3f42ad92f126882e49977a8ed95995314e827a9b41d3e62bc8aa1764af"
     },
@@ -6149,9 +5768,6 @@
     },
     "research/rfc-gap-10-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "09e78085ac8da90ee9876222a6a34d8f76052c6d1875a4ec7d1db5f0b8353395"
-    },
-    "research/rfc-gap-10-willow-run-videos--willow-run-videos-under-sourc.md": {
-      "sha256": "36756cc82e309a3b889bf72a226b2e0f69bde7a5e20a87d742c90fdac6f26e3e"
     },
     "research/rfc-gap-10.md": {
       "sha256": "b9e0abdea46cda48f07f0b7106c4463eeb6f88a8cb9366ecfef8d60463c117c8"
@@ -6324,12 +5940,6 @@
     "research/rfc-gap-11-cic-kb--cic-kb-adjacent-topics-1-virt.md": {
       "sha256": "7e30e9ef7d39a05dd3d2e5b3b7e891bfbde41c98a4d56078b9f930d0f4b1f8b6"
     },
-    "research/rfc-gap-11-cic-kb--cic-kb-open-contradictions-co.md": {
-      "sha256": "9e5fc8d5ac8da6f8dacdfb3d924e6c6b4f14d1a9f0bf5d399bad7205c139a649"
-    },
-    "research/rfc-gap-11-cic-kb--cic-kb-under-sourced-executiv.md": {
-      "sha256": "b45ed196506131776e275a7827f4ab1209c89e428f721f2054b0e13ea5fead40"
-    },
     "research/rfc-gap-11-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "db6c001b6ee8b8f3a23629cd74395bc92b94488b36aced6a6b7ac544256b10fa"
     },
@@ -6366,9 +5976,6 @@
     "research/rfc-gap-11-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "511670d9774c62cc589cd1845e79fcf5b83d0fa58caa9ee2fa9f793ee996208b"
     },
-    "research/rfc-gap-11-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "1bb7d9aabd9415938f66c2f23ac5f9c643b6368ccf3b78e22ad129d3a02baa1c"
-    },
     "research/rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "2368aaa5dbdbbdce7a06e2c001cefb5c0e61658b3cd843c44e05f3ac0539dedc"
     },
@@ -6386,9 +5993,6 @@
     },
     "research/rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "1b0ca3d47d0be87187aa4ea86d86089c75975669c1b1064c2b50cfb6c2a7427d"
-    },
-    "research/rfc-gap-11-willow-run-videos--willow-run-videos-under-sourc.md": {
-      "sha256": "9799ab8a7d65cc3837d3a299b63aad5172a8ccd8624fe61f43dc55d1425ebf23"
     },
     "research/rfc-gap-11.md": {
       "sha256": "0153b36860de9bbd477d6b640a6ecee4686511e3f7e6012effa2c7f170048b44"
@@ -6555,12 +6159,6 @@
     "research/rfc-gap-12-cic-kb--cic-kb-adjacent-topics-three.md": {
       "sha256": "eea705c26af74ce957c12393b4da25e6871d92fa2172be58d9bd3ba9fa474926"
     },
-    "research/rfc-gap-12-cic-kb--cic-kb-open-contradictions-2.md": {
-      "sha256": "f5eb447038593ab046f3cc417e3cc1b691af6c4d8cb933fc942b7728ce3852c5"
-    },
-    "research/rfc-gap-12-cic-kb--cic-kb-under-sourced-single-s.md": {
-      "sha256": "9bc1fd2e25945cc2444b9d6a8498889a65926e5431208c527a8623915911637b"
-    },
     "research/rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "6e01ad8b5462f5d2988e441d8121264fd47163b437aa528f81bc8b0b391e6e65"
     },
@@ -6594,9 +6192,6 @@
     "research/rfc-gap-12-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "1cfbe0726254a49bd539d24dca4e99c4ab5956da8e75febef390668206bbefcf"
     },
-    "research/rfc-gap-12-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "229a1cc39e41e96f26a791e3d3612e08ad62968d067e41ca35fe437612c921ad"
-    },
     "research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-2.md": {
       "sha256": "462bb5a55f04758b0aa2a80e961c6fc659ab01ae20bd96d03ea4d4e6b5e0f058"
     },
@@ -6611,9 +6206,6 @@
     },
     "research/rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "34a474bc4ec085e3337055ad22127b5d60360d730824d608ca1c7bf55d467ca3"
-    },
-    "research/rfc-gap-12-willow-run-videos--willow-run-videos-under-sourc.md": {
-      "sha256": "2ebde7da296ef9b3d0dba0c84a42901de70e737fa4d091f9daac229ee9001361"
     },
     "research/rfc-gap-120-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "34c7b4d4373e228d8df93ea3d3585af94f50a7d39157596e975d87ad9b22da38"
@@ -6744,9 +6336,6 @@
     "research/rfc-gap-13-cic-kb--cic-kb-adjacent-topics-tiered.md": {
       "sha256": "37283b619765ba3506f8dc4f1f99a97ef0ef987da9a33d3b39fb8a4003e3c934"
     },
-    "research/rfc-gap-13-cic-kb--cic-kb-open-contradictions-ar.md": {
-      "sha256": "994a5dc888eb34e762b993943512bb52e577359e0faf601cc41d6e34fe9278d9"
-    },
     "research/rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "a8b0b9cdb93bfdda0b4cc3325ce10fc78a14faaba6615f5ed8ae3fec8ab1cc18"
     },
@@ -6786,9 +6375,6 @@
     "research/rfc-gap-13-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "4fecbb8fae8c414a4620debb8a45f8ed1e2a0657bb03808953d087b3fb947d68"
     },
-    "research/rfc-gap-13-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "1c232e1bce4ee5b4cda92047d7a75a4c9418aa7cd8b459025b1bb7473e1c0cc4"
-    },
     "research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-4.md": {
       "sha256": "5b55e1f0945a3411fc470cfbefd684915eb54be1044c6732211d22e91516d6e4"
     },
@@ -6809,9 +6395,6 @@
     },
     "research/rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-r.md": {
       "sha256": "529d639e0879b180a00548cf4dc91449a1e135c3a41cee048a70fd7a4f92fdf9"
-    },
-    "research/rfc-gap-13-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "b2ea6cb8422e402ad451e28fbf1415421474f573298f278be1ce2c1202dc61e2"
     },
     "research/rfc-gap-130-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "b34a632d764a64234b5bf181982f558b49cc3a5d9d51e43747981a9e806f92f1"
@@ -6876,9 +6459,6 @@
     "research/rfc-gap-14-cic-kb--cic-kb-adjacent-topics-token.md": {
       "sha256": "8d0f43f29da6e7e900c9bde5d503e09bd8836c8033cb7c6563e5c3808574e9be"
     },
-    "research/rfc-gap-14-cic-kb--cic-kb-open-contradictions-au.md": {
-      "sha256": "a68be875eac48a72999bbe3b3186e0971875ea2b0b4ca36932f50fc0768bb1a3"
-    },
     "research/rfc-gap-14-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "a605d9131b70e7da02f49153d97e1ec9fa6ff76c8cd75ce405c6886b55314447"
     },
@@ -6918,9 +6498,6 @@
     "research/rfc-gap-14-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "50333f8edd2c1d1041492858909709c572902cd0c1a52cc05721a29c1262bb41"
     },
-    "research/rfc-gap-14-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "fc0c73979ddbca934af778629737b6c391fb2afdbc2e15b4b73003f72c7e424c"
-    },
     "research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-5.md": {
       "sha256": "d0f9a6653a6a7f1cf71c96340eeb518ce69374b001fd9da3f5047cdba4ccf8c9"
     },
@@ -6935,9 +6512,6 @@
     },
     "research/rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "e46e1b94a7293b8a6ea1820fa428de98b50ba9a9c05d61f102d73d5ab73e94b9"
-    },
-    "research/rfc-gap-14-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "bf42ed438ad8338f86f1700fc2f367f2a82a468425868851c9e748cbcf14af34"
     },
     "research/rfc-gap-140-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "1bf3d5eb2e1886d331d532fa1b1e941c7930a9dee0b2d6518b0257c5ec30c6e7"
@@ -6990,9 +6564,6 @@
     "research/rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece.md": {
       "sha256": "d076c99da5b5db2191933ae873fb6f885600c3c9d59c624eeb853ad58457672f"
     },
-    "research/rfc-gap-15-cic-kb--cic-kb-open-contradictions-in.md": {
-      "sha256": "db26b9a4049c28d226bf6dfd9d7e87736fe700b13df231df6551294405f8fe28"
-    },
     "research/rfc-gap-15-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "9d38fa8d3bab4c0da581ce762c29503b522d70aae67d0682035a62c87b78be43"
     },
@@ -7029,9 +6600,6 @@
     "research/rfc-gap-15-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "6d55d8563c2a29c6b9b2f057b88369489c944527411b1845c667703202635199"
     },
-    "research/rfc-gap-15-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "8d7041fc675deeaf059f5f71834720acf33790f0711855241c302f69cfc3e3de"
-    },
     "research/rfc-gap-15-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "fb93fb40d005e8bafcb6b897bae61907196c7d2daba3179327e5dac3b57d273c"
     },
@@ -7049,9 +6617,6 @@
     },
     "research/rfc-gap-15-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "a6dea85d49d903b06e99ec9562dc4ec24e849fd732982ca300c2050415a67fc3"
-    },
-    "research/rfc-gap-15-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "563bed3ccf1444ad310aab67e8013ca34f9d03337730558d94259b2162d5d206"
     },
     "research/rfc-gap-16-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
       "sha256": "e7986020d851ec2361207dac221d8f0a21fd4816de39fb4fbaa7f41e7e03394d"
@@ -7112,9 +6677,6 @@
     },
     "research/rfc-gap-16-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "94d1921a39d0c8092bc2921a353c0883689ae8cbb8e537e9eeebc8dfd8ec2039"
-    },
-    "research/rfc-gap-16-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "b23c6bbd493c2d7d85f9a3ae2dbc6d3d8c1167d8f9e254572b1dcd4af6062d1a"
     },
     "research/rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "66fc1bf05ce5780fd0d2b36c1a7e2dae4070b3e85a4ecd2356bccdf14414e186"
@@ -7181,9 +6743,6 @@
     },
     "research/rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "13e3f9e32cec9df63b4ef9ed60903751dcc43e8475088d3a701f7f0ad8c8ed27"
-    },
-    "research/rfc-gap-17-sigil-protocol-federation--sigil-protocol-federation-sys.md": {
-      "sha256": "37964e5eb64cb483f31171184dcf5d0a565779e2885c030f0d389c5ba300f471"
     },
     "research/rfc-gap-17-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "ff827224b40b99d5f6668b5fbf76aa9eb19bc9b1ccb25a57a1948aed3b1407d8"
@@ -7256,9 +6815,6 @@
     },
     "research/rfc-gap-18-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "91fa8a85625344e75eb08e32df7a6dfd238dc26cbdbeba2001f5bd8ca4f4bc77"
-    },
-    "research/rfc-gap-18-sigil-protocol-federation--sigil-protocol-federation-too.md": {
-      "sha256": "43b753655dca608c4ce8eac9436f1d2b6639753e7e4362e24eeb77b4c4fef8fd"
     },
     "research/rfc-gap-18-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "419a989a012b22092b33783eb241c32ef5b446d5947209ed06dbec7760b8933f"
@@ -7335,9 +6891,6 @@
     "research/rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "a8d4838b47d417150c78ff14bd0bdec9453d28bd1e1466ddc04cb868b0200348"
     },
-    "research/rfc-gap-19-sigil-protocol-federation--sigil-protocol-federation-unv.md": {
-      "sha256": "9a804ee61d763e6a2e0c1d99e646c420322d6f3ef373da1518c94669afb7dd33"
-    },
     "research/rfc-gap-19-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "6ca60da136244c309b5e06398b38836142e33b8bf8c3f29c173ee0e14a4ae7fb"
     },
@@ -7403,9 +6956,6 @@
     },
     "research/rfc-gap-20-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "b498c250f1d91f5af84e3bc2976ef7543feea899bed9f73c7f0e4b4438fbb85d"
-    },
-    "research/rfc-gap-20-sigil-protocol-federation--sigil-protocol-federation-unr.md": {
-      "sha256": "d22fed0b1635a5d358bfb7b95873c3d37cb7d36041126b8f2604de6347cda32f"
     },
     "research/rfc-gap-20-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "4407a6cf3706215b8dc02f18d7683bfe1eeb30e2c4410b323fba1a7940c13f36"
@@ -7485,9 +7035,6 @@
     "research/rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "05b58c8593c759183cc3e1630d8640ceadf555103f4801334f0417877432bb09"
     },
-    "research/rfc-gap-21-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "dbfd10e363b43823bd9187dd34e86d6910896f377c7d1c144142009302d17a24"
-    },
     "research/rfc-gap-21-willow-run-videos--willow-run-videos-follow-up-5.md": {
       "sha256": "05b79e025dacba0148eb26bab063569f170c246e9cbb5d9c432da85465657b27"
     },
@@ -7559,9 +7106,6 @@
     },
     "research/rfc-gap-22-willow-run-videos--willow-run-videos-follow-up-o.md": {
       "sha256": "198640d7d65bf7bd02b631090748a382543e611d0cdd3e45de929bfc340a14ee"
-    },
-    "research/rfc-gap-22-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "6974b9fae4db721bc413392212ea3cb1aa2c0aaadcd36f4513bdc2e470338008"
     },
     "research/rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc.md": {
       "sha256": "1791cd81108dc6ef5beaf2ffcf6cea7a3880bb668040af6034eae9a2c61a3d0b"
@@ -10854,6 +10398,9 @@
     "review-capacity.test.ts.md": {
       "sha256": "497e6e15ce168edfca88a4cb12b4e3824714c6503cdd0339a08ac99400de3e88"
     },
+    "rewrite-labs.md": {
+      "sha256": "e16b484ddb6ec9150c1a44bb5107a2265433b90350273e660a5c363181fcd6a4"
+    },
     "rewrite/2026-09-25/cjs-to-esm-monorepo.md": {
       "sha256": "2a38a18a3155bdb5e44efa093073aa0e191b5bacb190fd582d1ee2089c288460"
     },
@@ -10911,9 +10458,6 @@
     "rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "f6b78742a507a0ca9f352ee1668440bf4f5da8ca03ca72045d81b52c94edfb7f"
     },
-    "rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-open.md": {
-      "sha256": "665ed0c75b7472ee50923ffef09f45496b838a12f459b1ea1f9a0e770a664e37"
-    },
     "rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "dcb95a12b2a3b065df04906f5f355c29276d505f1aa67603e383979c4b3bcef0"
     },
@@ -10922,9 +10466,6 @@
     },
     "rfc-gap-01-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "02a0b7c32631a0283af6344d413ec5b42659c1b428e3ccfd1373b19bd49f1b83"
-    },
-    "rfc-gap-01-cic-daily-research--cic-daily-research-non-obviou.md": {
-      "sha256": "82456a62f3a95a52c3f3b1e24a96b136ddd25405bcf685911438be4dd5063d90"
     },
     "rfc-gap-01-cic-daily-research--cic-daily-research-open-contr.md": {
       "sha256": "a9849b154359e7d2928c670faafaa3c65b54980466db373828341ae176c4d16a"
@@ -10940,9 +10481,6 @@
     },
     "rfc-gap-01-cic-kb--cic-kb-follow-up-1-software-a.md": {
       "sha256": "6245131a57b0277531f031ed1bab8c1ca0f41c8b95185160a3d419cb84e4b752"
-    },
-    "rfc-gap-01-cic-kb--cic-kb-non-obvious-connection.md": {
-      "sha256": "65db04a6e5ecae384f6bff1b0bec0192544ec93850aa892b98ed4fb90eeecb44"
     },
     "rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "41ffd23568f8a047df28643407eca51269e55ca06c3fffca229f2620ce1e083d"
@@ -10988,12 +10526,6 @@
     },
     "rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "e6314b743ae8214c9f5be5672dc777c0571a9204ef896d7be0b839c5006dc1d3"
-    },
-    "rfc-gap-01-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "0ff825d83b3ed0432107e14ee0acc22a5b619279f3b34146ba700f9daf626870"
-    },
-    "rfc-gap-01-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "2a17511a5855cfa35b349c7d1b385e25caeea62f2fa5d2e30240f70a26ec4873"
     },
     "rfc-gap-02--cast-iron-charlie-research-lo.md": {
       "sha256": "9f33d7659a94d47492ad10becf18dd675dcf552665bd2c7a405ca00be82a0d9f"
@@ -11046,9 +10578,6 @@
     "rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "fed3c4583f57c7721f4d91c38904ecde7c69a3eb7c33f8e7f1b01f75839c4303"
     },
-    "rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-open.md": {
-      "sha256": "41014255736dd8a425dd779773f26ea028d558567431e45496e5a75838d90dd5"
-    },
     "rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "2f04d671a3eb535ff09f6abaf5287d5fb26de0cbfefac765ee05b977c6cf5576"
     },
@@ -11057,9 +10586,6 @@
     },
     "rfc-gap-02-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "3a5268b1a753b5382f91d953ad6d29324bf807f0be1e8f5cc63b631227df6e90"
-    },
-    "rfc-gap-02-cic-daily-research--cic-daily-research-non-obviou.md": {
-      "sha256": "d633bab8fead05477b40fa4ce3211df3e55ebff52ef90a31cb97e01c21e92958"
     },
     "rfc-gap-02-cic-daily-research--cic-daily-research-open-contr.md": {
       "sha256": "3dd035f335235ef7a6a61c07c4d11b5401d5ab4565bc438503cc73f3d1b40055"
@@ -11078,9 +10604,6 @@
     },
     "rfc-gap-02-cic-kb--cic-kb-follow-up-empirical-pe.md": {
       "sha256": "b30793c77457956a1dabc444077a0f56a3294fdf460e4790a7e730716395c21d"
-    },
-    "rfc-gap-02-cic-kb--cic-kb-non-obvious-connection.md": {
-      "sha256": "1c1b05f7fecca422d24fba3777470c357c39084c661192c304499ec80eb87096"
     },
     "rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "726a24faab2af1f3ba3d706f4165debb0b9f983f5e33bf1b768e976a43d9bb1f"
@@ -11112,9 +10635,6 @@
     "rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "fd5e6fdaef80ebc3d73103534882e14ea4bf4a4013d8887a3c93cd691d12b8de"
     },
-    "rfc-gap-02-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "b77ca169ad0cd0da19e4d296f6c97780657c94bdb7f11728b7fb5e6656f6e2fb"
-    },
     "rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-o.md": {
       "sha256": "9b61f6633c9eea354e0d7b06a62726d6af4038849b09ef9b85ae5fce7807a458"
     },
@@ -11126,9 +10646,6 @@
     },
     "rfc-gap-02-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "a929fd34228f439a71292dde7b104c25eca8488de66c6cec455bff0c1020c831"
-    },
-    "rfc-gap-02-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "ff61df6425604fb41e63bab01f053dc247b7c8bff74a12c05d92438f0e28b038"
     },
     "rfc-gap-02.md": {
       "sha256": "4de5193a065f8a8546a82cc14f27e095cb4d5b23e45bfa5aad276257cead54e2"
@@ -11175,9 +10692,6 @@
     "rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "28b924f3e8622779614ad99fa0194b303f2d9b1cadf87f2e387b7bdb870230d2"
     },
-    "rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-open.md": {
-      "sha256": "696cb54638d3a7428c5a7a99f12648890a717f8a40ea834f9edcf5bcbec7c7cd"
-    },
     "rfc-gap-03-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "5c54bf74596250d6a69b909bdcb889b1cd985742d1cd15634619594f4a9b9482"
     },
@@ -11186,9 +10700,6 @@
     },
     "rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "e77b2645536f2261fb483d50400a4a40d73580684e23a2da39aeebfba5f5cfd4"
-    },
-    "rfc-gap-03-cic-daily-research--cic-daily-research-non-obviou.md": {
-      "sha256": "81ed6f167802a3a2c43997a917bc175d381f228834385eabc9490ba986f42fd6"
     },
     "rfc-gap-03-cic-daily-research--cic-daily-research-open-contr.md": {
       "sha256": "0f557dd14fe5428e0a7396e928b5cddacc0028b383d810c5152ded0a9339fbaf"
@@ -11207,9 +10718,6 @@
     },
     "rfc-gap-03-cic-kb--cic-kb-follow-up-sigil-protoc.md": {
       "sha256": "32a8bd2c914b26469b946270a1c4f2f4dd9ee222cc81dbb341fe212f1ac8f11a"
-    },
-    "rfc-gap-03-cic-kb--cic-kb-non-obvious-connection.md": {
-      "sha256": "e6c764671a127911a7772d7f9e5607a99af3bd3601ec100a3ddd79b72de7b38a"
     },
     "rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "22fe27e49ee5ec9ef0965483c52c54f294fc7d7c7244f13ef90eb4cf62345ec4"
@@ -11247,9 +10755,6 @@
     "rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "13d62fb5a7594ca5ab6a6404ea386568b28b288fdaa2f7479e52d72e836de0bd"
     },
-    "rfc-gap-03-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "de0fc12d2e8b4cbf0a7dc0a2fc90f2be513b30e34a734406f845f0c3ae6d5e35"
-    },
     "rfc-gap-03-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "89ab9d87f553fb4debf9d5491a293d6fa93dc172119e47642ddba005acb589fc"
     },
@@ -11261,9 +10766,6 @@
     },
     "rfc-gap-03-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "93e4464dc8df17b19212dc2fe16d82a94358fddb8077cb2b7253e2d34be5fcda"
-    },
-    "rfc-gap-03-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "3fed0d570affe7944e2008f3e87317c5509ed6d515d9267106ca68e8b69286b2"
     },
     "rfc-gap-03.md": {
       "sha256": "8660124323444bbca4379005b4986fe3129ce4d43778558bf106b4cb2a812fc6"
@@ -11322,14 +10824,8 @@
     "rfc-gap-04-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "6e17b0ae7a28a9fe4552cbe2162cc9877d48b18334711e5d0969ae341619bd16"
     },
-    "rfc-gap-04-cic-kb--cic-kb-adjacent-topics-govern.md": {
-      "sha256": "ff2e2549266c8b5aea134e4c51b08ab2eb92f593e1471878c7176768cee090f7"
-    },
     "rfc-gap-04-cic-kb--cic-kb-adjacent-topics-real-t.md": {
       "sha256": "1ad071d7582dbf47533d4c32d0e121cc655032d2d3cdce225791dbb2768d6533"
-    },
-    "rfc-gap-04-cic-kb--cic-kb-follow-up-1.md": {
-      "sha256": "b39f304b3fb1d6e95989dddb957efccd33873c29c87868151e58a3e5a656c9b2"
     },
     "rfc-gap-04-cic-kb--cic-kb-follow-up-multi-agent.md": {
       "sha256": "1e67870928bdebff513f63893829d4630513f01c13499fc2ab8248b1c5e80b1a"
@@ -11373,9 +10869,6 @@
     "rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "545831e71434c5b73765ccebb366f0f66a32792f104fc1eb74e9cd1790580221"
     },
-    "rfc-gap-04-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "e122187072243ac26a6d8978b496e19ac5ce8a60bb33af2958fadc2d5b08d312"
-    },
     "rfc-gap-04-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "e5bd427e9c78106b44518b1279bc17ca4d86f4df9c4ab40d20770a929c79aec9"
     },
@@ -11418,14 +10911,8 @@
     "rfc-gap-05-cic-kb--cic-kb-adjacent-topics-3-dedi.md": {
       "sha256": "30e9c7293d8498e78b1922aa981487613f05a72782021530e39f1a33f9939dde"
     },
-    "rfc-gap-05-cic-kb--cic-kb-adjacent-topics-a-comm.md": {
-      "sha256": "10c7cf3de86a702c6be4df692a43b26db2031d8a023a3eb75688b504c9292486"
-    },
     "rfc-gap-05-cic-kb--cic-kb-follow-up-hardware-awa.md": {
       "sha256": "cf8e118b14f6eb35dc9dee474fd66f57d768c3c43ee60614de1dd4f6dd73a132"
-    },
-    "rfc-gap-05-cic-kb--cic-kb-follow-up-three-tier-c.md": {
-      "sha256": "4fa40283fd15642272b46afeeac916304295a47fad4ed7fe58b53153acca7d13"
     },
     "rfc-gap-05-cic-kb--cic-kb-under-sourced-2-histor.md": {
       "sha256": "5df2e892cc133aa4e14240ea0ff185837c651eca336f84db75bb5ec2aed8b55c"
@@ -11469,9 +10956,6 @@
     "rfc-gap-05-websocket-heartbeat-throttling.md": {
       "sha256": "44b393c206c9c0df62fa517d0e264ba2960ecdada2372dc9bcde52c96e169a4e"
     },
-    "rfc-gap-05-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "84af4f57089d42456439fd9745c142ca27e65ef3e507501c699e696a353af9b0"
-    },
     "rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-2.md": {
       "sha256": "f8128bc2ec21d78856c372414d981db856fa0d0862524357eabb459e1c381ee5"
     },
@@ -11486,9 +10970,6 @@
     },
     "rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "2f734e553e13fab6b1a6bd4f1c2c766efc5e13952be0201a7c59e7d2a3fe8995"
-    },
-    "rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-w.md": {
-      "sha256": "534c6b60f1b934d0541009a08d128d6170818bf940c3901e47ed216a88cf6b6d"
     },
     "rfc-gap-05.md": {
       "sha256": "db61b9fb8072581f3b38eb6af60df832215cc419cc3ca935db254baf249121b0"
@@ -11520,14 +11001,8 @@
     "rfc-gap-06-cic-kb--cic-kb-adjacent-topics-open-c.md": {
       "sha256": "b0d75918d4957751b8c517bdd4181dd631e25748abd213dc5cf4beb48423f46d"
     },
-    "rfc-gap-06-cic-kb--cic-kb-adjacent-topics-the-cl.md": {
-      "sha256": "f1d4dc01e9b5421c48e655cfdf001bbe6e165500d7901696724e8a63bc08449d"
-    },
     "rfc-gap-06-cic-kb--cic-kb-follow-up-2-archival-b.md": {
       "sha256": "db3b9b9ad279825cc34c20b623249f53d0fa3b718b09378f46c485ca8423ad43"
-    },
-    "rfc-gap-06-cic-kb--cic-kb-follow-up-source-cover.md": {
-      "sha256": "3ada5440ff495870909a8bfd333a05b258b96f575cefe0e40899aa00cc4871b9"
     },
     "rfc-gap-06-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "fa9e16cdce563226681662cff628fda9e0ef314d2743ac40cf8f74f9198dac85"
@@ -11558,9 +11033,6 @@
     },
     "rfc-gap-06-willow-run-b-24-knock-down-kit.md": {
       "sha256": "33272cfe5fd484f0d0c48f576e36b0fe7248a19a68b6d5504816e05478543748"
-    },
-    "rfc-gap-06-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "a8080a2e8865bf51d4e1fbbfe31d0dea553fee84e7f06ba51e3fd336fa0c63fa"
     },
     "rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "87e3ce36c70f6bf956470b95da07d2117f4ad640b4c71ba28703b4fff2a97832"
@@ -11601,17 +11073,11 @@
     "rfc-gap-07-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "0d4c5ac94e210455e96a415c854dceba0f0bbe89da81fef2c82e8030ab7a4689"
     },
-    "rfc-gap-07-cic-kb--cic-kb-adjacent-topics-1.md": {
-      "sha256": "26d5d26d6b4e52980c9ffdcf383d5c7fbe8edbac02f3a009e91d01ddde3fa71a"
-    },
     "rfc-gap-07-cic-kb--cic-kb-follow-up-fcsc-cuban-c.md": {
       "sha256": "2a8c98929e751a21fb304b1e2506ad312bb21a76dde9b1636cc34abd62ed0fd2"
     },
     "rfc-gap-07-cic-kb--cic-kb-under-sourced-1-softwa.md": {
       "sha256": "c709d91a4ad1209c8996efe14ad23a56bf470db6633405f475d043b78de5df83"
-    },
-    "rfc-gap-07-cic-kb--cic-kb-under-sourced-1.md": {
-      "sha256": "d51fecc50ce31c343e57c7a94798329cd14f45de4bb4cc9bc18850d67b8915e1"
     },
     "rfc-gap-07-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "9f024683da0e63f58d456d061d765f5abc2b76952eca939d5050a9a0321926bf"
@@ -11651,12 +11117,6 @@
     },
     "rfc-gap-07-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "f224479389cd28a4054e41960047d00e2b7cd0be0a6bb9dd433945afd10af566"
-    },
-    "rfc-gap-07-willow-run-videos--willow-run-videos-adjacent-to.md": {
-      "sha256": "a2092883ffdb3cf37234d929b41f08531301f3863d62ee41aa78d37c855363f5"
-    },
-    "rfc-gap-07-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "ca3492ae06b422bcf2704aa91022e83fd8003ef10c9fa69ed351e17832f88268"
     },
     "rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "9c6e4293aa5cd67985c7256ef4b1d342216b31f9640a1b01799b8af379ecfddc"
@@ -11703,17 +11163,11 @@
     "rfc-gap-08-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "850becdb3ae1b0d7e82774ff7e908fb66e96394bf390bd656140c75a3cf7ec63"
     },
-    "rfc-gap-08-cic-kb--cic-kb-adjacent-topics-foreig.md": {
-      "sha256": "3af5b56b4586c8e82e103c70b07812508c6298740df92aff9efe5413a6cfea9e"
-    },
     "rfc-gap-08-cic-kb--cic-kb-follow-up-precision-en.md": {
       "sha256": "3485b446e23c21c0d0cefce53d8ca47bc45e8a5031919fbf06eebefde527d97b"
     },
     "rfc-gap-08-cic-kb--cic-kb-under-sourced-2-histor.md": {
       "sha256": "1af3404992f18a63fcd2d4f0293aa5ad51884ac5025630d351d11d1f61f8c0a8"
-    },
-    "rfc-gap-08-cic-kb--cic-kb-under-sourced-rejectio.md": {
-      "sha256": "63dafac8770b0dd29c5d1833acfc0304eaf23afb5837446520fe105b40ecb056"
     },
     "rfc-gap-08-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "92ca467c715016ca67c6feb5896bb21e5ffd3cec79ba39f01896ea88fa8385e3"
@@ -11744,12 +11198,6 @@
     },
     "rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "0e3a21e59f6c07a695e69200d5558e420c878f0d0b0034fc6951d120755942b8"
-    },
-    "rfc-gap-08-willow-run-videos--willow-run-videos-adjacent-to.md": {
-      "sha256": "f5e54eae8bd81858a0278a16154c33a11817944a44e652c06396df78545b41f3"
-    },
-    "rfc-gap-08-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "7b12cb1cac49677730b4dd89493bed333ea0de41d889adf3bade798aaa504d06"
     },
     "rfc-gap-08-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "e0491349b24526abe2456e7cb48987f994a854dedbf6be5dcd07d38d66f9f339"
@@ -11793,14 +11241,8 @@
     "rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
       "sha256": "651181c6e5051656100c155a3e517dcd6ba3486319e0e0bbce90623211c72abf"
     },
-    "rfc-gap-09-cic-kb--cic-kb-adjacent-topics-2.md": {
-      "sha256": "70d817340862a1c5d78a9f0d12c5fc9051c5ac877be87daa4c2b482487404e6b"
-    },
     "rfc-gap-09-cic-kb--cic-kb-follow-up-executive-dy.md": {
       "sha256": "4cad1efb1c0f80f7ab02a2b14dcd94dc3b5f2eba32c53f7a289f38f3e8e54778"
-    },
-    "rfc-gap-09-cic-kb--cic-kb-under-sourced-temporal.md": {
-      "sha256": "5cb2cead435b0080bafa386c4b217be0a0e6dbdb9f8c1edd62e54d5c397c89c1"
     },
     "rfc-gap-09-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "76e0073375f11dd850191ff69b51fac51dd50d9a43ec6fe5cf1989a1dfc00f43"
@@ -11828,12 +11270,6 @@
     },
     "rfc-gap-09-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "66f0253f79f9c3de063e4549b4c1cfa59a8f56bc70f675848e4548b06810f479"
-    },
-    "rfc-gap-09-willow-run-videos--willow-run-videos-adjacent-to.md": {
-      "sha256": "c13027ecca9d7c4ae427d88b69e51fc29bdc7b62375c985303195dacde4b7a43"
-    },
-    "rfc-gap-09-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "4b8888f9fd8e197f75f190f1d5fb5ab3b0523f9245f9501073888df05f1096f6"
     },
     "rfc-gap-09-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "6dfeedf5abe7191e2f9d8e8f9375786eb6e4420c1ed3aabe50054031f02c603b"
@@ -11880,12 +11316,6 @@
     "rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu.md": {
       "sha256": "454ec18f54575e219f6326638eeb281d3dd2fa96ee66cc513844b394cb148232"
     },
-    "rfc-gap-10-cic-kb--cic-kb-open-contradictions-1.md": {
-      "sha256": "a6db0f2d3071e9954e8dd6a64d6a20c6cb8128f3c58fef882ff472d7e043fb48"
-    },
-    "rfc-gap-10-cic-kb--cic-kb-under-sourced-1.md": {
-      "sha256": "2aaa61e645999c031800401287f5a7e1b9f113483f3628a870cdb5f0c534d25a"
-    },
     "rfc-gap-10-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "4013488f9f4ffb499c373770f69301b090cb2624b255fd5c39f9782416b32f35"
     },
@@ -11916,9 +11346,6 @@
     "rfc-gap-10-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "f30da42578319dfcf4de4b6f37dac835c49af90bea4ff38ea9d2efff297aa2b1"
     },
-    "rfc-gap-10-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "74486f1bdf39fad70e0a3c2e5484fb801c3977e7e3571daab1d55b23f5d3bd38"
-    },
     "rfc-gap-10-willow-run-videos--willow-run-videos-follow-up-4.md": {
       "sha256": "2a94ef3f42ad92f126882e49977a8ed95995314e827a9b41d3e62bc8aa1764af"
     },
@@ -11933,9 +11360,6 @@
     },
     "rfc-gap-10-willow-run-videos--willow-run-videos-follow-up-t.md": {
       "sha256": "09e78085ac8da90ee9876222a6a34d8f76052c6d1875a4ec7d1db5f0b8353395"
-    },
-    "rfc-gap-10-willow-run-videos--willow-run-videos-under-sourc.md": {
-      "sha256": "36756cc82e309a3b889bf72a226b2e0f69bde7a5e20a87d742c90fdac6f26e3e"
     },
     "rfc-gap-10.md": {
       "sha256": "b9e0abdea46cda48f07f0b7106c4463eeb6f88a8cb9366ecfef8d60463c117c8"
@@ -12108,12 +11532,6 @@
     "rfc-gap-11-cic-kb--cic-kb-adjacent-topics-1-virt.md": {
       "sha256": "7e30e9ef7d39a05dd3d2e5b3b7e891bfbde41c98a4d56078b9f930d0f4b1f8b6"
     },
-    "rfc-gap-11-cic-kb--cic-kb-open-contradictions-co.md": {
-      "sha256": "9e5fc8d5ac8da6f8dacdfb3d924e6c6b4f14d1a9f0bf5d399bad7205c139a649"
-    },
-    "rfc-gap-11-cic-kb--cic-kb-under-sourced-executiv.md": {
-      "sha256": "b45ed196506131776e275a7827f4ab1209c89e428f721f2054b0e13ea5fead40"
-    },
     "rfc-gap-11-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "db6c001b6ee8b8f3a23629cd74395bc92b94488b36aced6a6b7ac544256b10fa"
     },
@@ -12150,9 +11568,6 @@
     "rfc-gap-11-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "511670d9774c62cc589cd1845e79fcf5b83d0fa58caa9ee2fa9f793ee996208b"
     },
-    "rfc-gap-11-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "1bb7d9aabd9415938f66c2f23ac5f9c643b6368ccf3b78e22ad129d3a02baa1c"
-    },
     "rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "2368aaa5dbdbbdce7a06e2c001cefb5c0e61658b3cd843c44e05f3ac0539dedc"
     },
@@ -12170,9 +11585,6 @@
     },
     "rfc-gap-11-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "1b0ca3d47d0be87187aa4ea86d86089c75975669c1b1064c2b50cfb6c2a7427d"
-    },
-    "rfc-gap-11-willow-run-videos--willow-run-videos-under-sourc.md": {
-      "sha256": "9799ab8a7d65cc3837d3a299b63aad5172a8ccd8624fe61f43dc55d1425ebf23"
     },
     "rfc-gap-11.md": {
       "sha256": "0153b36860de9bbd477d6b640a6ecee4686511e3f7e6012effa2c7f170048b44"
@@ -12339,12 +11751,6 @@
     "rfc-gap-12-cic-kb--cic-kb-adjacent-topics-three.md": {
       "sha256": "eea705c26af74ce957c12393b4da25e6871d92fa2172be58d9bd3ba9fa474926"
     },
-    "rfc-gap-12-cic-kb--cic-kb-open-contradictions-2.md": {
-      "sha256": "f5eb447038593ab046f3cc417e3cc1b691af6c4d8cb933fc942b7728ce3852c5"
-    },
-    "rfc-gap-12-cic-kb--cic-kb-under-sourced-single-s.md": {
-      "sha256": "9bc1fd2e25945cc2444b9d6a8498889a65926e5431208c527a8623915911637b"
-    },
     "rfc-gap-12-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "6e01ad8b5462f5d2988e441d8121264fd47163b437aa528f81bc8b0b391e6e65"
     },
@@ -12378,9 +11784,6 @@
     "rfc-gap-12-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "1cfbe0726254a49bd539d24dca4e99c4ab5956da8e75febef390668206bbefcf"
     },
-    "rfc-gap-12-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "229a1cc39e41e96f26a791e3d3612e08ad62968d067e41ca35fe437612c921ad"
-    },
     "rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-2.md": {
       "sha256": "462bb5a55f04758b0aa2a80e961c6fc659ab01ae20bd96d03ea4d4e6b5e0f058"
     },
@@ -12395,9 +11798,6 @@
     },
     "rfc-gap-12-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "34a474bc4ec085e3337055ad22127b5d60360d730824d608ca1c7bf55d467ca3"
-    },
-    "rfc-gap-12-willow-run-videos--willow-run-videos-under-sourc.md": {
-      "sha256": "2ebde7da296ef9b3d0dba0c84a42901de70e737fa4d091f9daac229ee9001361"
     },
     "rfc-gap-120-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "34c7b4d4373e228d8df93ea3d3585af94f50a7d39157596e975d87ad9b22da38"
@@ -12528,9 +11928,6 @@
     "rfc-gap-13-cic-kb--cic-kb-adjacent-topics-tiered.md": {
       "sha256": "37283b619765ba3506f8dc4f1f99a97ef0ef987da9a33d3b39fb8a4003e3c934"
     },
-    "rfc-gap-13-cic-kb--cic-kb-open-contradictions-ar.md": {
-      "sha256": "994a5dc888eb34e762b993943512bb52e577359e0faf601cc41d6e34fe9278d9"
-    },
     "rfc-gap-13-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "a8b0b9cdb93bfdda0b4cc3325ce10fc78a14faaba6615f5ed8ae3fec8ab1cc18"
     },
@@ -12570,9 +11967,6 @@
     "rfc-gap-13-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "4fecbb8fae8c414a4620debb8a45f8ed1e2a0657bb03808953d087b3fb947d68"
     },
-    "rfc-gap-13-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "1c232e1bce4ee5b4cda92047d7a75a4c9418aa7cd8b459025b1bb7473e1c0cc4"
-    },
     "rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-4.md": {
       "sha256": "5b55e1f0945a3411fc470cfbefd684915eb54be1044c6732211d22e91516d6e4"
     },
@@ -12593,9 +11987,6 @@
     },
     "rfc-gap-13-willow-run-videos--willow-run-videos-follow-up-r.md": {
       "sha256": "529d639e0879b180a00548cf4dc91449a1e135c3a41cee048a70fd7a4f92fdf9"
-    },
-    "rfc-gap-13-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "b2ea6cb8422e402ad451e28fbf1415421474f573298f278be1ce2c1202dc61e2"
     },
     "rfc-gap-130-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "b34a632d764a64234b5bf181982f558b49cc3a5d9d51e43747981a9e806f92f1"
@@ -12660,9 +12051,6 @@
     "rfc-gap-14-cic-kb--cic-kb-adjacent-topics-token.md": {
       "sha256": "8d0f43f29da6e7e900c9bde5d503e09bd8836c8033cb7c6563e5c3808574e9be"
     },
-    "rfc-gap-14-cic-kb--cic-kb-open-contradictions-au.md": {
-      "sha256": "a68be875eac48a72999bbe3b3186e0971875ea2b0b4ca36932f50fc0768bb1a3"
-    },
     "rfc-gap-14-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "a605d9131b70e7da02f49153d97e1ec9fa6ff76c8cd75ce405c6886b55314447"
     },
@@ -12702,9 +12090,6 @@
     "rfc-gap-14-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "50333f8edd2c1d1041492858909709c572902cd0c1a52cc05721a29c1262bb41"
     },
-    "rfc-gap-14-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "fc0c73979ddbca934af778629737b6c391fb2afdbc2e15b4b73003f72c7e424c"
-    },
     "rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-5.md": {
       "sha256": "d0f9a6653a6a7f1cf71c96340eeb518ce69374b001fd9da3f5047cdba4ccf8c9"
     },
@@ -12719,9 +12104,6 @@
     },
     "rfc-gap-14-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "e46e1b94a7293b8a6ea1820fa428de98b50ba9a9c05d61f102d73d5ab73e94b9"
-    },
-    "rfc-gap-14-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "bf42ed438ad8338f86f1700fc2f367f2a82a468425868851c9e748cbcf14af34"
     },
     "rfc-gap-140-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "1bf3d5eb2e1886d331d532fa1b1e941c7930a9dee0b2d6518b0257c5ec30c6e7"
@@ -12774,9 +12156,6 @@
     "rfc-gap-15-cic-kb--cic-kb-adjacent-topics-2-dece.md": {
       "sha256": "d076c99da5b5db2191933ae873fb6f885600c3c9d59c624eeb853ad58457672f"
     },
-    "rfc-gap-15-cic-kb--cic-kb-open-contradictions-in.md": {
-      "sha256": "db26b9a4049c28d226bf6dfd9d7e87736fe700b13df231df6551294405f8fe28"
-    },
     "rfc-gap-15-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "9d38fa8d3bab4c0da581ce762c29503b522d70aae67d0682035a62c87b78be43"
     },
@@ -12813,9 +12192,6 @@
     "rfc-gap-15-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "6d55d8563c2a29c6b9b2f057b88369489c944527411b1845c667703202635199"
     },
-    "rfc-gap-15-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "8d7041fc675deeaf059f5f71834720acf33790f0711855241c302f69cfc3e3de"
-    },
     "rfc-gap-15-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "fb93fb40d005e8bafcb6b897bae61907196c7d2daba3179327e5dac3b57d273c"
     },
@@ -12833,9 +12209,6 @@
     },
     "rfc-gap-15-willow-run-videos--willow-run-videos-follow-up-w.md": {
       "sha256": "a6dea85d49d903b06e99ec9562dc4ec24e849fd732982ca300c2050415a67fc3"
-    },
-    "rfc-gap-15-willow-run-videos--willow-run-videos-open-contra.md": {
-      "sha256": "563bed3ccf1444ad310aab67e8013ca34f9d03337730558d94259b2162d5d206"
     },
     "rfc-gap-16-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
       "sha256": "e7986020d851ec2361207dac221d8f0a21fd4816de39fb4fbaa7f41e7e03394d"
@@ -12896,9 +12269,6 @@
     },
     "rfc-gap-16-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "94d1921a39d0c8092bc2921a353c0883689ae8cbb8e537e9eeebc8dfd8ec2039"
-    },
-    "rfc-gap-16-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "b23c6bbd493c2d7d85f9a3ae2dbc6d3d8c1167d8f9e254572b1dcd4af6062d1a"
     },
     "rfc-gap-16-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "66fc1bf05ce5780fd0d2b36c1a7e2dae4070b3e85a4ecd2356bccdf14414e186"
@@ -12965,9 +12335,6 @@
     },
     "rfc-gap-17-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "13e3f9e32cec9df63b4ef9ed60903751dcc43e8475088d3a701f7f0ad8c8ed27"
-    },
-    "rfc-gap-17-sigil-protocol-federation--sigil-protocol-federation-sys.md": {
-      "sha256": "37964e5eb64cb483f31171184dcf5d0a565779e2885c030f0d389c5ba300f471"
     },
     "rfc-gap-17-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "ff827224b40b99d5f6668b5fbf76aa9eb19bc9b1ccb25a57a1948aed3b1407d8"
@@ -13040,9 +12407,6 @@
     },
     "rfc-gap-18-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "91fa8a85625344e75eb08e32df7a6dfd238dc26cbdbeba2001f5bd8ca4f4bc77"
-    },
-    "rfc-gap-18-sigil-protocol-federation--sigil-protocol-federation-too.md": {
-      "sha256": "43b753655dca608c4ce8eac9436f1d2b6639753e7e4362e24eeb77b4c4fef8fd"
     },
     "rfc-gap-18-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "419a989a012b22092b33783eb241c32ef5b446d5947209ed06dbec7760b8933f"
@@ -13119,9 +12483,6 @@
     "rfc-gap-19-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "a8d4838b47d417150c78ff14bd0bdec9453d28bd1e1466ddc04cb868b0200348"
     },
-    "rfc-gap-19-sigil-protocol-federation--sigil-protocol-federation-unv.md": {
-      "sha256": "9a804ee61d763e6a2e0c1d99e646c420322d6f3ef373da1518c94669afb7dd33"
-    },
     "rfc-gap-19-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "6ca60da136244c309b5e06398b38836142e33b8bf8c3f29c173ee0e14a4ae7fb"
     },
@@ -13187,9 +12548,6 @@
     },
     "rfc-gap-20-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "b498c250f1d91f5af84e3bc2976ef7543feea899bed9f73c7f0e4b4438fbb85d"
-    },
-    "rfc-gap-20-sigil-protocol-federation--sigil-protocol-federation-unr.md": {
-      "sha256": "d22fed0b1635a5d358bfb7b95873c3d37cb7d36041126b8f2604de6347cda32f"
     },
     "rfc-gap-20-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "4407a6cf3706215b8dc02f18d7683bfe1eeb30e2c4410b323fba1a7940c13f36"
@@ -13269,9 +12627,6 @@
     "rfc-gap-21-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "05b58c8593c759183cc3e1630d8640ceadf555103f4801334f0417877432bb09"
     },
-    "rfc-gap-21-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "dbfd10e363b43823bd9187dd34e86d6910896f377c7d1c144142009302d17a24"
-    },
     "rfc-gap-21-willow-run-videos--willow-run-videos-follow-up-5.md": {
       "sha256": "05b79e025dacba0148eb26bab063569f170c246e9cbb5d9c432da85465657b27"
     },
@@ -13343,9 +12698,6 @@
     },
     "rfc-gap-22-willow-run-videos--willow-run-videos-follow-up-o.md": {
       "sha256": "198640d7d65bf7bd02b631090748a382543e611d0cdd3e45de929bfc340a14ee"
-    },
-    "rfc-gap-22-willow-run-videos--willow-run-videos-non-obvious.md": {
-      "sha256": "6974b9fae4db721bc413392212ea3cb1aa2c0aaadcd36f4513bdc2e470338008"
     },
     "rfc-gap-22-willow-run-videos--willow-run-videos-under-sourc.md": {
       "sha256": "1791cd81108dc6ef5beaf2ffcf6cea7a3880bb668040af6034eae9a2c61a3d0b"
@@ -16647,26 +15999,11 @@
     "schedule-task-wrapper-Autoheal.ps1.md": {
       "sha256": "a1571440a2cc701c79f37df46cce3d5d6e1a2d6d0e2d15df7529a0aa00ec1f82"
     },
-    "schedule-task-wrapper-KB-Sync-Catchup.ps1.md": {
-      "sha256": "2f87c86913449912e164f7f9b3f1080a1c1cfb1c0871b3ec36b96dcf939d3760"
-    },
     "schedule-task-wrapper-KB-Sync-Master.ps1.md": {
       "sha256": "5903d0df9ff32258cc7c932f5422c88b7e970b77aec0cf326a95869139c2c2e5"
     },
     "schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1.md": {
       "sha256": "0a2a3b429dc79a55e0833fea3eadef4a8acb744bf2762ec0f2e3726a23dc0405"
-    },
-    "schedule-task-wrapper-KB-Sync-Ops-Audit.ps1.md": {
-      "sha256": "2be1c36199e86f84571ca872a5d02c23ccc85e5498a79e2d8c8307a595af4bbd"
-    },
-    "schedule-task-wrapper-KB-Sync-Ops.ps1.md": {
-      "sha256": "511f6751785d90e3f78b2c83f20b684bcbcf1c604d96348b94f3b55f15efab0e"
-    },
-    "schedule-task-wrapper-KB-Sync-Research-Audit.ps1.md": {
-      "sha256": "f471cdd176f05f6267154538809ad8761538b960da1fe605c0d99fd716bc39ec"
-    },
-    "schedule-task-wrapper-KB-Sync-Research.ps1.md": {
-      "sha256": "167b3f25c444f1070698ccf79045a4fc3638fdbe90cb659f7b9db66bd248a141"
     },
     "schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1.md": {
       "sha256": "8b68bcaabdbd97ede3645c5d4bca2d2f54c61170c97d5ada7d5218e55daca4f9"
@@ -16718,6 +16055,9 @@
     },
     "sibling-checking-verification.test.ts.md": {
       "sha256": "4d1dcb8e9d721caebf106f3fca2b3735c891f178e5575f61ef6148bb948c18f4"
+    },
+    "sigil.md": {
+      "sha256": "e1268898f12497526df81a493369b9016a04b55d71dea5b32bd9e37f18737edd"
     },
     "skeletonizer.mjs.md": {
       "sha256": "1e89223b1c57a185949c064d431fa5d5dc403f3ca007277c0756888f36bc23de"
@@ -16790,6 +16130,9 @@
     },
     "the-henry-ford-sorensen-photographic-accessions.md": {
       "sha256": "23a6d26b093fbeec8728ebe13060bf950861418aabcab13df06d2c3a869c31b1"
+    },
+    "toolforge-eco.md": {
+      "sha256": "07037831aaa11e9ba901d8b3f8b717825cf492f80e5b0e5c4ea4d10e2d7e9234"
     },
     "toolforge-kbsync-contract.json.md": {
       "sha256": "b7975af0351998c7e7f690e9efdd6c63ee4d33d170ca07be092061ff0b175031"
@@ -16885,7 +16228,7 @@
       "sha256": "5bd43e5e7c1137ae8ba6d9984984da6b1c8920a4c7f20e122e206acbc4521e49"
     },
     "trm-source-resolver.test.mjs.md": {
-      "sha256": "095734843ea5430984ab48612e72c81b1d166a1b9bd2328812ada6039bb2e915"
+      "sha256": "8598905a21575cc692b60700563d1d8b12b799969580cdecb4df6256e626018a"
     },
     "trm-triage.mjs.md": {
       "sha256": "facec179678235f669722878e72cc3c630ac4d89a6a71e25a67aa81fa96484ef"
@@ -16928,12 +16271,6 @@
     },
     "validation-gate-autoheal.test.mjs.md": {
       "sha256": "55671e4d0de927af7060cc56da96f33711ad1509644722f7149d39edac808aaa"
-    },
-    "vane-infra.mjs.md": {
-      "sha256": "edaedb4a33b65e12206b18dc13b96bf45c90c3c0f4991dc95adf8943237ae103"
-    },
-    "vane-trm-fallback-adapter.mjs.md": {
-      "sha256": "091267be86a1da15ff28150dc7c414bc1ce5b246ef8b3a06dcec9de748d1e7f3"
     },
     "vector-store.mjs.md": {
       "sha256": "c5815845bb473fc5b4174208d47af99ed36cf7dc59bd0364bc687fea628e6bc2"
@@ -17001,12 +16338,6 @@
     "weekly-review-capacity-workflow.test.ts.md": {
       "sha256": "59977fdf3aa63acfd60d4fb66a7aa274062043166bf1e3665e7e5ef8350cdc3d"
     },
-    "why-verifier.mjs.md": {
-      "sha256": "1b3fdf757d177c0aed92eab364d6e669155c1cf60eed43824b777e834f6df1ed"
-    },
-    "why-verifier.test.mjs.md": {
-      "sha256": "956595b4cccbd63a7340bf8b1b51571093f9826f9230687fa16c4a20e01a418a"
-    },
     "wiki-contract-backfill.mjs.md": {
       "sha256": "6c93a462a5882ddfdd0184ae99dc6d109f370b54539b91d53da99e5c908b2833"
     },
@@ -17036,6 +16367,12 @@
     },
     "wiki-vault-root-default.test.mjs.md": {
       "sha256": "b8272cb7bbfe2875f5b0f5a85cc657bdf038aab0ea47e4488e62236186625813"
+    },
+    "willow-run.md": {
+      "sha256": "12117e161378b71bd07f8441a5cbd58dbe4660baa807970024e3ca2d855d2f9a"
+    },
+    "willys-overland.md": {
+      "sha256": "e1d519c145cf2c07b932de74613ed2fce9e516c70c776b671b8abc85dea6bac5"
     }
   }
 }

@@ -10,7 +10,7 @@ generationKind: metadata-inventory
 semanticContent: false
 inputHash: 362eddf1d333588acf2d1ac2cc99a110d8b5179bf8446cf36f29501672781160
 sha256: bba4ddb9e74e9c89c6c0126572066eb375848cdb754b15ee202b5b363d9c3217
-lastCommit: 2026-10-16T09:50:52-04:00
+lastCommit: 2026-10-16T12:27:15-04:00
 summary: Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (969 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTROPY_THRESHOLD, calculateQuestionEntropy, loadClusterRegistry, selectChatTargets, ensureSyncDirectories, getRecentGitCommits, synthesizeDynamicQuestions, SYNTHETIC_SOURCE_PATTERNS, isSyntheticSource, filterPrimarySources, estimateSourceTokens.
 ---
 
@@ -26,7 +26,7 @@ Metadata inventory for `scripts/notebooklm/chat-injection-runner.mjs` in **kb-sy
 
 - **File Path:** `scripts/notebooklm/chat-injection-runner.mjs`
 - **Lines of Code:** 969
-- **Last Modified:** `2026-10-16T09:50:52-04:00`
+- **Last Modified:** `2026-10-16T12:27:15-04:00`
 - **SHA-256:** `bba4ddb9e74e9c89c6c0126572066eb375848cdb754b15ee202b5b363d9c3217`
 
 ## Exported Symbols & API

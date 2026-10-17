@@ -8,8 +8,8 @@ entityId: kb-sync--tests-schema-validation.test.mjs--33de216e
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 1c49e87ec4c77739385396500e84bded58062c4901dff9febd5c047739e3110d
-sha256: 1c2e12600a09459acaab975d68d7e2336158fc94353b8869ea6e7e7994e65139
+inputHash: 291524a2b4245c71ed1b98416bc6049edf1e9a27e3fd22c7f162784a64dafc59
+sha256: 33a36a92bd6c70d538f0efe4bb2623dd8330a68e27dfa4a7122f231f662ef2b0
 lastCommit: 2026-08-08T10:38:17-04:00
 summary: Metadata inventory for tests/schema-validation.test.mjs in kb-sync (11 lines).
 ---
@@ -27,7 +27,7 @@ Metadata inventory for `tests/schema-validation.test.mjs` in **kb-sync**.
 - **File Path:** `tests/schema-validation.test.mjs`
 - **Lines of Code:** 11
 - **Last Modified:** `2026-08-08T10:38:17-04:00`
-- **SHA-256:** `1c2e12600a09459acaab975d68d7e2336158fc94353b8869ea6e7e7994e65139`
+- **SHA-256:** `33a36a92bd6c70d538f0efe4bb2623dd8330a68e27dfa4a7122f231f662ef2b0`
 
 ## Source Citations
 - Source: `tests/schema-validation.test.mjs`

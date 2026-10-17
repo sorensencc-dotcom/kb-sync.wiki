@@ -10,7 +10,7 @@ generationKind: metadata-inventory
 semanticContent: false
 inputHash: 6b8446b641a0d2c2bcdaad78b799514cb2b4137cdcf09105783649958e168b1c
 sha256: d1b3b80bc124320b9a31c4900a19dba5213dbdee648bbbd3ba8626521fa55287
-lastCommit: 2026-10-17T01:15:33-04:00
+lastCommit: 2026-10-17T09:38:09-04:00
 summary: Metadata inventory for scripts/sync-github-wiki.mjs in kb-sync (439 lines). Exports: deriveWikiSshUrl, removeDirRobust, publishWiki.
 ---
 
@@ -26,7 +26,7 @@ Metadata inventory for `scripts/sync-github-wiki.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/sync-github-wiki.mjs`
 - **Lines of Code:** 439
-- **Last Modified:** `2026-10-17T01:15:33-04:00`
+- **Last Modified:** `2026-10-17T09:38:09-04:00`
 - **SHA-256:** `d1b3b80bc124320b9a31c4900a19dba5213dbdee648bbbd3ba8626521fa55287`
 
 ## Exported Symbols & API

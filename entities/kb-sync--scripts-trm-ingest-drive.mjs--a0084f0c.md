@@ -10,7 +10,7 @@ generationKind: metadata-inventory
 semanticContent: false
 inputHash: db71919c6f6254c609fa77877412a828d9964e01538b2c8e5d65da4518273292
 sha256: ba5dae6c056576719d73eb34a3a10c2ce509eb922e1e39a918e0bcc55061da12
-lastCommit: 2026-09-26T18:20:02-04:00
+lastCommit: 2026-10-17T09:38:09-04:00
 summary: Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (433 lines). Exports: detectReadySignal, resolveTopicTargetDir, hashFile, batchDebounceFiles, resolveGoogleDocId, fetchGoogleDocContent, updateRegistryRow, ingestDriveFindings.
 ---
 
@@ -26,7 +26,7 @@ Metadata inventory for `scripts/trm-ingest-drive.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/trm-ingest-drive.mjs`
 - **Lines of Code:** 433
-- **Last Modified:** `2026-09-26T18:20:02-04:00`
+- **Last Modified:** `2026-10-17T09:38:09-04:00`
 - **SHA-256:** `ba5dae6c056576719d73eb34a3a10c2ce509eb922e1e39a918e0bcc55061da12`
 
 ## Exported Symbols & API
