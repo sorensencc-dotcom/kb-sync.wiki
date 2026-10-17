@@ -1711,7 +1711,7 @@
       "sha256": "1285418adebc0e7f0a2e9640ebfb578972453007af302a696bf8eb60f76d2052"
     },
     "entities/kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md": {
-      "sha256": "e13a22220beaa5a475c40ef58e0fd5ed4c713f3e30abb0e16f24b871f662b77a"
+      "sha256": "4e06804ae84fafe2eccc91c979b5d2dd109e1f84bf026d9215ad4c37f65f404b"
     },
     "entities/kb-sync--scripts-invoke-process-janitor.ps1--8a359c52.md": {
       "sha256": "a0d0059010d30f2c8ba837a537b746cc22a3152b550fff3c3006862073bcc807"
@@ -1792,7 +1792,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "49f28bbccd69a575b5666ab2cc6d501923c86d049a235966017e39fbb6fbb279"
+      "sha256": "4d01c7fee0a5e69117c053fa1804752bab8dcf2c001bc81ddf5688b0e90bbe8b"
     },
     "entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -1825,7 +1825,7 @@
       "sha256": "421c24e559d25c631b2954c14524bc55724ba62c4a776a8152873f026d241d59"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
-      "sha256": "1a57398af02fc50b0c89d0b117b829f5cf0be9ffd42514310c91480032fb28d1"
+      "sha256": "b1bfb2ea1286b333757cd8c413c5ecc8c19d9dd7311f8446ac392801080675cd"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md": {
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"
@@ -3466,7 +3466,7 @@
       "sha256": "1285418adebc0e7f0a2e9640ebfb578972453007af302a696bf8eb60f76d2052"
     },
     "kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md": {
-      "sha256": "e13a22220beaa5a475c40ef58e0fd5ed4c713f3e30abb0e16f24b871f662b77a"
+      "sha256": "4e06804ae84fafe2eccc91c979b5d2dd109e1f84bf026d9215ad4c37f65f404b"
     },
     "kb-sync--scripts-invoke-process-janitor.ps1--8a359c52.md": {
       "sha256": "a0d0059010d30f2c8ba837a537b746cc22a3152b550fff3c3006862073bcc807"
@@ -3547,7 +3547,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "49f28bbccd69a575b5666ab2cc6d501923c86d049a235966017e39fbb6fbb279"
+      "sha256": "4d01c7fee0a5e69117c053fa1804752bab8dcf2c001bc81ddf5688b0e90bbe8b"
     },
     "kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -3580,7 +3580,7 @@
       "sha256": "421c24e559d25c631b2954c14524bc55724ba62c4a776a8152873f026d241d59"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
-      "sha256": "1a57398af02fc50b0c89d0b117b829f5cf0be9ffd42514310c91480032fb28d1"
+      "sha256": "b1bfb2ea1286b333757cd8c413c5ecc8c19d9dd7311f8446ac392801080675cd"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md": {
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"

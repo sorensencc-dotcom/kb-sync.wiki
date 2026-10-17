@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-install-git-hooks.mjs--ec0784c8
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: defa2925b5f197bb128c90b9cdc5260846d71c820ab6acf89d568b2e18e5a747
-sha256: 083c16b98395862a2a91f2dc6cc844e7064cf7f6062664a32eca593d8cc54a3d
-lastCommit: 2026-10-15T16:06:03-04:00
-summary: Metadata inventory for scripts/install-git-hooks.mjs in kb-sync (122 lines).
+inputHash: 9e5b0b2bce118e14f7e211ac50b926948bfe2cbf0135affc195a45299e842349
+sha256: 0bdc15877e195ea6c06047abc685405045ba858ebc77038a416fb0197287a3da
+lastCommit: 2026-10-17T15:25:46-04:00
+summary: Metadata inventory for scripts/install-git-hooks.mjs in kb-sync (129 lines).
 ---
 
 # install-git-hooks.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/install-git-hooks.mjs in kb-sync (122 li
 Metadata inventory for `scripts/install-git-hooks.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/install-git-hooks.mjs`
-- **Lines of Code:** 122
-- **Last Modified:** `2026-10-15T16:06:03-04:00`
-- **SHA-256:** `083c16b98395862a2a91f2dc6cc844e7064cf7f6062664a32eca593d8cc54a3d`
+- **Lines of Code:** 129
+- **Last Modified:** `2026-10-17T15:25:46-04:00`
+- **SHA-256:** `0bdc15877e195ea6c06047abc685405045ba858ebc77038a416fb0197287a3da`
 
 ## Source Citations
 - Source: `scripts/install-git-hooks.mjs`
