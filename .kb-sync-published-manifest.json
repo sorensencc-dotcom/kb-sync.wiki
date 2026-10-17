@@ -1750,7 +1750,7 @@
       "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
-      "sha256": "80d773236233d6e40b57287ce0cd22aabeb71a827036f375468e803eb4633236"
+      "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
       "sha256": "ced6b98302b89b6f98aaa99ed03a7ac93391ebff9ac52b4e9be7eb083a50d6ee"
@@ -2059,7 +2059,7 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "entities/kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md": {
-      "sha256": "7a421339dc3c9947f71ce6287be546ed215faa38aaff88629a90ea1c059998ec"
+      "sha256": "193472ec2e78b86fdb45052b151d21dcce3ffb01555d265bfc5b277cdc446c4d"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
       "sha256": "652ad57776da2857d8f1383076f6ad87340a8733fd6a48be0da6774e42975cc7"
@@ -3517,7 +3517,7 @@
       "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
-      "sha256": "80d773236233d6e40b57287ce0cd22aabeb71a827036f375468e803eb4633236"
+      "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
       "sha256": "ced6b98302b89b6f98aaa99ed03a7ac93391ebff9ac52b4e9be7eb083a50d6ee"
@@ -3826,7 +3826,7 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md": {
-      "sha256": "7a421339dc3c9947f71ce6287be546ed215faa38aaff88629a90ea1c059998ec"
+      "sha256": "193472ec2e78b86fdb45052b151d21dcce3ffb01555d265bfc5b277cdc446c4d"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
       "sha256": "652ad57776da2857d8f1383076f6ad87340a8733fd6a48be0da6774e42975cc7"
