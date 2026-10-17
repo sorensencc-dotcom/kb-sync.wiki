@@ -1,0 +1,38 @@
+---
+title: "RFC: GAP-02--willow-run-videos - **Willow Run Videos (non-obvious-connections - The Traditional Aviation Trap"
+category: "research"
+topic: "rfc-gap-02-willow-run-videos--willow-run-videos-non-obvious"
+gap_id: "GAP-02--willow-run-videos"
+status: "draft"
+created_at: "2026-10-16T12:50:45.232Z"
+expansion_method: "heuristic"
+retrieval_mode: "hybrid-rrf"
+ast_grounded_symbols: []
+citations: ["wiki/research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md","wiki/research/rfc-gap-03-willow-run-videos--willow-run-videos-non-obvious.md","trm-research-gaps.md"]
+---
+
+# RFC: GAP-02--willow-run-videos - **Willow Run Videos (non-obvious-connections - The Traditional Aviation Trap
+
+## 1. Problem Statement & Context
+)**: **The Traditional Aviation Trap:** Traditional aircraft builders used assembly fixtures as physical workbenches where skilled craftsmen adjusted parts to fit the frame, trimming ed
+
+## 2. Evidence Grounding & Cache Findings
+The following related context nodes were retrieved from the local knowledge base via hybrid-rrf search:
+
+- **rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc** (`wiki/research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md`) [hybrid]:
+  > 
+- **rfc-gap-03-willow-run-videos--willow-run-videos-non-obvious** (`wiki/research/rfc-gap-03-willow-run-videos--willow-run-videos-non-obvious.md`) [hybrid]:
+  > 
+- **1b4861a3-931f-4632-8fc1-343a8dd37df8** (`trm-research-gaps.md`) [vector_only]:
+  > --- source_title: "Mined Research Gaps and Topics Registry" repository: "CIC Research Protocols - Accession 101, Box 4" document_date: "2026-09-19" verification_status: "verified" category: daily notebook_id: 1b4861a3-931f-4632-8fc1-343a8dd37df8 stat
+
+### 3. AST Call-Graph & Blast Radius Analysis
+*No static call-graph symbols detected in target codebase for this item.*
+
+## 4. Proposed Resolution & Protocol Decision
+- Specify clear interface contracts and execution requirements addressing this gap.
+- Maintain deterministic state across pipeline boundaries and fail-soft fallbacks.
+
+## 5. Open Questions & Residual Risk
+- [ ] Are additional integration tests required to verify protocol compliance?
+- [ ] Does this resolution introduce cross-platform drift across runtime targets?
