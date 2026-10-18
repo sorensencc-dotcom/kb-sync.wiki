@@ -1753,7 +1753,7 @@
       "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "ced6b98302b89b6f98aaa99ed03a7ac93391ebff9ac52b4e9be7eb083a50d6ee"
+      "sha256": "8c9712a33578c48665b0f50b2c70a465ff962aab841152d07781bed88637ba71"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -1792,7 +1792,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "4d01c7fee0a5e69117c053fa1804752bab8dcf2c001bc81ddf5688b0e90bbe8b"
+      "sha256": "bb8634ea7b0d7dd03a18bcabb6a9060fa43d1d99d2a6cd24746e64b8dae46940"
     },
     "entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -1827,6 +1827,9 @@
     "entities/kb-sync--scripts-run-closed-loop-research.py--392c6b33.md": {
       "sha256": "421c24e559d25c631b2954c14524bc55724ba62c4a776a8152873f026d241d59"
     },
+    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md": {
+      "sha256": "8a83c86ff307edeedd0eefb83701f33dbc6ebe5238fee676101e4d38604eb3ba"
+    },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
       "sha256": "30182ff8a2d172e5cbf24117de22012d270a02dd96e35648f0ad216cedec252e"
     },
@@ -1834,7 +1837,19 @@
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1--2b3caaaf.md": {
-      "sha256": "fea3f98f337ac383cfd6833e1575856eca883bdfd7e2cd9eed0d4ca001c9e536"
+      "sha256": "9696ae44aeab69facad48f31f3d5cd1585d28de87bb4f3d699ec9e7e7f0c2ec7"
+    },
+    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops-Audit.ps1--f061b351.md": {
+      "sha256": "e93ea08f4e4df0fc453df57ad7aabd9c40a54c1fcc7ad0a88b36d22d0452a132"
+    },
+    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops.ps1--6e5e04d4.md": {
+      "sha256": "08c14947a32ecd1e03f79b209146b7c154cfbd7a0d7b17a7f4e1fa207599aa87"
+    },
+    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research-Audit.ps1--44709308.md": {
+      "sha256": "be2e9d59ca98d4be5defb76bcfe89d646dea06264ba36493037bd60b5dd62559"
+    },
+    "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md": {
+      "sha256": "dd1109a1bd6cd0a60e209bade396e2dd61e337247162b80a68a797b0ff2adaca"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1--3e9c82e3.md": {
       "sha256": "588e03284f8e53a749a704a959bf6aadd253ada1d0b0398da5b314d2421dad24"
@@ -1924,7 +1939,7 @@
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
     },
     "entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "fbaa79738080892ac8af828f6d19ea7a8bfa8ae4d8afd952261e411ef2e545c9"
+      "sha256": "52ee08876fb1fcf47cb20f1c66fbb1ff5ff2c6494885b21f7bb540f31798f77b"
     },
     "entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -2059,10 +2074,10 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "entities/kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md": {
-      "sha256": "193472ec2e78b86fdb45052b151d21dcce3ffb01555d265bfc5b277cdc446c4d"
+      "sha256": "6c47b614d614153d50f4516064e55d4c90cb8489f94f911301732ca924ea15b6"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "652ad57776da2857d8f1383076f6ad87340a8733fd6a48be0da6774e42975cc7"
+      "sha256": "6e2525fa69f5ec13bcdb42754a7a68a2223de3ce3522bbd096e77ed693cd9ae8"
     },
     "entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
       "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
@@ -2114,6 +2129,9 @@
     },
     "entities/kb-sync--tests-review-capacity.test.ts--209d3776.md": {
       "sha256": "d04de1848cc755799701e8f3795d814edab0cf923169e61c55bde1f1d8c37bac"
+    },
+    "entities/kb-sync--tests-scheduled-task-wrappers.test.mjs--6f30b633.md": {
+      "sha256": "7cd5159b375a480750b160458d73e717fa9d9120de84fe0b7000735ef3d36dd0"
     },
     "entities/kb-sync--tests-schema-validation.test.mjs--33de216e.md": {
       "sha256": "be2a2ea0166fec4986fc788105cbb0ebf598af128774fc49d6f557aec161a475"
@@ -2514,6 +2532,9 @@
     "entities/schedule-task-wrapper-Autoheal.ps1.md": {
       "sha256": "a1571440a2cc701c79f37df46cce3d5d6e1a2d6d0e2d15df7529a0aa00ec1f82"
     },
+    "entities/schedule-task-wrapper-KB-Sync-Catchup.ps1.md": {
+      "sha256": "2f87c86913449912e164f7f9b3f1080a1c1cfb1c0871b3ec36b96dcf939d3760"
+    },
     "entities/schedule-task-wrapper-KB-Sync-Master.ps1.md": {
       "sha256": "5903d0df9ff32258cc7c932f5422c88b7e970b77aec0cf326a95869139c2c2e5"
     },
@@ -2523,6 +2544,18 @@
     "entities/schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1.md": {
       "sha256": "7ed6b8f3894cb97ef5d3c9a36e366593432ed260a11ff843f0a8de167ff31c0b"
     },
+    "entities/schedule-task-wrapper-KB-Sync-Ops-Audit.ps1.md": {
+      "sha256": "2be1c36199e86f84571ca872a5d02c23ccc85e5498a79e2d8c8307a595af4bbd"
+    },
+    "entities/schedule-task-wrapper-KB-Sync-Ops.ps1.md": {
+      "sha256": "511f6751785d90e3f78b2c83f20b684bcbcf1c604d96348b94f3b55f15efab0e"
+    },
+    "entities/schedule-task-wrapper-KB-Sync-Research-Audit.ps1.md": {
+      "sha256": "f471cdd176f05f6267154538809ad8761538b960da1fe605c0d99fd716bc39ec"
+    },
+    "entities/schedule-task-wrapper-KB-Sync-Research.ps1.md": {
+      "sha256": "167b3f25c444f1070698ccf79045a4fc3638fdbe90cb659f7b9db66bd248a141"
+    },
     "entities/schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1.md": {
       "sha256": "8b68bcaabdbd97ede3645c5d4bca2d2f54c61170c97d5ada7d5218e55daca4f9"
     },
@@ -2531,6 +2564,9 @@
     },
     "entities/schedule-task-wrapper-TRM-Triage.ps1.md": {
       "sha256": "6e4aedb5f6f476583a2f1fb059c38f691fc1a77bb57cefccc96236e928e69e97"
+    },
+    "entities/scheduled-task-wrappers.test.mjs.md": {
+      "sha256": "83c67e188cc33c453bbeefa374bcfa9fa679a5951038a248c5f449f423e76d76"
     },
     "entities/scheduler.test.ps1.md": {
       "sha256": "920361da7de7814aa6954c9fc45690b0f503957316886975adc32522f71803f0"
@@ -3520,7 +3556,7 @@
       "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "ced6b98302b89b6f98aaa99ed03a7ac93391ebff9ac52b4e9be7eb083a50d6ee"
+      "sha256": "8c9712a33578c48665b0f50b2c70a465ff962aab841152d07781bed88637ba71"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -3559,7 +3595,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "4d01c7fee0a5e69117c053fa1804752bab8dcf2c001bc81ddf5688b0e90bbe8b"
+      "sha256": "bb8634ea7b0d7dd03a18bcabb6a9060fa43d1d99d2a6cd24746e64b8dae46940"
     },
     "kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -3594,6 +3630,9 @@
     "kb-sync--scripts-run-closed-loop-research.py--392c6b33.md": {
       "sha256": "421c24e559d25c631b2954c14524bc55724ba62c4a776a8152873f026d241d59"
     },
+    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md": {
+      "sha256": "8a83c86ff307edeedd0eefb83701f33dbc6ebe5238fee676101e4d38604eb3ba"
+    },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
       "sha256": "30182ff8a2d172e5cbf24117de22012d270a02dd96e35648f0ad216cedec252e"
     },
@@ -3601,7 +3640,19 @@
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1--2b3caaaf.md": {
-      "sha256": "fea3f98f337ac383cfd6833e1575856eca883bdfd7e2cd9eed0d4ca001c9e536"
+      "sha256": "9696ae44aeab69facad48f31f3d5cd1585d28de87bb4f3d699ec9e7e7f0c2ec7"
+    },
+    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops-Audit.ps1--f061b351.md": {
+      "sha256": "e93ea08f4e4df0fc453df57ad7aabd9c40a54c1fcc7ad0a88b36d22d0452a132"
+    },
+    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops.ps1--6e5e04d4.md": {
+      "sha256": "08c14947a32ecd1e03f79b209146b7c154cfbd7a0d7b17a7f4e1fa207599aa87"
+    },
+    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research-Audit.ps1--44709308.md": {
+      "sha256": "be2e9d59ca98d4be5defb76bcfe89d646dea06264ba36493037bd60b5dd62559"
+    },
+    "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md": {
+      "sha256": "dd1109a1bd6cd0a60e209bade396e2dd61e337247162b80a68a797b0ff2adaca"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1--3e9c82e3.md": {
       "sha256": "588e03284f8e53a749a704a959bf6aadd253ada1d0b0398da5b314d2421dad24"
@@ -3691,7 +3742,7 @@
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
     },
     "kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "fbaa79738080892ac8af828f6d19ea7a8bfa8ae4d8afd952261e411ef2e545c9"
+      "sha256": "52ee08876fb1fcf47cb20f1c66fbb1ff5ff2c6494885b21f7bb540f31798f77b"
     },
     "kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -3826,10 +3877,10 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md": {
-      "sha256": "193472ec2e78b86fdb45052b151d21dcce3ffb01555d265bfc5b277cdc446c4d"
+      "sha256": "6c47b614d614153d50f4516064e55d4c90cb8489f94f911301732ca924ea15b6"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "652ad57776da2857d8f1383076f6ad87340a8733fd6a48be0da6774e42975cc7"
+      "sha256": "6e2525fa69f5ec13bcdb42754a7a68a2223de3ce3522bbd096e77ed693cd9ae8"
     },
     "kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
       "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
@@ -3881,6 +3932,9 @@
     },
     "kb-sync--tests-review-capacity.test.ts--209d3776.md": {
       "sha256": "d04de1848cc755799701e8f3795d814edab0cf923169e61c55bde1f1d8c37bac"
+    },
+    "kb-sync--tests-scheduled-task-wrappers.test.mjs--6f30b633.md": {
+      "sha256": "7cd5159b375a480750b160458d73e717fa9d9120de84fe0b7000735ef3d36dd0"
     },
     "kb-sync--tests-schema-validation.test.mjs--33de216e.md": {
       "sha256": "be2a2ea0166fec4986fc788105cbb0ebf598af128774fc49d6f557aec161a475"
@@ -16056,6 +16110,9 @@
     "schedule-task-wrapper-Autoheal.ps1.md": {
       "sha256": "a1571440a2cc701c79f37df46cce3d5d6e1a2d6d0e2d15df7529a0aa00ec1f82"
     },
+    "schedule-task-wrapper-KB-Sync-Catchup.ps1.md": {
+      "sha256": "2f87c86913449912e164f7f9b3f1080a1c1cfb1c0871b3ec36b96dcf939d3760"
+    },
     "schedule-task-wrapper-KB-Sync-Master.ps1.md": {
       "sha256": "5903d0df9ff32258cc7c932f5422c88b7e970b77aec0cf326a95869139c2c2e5"
     },
@@ -16065,6 +16122,18 @@
     "schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1.md": {
       "sha256": "7ed6b8f3894cb97ef5d3c9a36e366593432ed260a11ff843f0a8de167ff31c0b"
     },
+    "schedule-task-wrapper-KB-Sync-Ops-Audit.ps1.md": {
+      "sha256": "2be1c36199e86f84571ca872a5d02c23ccc85e5498a79e2d8c8307a595af4bbd"
+    },
+    "schedule-task-wrapper-KB-Sync-Ops.ps1.md": {
+      "sha256": "511f6751785d90e3f78b2c83f20b684bcbcf1c604d96348b94f3b55f15efab0e"
+    },
+    "schedule-task-wrapper-KB-Sync-Research-Audit.ps1.md": {
+      "sha256": "f471cdd176f05f6267154538809ad8761538b960da1fe605c0d99fd716bc39ec"
+    },
+    "schedule-task-wrapper-KB-Sync-Research.ps1.md": {
+      "sha256": "167b3f25c444f1070698ccf79045a4fc3638fdbe90cb659f7b9db66bd248a141"
+    },
     "schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1.md": {
       "sha256": "8b68bcaabdbd97ede3645c5d4bca2d2f54c61170c97d5ada7d5218e55daca4f9"
     },
@@ -16073,6 +16142,9 @@
     },
     "schedule-task-wrapper-TRM-Triage.ps1.md": {
       "sha256": "6e4aedb5f6f476583a2f1fb059c38f691fc1a77bb57cefccc96236e928e69e97"
+    },
+    "scheduled-task-wrappers.test.mjs.md": {
+      "sha256": "83c67e188cc33c453bbeefa374bcfa9fa679a5951038a248c5f449f423e76d76"
     },
     "scheduler.test.ps1.md": {
       "sha256": "920361da7de7814aa6954c9fc45690b0f503957316886975adc32522f71803f0"

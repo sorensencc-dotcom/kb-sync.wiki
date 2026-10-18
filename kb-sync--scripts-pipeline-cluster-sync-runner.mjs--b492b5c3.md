@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: eed8b666844374506842c46bd2ba904f2d19b9551fbbaf51831e93076c15fdf8
-sha256: 02f9074e782f64ebc916f0d1c94ce8eb98830ba9fc1c01f606d99ed27c5512d1
-lastCommit: 2026-10-17T15:25:46-04:00
-summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (335 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, recordQuarantine, clearQuarantine, getClusterNotebooks, PACK_FAMILY_ALIASES, DEFAULT_PACK_CANDIDATE_DIRS, findStagedPackFiles, runNotebookSweep.
+inputHash: 799214a6b0982ad068102d388bb905617d57ceb1be1d91da3230a3827020ed21
+sha256: 594aa85efe5f10daae78557f23dfaf4121b902657c4dd24db1ca9e15ab46f0fb
+lastCommit: 2026-10-18T09:05:23-04:00
+summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (339 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, recordQuarantine, clearQuarantine, getClusterNotebooks, PACK_FAMILY_ALIASES, DEFAULT_PACK_CANDIDATE_DIRS, findStagedPackFiles, runNotebookSweep.
 ---
 
 # cluster-sync-runner.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-s
 Metadata inventory for `scripts/pipeline/cluster-sync-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/pipeline/cluster-sync-runner.mjs`
-- **Lines of Code:** 335
-- **Last Modified:** `2026-10-17T15:25:46-04:00`
-- **SHA-256:** `02f9074e782f64ebc916f0d1c94ce8eb98830ba9fc1c01f606d99ed27c5512d1`
+- **Lines of Code:** 339
+- **Last Modified:** `2026-10-18T09:05:23-04:00`
+- **SHA-256:** `594aa85efe5f10daae78557f23dfaf4121b902657c4dd24db1ca9e15ab46f0fb`
 
 ## Exported Symbols & API
 - `MANIFEST_PATHS`
