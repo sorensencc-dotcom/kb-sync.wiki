@@ -13,6 +13,8 @@
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]
 
 #### Key Research RFCs
+- [[Cic Ford Executive Dynamics Undersourced Assertions|cic-ford-executive-dynamics-undersourced-assertions]]
+- [[Cic Ford Executive Dynamics Unresolved Contradictions|cic-ford-executive-dynamics-unresolved-contradictions]]
 - [[Historical Revocation Verification|historical-revocation-verification]]
 - [[Mobile Websocket Heartbeats|mobile-websocket-heartbeats]]
 - [[Rfc Frontier Lab Verification Standards Dissent|rfc-frontier-lab-verification-standards-dissent]]
@@ -26,8 +28,6 @@
 - [[RFC 01   Cic Kb Follow Up|rfc-gap-01--cic-kb-follow-up]]
 - [[RFC 01   Cic Post War Willys Overland|rfc-gap-01--cic-post-war-willys-overland]]
 - [[RFC 01   Cic Reddit Follow Up|rfc-gap-01--cic-reddit-follow-up]]
-- [[RFC 01   Cic Willow Run Aviation Engin|rfc-gap-01--cic-willow-run-aviation-engin]]
-- [[RFC 01   The Sorensen Photographic Arc|rfc-gap-01--the-sorensen-photographic-arc]]
 
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]

@@ -672,6 +672,12 @@
     "chunk.sh.md": {
       "sha256": "583805cec00fd112d873975635832922bcaae79b008bba361511d611cc8e1d2a"
     },
+    "cic-ford-executive-dynamics-undersourced-assertions.md": {
+      "sha256": "d5af987f1bee1a9489f7f216a6049ff5a611e7bd549273b030e1527111c15b45"
+    },
+    "cic-ford-executive-dynamics-unresolved-contradictions.md": {
+      "sha256": "bfa111b03f7b4d6ea78f6ab0fc82b8a42914cb46b92d5377e6c9212a2da3fa8e"
+    },
     "cjs-to-esm-monorepo.md": {
       "sha256": "2a38a18a3155bdb5e44efa093073aa0e191b5bacb190fd582d1ee2089c288460"
     },
@@ -1792,7 +1798,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "42ad2a9deba5f679a9eb02befa9f68f92b1859b95ee6d4a20df0f61236339350"
+      "sha256": "6eb6b2802c5e94b24e9b64f28de3624ec1043a204263cb6e0f21e6edfbe5a0d9"
     },
     "entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -1939,7 +1945,7 @@
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
     },
     "entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "702ff613554fd848eba37df4df947fb79a262b94b0199ea71783dc5c0896284f"
+      "sha256": "3423abfae990ee1ba69ac32fdfe79d270d54bc011e3fe17ec6a95b8632bbd0b4"
     },
     "entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -3595,7 +3601,7 @@
       "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "42ad2a9deba5f679a9eb02befa9f68f92b1859b95ee6d4a20df0f61236339350"
+      "sha256": "6eb6b2802c5e94b24e9b64f28de3624ec1043a204263cb6e0f21e6edfbe5a0d9"
     },
     "kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "107fa275e38a4268fe16818a6731661aaa1705e413317ea3412c34fca70569e5"
@@ -3742,7 +3748,7 @@
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
     },
     "kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "702ff613554fd848eba37df4df947fb79a262b94b0199ea71783dc5c0896284f"
+      "sha256": "3423abfae990ee1ba69ac32fdfe79d270d54bc011e3fe17ec6a95b8632bbd0b4"
     },
     "kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -4916,6 +4922,12 @@
     },
     "research/2026-09-25/rfc-gap-01.md": {
       "sha256": "ce6569d3068f709f5f87afd841677b163ba7a80491f3176b114252cf2e878f8b"
+    },
+    "research/cic-ford-executive-dynamics-undersourced-assertions.md": {
+      "sha256": "d5af987f1bee1a9489f7f216a6049ff5a611e7bd549273b030e1527111c15b45"
+    },
+    "research/cic-ford-executive-dynamics-unresolved-contradictions.md": {
+      "sha256": "bfa111b03f7b4d6ea78f6ab0fc82b8a42914cb46b92d5377e6c9212a2da3fa8e"
     },
     "research/historical-revocation-verification.md": {
       "sha256": "e9b31562cb3d3db4fc179f91154a6891e70f32b316707636ba4b28739a4c73ad"
