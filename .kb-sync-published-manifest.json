@@ -1765,7 +1765,7 @@
       "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "069dcc58eb917e3ed5d11e977dc7974cc85e18fae129c00451a7527f162f3dc5"
+      "sha256": "3ca4f9e859e5f48715004ba7bfdb9b495065d27e2e5cb475a6b82fd8081a91ff"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -2092,7 +2092,7 @@
       "sha256": "6c47b614d614153d50f4516064e55d4c90cb8489f94f911301732ca924ea15b6"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "fff43e68650d1bd2ffc6d1dc013648419555d008d60544b0c0e7543719c68ba2"
+      "sha256": "4d12002de1872a27afb4a90ba62867c86ba49e52b9200707eab37a3b95c7930a"
     },
     "entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
       "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
@@ -3571,7 +3571,7 @@
       "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "069dcc58eb917e3ed5d11e977dc7974cc85e18fae129c00451a7527f162f3dc5"
+      "sha256": "3ca4f9e859e5f48715004ba7bfdb9b495065d27e2e5cb475a6b82fd8081a91ff"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -3898,7 +3898,7 @@
       "sha256": "6c47b614d614153d50f4516064e55d4c90cb8489f94f911301732ca924ea15b6"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "fff43e68650d1bd2ffc6d1dc013648419555d008d60544b0c0e7543719c68ba2"
+      "sha256": "4d12002de1872a27afb4a90ba62867c86ba49e52b9200707eab37a3b95c7930a"
     },
     "kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md": {
       "sha256": "e320b25628a75ccf01e091ca2aa04c964ca4d1ff0f5879cbcc176a4f1a6f704b"
