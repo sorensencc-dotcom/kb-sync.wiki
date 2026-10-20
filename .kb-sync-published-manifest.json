@@ -1447,7 +1447,7 @@
       "sha256": "e9cbf8d36647315da43c73ebf0f57b592afe0ba7b81caecf4815bfb1a140e6b9"
     },
     "entities/kb-sync--modules-healing-repair-audit-gate.test.ts--3018754c.md": {
-      "sha256": "b285d5fac21fcc820a0b942ea5918c68c03adfe2df3208b46b523164c8967844"
+      "sha256": "0a1e75741e6026ed8586a922b3479ffd9a32598b5847a372b07eed75c4840bed"
     },
     "entities/kb-sync--modules-healing-repair-audit-gate.ts--184ad933.md": {
       "sha256": "17e712cca2162a8e11cd6d366e8e116a4c3ddb839461b6bdb423f83972449e30"
@@ -2172,6 +2172,9 @@
     "entities/kb-sync--tests-synthesize-worker-verification.ts--6194af24.md": {
       "sha256": "6741e3c3d022f7dd58ddb7a3c139a26e8e42ed97caadc3f4f2b8fe0e1fd52597"
     },
+    "entities/kb-sync--tests-targets.test.mjs--1d15c3cf.md": {
+      "sha256": "efb1a2904e1a9fee4e72c0dffff028285d83864f1e56edeca6c325f3c5808633"
+    },
     "entities/kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md": {
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
     },
@@ -2663,6 +2666,9 @@
     },
     "entities/targets.mjs.md": {
       "sha256": "b8b186c9ea0bd99aecce928f8a1f1ec21987ff3c0be76608eea0df953f39c4ed"
+    },
+    "entities/targets.test.mjs.md": {
+      "sha256": "bb879767e56ddfe880e20dc64de7b6b890e1f6572dc60aae20922477f53fee7f"
     },
     "entities/task-dag-definitions.json.md": {
       "sha256": "f7af7be4d34787711b1d35ee3a2d93578bb901c70eb574fe08cfb821543c8077"
@@ -3253,7 +3259,7 @@
       "sha256": "e9cbf8d36647315da43c73ebf0f57b592afe0ba7b81caecf4815bfb1a140e6b9"
     },
     "kb-sync--modules-healing-repair-audit-gate.test.ts--3018754c.md": {
-      "sha256": "b285d5fac21fcc820a0b942ea5918c68c03adfe2df3208b46b523164c8967844"
+      "sha256": "0a1e75741e6026ed8586a922b3479ffd9a32598b5847a372b07eed75c4840bed"
     },
     "kb-sync--modules-healing-repair-audit-gate.ts--184ad933.md": {
       "sha256": "17e712cca2162a8e11cd6d366e8e116a4c3ddb839461b6bdb423f83972449e30"
@@ -3977,6 +3983,9 @@
     },
     "kb-sync--tests-synthesize-worker-verification.ts--6194af24.md": {
       "sha256": "6741e3c3d022f7dd58ddb7a3c139a26e8e42ed97caadc3f4f2b8fe0e1fd52597"
+    },
+    "kb-sync--tests-targets.test.mjs--1d15c3cf.md": {
+      "sha256": "efb1a2904e1a9fee4e72c0dffff028285d83864f1e56edeca6c325f3c5808633"
     },
     "kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md": {
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
@@ -16262,6 +16271,9 @@
     },
     "targets.mjs.md": {
       "sha256": "b8b186c9ea0bd99aecce928f8a1f1ec21987ff3c0be76608eea0df953f39c4ed"
+    },
+    "targets.test.mjs.md": {
+      "sha256": "bb879767e56ddfe880e20dc64de7b6b890e1f6572dc60aae20922477f53fee7f"
     },
     "task-dag-definitions.json.md": {
       "sha256": "f7af7be4d34787711b1d35ee3a2d93578bb901c70eb574fe08cfb821543c8077"
