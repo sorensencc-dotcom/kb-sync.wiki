@@ -1579,7 +1579,7 @@
       "sha256": "289264230e8b2d0e291a286abc5331d84a35852cf0f7f8063085cb9da8698124"
     },
     "entities/kb-sync--modules-wiki-detect-drift.ts--5238c655.md": {
-      "sha256": "16d2374d51b07a3706100730b3e1dd7a5ed72d7bea57f730e4189273745fa533"
+      "sha256": "a1f931afb8ee5109a590a7a7700d88c2fad5974b66406c02ae5f6125e60fc140"
     },
     "entities/kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md": {
       "sha256": "2dbbf3164eec2e939c4dcd5fea30a9c65d4d45fec72966d72abf2a21a0e96434"
@@ -3385,7 +3385,7 @@
       "sha256": "289264230e8b2d0e291a286abc5331d84a35852cf0f7f8063085cb9da8698124"
     },
     "kb-sync--modules-wiki-detect-drift.ts--5238c655.md": {
-      "sha256": "16d2374d51b07a3706100730b3e1dd7a5ed72d7bea57f730e4189273745fa533"
+      "sha256": "a1f931afb8ee5109a590a7a7700d88c2fad5974b66406c02ae5f6125e60fc140"
     },
     "kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md": {
       "sha256": "2dbbf3164eec2e939c4dcd5fea30a9c65d4d45fec72966d72abf2a21a0e96434"
