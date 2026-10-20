@@ -8,10 +8,10 @@ entityId: kb-sync--modules-cache-sync-cache.mjs--292b1907
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 8d9e5b55c74aeeb4e3dd9a44a2beb42507d83f3bf468faa8842af836d691e456
-sha256: 5b30dcd5fcd171f6591ba16ae2171580b6e1208ddb349b7e4c683f24e19fe55e
-lastCommit: 2026-10-17T09:38:09-04:00
-summary: Metadata inventory for modules/cache/sync-cache.mjs in kb-sync (260 lines). Exports: SUPPORTS_ID_PREFIX, computeSha256, inferDocumentMetadata, extractL0Abstract, syncKnowledgeCache.
+inputHash: aa196c02b6ef55d0ddeadedf6bcab97871a9e2329c6a4a8b196ac612fcb3c019
+sha256: d15658ef394c001b4b744c91387c56255b09c53438ac7a1e8e4ac1866996988a
+lastCommit: 2026-10-20T06:59:54-04:00
+summary: Metadata inventory for modules/cache/sync-cache.mjs in kb-sync (268 lines). Exports: SUPPORTS_ID_PREFIX, computeSha256, inferDocumentMetadata, extractL0Abstract, syncKnowledgeCache.
 ---
 
 # sync-cache.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/cache/sync-cache.mjs in kb-sync (260 lin
 Metadata inventory for `modules/cache/sync-cache.mjs` in **kb-sync**.
 
 - **File Path:** `modules/cache/sync-cache.mjs`
-- **Lines of Code:** 260
-- **Last Modified:** `2026-10-17T09:38:09-04:00`
-- **SHA-256:** `5b30dcd5fcd171f6591ba16ae2171580b6e1208ddb349b7e4c683f24e19fe55e`
+- **Lines of Code:** 268
+- **Last Modified:** `2026-10-20T06:59:54-04:00`
+- **SHA-256:** `d15658ef394c001b4b744c91387c56255b09c53438ac7a1e8e4ac1866996988a`
 
 ## Exported Symbols & API
 - `SUPPORTS_ID_PREFIX`

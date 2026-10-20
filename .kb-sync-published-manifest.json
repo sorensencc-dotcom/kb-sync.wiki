@@ -1384,7 +1384,7 @@
       "sha256": "82212f51cdc3957126e20767aacf75bbd837dfc6d56b56c5e22a42397fd5aef2"
     },
     "entities/kb-sync--modules-cache-sync-cache.mjs--292b1907.md": {
-      "sha256": "4d7a3566928543e78c3eed93eb7a3de3f83f27239a8e2f5e8381c09fa9d94fdb"
+      "sha256": "b396f7f53a9fe16c84c77a914c7fc2b4b8c9d96897e9e9b6e6cf055df27db25e"
     },
     "entities/kb-sync--modules-cache-vector-store.mjs--3d0a2094.md": {
       "sha256": "643be41604e2e8d687d14683b615b967ffb3a726e885259be39783a40b3a3f4c"
@@ -3190,7 +3190,7 @@
       "sha256": "82212f51cdc3957126e20767aacf75bbd837dfc6d56b56c5e22a42397fd5aef2"
     },
     "kb-sync--modules-cache-sync-cache.mjs--292b1907.md": {
-      "sha256": "4d7a3566928543e78c3eed93eb7a3de3f83f27239a8e2f5e8381c09fa9d94fdb"
+      "sha256": "b396f7f53a9fe16c84c77a914c7fc2b4b8c9d96897e9e9b6e6cf055df27db25e"
     },
     "kb-sync--modules-cache-vector-store.mjs--3d0a2094.md": {
       "sha256": "643be41604e2e8d687d14683b615b967ffb3a726e885259be39783a40b3a3f4c"
