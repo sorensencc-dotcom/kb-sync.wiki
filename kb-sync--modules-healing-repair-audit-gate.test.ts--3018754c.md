@@ -8,10 +8,10 @@ entityId: kb-sync--modules-healing-repair-audit-gate.test.ts--3018754c
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: d4c7f97fe60ac121641dfd407ffb321cb0d92ffd49b1371677f506f87d6c628f
-sha256: 655988f26f380c911ba7ebbc7d808e541640a76a27da149ec97e0715d517c313
-lastCommit: 2026-08-28T19:13:29-04:00
-summary: Metadata inventory for modules/healing/repair-audit-gate.test.ts in kb-sync (30 lines).
+inputHash: 9a70952bda35a3455e6cac31228d363b70d389739729c8ea9679b3c4174e4e60
+sha256: 16ab7c8de3c2f973082d693511854990a4993bc56603a01471e4dd197b2fc777
+lastCommit: 2026-10-20T07:11:58-04:00
+summary: Metadata inventory for modules/healing/repair-audit-gate.test.ts in kb-sync (94 lines).
 ---
 
 # repair-audit-gate.test.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/healing/repair-audit-gate.test.ts in kb-
 Metadata inventory for `modules/healing/repair-audit-gate.test.ts` in **kb-sync**.
 
 - **File Path:** `modules/healing/repair-audit-gate.test.ts`
-- **Lines of Code:** 30
-- **Last Modified:** `2026-08-28T19:13:29-04:00`
-- **SHA-256:** `655988f26f380c911ba7ebbc7d808e541640a76a27da149ec97e0715d517c313`
+- **Lines of Code:** 94
+- **Last Modified:** `2026-10-20T07:11:58-04:00`
+- **SHA-256:** `16ab7c8de3c2f973082d693511854990a4993bc56603a01471e4dd197b2fc777`
 
 ## Source Citations
 - Source: `modules/healing/repair-audit-gate.test.ts`
