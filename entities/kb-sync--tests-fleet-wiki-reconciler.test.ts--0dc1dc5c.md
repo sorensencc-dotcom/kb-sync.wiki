@@ -8,10 +8,10 @@ entityId: kb-sync--tests-fleet-wiki-reconciler.test.ts--0dc1dc5c
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: fcd6cb68924d83694c15fec155c091fd3bc24939df3aedae3a6d0319aa009162
-sha256: 91c7ddddd08d66e1ee111a8808157b52ede19e80824c7c9ef2c6852375a5fdf0
-lastCommit: 2026-10-17T09:38:09-04:00
-summary: Metadata inventory for tests/fleet-wiki-reconciler.test.ts in kb-sync (176 lines).
+inputHash: 8b888a0c71f14023650e41fc14aa56d050c5e8d9ff696ccc778288d6dade083f
+sha256: 371154e14040c2684e3f094b189431e8fbd4751e4b2682b097da8985e1d07d7e
+lastCommit: 2026-10-20T07:13:55-04:00
+summary: Metadata inventory for tests/fleet-wiki-reconciler.test.ts in kb-sync (199 lines).
 ---
 
 # fleet-wiki-reconciler.test.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/fleet-wiki-reconciler.test.ts in kb-sync (
 Metadata inventory for `tests/fleet-wiki-reconciler.test.ts` in **kb-sync**.
 
 - **File Path:** `tests/fleet-wiki-reconciler.test.ts`
-- **Lines of Code:** 176
-- **Last Modified:** `2026-10-17T09:38:09-04:00`
-- **SHA-256:** `91c7ddddd08d66e1ee111a8808157b52ede19e80824c7c9ef2c6852375a5fdf0`
+- **Lines of Code:** 199
+- **Last Modified:** `2026-10-20T07:13:55-04:00`
+- **SHA-256:** `371154e14040c2684e3f094b189431e8fbd4751e4b2682b097da8985e1d07d7e`
 
 ## Source Citations
 - Source: `tests/fleet-wiki-reconciler.test.ts`
