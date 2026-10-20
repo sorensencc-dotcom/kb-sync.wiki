@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-run-sibling-check.mjs--49273a72
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: de00e9794b5a02ecbe58e65c6135e4aded7240305a37aa4ce562f521f2a8f8fb
-sha256: bf84e6068d7bb6bf90a2c2066f69e83946f7ab1de7cb54b9c8007bed6f5774a2
-lastCommit: 2026-10-20T06:39:59-04:00
-summary: Metadata inventory for modules/wiki/run-sibling-check.mjs in kb-sync (183 lines).
+inputHash: ee7934b8b3fdb20b20e7134faaf54d2dcaf0b98ec1c1b27f715adbf64bf6e329
+sha256: abb1dc32863e43e2914600284768b203b7e82fd41ecd6b82ecd5e2efd8d31b18
+lastCommit: 2026-10-20T06:58:33-04:00
+summary: Metadata inventory for modules/wiki/run-sibling-check.mjs in kb-sync (185 lines).
 ---
 
 # run-sibling-check.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/run-sibling-check.mjs in kb-sync (1
 Metadata inventory for `modules/wiki/run-sibling-check.mjs` in **kb-sync**.
 
 - **File Path:** `modules/wiki/run-sibling-check.mjs`
-- **Lines of Code:** 183
-- **Last Modified:** `2026-10-20T06:39:59-04:00`
-- **SHA-256:** `bf84e6068d7bb6bf90a2c2066f69e83946f7ab1de7cb54b9c8007bed6f5774a2`
+- **Lines of Code:** 185
+- **Last Modified:** `2026-10-20T06:58:33-04:00`
+- **SHA-256:** `abb1dc32863e43e2914600284768b203b7e82fd41ecd6b82ecd5e2efd8d31b18`
 
 ## Source Citations
 - Source: `modules/wiki/run-sibling-check.mjs`
