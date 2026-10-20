@@ -651,6 +651,9 @@
     "bash-resolver.mjs.md": {
       "sha256": "1433d5525ca0a7713457ca2cc5baf2c44b36ce89a0545f3332957366f0f79221"
     },
+    "bash-resolver.test.mjs.md": {
+      "sha256": "44ab23cd0b6801ab1e75a79686ea94361544c9bdd392c9bffeb53fb793a6048f"
+    },
     "build-dag-cli.test.mjs.md": {
       "sha256": "515b479bf540ae89fac4dc396718801891248cc41812725e3e536364b0257146"
     },
@@ -767,6 +770,9 @@
     },
     "config.mjs.md": {
       "sha256": "0561134ed8ee3e8e11d89a59ac37b28d856b08abf231dc4c00b0bf93a754a137"
+    },
+    "config.test.mjs.md": {
+      "sha256": "5c24cce1734122e2bd040db154700b53abb60d0be0f2e3874a6df0bbe312e25e"
     },
     "consolidate-pack.mjs.md": {
       "sha256": "faa8f5f56fe90d7c06d4c9cf1db3c367401f78ef2385df1f6120b2a1e169d97e"
@@ -996,6 +1002,9 @@
     "entities/bash-resolver.mjs.md": {
       "sha256": "1433d5525ca0a7713457ca2cc5baf2c44b36ce89a0545f3332957366f0f79221"
     },
+    "entities/bash-resolver.test.mjs.md": {
+      "sha256": "44ab23cd0b6801ab1e75a79686ea94361544c9bdd392c9bffeb53fb793a6048f"
+    },
     "entities/build-dag-cli.test.mjs.md": {
       "sha256": "515b479bf540ae89fac4dc396718801891248cc41812725e3e536364b0257146"
     },
@@ -1067,6 +1076,9 @@
     },
     "entities/config.mjs.md": {
       "sha256": "0561134ed8ee3e8e11d89a59ac37b28d856b08abf231dc4c00b0bf93a754a137"
+    },
+    "entities/config.test.mjs.md": {
+      "sha256": "5c24cce1734122e2bd040db154700b53abb60d0be0f2e3874a6df0bbe312e25e"
     },
     "entities/consolidate-pack.mjs.md": {
       "sha256": "faa8f5f56fe90d7c06d4c9cf1db3c367401f78ef2385df1f6120b2a1e169d97e"
@@ -1321,7 +1333,7 @@
       "sha256": "1a83f2fb0cffb7e96dafcb6c00ab6a37ba7eec037bf4e1dabbe71fa38a992e86"
     },
     "entities/kb-sync--core-config.mjs--cc763f02.md": {
-      "sha256": "1b12d2f813b125ce8fe73224723131443f5bf447c1aa84e79fefd53fb1f0fb64"
+      "sha256": "1641d8ef50df490cc3da3106709cdf9503a93480e8ef771992a6dc4a09f7b975"
     },
     "entities/kb-sync--core-dag.mjs--376bc893.md": {
       "sha256": "b5d32f0d391ffe1c56a97da47f4d91fa338859640db6341af30bf7a89e3157fd"
@@ -1965,6 +1977,9 @@
     "entities/kb-sync--tests-context-cache.test.ts--fe4ab315.md": {
       "sha256": "7615401b3f99ecc468f5d9431aef966b682af90b3eef8e7747feebdcd1bde127"
     },
+    "entities/kb-sync--tests-core-config.test.mjs--95fe7cf1.md": {
+      "sha256": "327304ae4ccf712ba5d9b42565bcb60d3e87544542014a45f25508f3e295683d"
+    },
     "entities/kb-sync--tests-core-scripts-verification.ts--95f858eb.md": {
       "sha256": "c558f7e94da3fde7a9e5ce6aecbca1cb09655f799b704e1ff0413dd9a87f3944"
     },
@@ -2069,6 +2084,9 @@
     },
     "entities/kb-sync--tests-mock-nlm-cli.mjs--0fbd4b7a.md": {
       "sha256": "47bc931fc8f9106b63b59e0d8acb46baf3d247fd69c4e69a9a9faccfe7e28bb0"
+    },
+    "entities/kb-sync--tests-modules-notebooklm-lib-bash-resolver.test.mjs--e3658739.md": {
+      "sha256": "566a85d0e5f346c5c67b44f5a40bd4ca0d8df779ae6f1322d25861b86cbae04e"
     },
     "entities/kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md": {
       "sha256": "28e7f091f6eb6879eb918cec9302df3aab0a25181d932db6f93233186edc5bdd"
@@ -3133,7 +3151,7 @@
       "sha256": "1a83f2fb0cffb7e96dafcb6c00ab6a37ba7eec037bf4e1dabbe71fa38a992e86"
     },
     "kb-sync--core-config.mjs--cc763f02.md": {
-      "sha256": "1b12d2f813b125ce8fe73224723131443f5bf447c1aa84e79fefd53fb1f0fb64"
+      "sha256": "1641d8ef50df490cc3da3106709cdf9503a93480e8ef771992a6dc4a09f7b975"
     },
     "kb-sync--core-dag.mjs--376bc893.md": {
       "sha256": "b5d32f0d391ffe1c56a97da47f4d91fa338859640db6341af30bf7a89e3157fd"
@@ -3777,6 +3795,9 @@
     "kb-sync--tests-context-cache.test.ts--fe4ab315.md": {
       "sha256": "7615401b3f99ecc468f5d9431aef966b682af90b3eef8e7747feebdcd1bde127"
     },
+    "kb-sync--tests-core-config.test.mjs--95fe7cf1.md": {
+      "sha256": "327304ae4ccf712ba5d9b42565bcb60d3e87544542014a45f25508f3e295683d"
+    },
     "kb-sync--tests-core-scripts-verification.ts--95f858eb.md": {
       "sha256": "c558f7e94da3fde7a9e5ce6aecbca1cb09655f799b704e1ff0413dd9a87f3944"
     },
@@ -3881,6 +3902,9 @@
     },
     "kb-sync--tests-mock-nlm-cli.mjs--0fbd4b7a.md": {
       "sha256": "47bc931fc8f9106b63b59e0d8acb46baf3d247fd69c4e69a9a9faccfe7e28bb0"
+    },
+    "kb-sync--tests-modules-notebooklm-lib-bash-resolver.test.mjs--e3658739.md": {
+      "sha256": "566a85d0e5f346c5c67b44f5a40bd4ca0d8df779ae6f1322d25861b86cbae04e"
     },
     "kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md": {
       "sha256": "28e7f091f6eb6879eb918cec9302df3aab0a25181d932db6f93233186edc5bdd"
