@@ -1774,7 +1774,7 @@
       "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
-      "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
+      "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
       "sha256": "3ca4f9e859e5f48715004ba7bfdb9b495065d27e2e5cb475a6b82fd8081a91ff"
@@ -2107,7 +2107,7 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "entities/kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md": {
-      "sha256": "6c47b614d614153d50f4516064e55d4c90cb8489f94f911301732ca924ea15b6"
+      "sha256": "8656a057f2ea293a06564c250c99f9ef6110bda14ffd787a52f45f4bb48901da"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
       "sha256": "4d12002de1872a27afb4a90ba62867c86ba49e52b9200707eab37a3b95c7930a"
@@ -3604,7 +3604,7 @@
       "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
     },
     "kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
-      "sha256": "97a02626a7eb7f463fd005aee0c0d96096472b730774a001b1c41e472734cddd"
+      "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
       "sha256": "3ca4f9e859e5f48715004ba7bfdb9b495065d27e2e5cb475a6b82fd8081a91ff"
@@ -3937,7 +3937,7 @@
       "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
     },
     "kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md": {
-      "sha256": "6c47b614d614153d50f4516064e55d4c90cb8489f94f911301732ca924ea15b6"
+      "sha256": "8656a057f2ea293a06564c250c99f9ef6110bda14ffd787a52f45f4bb48901da"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
       "sha256": "4d12002de1872a27afb4a90ba62867c86ba49e52b9200707eab37a3b95c7930a"
