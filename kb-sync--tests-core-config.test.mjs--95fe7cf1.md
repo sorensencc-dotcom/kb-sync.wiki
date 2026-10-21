@@ -8,10 +8,10 @@ entityId: kb-sync--tests-core-config.test.mjs--95fe7cf1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: d55b5f69220ddbda65ed1765c676143325b8225867ba1883956ba4669b04d7a7
-sha256: 6e91100566c315a7275b83ae191b517f5ebacefccb7a13f312164d4cbad3bb87
-lastCommit: 2026-10-20T07:14:39-04:00
-summary: Metadata inventory for tests/core/config.test.mjs in kb-sync (178 lines).
+inputHash: fbd9423019a2f1e9d8b521bc641b0135cf73042a6aeb1eb7977e319f24a5fe1e
+sha256: 9a1fb037d39d87c8029cc5348d9f168d53a5dd21ea85bf88b90a6506b4eb2e19
+lastCommit: 2026-10-20T22:27:18-04:00
+summary: Metadata inventory for tests/core/config.test.mjs in kb-sync (264 lines).
 ---
 
 # config.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/core/config.test.mjs in kb-sync (178 lines
 Metadata inventory for `tests/core/config.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/core/config.test.mjs`
-- **Lines of Code:** 178
-- **Last Modified:** `2026-10-20T07:14:39-04:00`
-- **SHA-256:** `6e91100566c315a7275b83ae191b517f5ebacefccb7a13f312164d4cbad3bb87`
+- **Lines of Code:** 264
+- **Last Modified:** `2026-10-20T22:27:18-04:00`
+- **SHA-256:** `9a1fb037d39d87c8029cc5348d9f168d53a5dd21ea85bf88b90a6506b4eb2e19`
 
 ## Source Citations
 - Source: `tests/core/config.test.mjs`
