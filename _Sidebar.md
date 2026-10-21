@@ -17,6 +17,9 @@
 - [[Cic Ford Executive Dynamics Unresolved Contradictions|cic-ford-executive-dynamics-unresolved-contradictions]]
 - [[Historical Revocation Verification|historical-revocation-verification]]
 - [[Mobile Websocket Heartbeats|mobile-websocket-heartbeats]]
+- [[Rfc Act 03 Evaluate Muse Wonder Active Focus|rfc-act-03-evaluate-muse-wonder-active-focus]]
+- [[Rfc Act 04 Junior Developer Displacement Dynamics|rfc-act-04-junior-developer-displacement-dynamics]]
+- [[Rfc Act Toolforge Decoupled Post Promote Enricher And Spike Runner|rfc-act-toolforge-decoupled-post-promote-enricher-and-spike-runner]]
 - [[Rfc Frontier Lab Verification Standards Dissent|rfc-frontier-lab-verification-standards-dissent]]
 - [[RFC 01   Cast Iron Charlie Research Lo|rfc-gap-01--cast-iron-charlie-research-lo]]
 - [[RFC 01   Castironcharlie Facebook Adja|rfc-gap-01--castironcharlie-facebook-adja]]
@@ -25,9 +28,6 @@
 - [[RFC 01   Cic Daily Research Follow Up|rfc-gap-01--cic-daily-research-follow-up]]
 - [[RFC 01   Cic Ford Executive Dynamics P|rfc-gap-01--cic-ford-executive-dynamics-p]]
 - [[RFC 01   Cic Kb Adjacent Topics|rfc-gap-01--cic-kb-adjacent-topics]]
-- [[RFC 01   Cic Kb Follow Up|rfc-gap-01--cic-kb-follow-up]]
-- [[RFC 01   Cic Post War Willys Overland|rfc-gap-01--cic-post-war-willys-overland]]
-- [[RFC 01   Cic Reddit Follow Up|rfc-gap-01--cic-reddit-follow-up]]
 
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]
