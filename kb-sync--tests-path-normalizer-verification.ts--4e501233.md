@@ -8,10 +8,10 @@ entityId: kb-sync--tests-path-normalizer-verification.ts--4e501233
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: ba53e78ca5d86f63cc8bea483a34d879d772ef127e9d2ffa12d666ba531ce06b
-sha256: 01f5773f3aa5be98a24cae49c45b001b3e75e410d4845d6124a283f0fd95f6c9
-lastCommit: 2026-07-25T20:59:40-04:00
-summary: Metadata inventory for tests/path-normalizer-verification.ts in kb-sync (37 lines).
+inputHash: b94696291a32c0c5730c20b24688e612a6723e9b643fda6147afb00294dfa865
+sha256: fde4b1d38dd21cc2f80b0f647b29fecc755079c5295b019721dab945f0e83e45
+lastCommit: 2026-10-20T22:28:14-04:00
+summary: Metadata inventory for tests/path-normalizer-verification.ts in kb-sync (61 lines).
 ---
 
 # path-normalizer-verification.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/path-normalizer-verification.ts in kb-sync
 Metadata inventory for `tests/path-normalizer-verification.ts` in **kb-sync**.
 
 - **File Path:** `tests/path-normalizer-verification.ts`
-- **Lines of Code:** 37
-- **Last Modified:** `2026-07-25T20:59:40-04:00`
-- **SHA-256:** `01f5773f3aa5be98a24cae49c45b001b3e75e410d4845d6124a283f0fd95f6c9`
+- **Lines of Code:** 61
+- **Last Modified:** `2026-10-20T22:28:14-04:00`
+- **SHA-256:** `fde4b1d38dd21cc2f80b0f647b29fecc755079c5295b019721dab945f0e83e45`
 
 ## Source Citations
 - Source: `tests/path-normalizer-verification.ts`
