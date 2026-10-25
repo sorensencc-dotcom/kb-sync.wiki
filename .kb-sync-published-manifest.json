@@ -1849,7 +1849,7 @@
       "sha256": "8be0c8110397435cf55a90ca6012fe0ac5be7bb13330f6983fed8e969b71cbd3"
     },
     "entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
+      "sha256": "02fea931377be2c42857fa0011dab60540811d7d255a1c1b96e95b8d5e353cd9"
     },
     "entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
@@ -2092,7 +2092,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "entities/kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "72a01a74d678cb4b3c2aac326f388641dae53924ce0a45f23ddd8aa2d50e64f3"
+      "sha256": "29671a2aa45d5aeb1492cce807f570606431913da2bf2ec454ce393e23de0c4b"
     },
     "entities/kb-sync--tests-fact-extraction-pack.test.mjs--5c878e45.md": {
       "sha256": "041262984b8ca850a6a1f538e6f1d1c6ebb984fe8f3c790bba1f647c7a8b2239"
@@ -3688,7 +3688,7 @@
       "sha256": "8be0c8110397435cf55a90ca6012fe0ac5be7bb13330f6983fed8e969b71cbd3"
     },
     "kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "5a265c3bb8806390f0ff4d7dd81fe188940c805c26d9a2204f4ac21ec753c5be"
+      "sha256": "02fea931377be2c42857fa0011dab60540811d7d255a1c1b96e95b8d5e353cd9"
     },
     "kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
@@ -3931,7 +3931,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "72a01a74d678cb4b3c2aac326f388641dae53924ce0a45f23ddd8aa2d50e64f3"
+      "sha256": "29671a2aa45d5aeb1492cce807f570606431913da2bf2ec454ce393e23de0c4b"
     },
     "kb-sync--tests-fact-extraction-pack.test.mjs--5c878e45.md": {
       "sha256": "041262984b8ca850a6a1f538e6f1d1c6ebb984fe8f3c790bba1f647c7a8b2239"
