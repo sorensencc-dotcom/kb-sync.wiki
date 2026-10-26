@@ -1600,7 +1600,7 @@
       "sha256": "d8a0022a039f91baad4d997f385c2ab810b929218d5be3af9aa72f2e12a3ad67"
     },
     "entities/kb-sync--modules-trm-ast-grounding.mjs--f23d898e.md": {
-      "sha256": "1ff1621866d0449e26c0ed9a8f86cdc88a88fba8e8fcbfefccb2b841e2480c2b"
+      "sha256": "6a5b299233b6ba9a4bf8fbb9ef07a9f091e2edf4b1dfbfd0230d2f6b390cd927"
     },
     "entities/kb-sync--modules-trm-evaluators-cloud-budget.mjs--7c4350c1.md": {
       "sha256": "622349c779694d7c2a815f287f4865efe7f62f7d380ca820aed9a32f696db506"
@@ -1723,7 +1723,7 @@
       "sha256": "25710598b75f88625e640c635c96c6685f094c780bab01124ced14fc612d39cb"
     },
     "entities/kb-sync--modules-wiki-sibling-checker.mjs--8038bab6.md": {
-      "sha256": "7c48d448517ffadb7927a1a72e855e237d4f6c1edcf512d938a7cfca738e3968"
+      "sha256": "94421e738adc7c9826fe5a5cf888df1e72d725d3515c5a55ae9ab7cd8c661626"
     },
     "entities/kb-sync--modules-wiki-support.js--ba100eb2.md": {
       "sha256": "73856711c637bc7567038a046bb3a1b9a4d825fe3f203bbbcc936ba5dbc68a35"
@@ -2035,7 +2035,7 @@
       "sha256": "ddf6be00542c8c52a63f6880ce164e8557a37b8ad39c33f7e9119b6d9d29f4cd"
     },
     "entities/kb-sync--tests-ast-grounding.test.mjs--6ccbda36.md": {
-      "sha256": "1af39dd82fee5cf2a0c690f93fcb2aacf8e7f2286df4a8e2dfada2d51ba8caf4"
+      "sha256": "c4602cf4c5ce235444a3e95c3bcb11ed0c00d0152d1dbe2d0ddda8341e1bc996"
     },
     "entities/kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md": {
       "sha256": "ba12e896b7343c168ea75f4d606a815f45a28198099403dc16cee989e5b3e0f2"
@@ -3439,7 +3439,7 @@
       "sha256": "d8a0022a039f91baad4d997f385c2ab810b929218d5be3af9aa72f2e12a3ad67"
     },
     "kb-sync--modules-trm-ast-grounding.mjs--f23d898e.md": {
-      "sha256": "1ff1621866d0449e26c0ed9a8f86cdc88a88fba8e8fcbfefccb2b841e2480c2b"
+      "sha256": "6a5b299233b6ba9a4bf8fbb9ef07a9f091e2edf4b1dfbfd0230d2f6b390cd927"
     },
     "kb-sync--modules-trm-evaluators-cloud-budget.mjs--7c4350c1.md": {
       "sha256": "622349c779694d7c2a815f287f4865efe7f62f7d380ca820aed9a32f696db506"
@@ -3562,7 +3562,7 @@
       "sha256": "25710598b75f88625e640c635c96c6685f094c780bab01124ced14fc612d39cb"
     },
     "kb-sync--modules-wiki-sibling-checker.mjs--8038bab6.md": {
-      "sha256": "7c48d448517ffadb7927a1a72e855e237d4f6c1edcf512d938a7cfca738e3968"
+      "sha256": "94421e738adc7c9826fe5a5cf888df1e72d725d3515c5a55ae9ab7cd8c661626"
     },
     "kb-sync--modules-wiki-support.js--ba100eb2.md": {
       "sha256": "73856711c637bc7567038a046bb3a1b9a4d825fe3f203bbbcc936ba5dbc68a35"
@@ -3874,7 +3874,7 @@
       "sha256": "ddf6be00542c8c52a63f6880ce164e8557a37b8ad39c33f7e9119b6d9d29f4cd"
     },
     "kb-sync--tests-ast-grounding.test.mjs--6ccbda36.md": {
-      "sha256": "1af39dd82fee5cf2a0c690f93fcb2aacf8e7f2286df4a8e2dfada2d51ba8caf4"
+      "sha256": "c4602cf4c5ce235444a3e95c3bcb11ed0c00d0152d1dbe2d0ddda8341e1bc996"
     },
     "kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md": {
       "sha256": "ba12e896b7343c168ea75f4d606a815f45a28198099403dc16cee989e5b3e0f2"
