@@ -1474,7 +1474,7 @@
       "sha256": "643be41604e2e8d687d14683b615b967ffb3a726e885259be39783a40b3a3f4c"
     },
     "entities/kb-sync--modules-cache-vfs-upsert.mjs--30075143.md": {
-      "sha256": "bb0b781f5cba670b90ca34c38367fe65798874918cb0fac45f73186153acc915"
+      "sha256": "63502502cc2ecec1d5d43fdafb9ff260b03def674f39f1c38ec8a89f012c0064"
     },
     "entities/kb-sync--modules-compactor-.ijfw-.dream-state-v2.json--e9ec2387.md": {
       "sha256": "2b449dadfade8ea7c17e2fadd328a875dd97595b876ced3589d7a2bdbd970606"
@@ -1843,7 +1843,7 @@
       "sha256": "ba4d038f5da77c4dbcd72acd5c3a2347f8d569f9c0e2cb6b9b638ff25b86b08b"
     },
     "entities/kb-sync--scripts-mcp-memory-daemon.mjs--882034a3.md": {
-      "sha256": "fbab3cfabd79778f281c2fdc9b9a5d0164254b67cfcf084a8ee1d3f4feaf53be"
+      "sha256": "0a498d777c83ec95973958f6b8cfba7ccb88d475419f48b02c54cbd2f3a034d9"
     },
     "entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md": {
       "sha256": "8be0c8110397435cf55a90ca6012fe0ac5be7bb13330f6983fed8e969b71cbd3"
@@ -2380,7 +2380,7 @@
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
     },
     "entities/kb-sync--tests-vfs-write-through.test.ts--7db0279c.md": {
-      "sha256": "4b38c06610ec18160357f16ffc85afbaa96b0b851b5ade77adb7dae55e8c58a0"
+      "sha256": "9187f91b5aaf48541a6ae491d5e9a698109a6613cb3e8acd399f2dcf27fe3131"
     },
     "entities/kb-sync--tests-viking-bridge.test.ts--6eef1641.md": {
       "sha256": "924ec7c3cedbc61c41874f50526b9acf80a841446045a19684086a1bec91fc28"
@@ -3313,7 +3313,7 @@
       "sha256": "643be41604e2e8d687d14683b615b967ffb3a726e885259be39783a40b3a3f4c"
     },
     "kb-sync--modules-cache-vfs-upsert.mjs--30075143.md": {
-      "sha256": "bb0b781f5cba670b90ca34c38367fe65798874918cb0fac45f73186153acc915"
+      "sha256": "63502502cc2ecec1d5d43fdafb9ff260b03def674f39f1c38ec8a89f012c0064"
     },
     "kb-sync--modules-compactor-.ijfw-.dream-state-v2.json--e9ec2387.md": {
       "sha256": "2b449dadfade8ea7c17e2fadd328a875dd97595b876ced3589d7a2bdbd970606"
@@ -3682,7 +3682,7 @@
       "sha256": "ba4d038f5da77c4dbcd72acd5c3a2347f8d569f9c0e2cb6b9b638ff25b86b08b"
     },
     "kb-sync--scripts-mcp-memory-daemon.mjs--882034a3.md": {
-      "sha256": "fbab3cfabd79778f281c2fdc9b9a5d0164254b67cfcf084a8ee1d3f4feaf53be"
+      "sha256": "0a498d777c83ec95973958f6b8cfba7ccb88d475419f48b02c54cbd2f3a034d9"
     },
     "kb-sync--scripts-mcp-memory-server.mjs--37108451.md": {
       "sha256": "8be0c8110397435cf55a90ca6012fe0ac5be7bb13330f6983fed8e969b71cbd3"
@@ -4219,7 +4219,7 @@
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
     },
     "kb-sync--tests-vfs-write-through.test.ts--7db0279c.md": {
-      "sha256": "4b38c06610ec18160357f16ffc85afbaa96b0b851b5ade77adb7dae55e8c58a0"
+      "sha256": "9187f91b5aaf48541a6ae491d5e9a698109a6613cb3e8acd399f2dcf27fe3131"
     },
     "kb-sync--tests-viking-bridge.test.ts--6eef1641.md": {
       "sha256": "924ec7c3cedbc61c41874f50526b9acf80a841446045a19684086a1bec91fc28"
