@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-validate-drive-findings.mjs--967c64d0
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 9edda4f6abc51374e54fafc340fd8dd95100dcfec722ce1db567cca319241c78
-sha256: 4a265999fafc2c3f4f11fba837b0a8ccc7be5b09da1751492eef584531718bc6
-lastCommit: 2026-09-26T18:20:02-04:00
-summary: Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (176 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, computeFindingId, normalizePayloadBody, unwrapCodeFences, validateFinding, sanitizeSlug, validateMobileInboxDrop.
+inputHash: 31e54704f1a1e822d28fc6ed02d8d593f238339216d1c9c4ca17d14cf9c8481d
+sha256: fd5d64d46c2d9e4c2110346727c3be9cd670a04c8b0d4690a2262698fd0e6841
+lastCommit: 2026-10-25T22:20:08-04:00
+summary: Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (203 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, LINK_SCRUBBER_REGEX, computeFindingId, normalizePayloadBody, unwrapCodeFences, validateFinding, sanitizeSlug, validateMobileInboxDrop.
 ---
 
 # validate-drive-findings.mjs
@@ -25,13 +25,14 @@ summary: Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (
 Metadata inventory for `scripts/validate-drive-findings.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/validate-drive-findings.mjs`
-- **Lines of Code:** 176
-- **Last Modified:** `2026-09-26T18:20:02-04:00`
-- **SHA-256:** `4a265999fafc2c3f4f11fba837b0a8ccc7be5b09da1751492eef584531718bc6`
+- **Lines of Code:** 203
+- **Last Modified:** `2026-10-25T22:20:08-04:00`
+- **SHA-256:** `fd5d64d46c2d9e4c2110346727c3be9cd670a04c8b0d4690a2262698fd0e6841`
 
 ## Exported Symbols & API
 - `GAP_ID_REGEX`
 - `EMPTY_SHA256`
+- `LINK_SCRUBBER_REGEX`
 - `computeFindingId`
 - `normalizePayloadBody`
 - `unwrapCodeFences`

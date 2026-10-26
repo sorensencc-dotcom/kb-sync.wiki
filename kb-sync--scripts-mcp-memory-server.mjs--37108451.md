@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-mcp-memory-server.mjs--37108451
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 81168f03aae15776a881fcdd6e668ee5daf9cf60c922c7ed8dc0ab693a0c6706
-sha256: 7c4f86111f70a636e2561d7204f4bae329f87743212c941635a18974eaee2c88
-lastCommit: 2026-10-15T16:06:03-04:00
-summary: Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (401 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDocument, handleQueryContextCache, handleFetchTopicNote, processRpcMessage, startStdioServer.
+inputHash: acd16039d080536c0508140df54c5bc19937ada150f2ba95661bb222b78d92a9
+sha256: 396753d18fc7ffaa9219f928a8fd586cd7b2f3da53d26f10c5d880a85606b605
+lastCommit: 2026-10-25T22:20:08-04:00
+summary: Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (415 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDocument, handleQueryContextCache, handleFetchTopicNote, processRpcMessage, startStdioServer.
 ---
 
 # mcp-memory-server.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (401 li
 Metadata inventory for `scripts/mcp-memory-server.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/mcp-memory-server.mjs`
-- **Lines of Code:** 401
-- **Last Modified:** `2026-10-15T16:06:03-04:00`
-- **SHA-256:** `7c4f86111f70a636e2561d7204f4bae329f87743212c941635a18974eaee2c88`
+- **Lines of Code:** 415
+- **Last Modified:** `2026-10-25T22:20:08-04:00`
+- **SHA-256:** `396753d18fc7ffaa9219f928a8fd586cd7b2f3da53d26f10c5d880a85606b605`
 
 ## Exported Symbols & API
 - `daemonDatabase`

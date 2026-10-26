@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: ed313c35e0a8aa022508a58b02bb4b742952f2dc28d27f3613b1cceb775d6a5a
-sha256: 41882a9bef927a5865a182486ac1fc9d156d2116ce7abd99fa848d789dc6022b
-lastCommit: 2026-10-25T22:18:52-04:00
-summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (781 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, listNotebookSources, deleteNotebookSource, purgePackFamilyBeforeUpload, buildNotebookLmUploadCommand.
+inputHash: eeaaca54bef5a1b8c564ff0307c7b37c201cfb951120e40854571f26dba0023c
+sha256: 1efb5d2a1d97b2aadfadb61f086df6b1a84f183994282ebca0ed6b56fba53220
+lastCommit: 2026-10-25T22:20:08-04:00
+summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (848 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources, deleteNotebookSource.
 ---
 
 # nlm-pack-replace-gate.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (78
 Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/nlm-pack-replace-gate.mjs`
-- **Lines of Code:** 781
-- **Last Modified:** `2026-10-25T22:18:52-04:00`
-- **SHA-256:** `41882a9bef927a5865a182486ac1fc9d156d2116ce7abd99fa848d789dc6022b`
+- **Lines of Code:** 848
+- **Last Modified:** `2026-10-25T22:20:08-04:00`
+- **SHA-256:** `1efb5d2a1d97b2aadfadb61f086df6b1a84f183994282ebca0ed6b56fba53220`
 
 ## Exported Symbols & API
 - `PACK_FAMILY_TITLE_RE`
@@ -38,6 +38,8 @@ Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 - `matchesPackFamily`
 - `isPackFamilyTitle`
 - `filterPackFamilySources`
+- `resolveCliInvocation`
+- `createSourceDeletionLease`
 - `listNotebookSources`
 - `deleteNotebookSource`
 - `purgePackFamilyBeforeUpload`
