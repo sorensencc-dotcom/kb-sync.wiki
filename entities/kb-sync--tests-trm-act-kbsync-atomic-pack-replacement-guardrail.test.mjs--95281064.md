@@ -8,10 +8,10 @@ entityId: kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.m
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 3cf94fe5c392fcba103bdb182446887a9865ff6c170ccaacc0393829e83f484d
-sha256: 2867c73194de4845d91bf50adf4979bbb771f7c2608843785fba67f56844f4c2
-lastCommit: 2026-10-25T22:20:08-04:00
-summary: Metadata inventory for tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs in kb-sync (66 lines).
+inputHash: fd16ba951bf75afefeb5a0ab73f511df33dd7e63feaa70ec2f50c1605bf7e943
+sha256: 4517cb49fabb6c36b3fcade956a7d93c6f36ec2557578eb74ffc6d12a2103f61
+lastCommit: 2026-10-26T23:41:30-04:00
+summary: Metadata inventory for tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs in kb-sync (73 lines).
 ---
 
 # trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/trm-act-kbsync-atomic-pack-replacement-gua
 Metadata inventory for `tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs`
-- **Lines of Code:** 66
-- **Last Modified:** `2026-10-25T22:20:08-04:00`
-- **SHA-256:** `2867c73194de4845d91bf50adf4979bbb771f7c2608843785fba67f56844f4c2`
+- **Lines of Code:** 73
+- **Last Modified:** `2026-10-26T23:41:30-04:00`
+- **SHA-256:** `4517cb49fabb6c36b3fcade956a7d93c6f36ec2557578eb74ffc6d12a2103f61`
 
 ## Source Citations
 - Source: `tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs`

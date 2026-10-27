@@ -8,10 +8,10 @@ entityId: kb-sync--tests-nlm-pack-family-contract.test.mjs--35094371
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: f97738dbb77f44250e9aaaea6f19da600198c3176609a8f42f9a43b7d4ae8808
-sha256: 66a9213fdacdb32dfcf8dfdcb5535b176f7096ca9874a889ed5f15907f1a4b61
-lastCommit: 2026-10-25T22:20:08-04:00
-summary: Metadata inventory for tests/nlm-pack-family-contract.test.mjs in kb-sync (81 lines).
+inputHash: aa044c13f7b94281ea9bdb9d1c8c63e362e1c0f83e6e7474958cfdbfa653da4c
+sha256: 9098b8dc14c8edf6a78efacc27786707d648c1d3c2cc39828301af7c66316256
+lastCommit: 2026-10-26T23:41:30-04:00
+summary: Metadata inventory for tests/nlm-pack-family-contract.test.mjs in kb-sync (92 lines).
 ---
 
 # nlm-pack-family-contract.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/nlm-pack-family-contract.test.mjs in kb-sy
 Metadata inventory for `tests/nlm-pack-family-contract.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/nlm-pack-family-contract.test.mjs`
-- **Lines of Code:** 81
-- **Last Modified:** `2026-10-25T22:20:08-04:00`
-- **SHA-256:** `66a9213fdacdb32dfcf8dfdcb5535b176f7096ca9874a889ed5f15907f1a4b61`
+- **Lines of Code:** 92
+- **Last Modified:** `2026-10-26T23:41:30-04:00`
+- **SHA-256:** `9098b8dc14c8edf6a78efacc27786707d648c1d3c2cc39828301af7c66316256`
 
 ## Source Citations
 - Source: `tests/nlm-pack-family-contract.test.mjs`

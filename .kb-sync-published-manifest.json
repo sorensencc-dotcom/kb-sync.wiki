@@ -1582,7 +1582,7 @@
       "sha256": "1b81742d5893871331a1ea7f8763cb31ea476886ddbcd421e32694b919d4bf1a"
     },
     "entities/kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md": {
-      "sha256": "1844dafe6745b67a6c00f4d89cbb0e40563d53a26be04a7eb14e3a9069f6ebc4"
+      "sha256": "ed95de01407a5ef545a4c3e92e8f6a31fb9d5d766bd3f7db389a4e6c4db8788e"
     },
     "entities/kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md": {
       "sha256": "0b82ea36b01b16ab0ee3557da7762edbbcf3f32ac9047e9d6a7d909703d4be58"
@@ -2203,7 +2203,7 @@
       "sha256": "8656a057f2ea293a06564c250c99f9ef6110bda14ffd787a52f45f4bb48901da"
     },
     "entities/kb-sync--tests-nlm-pack-family-contract.test.mjs--35094371.md": {
-      "sha256": "58472769d837473bf7c314ca79add5662686b553982bdb63965f2e4cda85bf0a"
+      "sha256": "14203e67ba19e4a2c77011f283d3f9a175874d1a00dd20fd397cb7c5120d0d00"
     },
     "entities/kb-sync--tests-nlm-pack-replace-cutover-failure.test.mjs--f4f260e3.md": {
       "sha256": "99c24701c401acc198f22f6f5f51dabc4e7034a973dffd4564aa9c2b1d225b91"
@@ -2305,7 +2305,7 @@
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
     },
     "entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
-      "sha256": "cb05431a00477be517c897f82f0d86d354822689fcfd21d8bf228952b7551aa3"
+      "sha256": "f41495a835b1387a2821f23f3de3afc7f2b22f92e645e6fe4790917ceadd920e"
     },
     "entities/kb-sync--tests-trm-cache-boundary.test.mjs--0fb9ff61.md": {
       "sha256": "e215ddecb2dfaada0c273682a7ef6bcf46a7a6e4623be17d3148c3ca2a97da31"
@@ -3463,7 +3463,7 @@
       "sha256": "1b81742d5893871331a1ea7f8763cb31ea476886ddbcd421e32694b919d4bf1a"
     },
     "kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md": {
-      "sha256": "1844dafe6745b67a6c00f4d89cbb0e40563d53a26be04a7eb14e3a9069f6ebc4"
+      "sha256": "ed95de01407a5ef545a4c3e92e8f6a31fb9d5d766bd3f7db389a4e6c4db8788e"
     },
     "kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md": {
       "sha256": "0b82ea36b01b16ab0ee3557da7762edbbcf3f32ac9047e9d6a7d909703d4be58"
@@ -4084,7 +4084,7 @@
       "sha256": "8656a057f2ea293a06564c250c99f9ef6110bda14ffd787a52f45f4bb48901da"
     },
     "kb-sync--tests-nlm-pack-family-contract.test.mjs--35094371.md": {
-      "sha256": "58472769d837473bf7c314ca79add5662686b553982bdb63965f2e4cda85bf0a"
+      "sha256": "14203e67ba19e4a2c77011f283d3f9a175874d1a00dd20fd397cb7c5120d0d00"
     },
     "kb-sync--tests-nlm-pack-replace-cutover-failure.test.mjs--f4f260e3.md": {
       "sha256": "99c24701c401acc198f22f6f5f51dabc4e7034a973dffd4564aa9c2b1d225b91"
@@ -4186,7 +4186,7 @@
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
     },
     "kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
-      "sha256": "cb05431a00477be517c897f82f0d86d354822689fcfd21d8bf228952b7551aa3"
+      "sha256": "f41495a835b1387a2821f23f3de3afc7f2b22f92e645e6fe4790917ceadd920e"
     },
     "kb-sync--tests-trm-cache-boundary.test.mjs--0fb9ff61.md": {
       "sha256": "e215ddecb2dfaada0c273682a7ef6bcf46a7a6e4623be17d3148c3ca2a97da31"
