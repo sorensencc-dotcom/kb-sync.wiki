@@ -8,10 +8,10 @@ entityId: kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 5b5e1f50473a0731436382fb770eb8b15d7587de34f8e031af2d105c13f1b686
-sha256: 729575a4e11895d3ee699e5524e757a90dec414fc60fa80187c86c81ce3cb4e5
-lastCommit: 2026-10-26T23:41:30-04:00
-summary: Metadata inventory for modules/obsidian/synthesize-wiki.ts in kb-sync (1033 lines). Exports: RecoveryManifest, validateProposalSchema, LessonAnalysisPayload, enrichLessonNode, processUnenrichedLessons, enrichPendingLessons.
+inputHash: 1fbc7936b9356e6527f30ae79e72cf62d117dd1ebdc37bf3f2101bce155d7ace
+sha256: 1556fc62762e5d1d89ff718df685ad88753aef3f8f740435cca51f822071180c
+lastCommit: 2026-10-28T01:11:02-04:00
+summary: Metadata inventory for modules/obsidian/synthesize-wiki.ts in kb-sync (1044 lines). Exports: RecoveryManifest, validateProposalSchema, LessonAnalysisPayload, enrichLessonNode, processUnenrichedLessons, enrichPendingLessons.
 ---
 
 # synthesize-wiki.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/obsidian/synthesize-wiki.ts in kb-sync (
 Metadata inventory for `modules/obsidian/synthesize-wiki.ts` in **kb-sync**.
 
 - **File Path:** `modules/obsidian/synthesize-wiki.ts`
-- **Lines of Code:** 1033
-- **Last Modified:** `2026-10-26T23:41:30-04:00`
-- **SHA-256:** `729575a4e11895d3ee699e5524e757a90dec414fc60fa80187c86c81ce3cb4e5`
+- **Lines of Code:** 1044
+- **Last Modified:** `2026-10-28T01:11:02-04:00`
+- **SHA-256:** `1556fc62762e5d1d89ff718df685ad88753aef3f8f740435cca51f822071180c`
 
 ## Exported Symbols & API
 - `RecoveryManifest`
