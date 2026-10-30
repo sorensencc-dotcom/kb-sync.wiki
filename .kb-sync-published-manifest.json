@@ -1992,6 +1992,9 @@
     "entities/kb-sync--scripts-test-frontier-rescue.ts--990f4abd.md": {
       "sha256": "1cecf295578db44d525dcb516b344a05752fb30bd76a630e06dc8b3e14ed9e9d"
     },
+    "entities/kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md": {
+      "sha256": "61c640f4b5eae5346a85dc46c5631cc3d69338e47466164827b3e0ae9030a02d"
+    },
     "entities/kb-sync--scripts-trm-drive-common.mjs--a5d1e8b3.md": {
       "sha256": "e658677771b3f6ad51f8b9ed19e35c5defdc5009ad038662f8eb9871c188c91d"
     },
@@ -1999,7 +2002,7 @@
       "sha256": "d0bc709b47c595d47636b25842560a57789c1def68e387e0ee5f2214fe0f1eb3"
     },
     "entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "d01c88cb24d805af08eb11fe57c5bde80cf0d2688ad5378beafe3206a4e83774"
+      "sha256": "9f33f37b77828805951d7f7654c2692056647661a4f7a02d8673358f670630bf"
     },
     "entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -2363,6 +2366,9 @@
     },
     "entities/kb-sync--tests-trm-gap-triage.test.ts--2cf8bf72.md": {
       "sha256": "89e894c9d5ee636e02e7837af2b8462a7563e9ba9f5959ff3eff223920f6b8b1"
+    },
+    "entities/kb-sync--tests-trm-ingest-audio.test.mjs--96ae3a84.md": {
+      "sha256": "bc67cdab6ea30b4c3d6534076ec501b4fcd730739f5d0ab3f2845871f97027a9"
     },
     "entities/kb-sync--tests-trm-manifest-runner.test.mjs--4edb5e84.md": {
       "sha256": "f937e620eaa44026681423dd874c8cbd54a76b34a493f79b3062617bcbd26f22"
@@ -2862,6 +2868,9 @@
     "entities/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
     },
+    "entities/trm-audio-drop.mjs.md": {
+      "sha256": "6a53cab56ec9afcd2471cf04ee210bd4f6f047f520b06bd236c4678c0897c4ca"
+    },
     "entities/trm-cache-boundary.test.mjs.md": {
       "sha256": "86cd4b57593f605ca7f3fb7c84824be87a23ac229417d9f6a387ea5f6be5b8e7"
     },
@@ -2915,6 +2924,9 @@
     },
     "entities/trm-gap-triage.test.ts.md": {
       "sha256": "07dbd4cc0edda5b04d0ed793defee385dcde0a928d86bf3f527a2029ebd3394b"
+    },
+    "entities/trm-ingest-audio.test.mjs.md": {
+      "sha256": "8bdcbf71ec19b7ef6ef2d303a4880fa2b2304806d14910dc1c09765149a18489"
     },
     "entities/trm-ingest-drive.mjs.md": {
       "sha256": "4bf54ee513a8d65df5992f8c6aed69e21dc37dc74979ebfb694a8ed48950314c"
@@ -3873,6 +3885,9 @@
     "kb-sync--scripts-test-frontier-rescue.ts--990f4abd.md": {
       "sha256": "1cecf295578db44d525dcb516b344a05752fb30bd76a630e06dc8b3e14ed9e9d"
     },
+    "kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md": {
+      "sha256": "61c640f4b5eae5346a85dc46c5631cc3d69338e47466164827b3e0ae9030a02d"
+    },
     "kb-sync--scripts-trm-drive-common.mjs--a5d1e8b3.md": {
       "sha256": "e658677771b3f6ad51f8b9ed19e35c5defdc5009ad038662f8eb9871c188c91d"
     },
@@ -3880,7 +3895,7 @@
       "sha256": "d0bc709b47c595d47636b25842560a57789c1def68e387e0ee5f2214fe0f1eb3"
     },
     "kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "d01c88cb24d805af08eb11fe57c5bde80cf0d2688ad5378beafe3206a4e83774"
+      "sha256": "9f33f37b77828805951d7f7654c2692056647661a4f7a02d8673358f670630bf"
     },
     "kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -4244,6 +4259,9 @@
     },
     "kb-sync--tests-trm-gap-triage.test.ts--2cf8bf72.md": {
       "sha256": "89e894c9d5ee636e02e7837af2b8462a7563e9ba9f5959ff3eff223920f6b8b1"
+    },
+    "kb-sync--tests-trm-ingest-audio.test.mjs--96ae3a84.md": {
+      "sha256": "bc67cdab6ea30b4c3d6534076ec501b4fcd730739f5d0ab3f2845871f97027a9"
     },
     "kb-sync--tests-trm-manifest-runner.test.mjs--4edb5e84.md": {
       "sha256": "f937e620eaa44026681423dd874c8cbd54a76b34a493f79b3062617bcbd26f22"
@@ -17565,6 +17583,9 @@
     "trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
     },
+    "trm-audio-drop.mjs.md": {
+      "sha256": "6a53cab56ec9afcd2471cf04ee210bd4f6f047f520b06bd236c4678c0897c4ca"
+    },
     "trm-cache-boundary.test.mjs.md": {
       "sha256": "86cd4b57593f605ca7f3fb7c84824be87a23ac229417d9f6a387ea5f6be5b8e7"
     },
@@ -17633,6 +17654,9 @@
     },
     "trm-gap-triage.test.ts.md": {
       "sha256": "07dbd4cc0edda5b04d0ed793defee385dcde0a928d86bf3f527a2029ebd3394b"
+    },
+    "trm-ingest-audio.test.mjs.md": {
+      "sha256": "8bdcbf71ec19b7ef6ef2d303a4880fa2b2304806d14910dc1c09765149a18489"
     },
     "trm-ingest-drive.mjs.md": {
       "sha256": "4bf54ee513a8d65df5992f8c6aed69e21dc37dc74979ebfb694a8ed48950314c"
