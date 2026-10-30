@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-sibling-checker.mjs--8038bab6
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 85441f9d6677b667bbaaaf5d6b545df3c2d28f75aaf1cf52ab188e9b0b3dd65e
-sha256: 1954486480cfbfa52f8cc7f154d862067b92d238f4457be76331eccd064ee724
-lastCommit: 2026-10-25T22:09:50-04:00
-summary: Metadata inventory for modules/wiki/sibling-checker.mjs in kb-sync (428 lines). Exports: loadObsidianConfig, mapSourceToWikiSibling, extractExportedSymbolsFromDiff, queryGraftCallers, isStructuralSignatureChange, groupTodoLines, appendDriftTodo, checkSiblingPatterns.
+inputHash: 9cba3be7b039653f90b4b36e066afeab8407c81da20396aa6c497a597d06408a
+sha256: a26210e107f450ffe6d3a26ba1268f51276f036c752629d3c971d5e38063f783
+lastCommit: 2026-10-30T09:34:00-04:00
+summary: Metadata inventory for modules/wiki/sibling-checker.mjs in kb-sync (435 lines). Exports: loadObsidianConfig, mapSourceToWikiSibling, extractExportedSymbolsFromDiff, queryGraftCallers, isStructuralSignatureChange, groupTodoLines, getTodosPath, appendDriftTodo, checkSiblingPatterns.
 ---
 
 # sibling-checker.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/sibling-checker.mjs in kb-sync (428
 Metadata inventory for `modules/wiki/sibling-checker.mjs` in **kb-sync**.
 
 - **File Path:** `modules/wiki/sibling-checker.mjs`
-- **Lines of Code:** 428
-- **Last Modified:** `2026-10-25T22:09:50-04:00`
-- **SHA-256:** `1954486480cfbfa52f8cc7f154d862067b92d238f4457be76331eccd064ee724`
+- **Lines of Code:** 435
+- **Last Modified:** `2026-10-30T09:34:00-04:00`
+- **SHA-256:** `a26210e107f450ffe6d3a26ba1268f51276f036c752629d3c971d5e38063f783`
 
 ## Exported Symbols & API
 - `loadObsidianConfig`
@@ -36,6 +36,7 @@ Metadata inventory for `modules/wiki/sibling-checker.mjs` in **kb-sync**.
 - `queryGraftCallers`
 - `isStructuralSignatureChange`
 - `groupTodoLines`
+- `getTodosPath`
 - `appendDriftTodo`
 - `checkSiblingPatterns`
 
