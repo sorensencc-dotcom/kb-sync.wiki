@@ -8,10 +8,10 @@ entityId: kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: f18c68a4f156fdda30856c376a536bdb9900b2709a03a1beae19d205a7f83935
-sha256: 10cc7c437b849df1c9ee2653564ac101b67b0f4823c8fc12d96191e2bb858d7b
-lastCommit: 2026-10-25T22:20:08-04:00
-summary: Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync (1085 lines).
+inputHash: fcb4abd0309f6231839e9ffdb0583e07b073824423036c6e7d23a099581abf0b
+sha256: 3faf75f6049f299c4b8ae013ff22ff1f964f3ca3b98a4b9f42213fb9ab815c2f
+lastCommit: 2026-11-01T10:54:24-05:00
+summary: Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync (1094 lines).
 ---
 
 # nlm-pack-replace-gate.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync 
 Metadata inventory for `tests/nlm-pack-replace-gate.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/nlm-pack-replace-gate.test.mjs`
-- **Lines of Code:** 1085
-- **Last Modified:** `2026-10-25T22:20:08-04:00`
-- **SHA-256:** `10cc7c437b849df1c9ee2653564ac101b67b0f4823c8fc12d96191e2bb858d7b`
+- **Lines of Code:** 1094
+- **Last Modified:** `2026-11-01T10:54:24-05:00`
+- **SHA-256:** `3faf75f6049f299c4b8ae013ff22ff1f964f3ca3b98a4b9f42213fb9ab815c2f`
 
 ## Source Citations
 - Source: `tests/nlm-pack-replace-gate.test.mjs`
