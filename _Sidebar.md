@@ -13,6 +13,7 @@
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]
 
 #### Key Research RFCs
+- [[Bombard Williamson Redaction Index|bombard-williamson-redaction-index]]
 - [[Cic Ford Executive Dynamics Undersourced Assertions|cic-ford-executive-dynamics-undersourced-assertions]]
 - [[Cic Ford Executive Dynamics Unresolved Contradictions|cic-ford-executive-dynamics-unresolved-contradictions]]
 - [[Historical Revocation Verification|historical-revocation-verification]]
@@ -27,7 +28,6 @@
 - [[RFC 01   Cic Cuban Seizures Retired As|rfc-gap-01--cic-cuban-seizures-retired-as]]
 - [[RFC 01   Cic Daily Research Follow Up|rfc-gap-01--cic-daily-research-follow-up]]
 - [[RFC 01   Cic Ford Executive Dynamics P|rfc-gap-01--cic-ford-executive-dynamics-p]]
-- [[RFC 01   Cic Kb Adjacent Topics|rfc-gap-01--cic-kb-adjacent-topics]]
 
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]

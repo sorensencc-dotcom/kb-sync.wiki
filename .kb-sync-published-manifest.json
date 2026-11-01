@@ -645,6 +645,9 @@
     "bash-resolver.test.mjs.md": {
       "sha256": "44ab23cd0b6801ab1e75a79686ea94361544c9bdd392c9bffeb53fb793a6048f"
     },
+    "bombard-williamson-redaction-index.md": {
+      "sha256": "8bf9080a8bf59ccc1cfb1bcaad068d86c7e80456d3d7a656a9a6bb8a03cc818f"
+    },
     "build-dag-cli.test.mjs.md": {
       "sha256": "515b479bf540ae89fac4dc396718801891248cc41812725e3e536364b0257146"
     },
@@ -5210,6 +5213,9 @@
     },
     "research/2026-10-12/fifo-week-qa.md": {
       "sha256": "9e38a9be142a2b8e1a71796ac4cbf7356c15ff20b8e3fae86735a70eebcd2904"
+    },
+    "research/bombard-williamson-redaction-index.md": {
+      "sha256": "8bf9080a8bf59ccc1cfb1bcaad068d86c7e80456d3d7a656a9a6bb8a03cc818f"
     },
     "research/cic-ford-executive-dynamics-undersourced-assertions.md": {
       "sha256": "d5af987f1bee1a9489f7f216a6049ff5a611e7bd549273b030e1527111c15b45"
