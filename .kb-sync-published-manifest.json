@@ -646,7 +646,7 @@
       "sha256": "44ab23cd0b6801ab1e75a79686ea94361544c9bdd392c9bffeb53fb793a6048f"
     },
     "bombard-williamson-redaction-index.md": {
-      "sha256": "8bf9080a8bf59ccc1cfb1bcaad068d86c7e80456d3d7a656a9a6bb8a03cc818f"
+      "sha256": "4622bf7f8bb432dfc6396e1bc2a10321fcf0de27d0afd39ff6d71dd387c74f67"
     },
     "build-dag-cli.test.mjs.md": {
       "sha256": "515b479bf540ae89fac4dc396718801891248cc41812725e3e536364b0257146"
@@ -5215,7 +5215,7 @@
       "sha256": "9e38a9be142a2b8e1a71796ac4cbf7356c15ff20b8e3fae86735a70eebcd2904"
     },
     "research/bombard-williamson-redaction-index.md": {
-      "sha256": "8bf9080a8bf59ccc1cfb1bcaad068d86c7e80456d3d7a656a9a6bb8a03cc818f"
+      "sha256": "4622bf7f8bb432dfc6396e1bc2a10321fcf0de27d0afd39ff6d71dd387c74f67"
     },
     "research/cic-ford-executive-dynamics-undersourced-assertions.md": {
       "sha256": "d5af987f1bee1a9489f7f216a6049ff5a611e7bd549273b030e1527111c15b45"
@@ -10465,7 +10465,7 @@
       "sha256": "ddd4e6f9d25de6b49a6f19688b37062815f5927b14469550cdce6e3c2e6f04ad"
     },
     "research/rfc-gap-65-cic-kb--cic-kb-open-contradictions-so.md": {
-      "sha256": "20506d862fa00c00cb8cf1396aab34ee883a10c831e4e49bee77ae54ead00264"
+      "sha256": "7ae326409911f355a062a3a31a06bd1b9d889c6f95272cef4107bcd1487454a3"
     },
     "research/rfc-gap-65-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "be81ab64d4732f572dc839ecb836507deb2eaf2498f03f9173c0f93e022e3c79"
@@ -16573,7 +16573,7 @@
       "sha256": "ddd4e6f9d25de6b49a6f19688b37062815f5927b14469550cdce6e3c2e6f04ad"
     },
     "rfc-gap-65-cic-kb--cic-kb-open-contradictions-so.md": {
-      "sha256": "20506d862fa00c00cb8cf1396aab34ee883a10c831e4e49bee77ae54ead00264"
+      "sha256": "7ae326409911f355a062a3a31a06bd1b9d889c6f95272cef4107bcd1487454a3"
     },
     "rfc-gap-65-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "be81ab64d4732f572dc839ecb836507deb2eaf2498f03f9173c0f93e022e3c79"
