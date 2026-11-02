@@ -2226,6 +2226,9 @@
     "entities/kb-sync--tests-modules-obsidian-providers-index.test.ts--72945bc5.md": {
       "sha256": "d047dc511ad684cbbbf34901ab641f19140d0deb1d753a02090b3e24f305552c"
     },
+    "entities/kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4.md": {
+      "sha256": "fb85c0c2d6a95a96e7eeb065e7362d2eb9f46f1cb45432da5f73602419905f4a"
+    },
     "entities/kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md": {
       "sha256": "28e7f091f6eb6879eb918cec9302df3aab0a25181d932db6f93233186edc5bdd"
     },
@@ -2897,6 +2900,9 @@
     },
     "entities/synthesize-lessons-enrichment.test.ts.md": {
       "sha256": "bce13aa5ec67bcbc037eb5455c79655365c68d873326b6d21a06c0c43e40399c"
+    },
+    "entities/synthesize-wiki.test.ts.md": {
+      "sha256": "79ab8708139b8296773daaae72a4770d127c8146c5a75b16fed049229c942c4f"
     },
     "entities/synthesize-wiki.ts.md": {
       "sha256": "f380a7f1a8de8415bcb09efe95caa22369171d5547a663ac7bbf9eb6ebf02f41"
@@ -4178,6 +4184,9 @@
     },
     "kb-sync--tests-modules-obsidian-providers-index.test.ts--72945bc5.md": {
       "sha256": "d047dc511ad684cbbbf34901ab641f19140d0deb1d753a02090b3e24f305552c"
+    },
+    "kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4.md": {
+      "sha256": "fb85c0c2d6a95a96e7eeb065e7362d2eb9f46f1cb45432da5f73602419905f4a"
     },
     "kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md": {
       "sha256": "28e7f091f6eb6879eb918cec9302df3aab0a25181d932db6f93233186edc5bdd"
@@ -17669,6 +17678,9 @@
     },
     "synthesize-lessons-enrichment.test.ts.md": {
       "sha256": "bce13aa5ec67bcbc037eb5455c79655365c68d873326b6d21a06c0c43e40399c"
+    },
+    "synthesize-wiki.test.ts.md": {
+      "sha256": "79ab8708139b8296773daaae72a4770d127c8146c5a75b16fed049229c942c4f"
     },
     "synthesize-wiki.ts.md": {
       "sha256": "f380a7f1a8de8415bcb09efe95caa22369171d5547a663ac7bbf9eb6ebf02f41"
