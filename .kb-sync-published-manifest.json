@@ -2076,6 +2076,9 @@
     "entities/kb-sync--tests-core-config.test.mjs--95fe7cf1.md": {
       "sha256": "2577acdf704281bc15a1f5bfd71cf0eaa1ab5eb76b3c0645463a7c05db56e65a"
     },
+    "entities/kb-sync--tests-core-path-normalizer.test.mjs--ec2c5387.md": {
+      "sha256": "452a860b7138dd084603c83af379e5b0569ef9e91e8370d4d8695c0ecd7ebd28"
+    },
     "entities/kb-sync--tests-core-scripts-verification.ts--95f858eb.md": {
       "sha256": "c558f7e94da3fde7a9e5ce6aecbca1cb09655f799b704e1ff0413dd9a87f3944"
     },
@@ -2618,6 +2621,9 @@
     },
     "entities/path-normalizer.mjs.md": {
       "sha256": "7c46ed0cfcde73f19eed294df1d38a26e6d2b81656fea66c39a8bca98d698cd3"
+    },
+    "entities/path-normalizer.test.mjs.md": {
+      "sha256": "af20baedc46c9a017b980fd3a1dd968dd6cc978ceaa6931efeda59b2d26156a2"
     },
     "entities/path-utils.mjs.md": {
       "sha256": "75e961b9d4dfaaee0b02cffb1dae5f7805482ea7579f92117a10b892d0317f07"
@@ -3987,6 +3993,9 @@
     "kb-sync--tests-core-config.test.mjs--95fe7cf1.md": {
       "sha256": "2577acdf704281bc15a1f5bfd71cf0eaa1ab5eb76b3c0645463a7c05db56e65a"
     },
+    "kb-sync--tests-core-path-normalizer.test.mjs--ec2c5387.md": {
+      "sha256": "452a860b7138dd084603c83af379e5b0569ef9e91e8370d4d8695c0ecd7ebd28"
+    },
     "kb-sync--tests-core-scripts-verification.ts--95f858eb.md": {
       "sha256": "c558f7e94da3fde7a9e5ce6aecbca1cb09655f799b704e1ff0413dd9a87f3944"
     },
@@ -5120,6 +5129,9 @@
     },
     "path-normalizer.mjs.md": {
       "sha256": "7c46ed0cfcde73f19eed294df1d38a26e6d2b81656fea66c39a8bca98d698cd3"
+    },
+    "path-normalizer.test.mjs.md": {
+      "sha256": "af20baedc46c9a017b980fd3a1dd968dd6cc978ceaa6931efeda59b2d26156a2"
     },
     "path-utils.mjs.md": {
       "sha256": "75e961b9d4dfaaee0b02cffb1dae5f7805482ea7579f92117a10b892d0317f07"
