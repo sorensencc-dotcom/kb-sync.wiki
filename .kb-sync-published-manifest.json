@@ -2292,6 +2292,9 @@
     "entities/kb-sync--tests-obsidian-coverage-policy.test.mjs--82c060c0.md": {
       "sha256": "ccf2efaa8d50edc99de6af1eca821ccf83e0778865b1b070d17f97116abac7f3"
     },
+    "entities/kb-sync--tests-obsidian-providers-localProvider.test.ts--cd63164e.md": {
+      "sha256": "a5060f70afa4284f0e130aacdb57dce4a2d2f29cb25d30bc12f827d68f84e72f"
+    },
     "entities/kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md": {
       "sha256": "afaefcb44c666af95fa98d4711587b8b852c6ca9f4f2b6588b675ab6027a054f"
     },
@@ -2525,6 +2528,9 @@
     },
     "entities/local-file-adapter-transport.test.mjs.md": {
       "sha256": "688de19a0a2aa8c8b20c633472245565f2b21b0ad525ffe75530aead019b9c66"
+    },
+    "entities/localProvider.test.ts.md": {
+      "sha256": "f188e8d29036933ecdd0bb8651a8634466d0df9039710c7c9ce5188a57899bd8"
     },
     "entities/localProvider.ts.md": {
       "sha256": "e301a5779925f7d4c30b15a87262e1c8fdbc8d37c47e0f12e087c4aa5a84be00"
@@ -4239,6 +4245,9 @@
     "kb-sync--tests-obsidian-coverage-policy.test.mjs--82c060c0.md": {
       "sha256": "ccf2efaa8d50edc99de6af1eca821ccf83e0778865b1b070d17f97116abac7f3"
     },
+    "kb-sync--tests-obsidian-providers-localProvider.test.ts--cd63164e.md": {
+      "sha256": "a5060f70afa4284f0e130aacdb57dce4a2d2f29cb25d30bc12f827d68f84e72f"
+    },
     "kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md": {
       "sha256": "afaefcb44c666af95fa98d4711587b8b852c6ca9f4f2b6588b675ab6027a054f"
     },
@@ -5042,6 +5051,9 @@
     },
     "local-file-adapter-transport.test.mjs.md": {
       "sha256": "688de19a0a2aa8c8b20c633472245565f2b21b0ad525ffe75530aead019b9c66"
+    },
+    "localProvider.test.ts.md": {
+      "sha256": "f188e8d29036933ecdd0bb8651a8634466d0df9039710c7c9ce5188a57899bd8"
     },
     "localProvider.ts.md": {
       "sha256": "e301a5779925f7d4c30b15a87262e1c8fdbc8d37c47e0f12e087c4aa5a84be00"
