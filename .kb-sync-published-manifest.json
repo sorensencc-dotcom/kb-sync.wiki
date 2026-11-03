@@ -244,7 +244,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "6ded21569fd0fe4c58ac5c26ba3596c0ba995d1947a07c850ba247b3bac38606"
+      "sha256": "f31c0c2a796a4f130e81645710beaa735384a71bfb114a1cbe25d7cc6487b747"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -1323,6 +1323,12 @@
     "entities/generate-report.mjs.md": {
       "sha256": "975e8f14d3fea4c3dbf3bb91090a2382f906a272730d1e9be9ca058b8bbec85e"
     },
+    "entities/generate-wiki-index.mjs.md": {
+      "sha256": "89ff2f7774fac3be806c578e574555036e4e1a3fef22d576940db812325eef98"
+    },
+    "entities/generate-wiki-index.test.mjs.md": {
+      "sha256": "1401efd5df02ef56fd0a2e71c5760a16a317560b80af8a93b4de742a83804390"
+    },
     "entities/generate.sh.md": {
       "sha256": "f1f393b7b4c55609d05a89ad95471631994f68da57376fea7b0c64a25ac0aa7a"
     },
@@ -1726,7 +1732,7 @@
       "sha256": "3f14b612c2206e5d79bd639ce1e60e24182e600e988fc6450030503777fc90bc"
     },
     "entities/kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md": {
-      "sha256": "71f81d0b67cb2f89c1c662aff36b86bd1f53b2fe578b66ce44f1ef29700179f5"
+      "sha256": "ea509fa822f2b29a6fd52940e600bc5282ed4c064faf53acb756ee42e447eefd"
     },
     "entities/kb-sync--modules-wiki-repair-provider.mjs--2950c184.md": {
       "sha256": "5223696b8743070ad9a7868e201b2fb645709e7968f49da898d7aff0c0308cdd"
@@ -1823,6 +1829,9 @@
     },
     "entities/kb-sync--scripts-generate-mermaid-maps.mjs--51841dd4.md": {
       "sha256": "0f74ca564cde0bd37937b573e3408d521c0c85c39a890d4233035651e68f120e"
+    },
+    "entities/kb-sync--scripts-generate-wiki-index.mjs--e2f20494.md": {
+      "sha256": "78dc99f1ae0ea48037f88931bb668fc72f57cf27d8e36871dc725ecca9a92304"
     },
     "entities/kb-sync--scripts-git-sync-preflight.ps1--2dbf770d.md": {
       "sha256": "823844c3e85fd2a6225bc609c6978b3202a29870aa78a3b60fab7671c47abe0d"
@@ -2150,6 +2159,9 @@
     },
     "entities/kb-sync--tests-gated-climb-repair-lessons.test.mjs--35f07a14.md": {
       "sha256": "762abdd46e294d50c82d783334bb4ac1c7d4f618f62877e1a6ea2a7947b24041"
+    },
+    "entities/kb-sync--tests-generate-wiki-index.test.mjs--d4b1e4fc.md": {
+      "sha256": "82ab136287c8f6f6a624c3f643fa22f53667af854316b09bd3b19f623a6a7ede"
     },
     "entities/kb-sync--tests-git-inspector.test.mjs--d5950a07.md": {
       "sha256": "ba8bdb1588fc76c5165b40543f7a9ac61a7262f3779336022f9bf2f3016e5820"
@@ -3261,6 +3273,12 @@
     "generate-report.mjs.md": {
       "sha256": "975e8f14d3fea4c3dbf3bb91090a2382f906a272730d1e9be9ca058b8bbec85e"
     },
+    "generate-wiki-index.mjs.md": {
+      "sha256": "89ff2f7774fac3be806c578e574555036e4e1a3fef22d576940db812325eef98"
+    },
+    "generate-wiki-index.test.mjs.md": {
+      "sha256": "1401efd5df02ef56fd0a2e71c5760a16a317560b80af8a93b4de742a83804390"
+    },
     "generate.sh.md": {
       "sha256": "f1f393b7b4c55609d05a89ad95471631994f68da57376fea7b0c64a25ac0aa7a"
     },
@@ -3317,6 +3335,18 @@
     },
     "incremental-delta-sync.test.ts.md": {
       "sha256": "1556477af278706c65a983b10b8787ffdd95e4c6621c5fb76d972901812b623b"
+    },
+    "index-audit.md": {
+      "sha256": "40b8f38e737c6790a35f3f30fad8f2786bf0d37e8dd0679cf120a8ddf61c52a9"
+    },
+    "index-gap.md": {
+      "sha256": "0d978e08ceacc85ff60985abd09668188ee06ae48bf1bf79ee213efdb27173bd"
+    },
+    "index-research.md": {
+      "sha256": "027cdeef34e74cf1ffc5e9691bcd74e57173e2ac6bda91d3e584974f234b396f"
+    },
+    "index-source.md": {
+      "sha256": "f10cccf5da7ee7baea722abcf31b632ff5111bd965b6390c4a3f24f6da490172"
     },
     "index.md.md": {
       "sha256": "67cc42a32c88b1ff72bbb599cb48c02ce4605f28606d8728a6b11db40292bacf"
@@ -3685,7 +3715,7 @@
       "sha256": "3f14b612c2206e5d79bd639ce1e60e24182e600e988fc6450030503777fc90bc"
     },
     "kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md": {
-      "sha256": "71f81d0b67cb2f89c1c662aff36b86bd1f53b2fe578b66ce44f1ef29700179f5"
+      "sha256": "ea509fa822f2b29a6fd52940e600bc5282ed4c064faf53acb756ee42e447eefd"
     },
     "kb-sync--modules-wiki-repair-provider.mjs--2950c184.md": {
       "sha256": "5223696b8743070ad9a7868e201b2fb645709e7968f49da898d7aff0c0308cdd"
@@ -3782,6 +3812,9 @@
     },
     "kb-sync--scripts-generate-mermaid-maps.mjs--51841dd4.md": {
       "sha256": "0f74ca564cde0bd37937b573e3408d521c0c85c39a890d4233035651e68f120e"
+    },
+    "kb-sync--scripts-generate-wiki-index.mjs--e2f20494.md": {
+      "sha256": "78dc99f1ae0ea48037f88931bb668fc72f57cf27d8e36871dc725ecca9a92304"
     },
     "kb-sync--scripts-git-sync-preflight.ps1--2dbf770d.md": {
       "sha256": "823844c3e85fd2a6225bc609c6978b3202a29870aa78a3b60fab7671c47abe0d"
@@ -4109,6 +4142,9 @@
     },
     "kb-sync--tests-gated-climb-repair-lessons.test.mjs--35f07a14.md": {
       "sha256": "762abdd46e294d50c82d783334bb4ac1c7d4f618f62877e1a6ea2a7947b24041"
+    },
+    "kb-sync--tests-generate-wiki-index.test.mjs--d4b1e4fc.md": {
+      "sha256": "82ab136287c8f6f6a624c3f643fa22f53667af854316b09bd3b19f623a6a7ede"
     },
     "kb-sync--tests-git-inspector.test.mjs--d5950a07.md": {
       "sha256": "ba8bdb1588fc76c5165b40543f7a9ac61a7262f3779336022f9bf2f3016e5820"
