@@ -42,15 +42,6 @@
     ".TranscriptCursor.md": {
       "sha256": "490e215eaed76f736f408b76685574969ee343f959b92675d7b18ca775f492de"
     },
-    ".dream-state-v2.json.md": {
-      "sha256": "ef4b74b587b03a0831e3f3f17b9847570b4c94898600c7ea7e849208fb151757"
-    },
-    ".dream-state.json.md": {
-      "sha256": "a30e21e5373106ce17a1568ba9cdee113a1e4819b2414371a7a8d36f417b2978"
-    },
-    ".transcript-cursor.json.md": {
-      "sha256": "dcb4b2f423d05d0b652f7312bde53ec9eb5878b7b2a6c00daf72574538abae9e"
-    },
     "2026-09-17.json.md": {
       "sha256": "1c2b64071d2c44e731cf739f46b9f4ebe6ec5405765e91e74bc759f710651e7f"
     },
@@ -244,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "3db2301bd87db34390d738d87a8e2b7c1a176302e5dff8fde411a299040f3402"
+      "sha256": "291fe791d10f900e5bf8b9e9152854911892aa2c6a9b6d237c09b944231988c5"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -1011,15 +1002,6 @@
     "ensure-dashboard-server.ps1.md": {
       "sha256": "12fc41c6bbb0cc5ac6d039f0bf26dbc72a2a64c003cb3cd2e423d96e3f49c76a"
     },
-    "entities/.dream-state-v2.json.md": {
-      "sha256": "ef4b74b587b03a0831e3f3f17b9847570b4c94898600c7ea7e849208fb151757"
-    },
-    "entities/.dream-state.json.md": {
-      "sha256": "a30e21e5373106ce17a1568ba9cdee113a1e4819b2414371a7a8d36f417b2978"
-    },
-    "entities/.transcript-cursor.json.md": {
-      "sha256": "dcb4b2f423d05d0b652f7312bde53ec9eb5878b7b2a6c00daf72574538abae9e"
-    },
     "entities/2026-09-17.json.md": {
       "sha256": "1c2b64071d2c44e731cf739f46b9f4ebe6ec5405765e91e74bc759f710651e7f"
     },
@@ -1508,21 +1490,6 @@
     },
     "entities/kb-sync--modules-cache-vfs-upsert.mjs--30075143.md": {
       "sha256": "63502502cc2ecec1d5d43fdafb9ff260b03def674f39f1c38ec8a89f012c0064"
-    },
-    "entities/kb-sync--modules-compactor-.ijfw-.dream-state-v2.json--e9ec2387.md": {
-      "sha256": "2b449dadfade8ea7c17e2fadd328a875dd97595b876ced3589d7a2bdbd970606"
-    },
-    "entities/kb-sync--modules-compactor-.ijfw-.dream-state.json--7e58e5d6.md": {
-      "sha256": "2aac138744ec9dc7bf318ff28fd9ceee461fe56980aa50631ea7a21fe5eb50e4"
-    },
-    "entities/kb-sync--modules-compactor-.ijfw-memory-project-journal.md--fb1570a2.md": {
-      "sha256": "1576f3b327ac7488fb38e06fcda9b0add322194f9fa6721083e8c51907f9b42c"
-    },
-    "entities/kb-sync--modules-compactor-.ijfw-metrics-.transcript-cursor.json--77febbbf.md": {
-      "sha256": "084b12e2cd93aaea17154572ce30ff38aef9e09f43bfee791a159d5f9180c2bb"
-    },
-    "entities/kb-sync--modules-compactor-.ijfw-sessions-session_2026-08-11_18-15-17.md--57fd907b.md": {
-      "sha256": "429eecc1a5cd18f066d271baf67d5092ecaf715b19a164862ecf45a80dd9a179"
     },
     "entities/kb-sync--modules-compactor-atomic-file.mjs--10a1b6f7.md": {
       "sha256": "17655524fa1ed8fb0114956ec185bd7e18f4b3f3bd8e7d9af31104e0e5409a7f"
@@ -2733,9 +2700,6 @@
     "entities/profile-gate-baselines.ps1.md": {
       "sha256": "864565db39b971fc4bd89e735edb3ec695533b443057a7e1e922960f4b907f54"
     },
-    "entities/project-journal.md.md": {
-      "sha256": "c3d175e0eba22cce20e7d3ce1819357c1fc2ef9b7c7799e3547dbb9d85168eb6"
-    },
     "entities/property_entities.json.md": {
       "sha256": "0fc156d1a7aa8f585605e0c363c7a4518ee6ac2cfe612b7030be1944fad28afb"
     },
@@ -2882,9 +2846,6 @@
     },
     "entities/session-health-check.mjs.md": {
       "sha256": "58abc7873219aaec1f1654e049e3764f8c02a79e5156b6960b7fd2287a3b4ec8"
-    },
-    "entities/session_2026-08-11_18-15-17.md.md": {
-      "sha256": "111e0001377765e4c5ddfa8ef0b9e9bda5cbd5504cc4232a9699b3dec8c1e6b8"
     },
     "entities/setup-auth.mjs.md": {
       "sha256": "5ab45988ad07a84d4ff184a9ec61b3848a56f958e796969589f85c400ad0a07c"
@@ -3361,7 +3322,7 @@
       "sha256": "b904c8bf27e85483a7bb5474739499189d8869cc86be481cbb9bc1c62e97af6a"
     },
     "index-research.md": {
-      "sha256": "7817301ba1323dde58949cb92d3aca78f9a6dd6657cda54ac313f86d32fc401e"
+      "sha256": "374ceb81d4319ea506cdcb1332f986620a9a37ebe4e599f8fdccec39a46d271e"
     },
     "index-source.md": {
       "sha256": "93fd5bf78c26c6c1e7af4f16470e3cde430017a320676864a31e6b150340ea57"
@@ -3509,21 +3470,6 @@
     },
     "kb-sync--modules-cache-vfs-upsert.mjs--30075143.md": {
       "sha256": "63502502cc2ecec1d5d43fdafb9ff260b03def674f39f1c38ec8a89f012c0064"
-    },
-    "kb-sync--modules-compactor-.ijfw-.dream-state-v2.json--e9ec2387.md": {
-      "sha256": "2b449dadfade8ea7c17e2fadd328a875dd97595b876ced3589d7a2bdbd970606"
-    },
-    "kb-sync--modules-compactor-.ijfw-.dream-state.json--7e58e5d6.md": {
-      "sha256": "2aac138744ec9dc7bf318ff28fd9ceee461fe56980aa50631ea7a21fe5eb50e4"
-    },
-    "kb-sync--modules-compactor-.ijfw-memory-project-journal.md--fb1570a2.md": {
-      "sha256": "1576f3b327ac7488fb38e06fcda9b0add322194f9fa6721083e8c51907f9b42c"
-    },
-    "kb-sync--modules-compactor-.ijfw-metrics-.transcript-cursor.json--77febbbf.md": {
-      "sha256": "084b12e2cd93aaea17154572ce30ff38aef9e09f43bfee791a159d5f9180c2bb"
-    },
-    "kb-sync--modules-compactor-.ijfw-sessions-session_2026-08-11_18-15-17.md--57fd907b.md": {
-      "sha256": "429eecc1a5cd18f066d271baf67d5092ecaf715b19a164862ecf45a80dd9a179"
     },
     "kb-sync--modules-compactor-atomic-file.mjs--10a1b6f7.md": {
       "sha256": "17655524fa1ed8fb0114956ec185bd7e18f4b3f3bd8e7d9af31104e0e5409a7f"
@@ -5324,9 +5270,6 @@
     },
     "profile-gate-baselines.ps1.md": {
       "sha256": "864565db39b971fc4bd89e735edb3ec695533b443057a7e1e922960f4b907f54"
-    },
-    "project-journal.md.md": {
-      "sha256": "c3d175e0eba22cce20e7d3ce1819357c1fc2ef9b7c7799e3547dbb9d85168eb6"
     },
     "property_entities.json.md": {
       "sha256": "0fc156d1a7aa8f585605e0c363c7a4518ee6ac2cfe612b7030be1944fad28afb"
@@ -17693,9 +17636,6 @@
     },
     "session-health-check.mjs.md": {
       "sha256": "58abc7873219aaec1f1654e049e3764f8c02a79e5156b6960b7fd2287a3b4ec8"
-    },
-    "session_2026-08-11_18-15-17.md.md": {
-      "sha256": "111e0001377765e4c5ddfa8ef0b9e9bda5cbd5504cc4232a9699b3dec8c1e6b8"
     },
     "setup-auth.mjs.md": {
       "sha256": "5ab45988ad07a84d4ff184a9ec61b3848a56f958e796969589f85c400ad0a07c"

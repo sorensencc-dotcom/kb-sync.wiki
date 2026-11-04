@@ -11,9 +11,6 @@
 - [[concepts/manifest-mode]] — Manifest Mode is an operational execution mode where KB-Sync processes only explicitly declared files listed in a target manifest file (FIL…
 - [[concepts/pack-based-knowledge-management]] — Type: Core Architecture Specification
 - [[concepts/trm-closed-loop-research]] — TRM Closed-Loop Research is the autonomous gap detection, triage, and RFC materialization workflow connecting TRM and KB-Sync.
-- [[entities/.dream-state-v2.json.md]] — Legacy page name for .dream-state-v2.json; redirects to 1 entity page.
-- [[entities/.dream-state.json.md]] — Legacy page name for .dream-state.json; redirects to 1 entity page.
-- [[entities/.transcript-cursor.json.md]] — Legacy page name for .transcript-cursor.json; redirects to 1 entity page.
 - [[entities/2026-09-17.json.md]] — Legacy page name for 2026-09-17.json; redirects to 1 entity page.
 - [[entities/2026-09-18.json.md]] — Legacy page name for 2026-09-18.json; redirects to 1 entity page.
 - [[entities/2026-09-19.json.md]] — Legacy page name for 2026-09-19.json; redirects to 1 entity page.
@@ -168,11 +165,6 @@
 - [[entities/kb-sync--modules-cache-sync-cache.mjs--292b1907.md]] — Metadata inventory for modules/cache/sync-cache.mjs in kb-sync (268 lines). Exports: SUPPORTS_ID_PREFIX, computeSha256, inferDocumentMetada…
 - [[entities/kb-sync--modules-cache-vector-store.mjs--3d0a2094.md]] — Metadata inventory for modules/cache/vector-store.mjs in kb-sync (376 lines). Exports: DEFAULT_VECTOR_DIMENSIONS, DEFAULT_EMBEDDING_MODEL, …
 - [[entities/kb-sync--modules-cache-vfs-upsert.mjs--30075143.md]] — Metadata inventory for modules/cache/vfs-upsert.mjs in kb-sync (154 lines). Exports: sanitizeTopic, normalizeRelPath, resolveSafeWorkspaceP…
-- [[entities/kb-sync--modules-compactor-.ijfw-.dream-state-v2.json--e9ec2387.md]] — Metadata inventory for modules/compactor/.ijfw/.dream-state-v2.json in kb-sync (55 lines).
-- [[entities/kb-sync--modules-compactor-.ijfw-.dream-state.json--7e58e5d6.md]] — Metadata inventory for modules/compactor/.ijfw/.dream-state.json in kb-sync (2 lines).
-- [[entities/kb-sync--modules-compactor-.ijfw-memory-project-journal.md--fb1570a2.md]] — Metadata inventory for modules/compactor/.ijfw/memory/project-journal.md in kb-sync (4 lines).
-- [[entities/kb-sync--modules-compactor-.ijfw-metrics-.transcript-cursor.json--77febbbf.md]] — Metadata inventory for modules/compactor/.ijfw/metrics/.transcript-cursor.json in kb-sync (1 lines).
-- [[entities/kb-sync--modules-compactor-.ijfw-sessions-session_2026-08-11_18-15-17.md--57fd907b.md]] — Metadata inventory for modules/compactor/.ijfw/sessions/session_2026-08-11_18-15-17.md in kb-sync (6 lines).
 - [[entities/kb-sync--modules-compactor-atomic-file.mjs--10a1b6f7.md]] — Metadata inventory for modules/compactor/atomic-file.mjs in kb-sync (42 lines). Exports: replaceFileAtomically.
 - [[entities/kb-sync--modules-compactor-classifier.mjs--6dae041f.md]] — Metadata inventory for modules/compactor/classifier.mjs in kb-sync (88 lines). Exports: classifyFile.
 - [[entities/kb-sync--modules-compactor-cli.mjs--57e713da.md]] — Metadata inventory for modules/compactor/cli.mjs in kb-sync (83 lines). Exports: runCompactCli.
@@ -559,7 +551,6 @@
 - [[entities/process-sigil-approvals.mjs.md]] — Legacy page name for process-sigil-approvals.mjs; redirects to 1 entity page.
 - [[entities/process-unenriched-lessons.test.ts.md]] — Legacy page name for process-unenriched-lessons.test.ts; redirects to 1 entity page.
 - [[entities/profile-gate-baselines.ps1.md]] — Legacy page name for profile-gate-baselines.ps1; redirects to 1 entity page.
-- [[entities/project-journal.md.md]] — Legacy page name for project-journal.md; redirects to 1 entity page.
 - [[entities/property_entities.json.md]] — Legacy page name for property_entities.json; redirects to 1 entity page.
 - [[entities/property_input_modalities.json.md]] — Legacy page name for property_input_modalities.json; redirects to 1 entity page.
 - [[entities/prune-studio-notes.mjs.md]] — Legacy page name for prune-studio-notes.mjs; redirects to 1 entity page.
@@ -606,7 +597,6 @@
 - [[entities/secret-scan.mjs.md]] — Legacy page name for secret-scan.mjs; redirects to 1 entity page.
 - [[entities/serial-merge-queue.mjs.md]] — Legacy page name for serial-merge-queue.mjs; redirects to 1 entity page.
 - [[entities/session-health-check.mjs.md]] — Legacy page name for session-health-check.mjs; redirects to 1 entity page.
-- [[entities/session_2026-08-11_18-15-17.md.md]] — Legacy page name for session_2026-08-11_18-15-17.md; redirects to 1 entity page.
 - [[entities/setup-auth.mjs.md]] — Legacy page name for setup-auth.mjs; redirects to 1 entity page.
 - [[entities/setup-master-schedule.ps1.md]] — Legacy page name for setup-master-schedule.ps1; redirects to 1 entity page.
 - [[entities/setup-scheduled-tasks.ps1.md]] — Legacy page name for setup-scheduled-tasks.ps1; redirects to 1 entity page.
