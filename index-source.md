@@ -3,10 +3,10 @@
 
 
 - [[concepts/raw-source-staging]] — Raw Source Staging is the initial data capture phase where unformatted external documents, declassified logs, audio transcripts, and media …
-- [[entities/kb-sync--modules-notebooklm-push-source.sh--d0740f9d]] — Metadata inventory for modules/notebooklm/push-source.sh in kb-sync (44 lines).
-- [[entities/kb-sync--modules-wiki-trm-source-resolver.mjs--b5c8d39b]] — Metadata inventory for modules/wiki/trm-source-resolver.mjs in kb-sync (64 lines). Exports: TRMSourceResolver.
-- [[entities/kb-sync--tests-trm-source-resolver.test.mjs--c53462a2]] — Metadata inventory for tests/trm-source-resolver.test.mjs in kb-sync (49 lines).
-- [[entities/push-source.sh]] — Legacy page name for push-source.sh; redirects to 1 entity page.
-- [[entities/trm-source-resolver.mjs]] — Legacy page name for trm-source-resolver.mjs; redirects to 1 entity page.
-- [[entities/trm-source-resolver.test.mjs]] — Legacy page name for trm-source-resolver.test.mjs; redirects to 1 entity page.
+- [[entities/kb-sync--modules-notebooklm-push-source.sh--d0740f9d.md]] — Metadata inventory for modules/notebooklm/push-source.sh in kb-sync (44 lines).
+- [[entities/kb-sync--modules-wiki-trm-source-resolver.mjs--b5c8d39b.md]] — Metadata inventory for modules/wiki/trm-source-resolver.mjs in kb-sync (64 lines). Exports: TRMSourceResolver.
+- [[entities/kb-sync--tests-trm-source-resolver.test.mjs--c53462a2.md]] — Metadata inventory for tests/trm-source-resolver.test.mjs in kb-sync (49 lines).
+- [[entities/push-source.sh.md]] — Legacy page name for push-source.sh; redirects to 1 entity page.
+- [[entities/trm-source-resolver.mjs.md]] — Legacy page name for trm-source-resolver.mjs; redirects to 1 entity page.
+- [[entities/trm-source-resolver.test.mjs.md]] — Legacy page name for trm-source-resolver.test.mjs; redirects to 1 entity page.
 - [[research/cic-ford-executive-dynamics-undersourced-assertions]] — Comprehensive evidentiary synthesis and citation grounding for contested executive assertions in Ford Motor Company leadership history.
