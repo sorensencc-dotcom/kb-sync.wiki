@@ -264,7 +264,7 @@
 - [[entities/kb-sync--scripts-generate-mermaid-maps.mjs--51841dd4.md]] — Metadata inventory for scripts/generate-mermaid-maps.mjs in kb-sync (281 lines).
 - [[entities/kb-sync--scripts-generate-wiki-index.mjs--e2f20494.md]] — Metadata inventory for scripts/generate-wiki-index.mjs in kb-sync (86 lines). Exports: generateWikiIndex.
 - [[entities/kb-sync--scripts-git-sync-preflight.ps1--2dbf770d.md]] — Metadata inventory for scripts/git-sync-preflight.ps1 in kb-sync (191 lines).
-- [[entities/kb-sync--scripts-heal-frontmatter.mjs--09d01576.md]] — Metadata inventory for scripts/heal-frontmatter.mjs in kb-sync (57 lines).
+- [[entities/kb-sync--scripts-heal-frontmatter.mjs--09d01576.md]] — Metadata inventory for scripts/heal-frontmatter.mjs in kb-sync (60 lines).
 - [[entities/kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md]] — Metadata inventory for scripts/install-git-hooks.mjs in kb-sync (129 lines).
 - [[entities/kb-sync--scripts-invoke-process-janitor.ps1--8a359c52.md]] — Metadata inventory for scripts/invoke-process-janitor.ps1 in kb-sync (79 lines).
 - [[entities/kb-sync--scripts-ironbot-ironbot-playbooks.mjs--cb30d40b.md]] — Metadata inventory for scripts/ironbot/ironbot-playbooks.mjs in kb-sync (112 lines). Exports: REPO_ROOT, parseTaskDagConfig, getDownstreamT…
@@ -296,7 +296,7 @@
 - [[entities/kb-sync--scripts-notebooklm-sandbox-contract.mjs--4d248f9d.md]] — Metadata inventory for scripts/notebooklm/sandbox-contract.mjs in kb-sync (22 lines). Exports: KB_TESTING_SANDBOX_UUID, KB_TESTING_FIXTURE_…
 - [[entities/kb-sync--scripts-notebooklm-scan-nlm-deletion-policy.mjs--69b1ef1b.md]] — Metadata inventory for scripts/notebooklm/scan-nlm-deletion-policy.mjs in kb-sync (42 lines). Exports: scanDeletionPolicy.
 - [[entities/kb-sync--scripts-notebooklm-setup-auth.mjs--16bdcfb7.md]] — Metadata inventory for scripts/notebooklm/setup-auth.mjs in kb-sync (97 lines).
-- [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (105 lines).
+- [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (125 lines). Exports: GROUNDING_PROMPT, resolveGroundingProm…
 - [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (449 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
 - [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (118 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
@@ -470,6 +470,7 @@
 - [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (80 lines).
 - [[entities/kb-sync--tests-validate-staging-v12-features.ts--6c9da47a.md]] — Metadata inventory for tests/validate-staging-v12-features.ts in kb-sync (277 lines).
 - [[entities/kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md]] — Metadata inventory for tests/vector-store.test.mjs in kb-sync (189 lines).
+- [[entities/kb-sync--tests-verify-grounding-gate.test.mjs--d0579497.md]] — Metadata inventory for tests/verify-grounding-gate.test.mjs in kb-sync (43 lines).
 - [[entities/kb-sync--tests-vfs-write-through.test.ts--7db0279c.md]] — Metadata inventory for tests/vfs-write-through.test.ts in kb-sync (281 lines).
 - [[entities/kb-sync--tests-viking-bridge.test.ts--6eef1641.md]] — Metadata inventory for tests/viking-bridge.test.ts in kb-sync (84 lines). Exports: target, Core.
 - [[entities/kb-sync--tests-wal-concurrency-spike.test.mjs--4fd66b49.md]] — Metadata inventory for tests/wal-concurrency-spike.test.mjs in kb-sync (195 lines).
@@ -671,6 +672,7 @@
 - [[entities/verify-dependencies.test.mjs.md]] — Legacy page name for verify-dependencies.test.mjs; redirects to 1 entity page.
 - [[entities/verify-frontmatter.mjs.md]] — Legacy page name for verify-frontmatter.mjs; redirects to 1 entity page.
 - [[entities/verify-grounding-gate.mjs.md]] — Legacy page name for verify-grounding-gate.mjs; redirects to 1 entity page.
+- [[entities/verify-grounding-gate.test.mjs.md]] — Legacy page name for verify-grounding-gate.test.mjs; redirects to 1 entity page.
 - [[entities/vfs-upsert.mjs.md]] — Legacy page name for vfs-upsert.mjs; redirects to 1 entity page.
 - [[entities/vfs-write-through.test.ts.md]] — Legacy page name for vfs-write-through.test.ts; redirects to 1 entity page.
 - [[entities/viking-bridge.test.ts.md]] — Legacy page name for viking-bridge.test.ts; redirects to 1 entity page.

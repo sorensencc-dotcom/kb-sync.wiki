@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "291fe791d10f900e5bf8b9e9152854911892aa2c6a9b6d237c09b944231988c5"
+      "sha256": "6162ef0daa4a615a9aca8b22b4a1408e8b16454eccb80ac7c6f2ebd825f57672"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -1813,7 +1813,7 @@
       "sha256": "823844c3e85fd2a6225bc609c6978b3202a29870aa78a3b60fab7671c47abe0d"
     },
     "entities/kb-sync--scripts-heal-frontmatter.mjs--09d01576.md": {
-      "sha256": "1285418adebc0e7f0a2e9640ebfb578972453007af302a696bf8eb60f76d2052"
+      "sha256": "fa08acc88b9771944d98b4d12b66c2924dce59996ad9ec85f744f97de3c8d392"
     },
     "entities/kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md": {
       "sha256": "4e06804ae84fafe2eccc91c979b5d2dd109e1f84bf026d9215ad4c37f65f404b"
@@ -1909,7 +1909,7 @@
       "sha256": "6d9b3bb1b764b1ed96b7d8c08b23eed5153cdaa03368913ec32ab78f1bba8714"
     },
     "entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md": {
-      "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
+      "sha256": "ba7fce6f545a624f6d07038622da473163b28231dec0058a980c5e3896f0cdc7"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
       "sha256": "62bad641c350fac1aa1bcef7c198e93bb56f0481aa33990a72e6c73e226f0683"
@@ -2456,6 +2456,9 @@
     },
     "entities/kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md": {
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
+    },
+    "entities/kb-sync--tests-verify-grounding-gate.test.mjs--d0579497.md": {
+      "sha256": "146b28cfaac54fbc346555bf09a85407f7d8a2d02c6e86abe4dc43f71a98dca0"
     },
     "entities/kb-sync--tests-vfs-write-through.test.ts--7db0279c.md": {
       "sha256": "9187f91b5aaf48541a6ae491d5e9a698109a6613cb3e8acd399f2dcf27fe3131"
@@ -3081,6 +3084,9 @@
     "entities/verify-grounding-gate.mjs.md": {
       "sha256": "8e950153eaf7a3047283bfa75b09a57033864b13e0022e77e9e4c062e5f99b8c"
     },
+    "entities/verify-grounding-gate.test.mjs.md": {
+      "sha256": "3761af18c47446c28baff6992a91ce26182ea22a130fff0d03cc10c437274f49"
+    },
     "entities/vfs-upsert.mjs.md": {
       "sha256": "303756643770f2259a2e0600a0a8cb094909f1d7c8346399e8f35620ecca2c42"
     },
@@ -3322,7 +3328,7 @@
       "sha256": "b904c8bf27e85483a7bb5474739499189d8869cc86be481cbb9bc1c62e97af6a"
     },
     "index-research.md": {
-      "sha256": "374ceb81d4319ea506cdcb1332f986620a9a37ebe4e599f8fdccec39a46d271e"
+      "sha256": "b343486dcd806b7c45ab353e3ece605b0105df84ca8af7f5010e68a28197c038"
     },
     "index-source.md": {
       "sha256": "93fd5bf78c26c6c1e7af4f16470e3cde430017a320676864a31e6b150340ea57"
@@ -3793,7 +3799,7 @@
       "sha256": "823844c3e85fd2a6225bc609c6978b3202a29870aa78a3b60fab7671c47abe0d"
     },
     "kb-sync--scripts-heal-frontmatter.mjs--09d01576.md": {
-      "sha256": "1285418adebc0e7f0a2e9640ebfb578972453007af302a696bf8eb60f76d2052"
+      "sha256": "fa08acc88b9771944d98b4d12b66c2924dce59996ad9ec85f744f97de3c8d392"
     },
     "kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md": {
       "sha256": "4e06804ae84fafe2eccc91c979b5d2dd109e1f84bf026d9215ad4c37f65f404b"
@@ -3889,7 +3895,7 @@
       "sha256": "6d9b3bb1b764b1ed96b7d8c08b23eed5153cdaa03368913ec32ab78f1bba8714"
     },
     "kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md": {
-      "sha256": "5bb9f0c7665248ca18616c52c53fcc4e90c9e18d020588ece198a0a43e400165"
+      "sha256": "ba7fce6f545a624f6d07038622da473163b28231dec0058a980c5e3896f0cdc7"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
       "sha256": "62bad641c350fac1aa1bcef7c198e93bb56f0481aa33990a72e6c73e226f0683"
@@ -4436,6 +4442,9 @@
     },
     "kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md": {
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
+    },
+    "kb-sync--tests-verify-grounding-gate.test.mjs--d0579497.md": {
+      "sha256": "146b28cfaac54fbc346555bf09a85407f7d8a2d02c6e86abe4dc43f71a98dca0"
     },
     "kb-sync--tests-vfs-write-through.test.ts--7db0279c.md": {
       "sha256": "9187f91b5aaf48541a6ae491d5e9a698109a6613cb3e8acd399f2dcf27fe3131"
@@ -17900,6 +17909,9 @@
     },
     "verify-grounding-gate.mjs.md": {
       "sha256": "8e950153eaf7a3047283bfa75b09a57033864b13e0022e77e9e4c062e5f99b8c"
+    },
+    "verify-grounding-gate.test.mjs.md": {
+      "sha256": "3761af18c47446c28baff6992a91ce26182ea22a130fff0d03cc10c437274f49"
     },
     "vfs-upsert.mjs.md": {
       "sha256": "303756643770f2259a2e0600a0a8cb094909f1d7c8346399e8f35620ecca2c42"
