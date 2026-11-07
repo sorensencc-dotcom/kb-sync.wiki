@@ -198,6 +198,8 @@
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-github-prs.ps1--16d26cbf.md]] — Metadata inventory for modules/review-capacity/scripts/extract-github-prs.ps1 in kb-sync (146 lines).
 - [[entities/kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md]] — Metadata inventory for modules/review-capacity/tests/test-ai-telemetry.ps1 in kb-sync (648 lines).
 - [[entities/kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md]] — Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-sync (116 lines).
+- [[entities/kb-sync--modules-telemetry-spur-content-telemetry.mjs--201e08b0.md]] — Metadata inventory for modules/telemetry/spur-content-telemetry.mjs in kb-sync (426 lines). Exports: SPUR_SCHEMA_VERSION, SUPPORTED_EVENT_T…
+- [[entities/kb-sync--modules-telemetry-spur-content-telemetry.test.mjs--7dd87ab6.md]] — Metadata inventory for modules/telemetry/spur-content-telemetry.test.mjs in kb-sync (220 lines).
 - [[entities/kb-sync--modules-trm-ast-grounding.mjs--f23d898e.md]] — Metadata inventory for modules/trm/ast-grounding.mjs in kb-sync (205 lines). Exports: extractCodeSymbols, isSafeGraftSymbol, fetchSymbolAst…
 - [[entities/kb-sync--modules-trm-evaluators-cloud-budget.mjs--7c4350c1.md]] — Metadata inventory for modules/trm/evaluators/cloud-budget.mjs in kb-sync (54 lines). Exports: canDispatchCloudCall, recordCloudCallSuccess…
 - [[entities/kb-sync--modules-trm-evaluators-index.mjs--59776e31.md]] — Metadata inventory for modules/trm/evaluators/index.mjs in kb-sync (84 lines). Exports: dispatchEvaluator.
@@ -279,7 +281,7 @@
 - [[entities/kb-sync--scripts-mcp-idempotency.mjs--0787e497.md]] — Metadata inventory for scripts/mcp-idempotency.mjs in kb-sync (200 lines). Exports: CLIENT_REQUEST_ID, RETRY_AFTER_SECONDS, FAILED_RETRY_CA…
 - [[entities/kb-sync--scripts-mcp-loopback-watchdog.mjs--46a7cca6.md]] — Metadata inventory for scripts/mcp/loopback-watchdog.mjs in kb-sync (248 lines). Exports: DEFAULT_PORT, DEFAULT_INTERVAL_MS, DEFAULT_TIMEOU…
 - [[entities/kb-sync--scripts-mcp-memory-daemon.mjs--882034a3.md]] — Metadata inventory for scripts/mcp-memory-daemon.mjs in kb-sync (291 lines). Exports: CALLER_SUBJECT, assertDaemonAuth, createHealthRespons…
-- [[entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md]] — Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (415 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDo…
+- [[entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md]] — Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (459 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDo…
 - [[entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md]] — Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (333 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PAT…
 - [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (556 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
 - [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (875 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
@@ -442,6 +444,7 @@
 - [[entities/kb-sync--tests-targets.test.mjs--1d15c3cf.md]] — Metadata inventory for tests/targets.test.mjs in kb-sync (53 lines).
 - [[entities/kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md]] — Metadata inventory for tests/test_wsl_path_normalization.sh in kb-sync (136 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md]] — Metadata inventory for tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs in kb-sync (79 lines).
+- [[entities/kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md]] — Metadata inventory for tests/trm-act-kbsync-spur-content-telemetry-attribution.test.mjs in kb-sync (57 lines).
 - [[entities/kb-sync--tests-trm-cache-boundary.test.mjs--0fb9ff61.md]] — Metadata inventory for tests/trm-cache-boundary.test.mjs in kb-sync (114 lines).
 - [[entities/kb-sync--tests-trm-cache-e2e-pipeline.test.ts--7f72e70d.md]] — Metadata inventory for tests/trm-cache-e2e-pipeline.test.ts in kb-sync (113 lines).
 - [[entities/kb-sync--tests-trm-cloud-budget.test.mjs--60262cd4.md]] — Metadata inventory for tests/trm/cloud-budget.test.mjs in kb-sync (37 lines).
@@ -605,6 +608,8 @@
 - [[entities/sibling-checking-verification.test.ts.md]] — Legacy page name for sibling-checking-verification.test.ts; redirects to 1 entity page.
 - [[entities/skeletonizer.mjs.md]] — Legacy page name for skeletonizer.mjs; redirects to 1 entity page.
 - [[entities/skeletonizer.test.mjs.md]] — Legacy page name for skeletonizer.test.mjs; redirects to 1 entity page.
+- [[entities/spur-content-telemetry.mjs.md]] — Legacy page name for spur-content-telemetry.mjs; redirects to 1 entity page.
+- [[entities/spur-content-telemetry.test.mjs.md]] — Legacy page name for spur-content-telemetry.test.mjs; redirects to 1 entity page.
 - [[entities/stale-lock-sweeper.mjs.md]] — Legacy page name for stale-lock-sweeper.mjs; redirects to 1 entity page.
 - [[entities/stale-lock-sweeper.test.mjs.md]] — Legacy page name for stale-lock-sweeper.test.mjs; redirects to 1 entity page.
 - [[entities/support.js.md]] — Legacy page name for support.js; redirects to 1 entity page.
@@ -629,6 +634,7 @@
 - [[entities/transaction-manager.mjs.md]] — Legacy page name for transaction-manager.mjs; redirects to 1 entity page.
 - [[entities/transaction-manager.test.mjs.md]] — Legacy page name for transaction-manager.test.mjs; redirects to 1 entity page.
 - [[entities/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md]] — Legacy page name for trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs; redirects to 1 entity page.
+- [[entities/trm-act-kbsync-spur-content-telemetry-attribution.test.mjs.md]] — Legacy page name for trm-act-kbsync-spur-content-telemetry-attribution.test.mjs; redirects to 1 entity page.
 - [[entities/trm-audio-drop.mjs.md]] — Legacy page name for trm-audio-drop.mjs; redirects to 1 entity page.
 - [[entities/trm-cache-boundary.test.mjs.md]] — Legacy page name for trm-cache-boundary.test.mjs; redirects to 1 entity page.
 - [[entities/trm-cache-e2e-pipeline.test.ts.md]] — Legacy page name for trm-cache-e2e-pipeline.test.ts; redirects to 1 entity page.

@@ -3,6 +3,7 @@
 
 
 - [[entities/audit-coverage.ts.md]] — Legacy page name for audit-coverage.ts; redirects to 1 entity page.
+- [[entities/audit-spur.mjs.md]] — Legacy page name for audit-spur.mjs; redirects to 1 entity page.
 - [[entities/cluster-sync-quarantine-audit.test.mjs.md]] — Legacy page name for cluster-sync-quarantine-audit.test.mjs; redirects to 1 entity page.
 - [[entities/coverage-audit.test.ts.md]] — Legacy page name for coverage-audit.test.ts; redirects to 1 entity page.
 - [[entities/cross-audit.mjs.md]] — Legacy page name for cross-audit.mjs; redirects to 1 entity page.
@@ -10,6 +11,7 @@
 - [[entities/kb-sync--modules-healing-repair-audit-gate.test.ts--3018754c.md]] — Metadata inventory for modules/healing/repair-audit-gate.test.ts in kb-sync (238 lines).
 - [[entities/kb-sync--modules-healing-repair-audit-gate.ts--184ad933.md]] — Metadata inventory for modules/healing/repair-audit-gate.ts in kb-sync (87 lines). Exports: DiagnosticKind, Diagnostic, RepairAuditPacket, …
 - [[entities/kb-sync--modules-wiki-audit-coverage.ts--53a81a6a.md]] — Metadata inventory for modules/wiki/audit-coverage.ts in kb-sync (328 lines). Exports: CoverageReport, runCoverageAudit.
+- [[entities/kb-sync--scripts-audit-spur.mjs--ad556ba5.md]] — Metadata inventory for scripts/audit-spur.mjs in kb-sync (34 lines).
 - [[entities/kb-sync--scripts-cross-audit.mjs--8ed640dc.md]] — Metadata inventory for scripts/cross-audit.mjs in kb-sync (52 lines). Exports: validatePacket, runCrossAudit.
 - [[entities/kb-sync--tests-cluster-sync-quarantine-audit.test.mjs--d34d38a7.md]] — Metadata inventory for tests/cluster-sync-quarantine-audit.test.mjs in kb-sync (220 lines).
 - [[entities/kb-sync--tests-coverage-audit.test.ts--f8287fe9.md]] — Metadata inventory for tests/coverage-audit.test.ts in kb-sync (42 lines).
