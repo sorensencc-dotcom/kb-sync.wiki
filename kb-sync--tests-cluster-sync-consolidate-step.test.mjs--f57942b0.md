@@ -8,10 +8,10 @@ entityId: kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 03d2e1db8e5ff128f6f7cd322991c6a3e5ab72f55141b9cd037f57d6cb387a49
-sha256: 29bbc14314709195d84f98189884f0e2aecd20109b3bd9009d19c114a1c6347d
-lastCommit: 2026-11-07T08:27:05-05:00
-summary: Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in kb-sync (26 lines).
+inputHash: 9128d8430c9b09a71690519cc404af539533a6f08c1513f63edf53bcabea3a3e
+sha256: 118cdfe4c455e6fbad940a586b24aff4da78b3a818942a080e7d1dc211326d07
+lastCommit: 2026-11-07T11:07:09-05:00
+summary: Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in kb-sync (37 lines).
 ---
 
 # cluster-sync-consolidate-step.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in 
 Metadata inventory for `tests/cluster-sync-consolidate-step.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/cluster-sync-consolidate-step.test.mjs`
-- **Lines of Code:** 26
-- **Last Modified:** `2026-11-07T08:27:05-05:00`
-- **SHA-256:** `29bbc14314709195d84f98189884f0e2aecd20109b3bd9009d19c114a1c6347d`
+- **Lines of Code:** 37
+- **Last Modified:** `2026-11-07T11:07:09-05:00`
+- **SHA-256:** `118cdfe4c455e6fbad940a586b24aff4da78b3a818942a080e7d1dc211326d07`
 
 ## Source Citations
 - Source: `tests/cluster-sync-consolidate-step.test.mjs`

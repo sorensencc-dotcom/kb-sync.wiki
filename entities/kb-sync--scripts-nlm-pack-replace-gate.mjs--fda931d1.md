@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 1e57c36550b2936a6a6fbf12cbf834623664ee8b7f8b6b71051332748c7699ef
-sha256: fe1a25bcc708a231a90ffc186f48ad912bb7f991f4a7b134021f66e5a9b925d1
-lastCommit: 2026-11-06T23:52:53-05:00
-summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (875 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources, deleteNotebookSource.
+inputHash: 03402d53144ba20e4eb745b9e7dad4fd052830ec02f2bbc7d22260893917a135
+sha256: 4105955cffe7379c71350a87231ba745a7f4af02848d77df668b0a192edc2f5d
+lastCommit: 2026-11-07T11:07:09-05:00
+summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (902 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources, deleteNotebookSource.
 ---
 
 # nlm-pack-replace-gate.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (87
 Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/nlm-pack-replace-gate.mjs`
-- **Lines of Code:** 875
-- **Last Modified:** `2026-11-06T23:52:53-05:00`
-- **SHA-256:** `fe1a25bcc708a231a90ffc186f48ad912bb7f991f4a7b134021f66e5a9b925d1`
+- **Lines of Code:** 902
+- **Last Modified:** `2026-11-07T11:07:09-05:00`
+- **SHA-256:** `4105955cffe7379c71350a87231ba745a7f4af02848d77df668b0a192edc2f5d`
 
 ## Exported Symbols & API
 - `PACK_FAMILY_TITLE_RE`
@@ -50,6 +50,7 @@ Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 - `replaceSandboxPack`
 - `pollFamilyUntilActive`
 - `probeExistingPackSource`
+- `readPackFileCount`
 - `replacePackFamilyAtomic`
 - `findRegistryNotebook`
 - `replaceSinglePack`

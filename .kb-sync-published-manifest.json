@@ -1819,7 +1819,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "3f3590a24d6e78b85c985e42806b28bae9a03df5e30457f19351447f8fd091c9"
+      "sha256": "9181407f0b32046081be7421c8a3937b16b066621e85b82179bbd2398c5c497d"
     },
     "entities/kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -1897,7 +1897,7 @@
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "4309774a8fd34901676e1a7ad62aae2b63782d237aa747878302c2640ca7a8c9"
+      "sha256": "0e78bb40741690d720c4c048f26ac75d7702a2f624a3388f8fbde9f46c0f4a38"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -2095,7 +2095,7 @@
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
     },
     "entities/kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md": {
-      "sha256": "13b695968c3687b4525fffb0d07ed51fa9c8a9bcb2d68e5daba83c453c4f0959"
+      "sha256": "03c1f07007b961b9c71d9216299913c45eed73337576a578423fd32ff7fef0b0"
     },
     "entities/kb-sync--tests-cluster-sync-quarantine-audit.test.mjs--d34d38a7.md": {
       "sha256": "9d1d9f1e3f6f5cdd88b4c88373254f20e8988238748baf1912bec6339e78b379"
@@ -2293,7 +2293,7 @@
       "sha256": "99c24701c401acc198f22f6f5f51dabc4e7034a973dffd4564aa9c2b1d225b91"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "07880b066c7c0d3ac27b2c47e2aca501c3ce636588f962db4088ad6949d25341"
+      "sha256": "ae160f0652f245aad3383a184c66b5f4d40bd53a581252aeaa878683747a61fc"
     },
     "entities/kb-sync--tests-nlm-source-delete-retry.test.mjs--1c1eea19.md": {
       "sha256": "778a36169eda36a7333ed22caa015b84540216ae3f4194bff4741accbefb6bb5"
@@ -3397,7 +3397,7 @@
       "sha256": "c843fd2d391237d364713dbf54f1be8d97f730ee84abb1e69d73a5dd42cdd33d"
     },
     "index-research.md": {
-      "sha256": "027079f50f48e6d870e40ff10723284eb7cbdda4a620a06bed30be5f32bde85d"
+      "sha256": "1105ba680be22a655657c846065652867598862de1bd85226d22da69e10f0cf2"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3856,7 +3856,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "3f3590a24d6e78b85c985e42806b28bae9a03df5e30457f19351447f8fd091c9"
+      "sha256": "9181407f0b32046081be7421c8a3937b16b066621e85b82179bbd2398c5c497d"
     },
     "kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -3934,7 +3934,7 @@
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "4309774a8fd34901676e1a7ad62aae2b63782d237aa747878302c2640ca7a8c9"
+      "sha256": "0e78bb40741690d720c4c048f26ac75d7702a2f624a3388f8fbde9f46c0f4a38"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -4132,7 +4132,7 @@
       "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
     },
     "kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md": {
-      "sha256": "13b695968c3687b4525fffb0d07ed51fa9c8a9bcb2d68e5daba83c453c4f0959"
+      "sha256": "03c1f07007b961b9c71d9216299913c45eed73337576a578423fd32ff7fef0b0"
     },
     "kb-sync--tests-cluster-sync-quarantine-audit.test.mjs--d34d38a7.md": {
       "sha256": "9d1d9f1e3f6f5cdd88b4c88373254f20e8988238748baf1912bec6339e78b379"
@@ -4330,7 +4330,7 @@
       "sha256": "99c24701c401acc198f22f6f5f51dabc4e7034a973dffd4564aa9c2b1d225b91"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "07880b066c7c0d3ac27b2c47e2aca501c3ce636588f962db4088ad6949d25341"
+      "sha256": "ae160f0652f245aad3383a184c66b5f4d40bd53a581252aeaa878683747a61fc"
     },
     "kb-sync--tests-nlm-source-delete-retry.test.mjs--1c1eea19.md": {
       "sha256": "778a36169eda36a7333ed22caa015b84540216ae3f4194bff4741accbefb6bb5"
