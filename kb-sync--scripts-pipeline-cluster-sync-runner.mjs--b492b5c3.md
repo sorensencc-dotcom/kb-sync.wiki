@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 163661d16e7bacc467c53d811b9922cedf2e38b11615aaf8ba762f26752c360c
-sha256: 1ddafef79d6f921fbd42709f2e67781d034f75b0110ef6f9ce87d2b6c6fde27f
-lastCommit: 2026-11-07T08:36:38-05:00
-summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (508 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine, getClusterNotebooks, PACK_FAMILY_ALIASES, DEFAULT_PACK_CANDIDATE_DIRS.
+inputHash: e9c60915e85635429163d7c2a29af19b48263da23e5c1ba105190e779feec3d3
+sha256: db4e7b97d64931c2fda9211b5267a1ec7ed890a3ec2cee70c7acf7c1aa3d93ee
+lastCommit: 2026-11-07T13:52:08-05:00
+summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (519 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine, getClusterNotebooks, PACK_FAMILY_ALIASES, DEFAULT_PACK_CANDIDATE_DIRS.
 ---
 
 # cluster-sync-runner.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-s
 Metadata inventory for `scripts/pipeline/cluster-sync-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/pipeline/cluster-sync-runner.mjs`
-- **Lines of Code:** 508
-- **Last Modified:** `2026-11-07T08:36:38-05:00`
-- **SHA-256:** `1ddafef79d6f921fbd42709f2e67781d034f75b0110ef6f9ce87d2b6c6fde27f`
+- **Lines of Code:** 519
+- **Last Modified:** `2026-11-07T13:52:08-05:00`
+- **SHA-256:** `db4e7b97d64931c2fda9211b5267a1ec7ed890a3ec2cee70c7acf7c1aa3d93ee`
 
 ## Exported Symbols & API
 - `MANIFEST_PATHS`
@@ -50,6 +50,7 @@ Metadata inventory for `scripts/pipeline/cluster-sync-runner.mjs` in **kb-sync**
 - `runNotebookSweep`
 - `prepareStagedPacks`
 - `executeClusterSync`
+- `clusterSyncExitCode`
 
 ## Source Citations
 - Source: `scripts/pipeline/cluster-sync-runner.mjs`

@@ -8,10 +8,10 @@ entityId: kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: edcd02e2ea59de590cb888ecc02f89e3ad5b660a6e5cad346ef427dc24dc5abe
-sha256: bfbf1125d04f066347c2779a099ce3573f58aa5b2024654e8d56179500763ad9
-lastCommit: 2026-11-07T08:36:38-05:00
-summary: Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (370 lines).
+inputHash: 97df5f90dd2b2085ad179a0b2ddb4e0fd70df391bae8a855ac5c3e009f22c155
+sha256: 6d0cec8f727fdcbb3243ce2966e59b26f7b6c141b602adba4b79f18ffc465ed6
+lastCommit: 2026-11-07T13:52:08-05:00
+summary: Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (403 lines).
 ---
 
 # cluster-sync-staging.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (
 Metadata inventory for `tests/cluster-sync-staging.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/cluster-sync-staging.test.mjs`
-- **Lines of Code:** 370
-- **Last Modified:** `2026-11-07T08:36:38-05:00`
-- **SHA-256:** `bfbf1125d04f066347c2779a099ce3573f58aa5b2024654e8d56179500763ad9`
+- **Lines of Code:** 403
+- **Last Modified:** `2026-11-07T13:52:08-05:00`
+- **SHA-256:** `6d0cec8f727fdcbb3243ce2966e59b26f7b6c141b602adba4b79f18ffc465ed6`
 
 ## Source Citations
 - Source: `tests/cluster-sync-staging.test.mjs`
