@@ -8,10 +8,10 @@ entityId: kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 62651fca260117c2126dde6b2c338cd850676c61d6816c41ff523e620fcb8075
-sha256: dc30819081732785f90d6a464ac058e5b6f5f48a55381b0d6aa92d2a87d5ce43
-lastCommit: 2026-10-25T22:20:08-04:00
-summary: Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (106 lines).
+inputHash: b8a702268fe68311273ec5cbd9b67b5d79bfd6320ec86ead6deb455e389825b3
+sha256: 285474f4be94351f29afd0a3cceed61848eb026948f2290c9d14c2d6f9a0c8ae
+lastCommit: 2026-11-06T23:53:26-05:00
+summary: Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (193 lines).
 ---
 
 # validate-drive-findings.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/validate-drive-findings.test.mjs in kb-syn
 Metadata inventory for `tests/validate-drive-findings.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/validate-drive-findings.test.mjs`
-- **Lines of Code:** 106
-- **Last Modified:** `2026-10-25T22:20:08-04:00`
-- **SHA-256:** `dc30819081732785f90d6a464ac058e5b6f5f48a55381b0d6aa92d2a87d5ce43`
+- **Lines of Code:** 193
+- **Last Modified:** `2026-11-06T23:53:26-05:00`
+- **SHA-256:** `285474f4be94351f29afd0a3cceed61848eb026948f2290c9d14c2d6f9a0c8ae`
 
 ## Source Citations
 - Source: `tests/validate-drive-findings.test.mjs`

@@ -21,13 +21,13 @@
 - [[Rfc Act 03 Evaluate Muse Wonder Active Focus|rfc-act-03-evaluate-muse-wonder-active-focus]]
 - [[Rfc Act 04 Junior Developer Displacement Dynamics|rfc-act-04-junior-developer-displacement-dynamics]]
 - [[Rfc Act Toolforge Decoupled Post Promote Enricher And Spike Runner|rfc-act-toolforge-decoupled-post-promote-enricher-and-spike-runner]]
+- [[Rfc Act Trm Ingest Action Type Fallback|rfc-act-trm-ingest-action-type-fallback]]
 - [[Rfc Frontier Lab Verification Standards Dissent|rfc-frontier-lab-verification-standards-dissent]]
 - [[RFC 01   Cast Iron Charlie Research Lo|rfc-gap-01--cast-iron-charlie-research-lo]]
 - [[RFC 01   Castironcharlie Facebook Adja|rfc-gap-01--castironcharlie-facebook-adja]]
 - [[RFC 01   Castironcharlie Facebook Foll|rfc-gap-01--castironcharlie-facebook-foll]]
 - [[RFC 01   Cic Cuban Seizures Retired As|rfc-gap-01--cic-cuban-seizures-retired-as]]
 - [[RFC 01   Cic Daily Research Follow Up|rfc-gap-01--cic-daily-research-follow-up]]
-- [[RFC 01   Cic Ford Executive Dynamics P|rfc-gap-01--cic-ford-executive-dynamics-p]]
 
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]

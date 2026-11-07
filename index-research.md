@@ -335,7 +335,7 @@
 - [[entities/kb-sync--scripts-trm-triage.mjs--b359105a.md]] — Metadata inventory for scripts/trm-triage.mjs in kb-sync (68 lines).
 - [[entities/kb-sync--scripts-trm-trigger-research.sh--1b78e652.md]] — Metadata inventory for scripts/trm-trigger-research.sh in kb-sync (56 lines).
 - [[entities/kb-sync--scripts-validate-chunks.mjs--0cc731ff.md]] — Metadata inventory for scripts/validate-chunks.mjs in kb-sync (143 lines). Exports: REQUIRED_PROVENANCE_FIELDS, extractFrontmatter, validat…
-- [[entities/kb-sync--scripts-validate-drive-findings.mjs--967c64d0.md]] — Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (203 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, LINK_SCRUBBER_REGEX…
+- [[entities/kb-sync--scripts-validate-drive-findings.mjs--967c64d0.md]] — Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (264 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, LINK_SCRUBBER_REGEX…
 - [[entities/kb-sync--scripts-verify-dependencies.mjs--f9202d26.md]] — Metadata inventory for scripts/verify-dependencies.mjs in kb-sync (35 lines). Exports: REQUIRED, verifyDependencies.
 - [[entities/kb-sync--scripts-verify-dependencies.test.mjs--83a4de3e.md]] — Metadata inventory for scripts/verify-dependencies.test.mjs in kb-sync (43 lines).
 - [[entities/kb-sync--scripts-wiki-contract-backfill.mjs--312b2bf4.md]] — Metadata inventory for scripts/wiki-contract-backfill.mjs in kb-sync (195 lines).
@@ -466,7 +466,7 @@
 - [[entities/kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md]] — Metadata inventory for tests/trm/transaction-manager.test.mjs in kb-sync (47 lines).
 - [[entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md]] — Metadata inventory for tests/trm/trm-diff-ingestion.test.mjs in kb-sync (357 lines).
 - [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (111 lines).
-- [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (106 lines).
+- [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (193 lines).
 - [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (80 lines).
 - [[entities/kb-sync--tests-validate-staging-v12-features.ts--6c9da47a.md]] — Metadata inventory for tests/validate-staging-v12-features.ts in kb-sync (277 lines).
 - [[entities/kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md]] — Metadata inventory for tests/vector-store.test.mjs in kb-sync (189 lines).
@@ -709,6 +709,8 @@
 - [[research/rfc-act-03-evaluate-muse-wonder-active-focus]] — Conduct a benchmark evaluation of the Meta Muse Wonder API across Rewrite Labs client workflow test suites, analyzing task completion fidel…
 - [[research/rfc-act-04-junior-developer-displacement-dynamics]] — Mobile action item: Junior Developer Displacement Dynamics
 - [[research/rfc-act-toolforge-decoupled-post-promote-enricher-and-spike-runner]] — Promoting action cards to GitHub issues is currently a static passthrough of card text that lacks post-harvest commit overlap detection, li…
+- [[research/rfc-act-trm-ingest-action-type-fallback]] — Canonical document located at [[rfc-trm-ingest-action-type-fallback]].
 - [[research/rfc-frontier-lab-verification-standards-dissent]] — Frontier AI laboratories (Anthropic, OpenAI, Google DeepMind, Meta, xAI) have diverged significantly on automated verification protocols, e…
+- [[research/rfc-trm-ingest-action-type-fallback]] — In mobile and asynchronous out-of-band ingress pipelines (Google Drive .gdoc stubs, mobile drop cards, multi-agent mailboxes), action paylo…
 - [[research/the-henry-ford-sorensen-photographic-accessions]] — Source Repository: The Henry Ford / Benson Ford Research Center (Dearborn, Michigan)
 - [[research/trm-drive-transport-adapter-spec]] — Authority Reference: Locked 2026-09-20 TRM Git Write Authority Model
