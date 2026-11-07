@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: eeaaca54bef5a1b8c564ff0307c7b37c201cfb951120e40854571f26dba0023c
-sha256: 1efb5d2a1d97b2aadfadb61f086df6b1a84f183994282ebca0ed6b56fba53220
-lastCommit: 2026-10-25T22:20:08-04:00
-summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (848 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources, deleteNotebookSource.
+inputHash: 1e57c36550b2936a6a6fbf12cbf834623664ee8b7f8b6b71051332748c7699ef
+sha256: fe1a25bcc708a231a90ffc186f48ad912bb7f991f4a7b134021f66e5a9b925d1
+lastCommit: 2026-11-06T23:52:53-05:00
+summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (875 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources, deleteNotebookSource.
 ---
 
 # nlm-pack-replace-gate.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (84
 Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/nlm-pack-replace-gate.mjs`
-- **Lines of Code:** 848
-- **Last Modified:** `2026-10-25T22:20:08-04:00`
-- **SHA-256:** `1efb5d2a1d97b2aadfadb61f086df6b1a84f183994282ebca0ed6b56fba53220`
+- **Lines of Code:** 875
+- **Last Modified:** `2026-11-06T23:52:53-05:00`
+- **SHA-256:** `fe1a25bcc708a231a90ffc186f48ad912bb7f991f4a7b134021f66e5a9b925d1`
 
 ## Exported Symbols & API
 - `PACK_FAMILY_TITLE_RE`
@@ -42,6 +42,8 @@ Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 - `createSourceDeletionLease`
 - `listNotebookSources`
 - `deleteNotebookSource`
+- `sourceDeleteCommands`
+- `deleteSourceWithRetry`
 - `purgePackFamilyBeforeUpload`
 - `buildNotebookLmUploadCommand`
 - `uploadAndReplacePack`
