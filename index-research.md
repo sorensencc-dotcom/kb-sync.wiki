@@ -45,6 +45,7 @@
 - [[entities/cli.mjs.md]] — Legacy page name for cli.mjs; redirects to 2 entity pages.
 - [[entities/cloud-budget.mjs.md]] — Legacy page name for cloud-budget.mjs; redirects to 1 entity page.
 - [[entities/cloud-budget.test.mjs.md]] — Legacy page name for cloud-budget.test.mjs; redirects to 1 entity page.
+- [[entities/cluster-sync-consolidate-step.test.mjs.md]] — Legacy page name for cluster-sync-consolidate-step.test.mjs; redirects to 1 entity page.
 - [[entities/cluster-sync-runner.mjs.md]] — Legacy page name for cluster-sync-runner.mjs; redirects to 1 entity page.
 - [[entities/cluster-sync-staging.test.mjs.md]] — Legacy page name for cluster-sync-staging.test.mjs; redirects to 1 entity page.
 - [[entities/compactor-integration.test.mjs.md]] — Legacy page name for compactor-integration.test.mjs; redirects to 1 entity page.
@@ -55,6 +56,7 @@
 - [[entities/config-loader.test.mjs.md]] — Legacy page name for config-loader.test.mjs; redirects to 1 entity page.
 - [[entities/config.mjs.md]] — Legacy page name for config.mjs; redirects to 1 entity page.
 - [[entities/config.test.mjs.md]] — Legacy page name for config.test.mjs; redirects to 1 entity page.
+- [[entities/consolidate-pack-sharding.test.mjs.md]] — Legacy page name for consolidate-pack-sharding.test.mjs; redirects to 1 entity page.
 - [[entities/consolidate-pack.mjs.md]] — Legacy page name for consolidate-pack.mjs; redirects to 1 entity page.
 - [[entities/context-cache.test.ts.md]] — Legacy page name for context-cache.test.ts; redirects to 1 entity page.
 - [[entities/contract-schema.test.mjs.md]] — Legacy page name for contract-schema.test.mjs; redirects to 1 entity page.
@@ -149,6 +151,7 @@
 - [[entities/kb-sync--core-flatten.sh--da0a054b.md]] — Metadata inventory for core/flatten.sh in kb-sync (308 lines).
 - [[entities/kb-sync--core-harvest_registry.json--7351b681.md]] — Metadata inventory for core/harvest_registry.json in kb-sync (60 lines).
 - [[entities/kb-sync--core-migrate-categories-schema.mjs--44bb4109.md]] — Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (207 lines).
+- [[entities/kb-sync--core-nlm-chunker.mjs--e319568a.md]] — Metadata inventory for core/nlm-chunker.mjs in kb-sync (234 lines). Exports: MAX_PACK_BYTES, MAX_FACT_REGISTRY_BYTES, computeSha256, format…
 - [[entities/kb-sync--core-path-normalizer.mjs--d4cbb8c9.md]] — Metadata inventory for core/path-normalizer.mjs in kb-sync (59 lines). Exports: toPosixPath, toWindowsPath, toWslPath, normalizeNativePath.
 - [[entities/kb-sync--core-property_entities.json--82efbf93.md]] — Metadata inventory for core/property_entities.json in kb-sync (59 lines).
 - [[entities/kb-sync--core-property_input_modalities.json--68e07af6.md]] — Metadata inventory for core/property_input_modalities.json in kb-sync (16 lines).
@@ -259,7 +262,7 @@
 - [[entities/kb-sync--scripts-build-dag.mjs--5465d38b.md]] — Metadata inventory for scripts/build-dag.mjs in kb-sync (350 lines). Exports: getPaths, getDeterministicTimestamp, ensureDirs, validateGene…
 - [[entities/kb-sync--scripts-check-status.mjs--77152e14.md]] — Metadata inventory for scripts/check-status.mjs in kb-sync (133 lines).
 - [[entities/kb-sync--scripts-cleanup-logs-and-backups.mjs--dbed1d5e.md]] — Metadata inventory for scripts/cleanup-logs-and-backups.mjs in kb-sync (138 lines).
-- [[entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md]] — Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (416 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK…
+- [[entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md]] — Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (420 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK…
 - [[entities/kb-sync--scripts-ensure-dashboard-server.ps1--b7df880b.md]] — Metadata inventory for scripts/ensure-dashboard-server.ps1 in kb-sync (90 lines).
 - [[entities/kb-sync--scripts-fix-wiki-frontmatter.mjs--56c14522.md]] — Metadata inventory for scripts/fix-wiki-frontmatter.mjs in kb-sync (21 lines).
 - [[entities/kb-sync--scripts-fix-wiki-links.mjs--35762777.md]] — Metadata inventory for scripts/fix-wiki-links.mjs in kb-sync (16 lines).
@@ -299,7 +302,7 @@
 - [[entities/kb-sync--scripts-notebooklm-scan-nlm-deletion-policy.mjs--69b1ef1b.md]] — Metadata inventory for scripts/notebooklm/scan-nlm-deletion-policy.mjs in kb-sync (42 lines). Exports: scanDeletionPolicy.
 - [[entities/kb-sync--scripts-notebooklm-setup-auth.mjs--16bdcfb7.md]] — Metadata inventory for scripts/notebooklm/setup-auth.mjs in kb-sync (97 lines).
 - [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (125 lines). Exports: GROUNDING_PROMPT, resolveGroundingProm…
-- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (449 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
+- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (469 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
 - [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (118 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
 - [[entities/kb-sync--scripts-prune-studio-notes.mjs--eb7c9b36.md]] — Metadata inventory for scripts/prune-studio-notes.mjs in kb-sync (77 lines).
@@ -349,9 +352,11 @@
 - [[entities/kb-sync--tests-ast-grounding.test.mjs--6ccbda36.md]] — Metadata inventory for tests/ast-grounding.test.mjs in kb-sync (140 lines).
 - [[entities/kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md]] — Metadata inventory for tests/build-dag-cli.test.mjs in kb-sync (73 lines).
 - [[entities/kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md]] — Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync (402 lines).
+- [[entities/kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md]] — Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in kb-sync (26 lines).
 - [[entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md]] — Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (333 lines).
 - [[entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md]] — Metadata inventory for tests/compactor-integration.test.mjs in kb-sync (59 lines).
 - [[entities/kb-sync--tests-config-loader-array.test.mjs--3b2a1372.md]] — Metadata inventory for tests/config-loader-array.test.mjs in kb-sync (32 lines).
+- [[entities/kb-sync--tests-consolidate-pack-sharding.test.mjs--6938b066.md]] — Metadata inventory for tests/consolidate-pack-sharding.test.mjs in kb-sync (66 lines).
 - [[entities/kb-sync--tests-context-cache.test.ts--fe4ab315.md]] — Metadata inventory for tests/context-cache.test.ts in kb-sync (317 lines).
 - [[entities/kb-sync--tests-core-config.test.mjs--95fe7cf1.md]] — Metadata inventory for tests/core/config.test.mjs in kb-sync (430 lines).
 - [[entities/kb-sync--tests-core-path-normalizer.test.mjs--ec2c5387.md]] — Metadata inventory for tests/core/path-normalizer.test.mjs in kb-sync (113 lines).
@@ -405,6 +410,7 @@
 - [[entities/kb-sync--tests-modules-wiki-contract-schema.test.mjs--864e8c12.md]] — Metadata inventory for tests/modules/wiki/contract-schema.test.mjs in kb-sync (49 lines).
 - [[entities/kb-sync--tests-modules-wiki-validation-gate-autoheal.test.mjs--93b2202b.md]] — Metadata inventory for tests/modules/wiki/validation-gate-autoheal.test.mjs in kb-sync (28 lines).
 - [[entities/kb-sync--tests-modules-wiki-viking-vfs-mount-v4.test.mjs--437a938f.md]] — Metadata inventory for tests/modules/wiki/viking-vfs-mount-v4.test.mjs in kb-sync (90 lines).
+- [[entities/kb-sync--tests-nlm-enobufs-chunking.test.mjs--d8be29a6.md]] — Metadata inventory for tests/nlm-enobufs-chunking.test.mjs in kb-sync (125 lines).
 - [[entities/kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md]] — Metadata inventory for tests/nlm-pack-count-check.test.mjs in kb-sync (643 lines).
 - [[entities/kb-sync--tests-nlm-pack-family-contract.test.mjs--35094371.md]] — Metadata inventory for tests/nlm-pack-family-contract.test.mjs in kb-sync (94 lines).
 - [[entities/kb-sync--tests-nlm-pack-replace-cutover-failure.test.mjs--f4f260e3.md]] — Metadata inventory for tests/nlm-pack-replace-cutover-failure.test.mjs in kb-sync (52 lines).
@@ -424,6 +430,7 @@
 - [[entities/kb-sync--tests-obsidian-providers-localProvider.test.ts--cd63164e.md]] — Metadata inventory for tests/obsidian/providers/localProvider.test.ts in kb-sync (58 lines).
 - [[entities/kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md]] — Metadata inventory for tests/obsidian-sync-verification.ts in kb-sync (272 lines).
 - [[entities/kb-sync--tests-offline-template-provider.test.ts--f54b8218.md]] — Metadata inventory for tests/offline-template-provider.test.ts in kb-sync (125 lines).
+- [[entities/kb-sync--tests-pack-registry-coverage.test.mjs--c6ed5d57.md]] — Metadata inventory for tests/pack-registry-coverage.test.mjs in kb-sync (27 lines).
 - [[entities/kb-sync--tests-path-normalizer-verification.ts--4e501233.md]] — Metadata inventory for tests/path-normalizer-verification.ts in kb-sync (61 lines).
 - [[entities/kb-sync--tests-performance-benchmark-harness.mjs--3748e3b1.md]] — Metadata inventory for tests/performance-benchmark-harness.mjs in kb-sync (94 lines).
 - [[entities/kb-sync--tests-performance-benchmark.ts--4ecb3bf6.md]] — Metadata inventory for tests/performance-benchmark.ts in kb-sync (125 lines). Exports: PlatformThresholds, BenchmarkTarget, TARGET_DEFINITI…
@@ -515,7 +522,9 @@
 - [[entities/mcp-memory-server.mjs.md]] — Legacy page name for mcp-memory-server.mjs; redirects to 1 entity page.
 - [[entities/migrate-categories-schema.mjs.md]] — Legacy page name for migrate-categories-schema.mjs; redirects to 1 entity page.
 - [[entities/mock-nlm-cli.mjs.md]] — Legacy page name for mock-nlm-cli.mjs; redirects to 1 entity page.
+- [[entities/nlm-chunker.mjs.md]] — Legacy page name for nlm-chunker.mjs; redirects to 1 entity page.
 - [[entities/nlm-cli.sh.md]] — Legacy page name for nlm-cli.sh; redirects to 1 entity page.
+- [[entities/nlm-enobufs-chunking.test.mjs.md]] — Legacy page name for nlm-enobufs-chunking.test.mjs; redirects to 1 entity page.
 - [[entities/nlm-live.test.mjs.md]] — Legacy page name for nlm-live.test.mjs; redirects to 1 entity page.
 - [[entities/nlm-pack-count-check.mjs.md]] — Legacy page name for nlm-pack-count-check.mjs; redirects to 1 entity page.
 - [[entities/nlm-pack-count-check.test.mjs.md]] — Legacy page name for nlm-pack-count-check.test.mjs; redirects to 1 entity page.
@@ -542,6 +551,7 @@
 - [[entities/operator-workflow.md.md]] — Legacy page name for operator-workflow.md; redirects to 1 entity page.
 - [[entities/outliner.mjs.md]] — Legacy page name for outliner.mjs; redirects to 1 entity page.
 - [[entities/overrides-manager.mjs.md]] — Legacy page name for overrides-manager.mjs; redirects to 1 entity page.
+- [[entities/pack-registry-coverage.test.mjs.md]] — Legacy page name for pack-registry-coverage.test.mjs; redirects to 1 entity page.
 - [[entities/path-normalizer-verification.ts.md]] — Legacy page name for path-normalizer-verification.ts; redirects to 1 entity page.
 - [[entities/path-normalizer.mjs.md]] — Legacy page name for path-normalizer.mjs; redirects to 1 entity page.
 - [[entities/path-normalizer.test.mjs.md]] — Legacy page name for path-normalizer.test.mjs; redirects to 1 entity page.
