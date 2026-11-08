@@ -196,7 +196,7 @@
 - [[entities/kb-sync--modules-obsidian-providers-index.ts--57f292cc.md]] — Metadata inventory for modules/obsidian/providers/index.ts in kb-sync (70 lines). Exports: ProviderError, SynthesisProposal, ProviderOutput…
 - [[entities/kb-sync--modules-obsidian-providers-localProvider.ts--0442308d.md]] — Metadata inventory for modules/obsidian/providers/localProvider.ts in kb-sync (344 lines). Exports: LocalProvider.
 - [[entities/kb-sync--modules-obsidian-providers-offlineTemplateProvider.ts--39c465cb.md]] — Metadata inventory for modules/obsidian/providers/offlineTemplateProvider.ts in kb-sync (95 lines). Exports: OfflineTemplateProvider.
-- [[entities/kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md]] — Metadata inventory for modules/obsidian/synthesize-wiki.ts in kb-sync (1044 lines). Exports: RecoveryManifest, validateProposalSchema, Less…
+- [[entities/kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md]] — Metadata inventory for modules/obsidian/synthesize-wiki.ts in kb-sync (1051 lines). Exports: RecoveryManifest, validateProposalSchema, Less…
 - [[entities/kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md]] — Metadata inventory for modules/review-capacity/scripts/compute-weekly-metrics.ps1 in kb-sync (70 lines).
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-ai-telemetry.ps1--fdf2f780.md]] — Metadata inventory for modules/review-capacity/scripts/extract-ai-telemetry.ps1 in kb-sync (508 lines).
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-github-prs.ps1--16d26cbf.md]] — Metadata inventory for modules/review-capacity/scripts/extract-github-prs.ps1 in kb-sync (146 lines).
@@ -405,7 +405,7 @@
 - [[entities/kb-sync--tests-modules-notebooklm-lib-bash-resolver.test.mjs--e3658739.md]] — Metadata inventory for tests/modules/notebooklm/lib/bash-resolver.test.mjs in kb-sync (106 lines).
 - [[entities/kb-sync--tests-modules-obsidian-providers-anthropicProvider.test.ts--5c5310cc.md]] — Metadata inventory for tests/modules/obsidian/providers/anthropicProvider.test.ts in kb-sync (61 lines).
 - [[entities/kb-sync--tests-modules-obsidian-providers-index.test.ts--72945bc5.md]] — Metadata inventory for tests/modules/obsidian/providers/index.test.ts in kb-sync (54 lines).
-- [[entities/kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4.md]] — Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts in kb-sync (105 lines).
+- [[entities/kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4.md]] — Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts in kb-sync (107 lines).
 - [[entities/kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md]] — Metadata inventory for tests/modules/test-notebooklm-ingest.sh in kb-sync (267 lines).
 - [[entities/kb-sync--tests-modules-wiki-autoheal-sweeper.test.mjs--46036eeb.md]] — Metadata inventory for tests/modules/wiki/autoheal-sweeper.test.mjs in kb-sync (232 lines).
 - [[entities/kb-sync--tests-modules-wiki-config-loader.test.mjs--5a12e94a.md]] — Metadata inventory for tests/modules/wiki/config-loader.test.mjs in kb-sync (71 lines).

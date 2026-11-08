@@ -8,10 +8,10 @@ entityId: kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 88e5184ab29def215a69006232e6ea92ae3e0f77c1ada2ebdf727efcb31cf01d
-sha256: 30f323340bddbd720930ba61511b49f84a9f2be05eb93d3bd95f3ee95955bf78
-lastCommit: 2026-11-02T13:06:56-05:00
-summary: Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts in kb-sync (105 lines).
+inputHash: 22699daba4c4871f7fa25d075977ba5bf086043823969bafbf0bbaf74f2c22b1
+sha256: cc9efd6657f1d061d0ce5124a18853bde9f3a073d3e436cf13a989131ec8f2bf
+lastCommit: 2026-11-08T13:31:46-05:00
+summary: Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts in kb-sync (107 lines).
 ---
 
 # synthesize-wiki.test.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts i
 Metadata inventory for `tests/modules/obsidian/synthesize-wiki.test.ts` in **kb-sync**.
 
 - **File Path:** `tests/modules/obsidian/synthesize-wiki.test.ts`
-- **Lines of Code:** 105
-- **Last Modified:** `2026-11-02T13:06:56-05:00`
-- **SHA-256:** `30f323340bddbd720930ba61511b49f84a9f2be05eb93d3bd95f3ee95955bf78`
+- **Lines of Code:** 107
+- **Last Modified:** `2026-11-08T13:31:46-05:00`
+- **SHA-256:** `cc9efd6657f1d061d0ce5124a18853bde9f3a073d3e436cf13a989131ec8f2bf`
 
 ## Source Citations
 - Source: `tests/modules/obsidian/synthesize-wiki.test.ts`
