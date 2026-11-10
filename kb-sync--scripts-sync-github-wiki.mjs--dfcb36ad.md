@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-sync-github-wiki.mjs--dfcb36ad
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 97a843a6fa4abacfcbc139843304680b8424a5674b56253899cc7013adb1cdfe
-sha256: 5fbce6500487f3e699a0be0f68eff19cad8398f45d82586283889077d4588142
-lastCommit: 2026-10-17T12:01:42-04:00
-summary: Metadata inventory for scripts/sync-github-wiki.mjs in kb-sync (457 lines). Exports: deriveWikiSshUrl, removeDirRobust, publishWiki.
+inputHash: 20cc9aaf0c42cfd9e412a9bda19787ea8500d97f20e89e3ed4af448d31c982c1
+sha256: 628a60db2e6e58c2ce7abad4ff434c49d6377267b5237db45849d7c4357dc842
+lastCommit: 2026-11-10T00:39:06-05:00
+summary: Metadata inventory for scripts/sync-github-wiki.mjs in kb-sync (462 lines). Exports: applyWikiSyncStatus, deriveWikiSshUrl, removeDirRobust, publishWiki.
 ---
 
 # sync-github-wiki.mjs
@@ -25,11 +25,12 @@ summary: Metadata inventory for scripts/sync-github-wiki.mjs in kb-sync (457 lin
 Metadata inventory for `scripts/sync-github-wiki.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/sync-github-wiki.mjs`
-- **Lines of Code:** 457
-- **Last Modified:** `2026-10-17T12:01:42-04:00`
-- **SHA-256:** `5fbce6500487f3e699a0be0f68eff19cad8398f45d82586283889077d4588142`
+- **Lines of Code:** 462
+- **Last Modified:** `2026-11-10T00:39:06-05:00`
+- **SHA-256:** `628a60db2e6e58c2ce7abad4ff434c49d6377267b5237db45849d7c4357dc842`
 
 ## Exported Symbols & API
+- `applyWikiSyncStatus`
 - `deriveWikiSshUrl`
 - `removeDirRobust`
 - `publishWiki`

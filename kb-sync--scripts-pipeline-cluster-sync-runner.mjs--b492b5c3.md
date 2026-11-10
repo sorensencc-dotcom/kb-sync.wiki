@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: e9c60915e85635429163d7c2a29af19b48263da23e5c1ba105190e779feec3d3
-sha256: db4e7b97d64931c2fda9211b5267a1ec7ed890a3ec2cee70c7acf7c1aa3d93ee
-lastCommit: 2026-11-07T13:52:08-05:00
-summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (519 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine, getClusterNotebooks, PACK_FAMILY_ALIASES, DEFAULT_PACK_CANDIDATE_DIRS.
+inputHash: 9775ef1068142face09072d2e1d05b774b94f94019dd97d10bdbaa1732bccd5e
+sha256: 3a4f3a6c31d95c166d51709b18e3ed161c82dd7052fb747d4831068095fa435a
+lastCommit: 2026-11-10T00:39:06-05:00
+summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (558 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine, persistClusterTelemetry, getClusterNotebooks, PACK_FAMILY_ALIASES.
 ---
 
 # cluster-sync-runner.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-s
 Metadata inventory for `scripts/pipeline/cluster-sync-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/pipeline/cluster-sync-runner.mjs`
-- **Lines of Code:** 519
-- **Last Modified:** `2026-11-07T13:52:08-05:00`
-- **SHA-256:** `db4e7b97d64931c2fda9211b5267a1ec7ed890a3ec2cee70c7acf7c1aa3d93ee`
+- **Lines of Code:** 558
+- **Last Modified:** `2026-11-10T00:39:06-05:00`
+- **SHA-256:** `3a4f3a6c31d95c166d51709b18e3ed161c82dd7052fb747d4831068095fa435a`
 
 ## Exported Symbols & API
 - `MANIFEST_PATHS`
@@ -39,6 +39,7 @@ Metadata inventory for `scripts/pipeline/cluster-sync-runner.mjs` in **kb-sync**
 - `runQuarantineCheck`
 - `recordQuarantine`
 - `clearQuarantine`
+- `persistClusterTelemetry`
 - `getClusterNotebooks`
 - `PACK_FAMILY_ALIASES`
 - `DEFAULT_PACK_CANDIDATE_DIRS`
