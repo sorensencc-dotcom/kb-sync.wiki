@@ -184,7 +184,7 @@
 - [[entities/kb-sync--modules-compactor-skeletonizer.mjs--f99e6e6d.md]] — Metadata inventory for modules/compactor/skeletonizer.mjs in kb-sync (155 lines). Exports: skeletonizeFile.
 - [[entities/kb-sync--modules-compactor-telemetry.mjs--466ee4ee.md]] — Metadata inventory for modules/compactor/telemetry.mjs in kb-sync (26 lines). Exports: countTokens.
 - [[entities/kb-sync--modules-graph-sync-cli.mjs--beae5e68.md]] — Metadata inventory for modules/graph-sync/cli.mjs in kb-sync (103 lines). Exports: CLI_EXIT_CODES, runCli.
-- [[entities/kb-sync--modules-graph-sync-queue.mjs--51729b27.md]] — Metadata inventory for modules/graph-sync/queue.mjs in kb-sync (480 lines). Exports: GRAPH_FORMAT, GraphSyncError, hashSnapshot, canonicali…
+- [[entities/kb-sync--modules-graph-sync-queue.mjs--51729b27.md]] — Metadata inventory for modules/graph-sync/queue.mjs in kb-sync (532 lines). Exports: GRAPH_FORMAT, GraphSyncError, hashSnapshot, canonicali…
 - [[entities/kb-sync--modules-notebooklm-cleanup-pack-dir.sh--77554626.md]] — Metadata inventory for modules/notebooklm/cleanup-pack-dir.sh in kb-sync (26 lines).
 - [[entities/kb-sync--modules-notebooklm-ingest-notebooklm.sh--da452df9.md]] — Metadata inventory for modules/notebooklm/ingest-notebooklm.sh in kb-sync (630 lines).
 - [[entities/kb-sync--modules-notebooklm-lib-bash-resolver.mjs--63bd8339.md]] — Metadata inventory for modules/notebooklm/lib/bash-resolver.mjs in kb-sync (33 lines). Exports: resolveBashExecutable.
@@ -227,7 +227,7 @@
 - [[entities/kb-sync--modules-wiki-detect-drift.js--ff10e9c4.md]] — Metadata inventory for modules/wiki/detect-drift.js in kb-sync (805 lines). Exports: sanitizeRelativePath, resolveStagingPaths, validateSna…
 - [[entities/kb-sync--modules-wiki-detect-drift.ts--5238c655.md]] — Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (938 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptio…
 - [[entities/kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md]] — Metadata inventory for modules/wiki/entity-synthesizer.ts in kb-sync (614 lines). Exports: ENTITY_GENERATOR_VERSION, ENTITY_SCAN_DIRS, ENTI…
-- [[entities/kb-sync--modules-wiki-fleet-wiki-reconciler.ts--128dc843.md]] — Metadata inventory for modules/wiki/fleet-wiki-reconciler.ts in kb-sync (717 lines). Exports: PRODUCT_SIDEBAR_ALLOWLISTS, KB_SYNC_ONLY_SIDE…
+- [[entities/kb-sync--modules-wiki-fleet-wiki-reconciler.ts--128dc843.md]] — Metadata inventory for modules/wiki/fleet-wiki-reconciler.ts in kb-sync (718 lines). Exports: PRODUCT_SIDEBAR_ALLOWLISTS, KB_SYNC_ONLY_SIDE…
 - [[entities/kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md]] — Metadata inventory for modules/wiki/frontmatter.mjs in kb-sync (34 lines). Exports: parseWikiFrontmatter, formatWikiFrontmatter.
 - [[entities/kb-sync--modules-wiki-gated-climb-repair.mjs--366e9d5f.md]] — Metadata inventory for modules/wiki/gated-climb-repair.mjs in kb-sync (645 lines). Exports: acquireLock, verifyPathContainment, runGatedCli…
 - [[entities/kb-sync--modules-wiki-generate-delta-summary.ts--8150cf46.md]] — Metadata inventory for modules/wiki/generate-delta-summary.ts in kb-sync (170 lines). Exports: FileDiff, DeltaSummaryResult, generateDeltaS…
@@ -292,7 +292,7 @@
 - [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (980 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
 - [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (969 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTRO…
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
-- [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (440 lines).
+- [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.ts--27bd2004.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.ts in kb-sync (475 lines).
 - [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (452 lines). Exports: acquireIngestLock.
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.ps1--f2b2a9bc.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.ps1 in kb-sync (265 lines).
@@ -305,7 +305,7 @@
 - [[entities/kb-sync--scripts-notebooklm-setup-auth.mjs--16bdcfb7.md]] — Metadata inventory for scripts/notebooklm/setup-auth.mjs in kb-sync (97 lines).
 - [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (125 lines). Exports: GROUNDING_PROMPT, resolveGroundingProm…
 - [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (558 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
-- [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (118 lines). Exports: loadPendingEnvelopes, processApprovals.
+- [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (121 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
 - [[entities/kb-sync--scripts-prune-studio-notes.mjs--eb7c9b36.md]] — Metadata inventory for scripts/prune-studio-notes.mjs in kb-sync (77 lines).
 - [[entities/kb-sync--scripts-reconciler-stale-lock-sweeper.mjs--89ab2301.md]] — Metadata inventory for scripts/reconciler/stale-lock-sweeper.mjs in kb-sync (138 lines). Exports: KB_SYNC_ROOT, DEFAULT_LOCK_MAX_AGE_MS, is…
@@ -385,7 +385,7 @@
 - [[entities/kb-sync--tests-graph-sync-queue.test.mjs--fb6ddf0b.md]] — Metadata inventory for tests/graph-sync-queue.test.mjs in kb-sync (132 lines).
 - [[entities/kb-sync--tests-grounding-citations.test.mjs--33046ac5.md]] — Metadata inventory for tests/grounding-citations.test.mjs in kb-sync (81 lines).
 - [[entities/kb-sync--tests-harness-safeguards-verification.ts--2ad89ef1.md]] — Metadata inventory for tests/harness-safeguards-verification.ts in kb-sync (99 lines).
-- [[entities/kb-sync--tests-implicit-sm-races.test.mjs--506e4b16.md]] — Metadata inventory for tests/implicit-sm-races.test.mjs in kb-sync (221 lines).
+- [[entities/kb-sync--tests-implicit-sm-races.test.mjs--506e4b16.md]] — Metadata inventory for tests/implicit-sm-races.test.mjs in kb-sync (340 lines).
 - [[entities/kb-sync--tests-incremental-delta-sync.test.ts--d7f41d79.md]] — Metadata inventory for tests/incremental-delta-sync.test.ts in kb-sync (231 lines).
 - [[entities/kb-sync--tests-ingest-nlm-reconciliation.test.mjs--e56ee7f3.md]] — Metadata inventory for tests/ingest-nlm-reconciliation.test.mjs in kb-sync (213 lines).
 - [[entities/kb-sync--tests-ingest-nlm-runner.test.mjs--d055d60b.md]] — Metadata inventory for tests/ingest-nlm-runner.test.mjs in kb-sync (252 lines).
@@ -429,7 +429,7 @@
 - [[entities/kb-sync--tests-notebooklm-shell-json-contract.test.mjs--6e3912d7.md]] — Metadata inventory for tests/notebooklm-shell-json-contract.test.mjs in kb-sync (68 lines).
 - [[entities/kb-sync--tests-notebooklm-submodule-guard.test.sh--e572371d.md]] — Metadata inventory for tests/notebooklm-submodule-guard.test.sh in kb-sync (106 lines).
 - [[entities/kb-sync--tests-notebooklm-sync-verification.ts--d241ca27.md]] — Metadata inventory for tests/notebooklm-sync-verification.ts in kb-sync (465 lines).
-- [[entities/kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md]] — Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (30 lines).
+- [[entities/kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md]] — Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (32 lines).
 - [[entities/kb-sync--tests-obsidian-coverage-policy.test.mjs--82c060c0.md]] — Metadata inventory for tests/obsidian-coverage-policy.test.mjs in kb-sync (38 lines).
 - [[entities/kb-sync--tests-obsidian-providers-localProvider.test.ts--cd63164e.md]] — Metadata inventory for tests/obsidian/providers/localProvider.test.ts in kb-sync (58 lines).
 - [[entities/kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md]] — Metadata inventory for tests/obsidian-sync-verification.ts in kb-sync (272 lines).

@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 328e340d0e0b5748547438818594d83763d45a21b1745fa730d7bb5fdf2fd228
-sha256: e137c5c3923ecc2dd30841dd522eaf2047d8eb2fa2781cf4247ac1b49037d334
-lastCommit: 2026-11-10T00:39:06-05:00
-summary: Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (440 lines).
+inputHash: 05d423d130a33bc364c91753e1efe021b774993fc917994ae206841f6ff06bfa
+sha256: a815fa7f7e689b2b291ec483e218c3949a47b927b8b5880226454753085f76be
+lastCommit: 2026-11-10T00:50:27-05:00
+summary: Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 ---
 
 # generate-kb-sync-artifact.mjs
@@ -25,9 +25,12 @@ summary: Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs
 Metadata inventory for `scripts/notebooklm/generate-kb-sync-artifact.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/generate-kb-sync-artifact.mjs`
-- **Lines of Code:** 440
-- **Last Modified:** `2026-11-10T00:39:06-05:00`
-- **SHA-256:** `e137c5c3923ecc2dd30841dd522eaf2047d8eb2fa2781cf4247ac1b49037d334`
+- **Lines of Code:** 435
+- **Last Modified:** `2026-11-10T00:50:27-05:00`
+- **SHA-256:** `a815fa7f7e689b2b291ec483e218c3949a47b927b8b5880226454753085f76be`
+
+## Exported Symbols & API
+- `applyArtifactSyncStatus`
 
 ## Source Citations
 - Source: `scripts/notebooklm/generate-kb-sync-artifact.mjs`
