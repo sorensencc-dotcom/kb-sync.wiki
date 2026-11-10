@@ -422,7 +422,7 @@
 - [[entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md]] — Metadata inventory for tests/normalized-diff-guard.test.js in kb-sync (163 lines).
 - [[entities/kb-sync--tests-notebooklm-chat-timestamp.test.mjs--b1a84ce1.md]] — Metadata inventory for tests/notebooklm-chat-timestamp.test.mjs in kb-sync (27 lines).
 - [[entities/kb-sync--tests-notebooklm-deletion-policy.test.mjs--68b0435b.md]] — Metadata inventory for tests/notebooklm-deletion-policy.test.mjs in kb-sync (22 lines).
-- [[entities/kb-sync--tests-notebooklm-multipart.test.mjs--50358e33.md]] — Metadata inventory for tests/notebooklm-multipart.test.mjs in kb-sync (171 lines).
+- [[entities/kb-sync--tests-notebooklm-multipart.test.mjs--50358e33.md]] — Metadata inventory for tests/notebooklm-multipart.test.mjs in kb-sync (173 lines).
 - [[entities/kb-sync--tests-notebooklm-polling.test.sh--54629e1e.md]] — Metadata inventory for tests/notebooklm-polling.test.sh in kb-sync (6 lines).
 - [[entities/kb-sync--tests-notebooklm-ps1-verification.test.ps1--547026dc.md]] — Metadata inventory for tests/notebooklm-ps1-verification.test.ps1 in kb-sync (56 lines).
 - [[entities/kb-sync--tests-notebooklm-session-health-check.test.mjs--c03f5515.md]] — Metadata inventory for tests/notebooklm-session-health-check.test.mjs in kb-sync (122 lines).
