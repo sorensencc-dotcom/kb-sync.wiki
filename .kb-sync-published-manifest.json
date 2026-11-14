@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "b3125492af7bb4fc531d9b3882de8862b609664cffee803239708f673ba826b4"
+      "sha256": "fac3dcbd492e0e049ac684d425034b1d31f5e417c428e9507f906e1b97f0cda5"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -636,6 +636,9 @@
     "autoheal-sweeper.test.mjs.md": {
       "sha256": "8338a5b6da13c95899b1574d5c5bbf289828f8b3ec3375cb24bc2d6729613aab"
     },
+    "b24-ditching-naca-survival-rates.md": {
+      "sha256": "23d9eb5b9a9ebfc6c80b3ae201c9f1ed08c76cb5624624acb3f7010e8d9a035f"
+    },
     "bash-resolver.mjs.md": {
       "sha256": "1433d5525ca0a7713457ca2cc5baf2c44b36ce89a0545f3332957366f0f79221"
     },
@@ -654,6 +657,9 @@
     "build-packs.mjs.md": {
       "sha256": "4c173f9b4471fec6892eff7a781bc3453de364adba89618e6845fc88d07c474d"
     },
+    "cast-iron-charlie-weekly-scan-2026-11-09.md": {
+      "sha256": "5ce071efd7f562c28f8752a254685e45e7eee4d9f020178ff546a8cef64c8a6a"
+    },
     "categories.json.md": {
       "sha256": "730b395fdbebd0584cf0ed54922ac2cce341119059fa2437c290d3e7bdfa3c70"
     },
@@ -668,6 +674,9 @@
     },
     "chunk.sh.md": {
       "sha256": "583805cec00fd112d873975635832922bcaae79b008bba361511d611cc8e1d2a"
+    },
+    "cic-archival-audit-cork-operations-investigation.md": {
+      "sha256": "293148bbcce690f1720c1d77b289d76885b2829c941a175b7039c18d6397a1d2"
     },
     "cic-ford-executive-dynamics-undersourced-assertions.md": {
       "sha256": "d5af987f1bee1a9489f7f216a6049ff5a611e7bd549273b030e1527111c15b45"
@@ -3285,6 +3294,12 @@
     "fail-soft-orchestration.md": {
       "sha256": "097df8f012ee4339887d2df3bb6f4e8da3b58db053b424080f575c2895b1d189"
     },
+    "familysearch-lv7q-dgw-charles-emil-sorensen.md": {
+      "sha256": "77798c92a47f09f18dcb8206c12436342bbf94f01a3d7e04b8139d885f523c77"
+    },
+    "fifo-week-qa-2026-11-02-to-2026-11-09.md": {
+      "sha256": "4dc9a225290ffc1cd53eb21523b689d31c2fe4eb6d84a3d8ab33b26e89f87014"
+    },
     "fix-wiki-frontmatter.mjs.md": {
       "sha256": "8a5169740e3bab5dbb9254aea1786724eb5d861b7ebed10e98add6104dcd82d1"
     },
@@ -3305,6 +3320,15 @@
     },
     "fleet-wiki-reconciler.ts.md": {
       "sha256": "6e24c580c6f16a41696447bfd7cb3a2d2fa46efb4a7c3f5f66a29ea8bee7afbb"
+    },
+    "ford-werke-research-findings-full-log.md": {
+      "sha256": "2ea62c6f0a6b0a2e6bcf16e0de6b27a8949a2792905694986d9449425cdc8757"
+    },
+    "ford-werke-sorensen-research-log-forced-labor.md": {
+      "sha256": "05680813257f552d2180254bfa6f783c68680d3c14b8c894f3694562969613e1"
+    },
+    "ford-werke-sorensen-trm-harvest-claims-brief.md": {
+      "sha256": "a58486ed1977dbf3c27fcebedaf4313d8ded3f9f2f5222a93cc9bff641c7236a"
     },
     "frontmatter.mjs.md": {
       "sha256": "f94415d1fa81f8c80767dbbf5d200e8c164979fcc318499b940a6b888e784bd5"
@@ -3393,6 +3417,15 @@
     "heal-frontmatter.mjs.md": {
       "sha256": "775cc3eb5d4bcd9ab1e70f1b3e99a721bc4cb2cb1135f0b97952e82b9ce78c24"
     },
+    "helene-defoe-1927-michigan-exposures-blog.md": {
+      "sha256": "ba5e43499cf46f6fe783f7684a84d185970b851591c972d2c0c7a23c93b05ab9"
+    },
+    "helene-reno-crew-email-2026-10-27.md": {
+      "sha256": "7fd0bf949b38b8a5c5e359309976dee6e2b852bd9748ebdd19a9eb67e4f01c45"
+    },
+    "helene-reno-crew-follow-up-2026-10-28.md": {
+      "sha256": "e8ef5efb47d830e056dce7f4544be52c653802f425d5d4d16b9d20839f385300"
+    },
     "historical-revocation-verification.md": {
       "sha256": "e9b31562cb3d3db4fc179f91154a6891e70f32b316707636ba4b28739a4c73ad"
     },
@@ -3418,13 +3451,13 @@
       "sha256": "1556477af278706c65a983b10b8787ffdd95e4c6621c5fb76d972901812b623b"
     },
     "index-audit.md": {
-      "sha256": "496a6b00f0ddcec3a6f831334f4ff0317daa4bc4a6a73b68949f196ac49ed271"
+      "sha256": "20bf3d393f8f0da042b7d2b898330bd843e9c67abcb2e3085d6b11b957fba8c6"
     },
     "index-gap.md": {
-      "sha256": "c843fd2d391237d364713dbf54f1be8d97f730ee84abb1e69d73a5dd42cdd33d"
+      "sha256": "68fd2a5b9356e37a96a5ceb5e2aae7f2c4f23185537835e26b47f5921afcef9a"
     },
     "index-research.md": {
-      "sha256": "f68ee62d52f38a7003a2dda063a1e62e5615017eda42cea2e42b2e1cb8d489cb"
+      "sha256": "bb936ec0a0166a85a20fbec208437f43d17da2370c3f94b499e79ffb01b98b9e"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -5241,6 +5274,9 @@
     "manifest-runner.test.mjs.md": {
       "sha256": "13686e71ea082b5a902e8fc7e5bdcdf301d20c3e5c1a2ff98b04f6d8f36ae0bc"
     },
+    "maryland-vital-records-sorensen-death-certificate.md": {
+      "sha256": "7a363814a316de8248c52ce28d75197bafdf24e9791c99875de02fb623dcd015"
+    },
     "materialize-approved-result-cli.test.mjs.md": {
       "sha256": "ceb07e0d6f92796c8715ee96585f1c49f7051a1e18794dde37c4c0d67f5400ac"
     },
@@ -5490,8 +5526,17 @@
     "research/2026-10-12/fifo-week-qa.md": {
       "sha256": "9e38a9be142a2b8e1a71796ac4cbf7356c15ff20b8e3fae86735a70eebcd2904"
     },
+    "research/b24-ditching-naca-survival-rates.md": {
+      "sha256": "23d9eb5b9a9ebfc6c80b3ae201c9f1ed08c76cb5624624acb3f7010e8d9a035f"
+    },
     "research/bombard-williamson-redaction-index.md": {
       "sha256": "4622bf7f8bb432dfc6396e1bc2a10321fcf0de27d0afd39ff6d71dd387c74f67"
+    },
+    "research/cast-iron-charlie-weekly-scan-2026-11-09.md": {
+      "sha256": "5ce071efd7f562c28f8752a254685e45e7eee4d9f020178ff546a8cef64c8a6a"
+    },
+    "research/cic-archival-audit-cork-operations-investigation.md": {
+      "sha256": "293148bbcce690f1720c1d77b289d76885b2829c941a175b7039c18d6397a1d2"
     },
     "research/cic-ford-executive-dynamics-undersourced-assertions.md": {
       "sha256": "d5af987f1bee1a9489f7f216a6049ff5a611e7bd549273b030e1527111c15b45"
@@ -5499,8 +5544,35 @@
     "research/cic-ford-executive-dynamics-unresolved-contradictions.md": {
       "sha256": "bfa111b03f7b4d6ea78f6ab0fc82b8a42914cb46b92d5377e6c9212a2da3fa8e"
     },
+    "research/familysearch-lv7q-dgw-charles-emil-sorensen.md": {
+      "sha256": "77798c92a47f09f18dcb8206c12436342bbf94f01a3d7e04b8139d885f523c77"
+    },
+    "research/fifo-week-qa-2026-11-02-to-2026-11-09.md": {
+      "sha256": "4dc9a225290ffc1cd53eb21523b689d31c2fe4eb6d84a3d8ab33b26e89f87014"
+    },
+    "research/ford-werke-research-findings-full-log.md": {
+      "sha256": "2ea62c6f0a6b0a2e6bcf16e0de6b27a8949a2792905694986d9449425cdc8757"
+    },
+    "research/ford-werke-sorensen-research-log-forced-labor.md": {
+      "sha256": "05680813257f552d2180254bfa6f783c68680d3c14b8c894f3694562969613e1"
+    },
+    "research/ford-werke-sorensen-trm-harvest-claims-brief.md": {
+      "sha256": "a58486ed1977dbf3c27fcebedaf4313d8ded3f9f2f5222a93cc9bff641c7236a"
+    },
+    "research/helene-defoe-1927-michigan-exposures-blog.md": {
+      "sha256": "ba5e43499cf46f6fe783f7684a84d185970b851591c972d2c0c7a23c93b05ab9"
+    },
+    "research/helene-reno-crew-email-2026-10-27.md": {
+      "sha256": "7fd0bf949b38b8a5c5e359309976dee6e2b852bd9748ebdd19a9eb67e4f01c45"
+    },
+    "research/helene-reno-crew-follow-up-2026-10-28.md": {
+      "sha256": "e8ef5efb47d830e056dce7f4544be52c653802f425d5d4d16b9d20839f385300"
+    },
     "research/historical-revocation-verification.md": {
       "sha256": "e9b31562cb3d3db4fc179f91154a6891e70f32b316707636ba4b28739a4c73ad"
+    },
+    "research/maryland-vital-records-sorensen-death-certificate.md": {
+      "sha256": "7a363814a316de8248c52ce28d75197bafdf24e9791c99875de02fb623dcd015"
     },
     "research/mobile-websocket-heartbeats.md": {
       "sha256": "f04fa52af00d3a68485defd18f56f493e1ef23de0e8ca1e2fa19947d259da271"
@@ -11609,6 +11681,9 @@
     },
     "research/trm-dual-inbound-transport.png": {
       "sha256": "182686771cbf69bf4e79f2bccebbae2ca7b1752d559bc7b5423d471020f946e5"
+    },
+    "research/trm-gap-brief-unresolved-contradictions-cesor-cic.md": {
+      "sha256": "87e1186369e9e4369e1efc6efe3fbb3dcc4b96e09ec489d229d23d3092d5dac2"
     },
     "research_pipeline.json.md": {
       "sha256": "c0d088a9e19a35602255e79114591e24d7526a8e60b2b76576e1240cb46a7eea"
@@ -17987,6 +18062,9 @@
     },
     "trm-export-gaps.mjs.md": {
       "sha256": "238cb9d1937b1bbbc6569bf37cfd2114c0d67a9b4f59ce768da10b13a559af3a"
+    },
+    "trm-gap-brief-unresolved-contradictions-cesor-cic.md": {
+      "sha256": "87e1186369e9e4369e1efc6efe3fbb3dcc4b96e09ec489d229d23d3092d5dac2"
     },
     "trm-gap-triage-architecture.png": {
       "sha256": "85d4a4eb9cf9ca7676bb02830262fc1b63514340ebb556ebf1535e357c356a4e"

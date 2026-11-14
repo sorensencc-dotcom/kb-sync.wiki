@@ -18,3 +18,4 @@
 - [[entities/kb-sync--tests-cross-audit.test.mjs--e068cecc.md]] — Metadata inventory for tests/cross-audit.test.mjs in kb-sync (50 lines).
 - [[entities/repair-audit-gate.test.ts.md]] — Legacy page name for repair-audit-gate.test.ts; redirects to 1 entity page.
 - [[entities/repair-audit-gate.ts.md]] — Legacy page name for repair-audit-gate.ts; redirects to 1 entity page.
+- [[research/cic-archival-audit-cork-operations-investigation]] — Processed the Charles E. Sorensen Archival Audit & Reconstruction (Landscape Edition, 4 pp.) for the Cast Iron Charlie project. Resolved de…
