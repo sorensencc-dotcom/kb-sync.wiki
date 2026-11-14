@@ -19,6 +19,7 @@
 - [[Cic Archival Audit Cork Operations Investigation|cic-archival-audit-cork-operations-investigation]]
 - [[Cic Ford Executive Dynamics Undersourced Assertions|cic-ford-executive-dynamics-undersourced-assertions]]
 - [[Cic Ford Executive Dynamics Unresolved Contradictions|cic-ford-executive-dynamics-unresolved-contradictions]]
+- [[Cuban Seizures And Retired Assets Overview|cuban-seizures-and-retired-assets-overview]]
 - [[Familysearch Lv7q Dgw Charles Emil Sorensen|familysearch-lv7q-dgw-charles-emil-sorensen]]
 - [[Fifo Week Qa 2026 11 02 To 2026 11 09|fifo-week-qa-2026-11-02-to-2026-11-09]]
 - [[Ford Werke Research Findings Full Log|ford-werke-research-findings-full-log]]
@@ -27,7 +28,6 @@
 - [[Helene Defoe 1927 Michigan Exposures Blog|helene-defoe-1927-michigan-exposures-blog]]
 - [[Helene Reno Crew Email 2026 10 27|helene-reno-crew-email-2026-10-27]]
 - [[Helene Reno Crew Follow Up 2026 10 28|helene-reno-crew-follow-up-2026-10-28]]
-- [[Historical Revocation Verification|historical-revocation-verification]]
 
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]

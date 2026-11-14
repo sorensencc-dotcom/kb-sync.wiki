@@ -31,6 +31,7 @@
 - [[entities/autoheal-sweeper.test.mjs.md]] — Legacy page name for autoheal-sweeper.test.mjs; redirects to 1 entity page.
 - [[entities/bash-resolver.mjs.md]] — Legacy page name for bash-resolver.mjs; redirects to 1 entity page.
 - [[entities/bash-resolver.test.mjs.md]] — Legacy page name for bash-resolver.test.mjs; redirects to 1 entity page.
+- [[entities/build-architecture-guide.mjs.md]] — Legacy page name for build-architecture-guide.mjs; redirects to 1 entity page.
 - [[entities/build-dag-cli.test.mjs.md]] — Legacy page name for build-dag-cli.test.mjs; redirects to 1 entity page.
 - [[entities/build-dag.mjs.md]] — Legacy page name for build-dag.mjs; redirects to 1 entity page.
 - [[entities/build-packs.mjs.md]] — Legacy page name for build-packs.mjs; redirects to 1 entity page.
@@ -262,6 +263,7 @@
 - [[entities/kb-sync--modules-wiki-verify-frontmatter.mjs--1d86e897.md]] — Metadata inventory for modules/wiki/verify-frontmatter.mjs in kb-sync (388 lines).
 - [[entities/kb-sync--modules-wiki-viking-vfs-mount-v4.mjs--f42a6450.md]] — Metadata inventory for modules/wiki/viking-vfs-mount-v4.mjs in kb-sync (258 lines). Exports: VikingVFSMount, provisionSampleFixtures.
 - [[entities/kb-sync--modules-wiki-weekly-reporting-dashboard.mjs--4f21a448.md]] — Metadata inventory for modules/wiki/weekly-reporting-dashboard.mjs in kb-sync (60 lines).
+- [[entities/kb-sync--scripts-build-architecture-guide.mjs--1a0ab6cc.md]] — Metadata inventory for scripts/build-architecture-guide.mjs in kb-sync (132 lines). Exports: buildArchitectureGuide.
 - [[entities/kb-sync--scripts-build-dag.mjs--5465d38b.md]] — Metadata inventory for scripts/build-dag.mjs in kb-sync (350 lines). Exports: getPaths, getDeterministicTimestamp, ensureDirs, validateGene…
 - [[entities/kb-sync--scripts-build-packs.mjs--3c450999.md]] — Metadata inventory for scripts/build-packs.mjs in kb-sync (28 lines). Exports: buildPacks.
 - [[entities/kb-sync--scripts-check-status.mjs--77152e14.md]] — Metadata inventory for scripts/check-status.mjs in kb-sync (133 lines).
@@ -291,7 +293,7 @@
 - [[entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md]] — Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (459 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDo…
 - [[entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md]] — Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (333 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PAT…
 - [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (556 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
-- [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (980 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
+- [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (983 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
 - [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (969 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTRO…
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
@@ -420,7 +422,7 @@
 - [[entities/kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md]] — Metadata inventory for tests/nlm-pack-count-check.test.mjs in kb-sync (643 lines).
 - [[entities/kb-sync--tests-nlm-pack-family-contract.test.mjs--35094371.md]] — Metadata inventory for tests/nlm-pack-family-contract.test.mjs in kb-sync (94 lines).
 - [[entities/kb-sync--tests-nlm-pack-replace-cutover-failure.test.mjs--f4f260e3.md]] — Metadata inventory for tests/nlm-pack-replace-cutover-failure.test.mjs in kb-sync (52 lines).
-- [[entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md]] — Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync (1163 lines).
+- [[entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md]] — Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync (1183 lines).
 - [[entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md]] — Metadata inventory for tests/normalized-diff-guard.test.js in kb-sync (163 lines).
 - [[entities/kb-sync--tests-notebooklm-chat-timestamp.test.mjs--b1a84ce1.md]] — Metadata inventory for tests/notebooklm-chat-timestamp.test.mjs in kb-sync (27 lines).
 - [[entities/kb-sync--tests-notebooklm-deletion-policy.test.mjs--68b0435b.md]] — Metadata inventory for tests/notebooklm-deletion-policy.test.mjs in kb-sync (22 lines).
@@ -728,6 +730,7 @@
 - [[research/bombard-williamson-redaction-index]] — Line-by-line collation of redactions introduced by Samuel T. Williamson into the 1956 published memoir My Forty Years with Ford from Charle…
 - [[research/cast-iron-charlie-weekly-scan-2026-11-09]] — Weekly Facebook + Instagram sweep for the "Cast Iron Charlie" documentary, run Nov 9, 2026 (last scan Nov 2). Four Facebook groups searched…
 - [[research/cic-ford-executive-dynamics-unresolved-contradictions]] — Analysis of historical contradictions between executive memoirs, oral histories, and external archival documentation.
+- [[research/cuban-seizures-and-retired-assets-overview]] — This page is a navigation index. Use the linked RFCs for the underlying claims and evidence.
 - [[research/familysearch-lv7q-dgw-charles-emil-sorensen]] — Detailed research entry covering the full conversation thread on FamilySearch person LV7Q-DGW (Carl Emil Sørensen / Charles Emil Sorensen, …
 - [[research/fifo-week-qa-2026-11-02-to-2026-11-09]] — Weekly rollup of daily TRM Drive FIFO gap (1/day) research. Source of truth: dated findings files (GAP-NN-findings.md) under TRM-Research /…
 - [[research/ford-werke-research-findings-full-log]] — Full extraction and structured research log from Research Findings About Ford-Werke Under the Nazi Regime (Ford Motor Company, 2001) plus t…
@@ -741,6 +744,7 @@
 - [[research/mobile-websocket-heartbeats]] — Mobile operating systems heavily throttle background JS intervals (e.g., locking setInterval to 1 ping/minute or pausing it entirely).
 - [[research/rfc-act-03-evaluate-muse-wonder-active-focus]] — Conduct a benchmark evaluation of the Meta Muse Wonder API across Rewrite Labs client workflow test suites, analyzing task completion fidel…
 - [[research/rfc-act-04-junior-developer-displacement-dynamics]] — Mobile action item: Junior Developer Displacement Dynamics
+- [[research/rfc-act-sigil-offline-agent-memory-dreaming-consolidation]] — This task was ingested from a mobile .gdoc drop with structured plain-text synthesis from filename metadata.
 - [[research/rfc-act-toolforge-decoupled-post-promote-enricher-and-spike-runner]] — Promoting action cards to GitHub issues is currently a static passthrough of card text that lacks post-harvest commit overlap detection, li…
 - [[research/rfc-act-trm-ingest-action-type-fallback]] — Canonical document located at [[rfc-trm-ingest-action-type-fallback]].
 - [[research/rfc-frontier-lab-verification-standards-dissent]] — Frontier AI laboratories (Anthropic, OpenAI, Google DeepMind, Meta, xAI) have diverged significantly on automated verification protocols, e…

@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "fac3dcbd492e0e049ac684d425034b1d31f5e417c428e9507f906e1b97f0cda5"
+      "sha256": "892fbbecf94e12f4243688d66786593079284af9d972d8808151a9312207eee5"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -274,7 +274,7 @@
       "sha256": "70220fc184c8fcfbd63ce9d03b748671f4a1942cf59daa94bb928ba05bed7731"
     },
     "Log.md": {
-      "sha256": "4c48633c8a13492206e44e0989f47254cb44fa87585f1cde53884a10745657b9"
+      "sha256": "8fd7d173e1f1984a905d8a6ace4f5791b95e6d0f085666602a69b7d368474212"
     },
     "Main.md": {
       "sha256": "8d2b11f1a3d2f4905932f34aa4ab81ed4e17a1bac1ce3ace9ca4cc512bc0adc5"
@@ -648,6 +648,9 @@
     "bombard-williamson-redaction-index.md": {
       "sha256": "4622bf7f8bb432dfc6396e1bc2a10321fcf0de27d0afd39ff6d71dd387c74f67"
     },
+    "build-architecture-guide.mjs.md": {
+      "sha256": "97c5203b524890f050aa397f515432cf1772200de5d8e142db9ad5de8b6d2630"
+    },
     "build-dag-cli.test.mjs.md": {
       "sha256": "515b479bf540ae89fac4dc396718801891248cc41812725e3e536364b0257146"
     },
@@ -954,6 +957,9 @@
     "conversations/2026-10-12/toolforge-eco.md": {
       "sha256": "21f1cddfc29dbb098453375c65e113b1c281ff64e84db591a9eee5ee2ef22c1b"
     },
+    "conversations/2026-11-08/dev-triage.md": {
+      "sha256": "ca55f82d49c71d15fa83266b6f12d7c4d1f3c27992364f094aa04b19c7be4a3d"
+    },
     "core-scripts-verification.ts.md": {
       "sha256": "692264067797fd8bf9cad8d8a447fb9e24c81a3faf54dbbd7c63d0b7a248b4f9"
     },
@@ -974,6 +980,9 @@
     },
     "cross-repo-drift-scanner.ts.md": {
       "sha256": "ac1597748bb19873b4b58c915fa08773c34a40ab09c373e82242bb804ad62bd4"
+    },
+    "cuban-seizures-and-retired-assets-overview.md": {
+      "sha256": "e2518ee4ec1f6b528092a5e1aea4b911b003e0e6ca864739f82281cfc10ac4a4"
     },
     "dag-builder.test.mjs.md": {
       "sha256": "90593059074ad54ad6a0d8d9a0b2558fe78dc73f47fdfeac2508f4b78158fd16"
@@ -1091,6 +1100,9 @@
     },
     "entities/bash-resolver.test.mjs.md": {
       "sha256": "44ab23cd0b6801ab1e75a79686ea94361544c9bdd392c9bffeb53fb793a6048f"
+    },
+    "entities/build-architecture-guide.mjs.md": {
+      "sha256": "97c5203b524890f050aa397f515432cf1772200de5d8e142db9ad5de8b6d2630"
     },
     "entities/build-dag-cli.test.mjs.md": {
       "sha256": "515b479bf540ae89fac4dc396718801891248cc41812725e3e536364b0257146"
@@ -1480,7 +1492,7 @@
       "sha256": "8b69db0264d1a5a07cd5938dce6bbabd220bd29e6968c98676184d4a2c1447b9"
     },
     "entities/kb-sync--core-harvest_registry.json--7351b681.md": {
-      "sha256": "e2b4ef0f17fb9c5eeff40675f140c740f5c570ec77566245a8683f2ed7c2dee4"
+      "sha256": "3e115c001c9b10d72f0248fd7fe9ba6d7d3e68d6744e9f7abcc7f7d941b2a42e"
     },
     "entities/kb-sync--core-migrate-categories-schema.mjs--44bb4109.md": {
       "sha256": "c86c35858d23746e46f2e9ad6e2ba714a43cbc9ded61387c2a66fdd429e815a6"
@@ -1833,6 +1845,9 @@
     "entities/kb-sync--scripts-audit-spur.mjs--ad556ba5.md": {
       "sha256": "d9372f64bd98741369e22de0d82e5b0684c06ee9faab44a826962b8a94d13b36"
     },
+    "entities/kb-sync--scripts-build-architecture-guide.mjs--1a0ab6cc.md": {
+      "sha256": "9a6e9e49e26330c9b8e3ed9e98bf4f55def153e86100d471b66090e9b0dbe26a"
+    },
     "entities/kb-sync--scripts-build-dag.mjs--5465d38b.md": {
       "sha256": "cd080a1074caa0fc4fe6ece7f62c094bf96218cbac8a98a75fabaf73d4deb169"
     },
@@ -1924,7 +1939,7 @@
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "d55c68d1babe13bf675dcf04acda5022deb430617bbba3a706647847b52ac249"
+      "sha256": "43fce203def5f59ddeb34526e1bdf182e3290ff0118259e429b8ae3d6d9578fd"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -2326,7 +2341,7 @@
       "sha256": "99c24701c401acc198f22f6f5f51dabc4e7034a973dffd4564aa9c2b1d225b91"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "c7d5092c71e6f890e6fa55f014a00163c1fce80fc2570795d94c3a6ce3cbe2fb"
+      "sha256": "5f255cd7a71eb49e944fe47a0f9b8a7f740b9f82a6677286c099f15c665ff8fa"
     },
     "entities/kb-sync--tests-nlm-source-delete-retry.test.mjs--1c1eea19.md": {
       "sha256": "778a36169eda36a7333ed22caa015b84540216ae3f4194bff4741accbefb6bb5"
@@ -3454,10 +3469,10 @@
       "sha256": "20bf3d393f8f0da042b7d2b898330bd843e9c67abcb2e3085d6b11b957fba8c6"
     },
     "index-gap.md": {
-      "sha256": "68fd2a5b9356e37a96a5ceb5e2aae7f2c4f23185537835e26b47f5921afcef9a"
+      "sha256": "4f5c3850eb5f4f2ae0e241e385b945d9f6ba112be1c6f3252fdfeb5e48c2f91f"
     },
     "index-research.md": {
-      "sha256": "bb936ec0a0166a85a20fbec208437f43d17da2370c3f94b499e79ffb01b98b9e"
+      "sha256": "e8ee8d4783de20193f4e2c8fffebff4d9e02329ba19c83d94352761f92adf500"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3553,7 +3568,7 @@
       "sha256": "8b69db0264d1a5a07cd5938dce6bbabd220bd29e6968c98676184d4a2c1447b9"
     },
     "kb-sync--core-harvest_registry.json--7351b681.md": {
-      "sha256": "e2b4ef0f17fb9c5eeff40675f140c740f5c570ec77566245a8683f2ed7c2dee4"
+      "sha256": "3e115c001c9b10d72f0248fd7fe9ba6d7d3e68d6744e9f7abcc7f7d941b2a42e"
     },
     "kb-sync--core-migrate-categories-schema.mjs--44bb4109.md": {
       "sha256": "c86c35858d23746e46f2e9ad6e2ba714a43cbc9ded61387c2a66fdd429e815a6"
@@ -3906,6 +3921,9 @@
     "kb-sync--scripts-audit-spur.mjs--ad556ba5.md": {
       "sha256": "d9372f64bd98741369e22de0d82e5b0684c06ee9faab44a826962b8a94d13b36"
     },
+    "kb-sync--scripts-build-architecture-guide.mjs--1a0ab6cc.md": {
+      "sha256": "9a6e9e49e26330c9b8e3ed9e98bf4f55def153e86100d471b66090e9b0dbe26a"
+    },
     "kb-sync--scripts-build-dag.mjs--5465d38b.md": {
       "sha256": "cd080a1074caa0fc4fe6ece7f62c094bf96218cbac8a98a75fabaf73d4deb169"
     },
@@ -3997,7 +4015,7 @@
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "d55c68d1babe13bf675dcf04acda5022deb430617bbba3a706647847b52ac249"
+      "sha256": "43fce203def5f59ddeb34526e1bdf182e3290ff0118259e429b8ae3d6d9578fd"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -4399,7 +4417,7 @@
       "sha256": "99c24701c401acc198f22f6f5f51dabc4e7034a973dffd4564aa9c2b1d225b91"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "c7d5092c71e6f890e6fa55f014a00163c1fce80fc2570795d94c3a6ce3cbe2fb"
+      "sha256": "5f255cd7a71eb49e944fe47a0f9b8a7f740b9f82a6677286c099f15c665ff8fa"
     },
     "kb-sync--tests-nlm-source-delete-retry.test.mjs--1c1eea19.md": {
       "sha256": "778a36169eda36a7333ed22caa015b84540216ae3f4194bff4741accbefb6bb5"
@@ -5544,6 +5562,9 @@
     "research/cic-ford-executive-dynamics-unresolved-contradictions.md": {
       "sha256": "bfa111b03f7b4d6ea78f6ab0fc82b8a42914cb46b92d5377e6c9212a2da3fa8e"
     },
+    "research/cuban-seizures-and-retired-assets-overview.md": {
+      "sha256": "e2518ee4ec1f6b528092a5e1aea4b911b003e0e6ca864739f82281cfc10ac4a4"
+    },
     "research/familysearch-lv7q-dgw-charles-emil-sorensen.md": {
       "sha256": "77798c92a47f09f18dcb8206c12436342bbf94f01a3d7e04b8139d885f523c77"
     },
@@ -5582,6 +5603,9 @@
     },
     "research/rfc-act-04-junior-developer-displacement-dynamics.md": {
       "sha256": "5c9c8fe71b2b9ae907502e9e11629390d4d7de029ea163b22e89b66b5e2b2b5a"
+    },
+    "research/rfc-act-sigil-offline-agent-memory-dreaming-consolidation.md": {
+      "sha256": "40cc72ca04c2d22b9e58bf387dcabc98a30da748dd97f2f51249d1c4879343f3"
     },
     "research/rfc-act-toolforge-decoupled-post-promote-enricher-and-spike-runner.md": {
       "sha256": "e169f0f3380792d13327744bb8c4b6fb0a730858382bf7b79d4111c94db7edd3"
@@ -5634,8 +5658,14 @@
     "research/rfc-gap-01--willow-run-videos-under-sourc.md": {
       "sha256": "2211c341dcf50bd8947e82889f205bace81da4afb6b2b533a582f4368f04a02c"
     },
+    "research/rfc-gap-01-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "b53b8562eb3dc5464c7b18add9e327a00ab2e8d94845ecaf9fa4b93939cd2b9f"
+    },
     "research/rfc-gap-01-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "d7ab698d3b401adf3e5f51167f2244d6867ee0b0783fcf3956930fcf9b8f1da2"
+      "sha256": "9453e3f0d88c09c0bfb46f2d06dc7d50ca97598277524f96e4b2e9455bbf37ed"
+    },
+    "research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-dyn.md": {
+      "sha256": "ec052ef3f05a40921a3825d2d8236aa1301b86fff13c3b3f83c1e4dace9a3a31"
     },
     "research/rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "f6b78742a507a0ca9f352ee1668440bf4f5da8ca03ca72045d81b52c94edfb7f"
@@ -5647,10 +5677,13 @@
       "sha256": "665ed0c75b7472ee50923ffef09f45496b838a12f459b1ea1f9a0e770a664e37"
     },
     "research/rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "dcb95a12b2a3b065df04906f5f355c29276d505f1aa67603e383979c4b3bcef0"
+      "sha256": "d50279fdf813fca7a813ca7452c47e0cb7db8f9c5a9d8753b19a36c5789a24f4"
     },
     "research/rfc-gap-01-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "f77718f3ead5a3f808f480592c6e389172c26b7e1e356db21980414ef8746e3c"
+    },
+    "research/rfc-gap-01-cic-daily-research--cic-daily-research-dyn-src-08.md": {
+      "sha256": "00f9480473a50cbc52bbd6b219eb60b5865ca766f89e64c424ca98e244e6c99c"
     },
     "research/rfc-gap-01-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "02a0b7c32631a0283af6344d413ec5b42659c1b428e3ccfd1373b19bd49f1b83"
@@ -5665,10 +5698,19 @@
       "sha256": "ec8b7ebde8bbd5c746bc6fd84fcb7c0e6cbc9c0c2885f684accf26416ca6e20b"
     },
     "research/rfc-gap-01-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "5de4e5ce211bc502f90be36a4d5dfc885b4d110bfcc1191533bacf7e8af8054b"
+      "sha256": "1b382de931424d0b4f7c828dc35c0f8b75d196b9a36c238da2006f1d16d79002"
     },
     "research/rfc-gap-01-cic-kb--cic-kb-adjacent-topics-1-virt.md": {
       "sha256": "427ab287668c187d00ccec9dabda81d6ed50bd7c5029f9ec322b9a4855054e24"
+    },
+    "research/rfc-gap-01-cic-kb--cic-kb-dyn-src-35fbdb4c-deter.md": {
+      "sha256": "a43dd904c62c2c33a830c9b764f6eaf025ab2519e91971560c5cdb56acbfa6c7"
+    },
+    "research/rfc-gap-01-cic-kb--cic-kb-dyn-src-35fbdb4c-inges.md": {
+      "sha256": "7b53118a34dbfd6410835177b5525276da2bf3e369a146036fe38b433b4a9eec"
+    },
+    "research/rfc-gap-01-cic-kb--cic-kb-dyn-src-35fbdb4c-topic.md": {
+      "sha256": "c48089b3990d0f4ab764310d959d3f8b919c9d3841337c65bee170591be72468"
     },
     "research/rfc-gap-01-cic-kb--cic-kb-follow-up-1-software-a.md": {
       "sha256": "6245131a57b0277531f031ed1bab8c1ca0f41c8b95185160a3d419cb84e4b752"
@@ -5676,8 +5718,20 @@
     "research/rfc-gap-01-cic-kb--cic-kb-non-obvious-connection.md": {
       "sha256": "3274f8ad61537ce8606664dbc04234ea0a438f11f8682e23edd6bdea2e4da268"
     },
+    "research/rfc-gap-01-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "4ac847be766f08d45ced9b9dd3cc2e323f06658fc65c970d963541ac4b334dc0"
+    },
+    "research/rfc-gap-01-cic-post-war--cic-post-war-dyn-src-85652703.md": {
+      "sha256": "e4a0d5f9fa7fd0c6f4b35d62954c4be9c37ddb07a13d4f35846ba56916493728"
+    },
     "research/rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "41ffd23568f8a047df28643407eca51269e55ca06c3fffca229f2620ce1e083d"
+    },
+    "research/rfc-gap-01-cic-reddit--cic-reddit-dyn-src-30c1804e-c.md": {
+      "sha256": "502b880e3cedb92d0c536ce1675a85b981d576f66aa2621424c32dccda62b1dd"
+    },
+    "research/rfc-gap-01-cic-reddit--cic-reddit-dyn-src-30c1804e-i.md": {
+      "sha256": "fb5858a0bf4e9414cb46aba56ea55f12b29c2ce5dd1f12a7bb5049004398a488"
     },
     "research/rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-archiv.md": {
       "sha256": "1f4da50c41c679970d0818692b28d98febc72655c894fc3dc4bc908593e07375"
@@ -5704,19 +5758,52 @@
       "sha256": "e591c8e41056f5541c31b03e7d4d25ec3ed89fd553d99b235e5a01801ab737ea"
     },
     "research/rfc-gap-01-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "440d79f026e99977b026af673bac56faeb43b30715f45a592cdfa2dc86e83b6b"
+      "sha256": "c67563c23a6459a275c9c8c7b5130f1cb38583bfdebaef0b26ac20e39bb27555"
+    },
+    "research/rfc-gap-01-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "33ce7359b0612a075b15c8ef81e181cc027bb0146bed1dd796bb964fd96fa4d7"
     },
     "research/rfc-gap-01-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "db5c26e19892e8a96d6812471c5d0e6920f7a3efa0e7b4bb7a9813faf43e3417"
+      "sha256": "7a4077adbf65f274414c368ffffabec2f8ca0a721046892648b710688d87019f"
+    },
+    "research/rfc-gap-01-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "28bddeb875f47801dd78ee4b47e2c3fe98ee55b9a9d4e6b39559615dfde94232"
+    },
+    "research/rfc-gap-01-cic-willys-overland--cic-willys-overland-follow-up.md": {
+      "sha256": "89dc96c3effc1800834b8209b82532aef5a8bf669680a21306d2f3f31390da50"
     },
     "research/rfc-gap-01-fail-soft-recovery-during-conc.md": {
       "sha256": "095e964e31cd814f649f5254afe1acb8b5e9e81a7571395dba9cf12c987bdb44"
     },
+    "research/rfc-gap-01-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "2a230e32956933439ba1729cb7ecc43bff01bba6c6a3fc2679656c425b0512cc"
+    },
+    "research/rfc-gap-01-ironledger-architecture--ironledger-architecture-follo.md": {
+      "sha256": "30e3f52aac428654dd8353e4fadddcbfc591ed0af3f1c7a812ed220768f4ef8a"
+    },
+    "research/rfc-gap-01-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "847ad7a19c5fd7c2424438ef41d67640ec79393e3afad24b953168f637230509"
+    },
+    "research/rfc-gap-01-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "32041cfff5d1380058368a00a9b44377d4bb82a5debd6fd476db964f1708e205"
+    },
+    "research/rfc-gap-01-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "5df56c00b67850e405ec29902e7dd95ac91f0c8db62b77e16dc13d57da316c8b"
+    },
+    "research/rfc-gap-01-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "cb41fa84d70e600113b01f2ddb2b724ee730ee2e703a9269a79bf0cbd1031a38"
+    },
+    "research/rfc-gap-01-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
+      "sha256": "a62f965d97cc2baeb1ab38e578bfeb783791a739e16b5ba3cec25fe84ff1f7e1"
+    },
     "research/rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "0264189ba252324e478fdf24c7e7ae2afbc2b00e1145d9f3d35e3fdea6c0b5e1"
+      "sha256": "d2f36a98ba14bcc2d62afc40fe71f7a646ed5c7648c1aff0d22799f4b891380a"
     },
     "research/rfc-gap-01-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "fc248cc5bf9ab54f659bf414f9c75a9852c472e49730e9e7f527fb4e3361f7fd"
+    },
+    "research/rfc-gap-01-willow-run-videos--willow-run-videos-dyn-src-1fa.md": {
+      "sha256": "f476c7f512032fed8027cde1fb771926ab41c917671cd9e8e468c57a9b63c4a8"
     },
     "research/rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "f2ea43fabd71d71b4f7b751a32ba17a941712dce35b70241e7dcb488cc06893d"
@@ -5781,8 +5868,14 @@
     "research/rfc-gap-02--willow-run-videos-open-contra.md": {
       "sha256": "d75e9644b32a90f835f47abfde42ae4367996a6ea145894a0ade99cd9500378f"
     },
+    "research/rfc-gap-02-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "e3f8b4a04e5084e3404389d0a964008fcc0966fe2a0b30c2a6b76f6c64534351"
+    },
     "research/rfc-gap-02-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "37b0799c052fac17641eac10e14b16b46f4db057a7a1a9229f93adc3355a4106"
+      "sha256": "b35fe523e17a6df3b37fc8c76de5c3697b2e9dc58fdb9e4f7941cf08df980995"
+    },
+    "research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-dyn.md": {
+      "sha256": "5433733f41d15f8a4261fa4a028a9d05693e9d01652b3c2eefc9c37d319199ba"
     },
     "research/rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "fed3c4583f57c7721f4d91c38904ecde7c69a3eb7c33f8e7f1b01f75839c4303"
@@ -5794,10 +5887,13 @@
       "sha256": "41014255736dd8a425dd779773f26ea028d558567431e45496e5a75838d90dd5"
     },
     "research/rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "2f04d671a3eb535ff09f6abaf5287d5fb26de0cbfefac765ee05b977c6cf5576"
+      "sha256": "1e9f5709e14b8ec3075270404a7310c5c785c14cb8f47bbd314066430ace836c"
     },
     "research/rfc-gap-02-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "679eb2698474f6e4f36c712d05bb467526f1b899921944e65d9355899b5cf3eb"
+    },
+    "research/rfc-gap-02-cic-daily-research--cic-daily-research-dyn-src-08.md": {
+      "sha256": "1c60e8f530ea676ff021071a82bb6fc64a9ae6292acb55cdbfc048005300bdbe"
     },
     "research/rfc-gap-02-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "3a5268b1a753b5382f91d953ad6d29324bf807f0be1e8f5cc63b631227df6e90"
@@ -5812,7 +5908,7 @@
       "sha256": "71a2f562100d97c40f781db1d82fa24e0e16f3a24845ba43905586c2ffd48a51"
     },
     "research/rfc-gap-02-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "5d3e6c9dff64fefff78daf2ff1223195480433c72187bc627cb436e5dc295bd6"
+      "sha256": "b512eacdf5f541608bcecc8c5a594dd72e640f642878616dca913766b618f981"
     },
     "research/rfc-gap-02-cic-kb--cic-kb-adjacent-topics-3-dedi.md": {
       "sha256": "3fb747863fa7f4fa0cd6f9e541edd85766ceb41263c38837d63263d47ab1f4db"
@@ -5820,14 +5916,35 @@
     "research/rfc-gap-02-cic-kb--cic-kb-adjacent-topics-libp2p.md": {
       "sha256": "3b58f7f680f14df93b5f24601cdaac0f234a9ce74bd23dad784cbfcbd2e678b4"
     },
+    "research/rfc-gap-02-cic-kb--cic-kb-dyn-src-35fbdb4c-cic-i.md": {
+      "sha256": "a00a675908217851d63706f002146efca0cb5812acdccb0a3024c3534c7e4a90"
+    },
+    "research/rfc-gap-02-cic-kb--cic-kb-dyn-src-35fbdb4c-digit.md": {
+      "sha256": "298febce7c3940716e42fe202dccd3d6e13fbbfed9ec9a0ccd14f03a11242df3"
+    },
+    "research/rfc-gap-02-cic-kb--cic-kb-dyn-src-35fbdb4c-linea.md": {
+      "sha256": "f07ae0afd01694f7b26e87a58f3427a308a52c73b156a688624910017054caf1"
+    },
     "research/rfc-gap-02-cic-kb--cic-kb-follow-up-empirical-pe.md": {
       "sha256": "b30793c77457956a1dabc444077a0f56a3294fdf460e4790a7e730716395c21d"
     },
     "research/rfc-gap-02-cic-kb--cic-kb-non-obvious-connection.md": {
       "sha256": "a7f2992de24d56cd9bbca5a42be9035cfa79b3e5418fb2d50ed36a792e3e1f2b"
     },
+    "research/rfc-gap-02-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "935e5ca03c90d7e504914ad63115cb59677fa6c6cfee3a822f637975c4e28082"
+    },
+    "research/rfc-gap-02-cic-post-war--cic-post-war-dyn-src-85652703.md": {
+      "sha256": "48e7419b1cd1e893357098edc3fab109853c12bf16d27b1eab1987771c2938d9"
+    },
     "research/rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "726a24faab2af1f3ba3d706f4165debb0b9f983f5e33bf1b768e976a43d9bb1f"
+    },
+    "research/rfc-gap-02-cic-reddit--cic-reddit-dyn-src-30c1804e-a.md": {
+      "sha256": "3f01c0b4e8cd977f8a5ef1330dfe0c24517ccf20a3d5a3467716f5a6a2df76d6"
+    },
+    "research/rfc-gap-02-cic-reddit--cic-reddit-dyn-src-30c1804e-w.md": {
+      "sha256": "8701a7bed5fa203fd3131d90a4c58f1b3c0e8ac861f228c6c89a43526a2036fd"
     },
     "research/rfc-gap-02-cic-reddit--cic-reddit-follow-up-benson-f.md": {
       "sha256": "d4c5b2df8ff261bc6dec373fee60cd5343ede5908c57b42af291d826bcd11bb1"
@@ -5848,19 +5965,52 @@
       "sha256": "87e0b17c835683481b921eb44187e4a72846fda135d27cf9cf0cfc2c04bb7ea4"
     },
     "research/rfc-gap-02-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "c152a8de3194ad0610bc66f40b364dc3c7f287cb6c2ebf1216e145668b364e6e"
+      "sha256": "9b42c29fb0bc1731599e8bc2510a67c9b60b9a7e40f679a329d5ddf6cc8268eb"
+    },
+    "research/rfc-gap-02-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "336b862c5f923a4bbca61eea24ce3804f4216354f634d7caaed48756d3058199"
     },
     "research/rfc-gap-02-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "49109513103bee0cbae4f2aacd9cfc1998b22b1b6214d72372c9b1bc302cb102"
+      "sha256": "6ea1b5f4cf676afb559c205fc7e2cbbe97ec1706c173d63a16f1d790923f78b1"
+    },
+    "research/rfc-gap-02-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "173112ee8cc4c2508b2b477102c829fd0b5d2ee8294479ecbde9964ca28b1479"
+    },
+    "research/rfc-gap-02-cic-willys-overland--cic-willys-overland-follow-up.md": {
+      "sha256": "f15abfdcb9c4b45b853babda7d765931b29f81a9d9272f76f2202ac31d6c4422"
     },
     "research/rfc-gap-02-cross-platform-path-normalizat.md": {
       "sha256": "6fcb6e7b8cb15f5fece31745273d4fff41802605a2ed1d0422489027c88f578c"
     },
+    "research/rfc-gap-02-ironledger-architecture--ironledger-architecture-adjac.md": {
+      "sha256": "651a2e5abfc227e8178b6f69a196f76137e5e255b6c8cce3da95fbb35f747736"
+    },
+    "research/rfc-gap-02-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "63d79877fa49033d41f97be1ac9179e6afa704cfb8df7bfca5e6cf99ee5fde94"
+    },
+    "research/rfc-gap-02-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "a3f911b82a17e5ac6db29e19d15281cd8e909b40a6dff6ff84a16e5b92bc6e4f"
+    },
+    "research/rfc-gap-02-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "758e888adc5efbc1a4a9c8ab2d8369e7be6eda92f2411eca5c00f610ecd802fa"
+    },
+    "research/rfc-gap-02-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "8e6c610a7c91351952013df3fd9ee1b566ce90ca10c78836bf7f1a4ebfe20573"
+    },
+    "research/rfc-gap-02-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "eda0e12b91d06a0df33c9e03cd9b92d1d93bf09a27aa20f8f4ae7d8540d78342"
+    },
+    "research/rfc-gap-02-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
+      "sha256": "a32150c0a4f92a369d8bd700b4ae4a5c7678872454e7a7bf8eac7e4dcbb86659"
+    },
     "research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "49bbb218132f5db8f17bfed3dfd1b7bf0693d8b91ccd002204dfb2ed4eed6050"
+      "sha256": "4a982f7d9965e684b73e9688c95867b88752200075ce9fbae7b4371d079d3cf6"
     },
     "research/rfc-gap-02-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "6f650a04a521a57f6c659a270f7e4de2f4e46b93a6d59281c2e1dc2d13cf4183"
+    },
+    "research/rfc-gap-02-willow-run-videos--willow-run-videos-dyn-src-1fa.md": {
+      "sha256": "9352164367596de1437c0609def363e65b236efe5274fe961723e29645dadb5a"
     },
     "research/rfc-gap-02-willow-run-videos--willow-run-videos-dynamic-gap.md": {
       "sha256": "b77ca169ad0cd0da19e4d296f6c97780657c94bdb7f11728b7fb5e6656f6e2fb"
@@ -5919,11 +6069,20 @@
     "research/rfc-gap-03--willow-run-videos-under-sourc.md": {
       "sha256": "63970a62f6fd71f661d23e3b50da483f8a228704731fd12c87f2787b9454cba4"
     },
+    "research/rfc-gap-03-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "f90252ccacba41dddeac09a129f34effb6b72ce765010bb8a5d575ef800c3478"
+    },
     "research/rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "13df28d07ca9e61022fb61c83d9b9221c3fb0bb11e881a06b11f883a321587ab"
+      "sha256": "06a163acaa5dde10658c5981d8c3fdad004b0d017672cff8fa2025f832c98a23"
     },
     "research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "7409e4ed0c63ad4772dd0c41b6a96010fe24db128ed3635fb2ddd31089cd1fb1"
+    },
+    "research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-dyn.md": {
+      "sha256": "39d68ff3b6a1c32aeb4e88903b9c2e1bcfdc02c068a1e800eb3ccdb1c9ce2a3b"
+    },
+    "research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "16902c046acb02668b28004db6d253c79cbbc0dbc6c1f24d03a714b4cecd24bf"
     },
     "research/rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "28b924f3e8622779614ad99fa0194b303f2d9b1cadf87f2e387b7bdb870230d2"
@@ -5935,10 +6094,16 @@
       "sha256": "696cb54638d3a7428c5a7a99f12648890a717f8a40ea834f9edcf5bcbec7c7cd"
     },
     "research/rfc-gap-03-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "5c54bf74596250d6a69b909bdcb889b1cd985742d1cd15634619594f4a9b9482"
+      "sha256": "3a80e15a8519eadd62d6e589e8bf70fcea03b06a007bf34a9643262192c6d3c2"
     },
     "research/rfc-gap-03-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "30c47165baf21433649940b5c9852a4b76bba508eb14d8f7ece6b0a0e04b7527"
+    },
+    "research/rfc-gap-03-cic-daily-research--cic-daily-research-dyn-src-08.md": {
+      "sha256": "736db17738d1091edb275ae1d170159b7a385be1e43841fff168b5222e920004"
+    },
+    "research/rfc-gap-03-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "1796f9be5310cf47b819356d1d51d81a99114d505ef2fcf367a552f8e20a6cda"
     },
     "research/rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "e77b2645536f2261fb483d50400a4a40d73580684e23a2da39aeebfba5f5cfd4"
@@ -5953,13 +6118,22 @@
       "sha256": "aca8a9f11ef8118f9a0565f96348ae9fd890bb584cbcd6cf38f1543829456b6e"
     },
     "research/rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "335f28acff18d95f22abfd79d3c00a4b02e45118439a3ffec29a7ee287e214a5"
+      "sha256": "5b482cd5cea6c0a6cade7517b817407c4964f3bdfe300705fb11365a7db3a148"
     },
     "research/rfc-gap-03-cic-kb--cic-kb-adjacent-topics-george.md": {
       "sha256": "96817b9bc4b3b215c7fb391bf41d1563636b0e27f6119fd17f4b6b12ca8e8dfe"
     },
     "research/rfc-gap-03-cic-kb--cic-kb-adjacent-topics-nostr.md": {
       "sha256": "a3897da94baadd04da0707a272e7c811d70e70db9e1abdc20732790d1cd7ee44"
+    },
+    "research/rfc-gap-03-cic-kb--cic-kb-dyn-src-35fbdb4c-autom.md": {
+      "sha256": "895d8cc622f4cc7ebd57eaea0011067ddd707b97ab880cae451e28ca4199c696"
+    },
+    "research/rfc-gap-03-cic-kb--cic-kb-dyn-src-35fbdb4c-charl.md": {
+      "sha256": "19d2daf21e9ab59453d5a3f5c9f2045976b2fea3fc5a95c23a7700d2d8042ce7"
+    },
+    "research/rfc-gap-03-cic-kb--cic-kb-dyn-src-35fbdb4c-topic.md": {
+      "sha256": "ea70217afa2b852d02197b5ba0b05dbc378b8892c1a6bbcc465bf14ae0c1fb9b"
     },
     "research/rfc-gap-03-cic-kb--cic-kb-follow-up-1.md": {
       "sha256": "e488f788491d83a417e6c2d3cf060c5d30f6d06afee6fc8905c631e0de79fea8"
@@ -5970,8 +6144,23 @@
     "research/rfc-gap-03-cic-kb--cic-kb-non-obvious-connection.md": {
       "sha256": "75f1468f64eeb6f4e9eae85b454baa95961b56b28482bb323296fc6da2876d64"
     },
+    "research/rfc-gap-03-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "bdb6c8769007eec6abfb10535a7c8cffe2000a4b16308cea60f249348adab727"
+    },
+    "research/rfc-gap-03-cic-post-war--cic-post-war-dynamic-gap-5195.md": {
+      "sha256": "7bd6fae2f20abee96e3bffe697226850880c219910ed3a4a0763f50b92ae9cd6"
+    },
+    "research/rfc-gap-03-cic-post-war--cic-post-war-dynamic-gap-cf35.md": {
+      "sha256": "f7fcc4543185c7a17186a1330bb3fb0488112f7420cba24b87964139ade565a0"
+    },
     "research/rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "22fe27e49ee5ec9ef0965483c52c54f294fc7d7c7244f13ef90eb4cf62345ec4"
+    },
+    "research/rfc-gap-03-cic-reddit--cic-reddit-dynamic-gap-349968.md": {
+      "sha256": "1e204bc872657da1a40d4c8b7ca03c4decfb55aa01e9d541afc859381c24965b"
+    },
+    "research/rfc-gap-03-cic-reddit--cic-reddit-dynamic-gap-a98243.md": {
+      "sha256": "4812eeba5aa07249293361facc9115f6872610acd81475e5a7e0a9b585955ef4"
     },
     "research/rfc-gap-03-cic-reddit--cic-reddit-follow-up-2-b-24-k.md": {
       "sha256": "f0e51284f5559ad310d6605bff7ae8f47873d06989270b5cf543ad6713b3a053"
@@ -6001,22 +6190,52 @@
       "sha256": "ca66ffe08677119a300d0ae38e10ad00e882e043f1a435b1f8ae3bc626096521"
     },
     "research/rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "5d322bb424362aba358216e88654b44ab51159db2b757b52d19d5489ead044ec"
+      "sha256": "bd0b1dc42dfaaa8a7cf410e310ed7d0ec0b0139124f304f944a76a81bcbc58e6"
+    },
+    "research/rfc-gap-03-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "b8328e5adef1af3ec2eeb68c79ca157a06f98dd7675d503bf5feceee3fdb9b48"
     },
     "research/rfc-gap-03-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "5488000c83ce7fb3bec62efbf61a2f13574bacb50ec6ba57133fe473849aa5a3"
+      "sha256": "1ec0f0120e060aad12426c5af61b69bc7bbbe2127d548841f413d0f49ab086ce"
+    },
+    "research/rfc-gap-03-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "c89b1c246ba3370b8e867fdace94c73f6519b44e99884df30ab43a8ad625f578"
+    },
+    "research/rfc-gap-03-cic-willys-overland--cic-willys-overland-follow-up.md": {
+      "sha256": "fcdf0648855ac3d0121a64c2bf880abf1a02d99229bb01537bfb687278a73134"
     },
     "research/rfc-gap-03-deterministic-ast-parsing-and.md": {
       "sha256": "9c91ca3824fe684532b55a55630d2d27b9117ad475c415c99f93eeadad505886"
     },
+    "research/rfc-gap-03-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "321e9b7361639903e9abf72ec69c06605619b67f92dad9814154cd3b773976cd"
+    },
+    "research/rfc-gap-03-ironledger-architecture--ironledger-architecture-under.md": {
+      "sha256": "51f68a1d018918d79fefea66a52bdaf0303e198dbdb68bd794048d6013d0176f"
+    },
+    "research/rfc-gap-03-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "86e2cd08be15dd21f9d497345ca63a81855dbab0c86f4fb7639e42ea957b396b"
+    },
+    "research/rfc-gap-03-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "25e73a2785b5d4cbc82d779231980fcd795551a5d42f14bc69a52d4d092a0880"
+    },
+    "research/rfc-gap-03-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "541a4f3fdf2b25530b227c27b1fb34e6c258518fbd0536afde5bdc19aa95e6ad"
+    },
+    "research/rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
+      "sha256": "f889a5dc36e247c5b190f9d9a295c4cc9e397e37d07d94574b4d16c75074063e"
+    },
+    "research/rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "e57f81a89419e0a5015c56cf10719375733459714f2355b0619563af32d3fd3a"
+    },
     "research/rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "0f89c7fcb2608de693ab29a365999b857b3fe4724dd54ba4a03458eb7263b3c2"
+      "sha256": "cb3a153e9fcf5dd6de5dd55188b4f2b3ad52b2687d0106e0e3555d78cf12573f"
     },
     "research/rfc-gap-03-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "1a17d5252540596ca079d4dfce95b4c7afa0a0063a9dc3cccb1e5e6647f61755"
     },
     "research/rfc-gap-03-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "de0fc12d2e8b4cbf0a7dc0a2fc90f2be513b30e34a734406f845f0c3ae6d5e35"
+      "sha256": "d8bda494e3e2631716c38bf46540aa1bad4d4349c9aa7e947dc4744f8eb08c8d"
     },
     "research/rfc-gap-03-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "89ab9d87f553fb4debf9d5491a293d6fa93dc172119e47642ddba005acb589fc"
@@ -6069,20 +6288,29 @@
     "research/rfc-gap-04--willow-run-videos-open-contra.md": {
       "sha256": "00c1d1b49621242ffdc0ab7b5d85a0384e5c0deaad225f7fb3abe5611b6d7ea1"
     },
+    "research/rfc-gap-04-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "46a4da30f5dfea1a21e00513800fcfd891c294de3aacb4a7a9ae8f2f6b95d441"
+    },
     "research/rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "7d830e12de0fc51cfa0de780203bd635eff78a040477657163e442b8b1f72eb0"
+      "sha256": "a4928c05652923a98e4ca1b561ae9ea9e272cef04c88976f2098ed5a8b7c869d"
     },
     "research/rfc-gap-04-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "7927bee31c733370fb34a0fa8cf4f3397d7b61a199f277bedf30f27054ef8e79"
+    },
+    "research/rfc-gap-04-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "4795017bbac4ce5a2a7d3bd1cd3b36dd0c462074ad1deb06f4ff139fef81eeb7"
     },
     "research/rfc-gap-04-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "d26ca4602b699a65cd6c1faf6fd45f62bdf5c4a3e039bf0a760adaeb1f09f1a8"
     },
     "research/rfc-gap-04-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "615eee873d49e483332ab003533cf6f3b02ea4b9d9a13251651b8086ab75cd94"
+      "sha256": "2677f711eeb18f89f6f3f855c6f192923124540a70be091ac8a88a0540c317b1"
     },
     "research/rfc-gap-04-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "543033f6d8d3c8aad544ebfbf8a21d360dd9c5d069e30e10ef2ba61beec289dd"
+    },
+    "research/rfc-gap-04-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "ba09663b8d470f946634dfbb11aa99b6efc5b45357a7a92b315a860f2b483d5f"
     },
     "research/rfc-gap-04-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "0e203eb9ebbeb4988e66a4f1e98bf0cdc982876d72a9d529d1e965ce72855bca"
@@ -6094,13 +6322,22 @@
       "sha256": "d690152a7ec34cfe40c320148b7defbf93bf22351994f8fcb11a6bcf028a86f9"
     },
     "research/rfc-gap-04-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "6e17b0ae7a28a9fe4552cbe2162cc9877d48b18334711e5d0969ae341619bd16"
+      "sha256": "9fee84e347495e3b4415027659d2795b5b6f77838042ffa4099ef3e89fb2f021"
     },
     "research/rfc-gap-04-cic-kb--cic-kb-adjacent-topics-govern.md": {
       "sha256": "ff2e2549266c8b5aea134e4c51b08ab2eb92f593e1471878c7176768cee090f7"
     },
     "research/rfc-gap-04-cic-kb--cic-kb-adjacent-topics-real-t.md": {
       "sha256": "1ad071d7582dbf47533d4c32d0e121cc655032d2d3cdce225791dbb2768d6533"
+    },
+    "research/rfc-gap-04-cic-kb--cic-kb-dynamic-gap-b6ae20f5-1.md": {
+      "sha256": "6f5c73e42c54166504974be1482e4e8e34a687010bc78f5e890ea02e42a3a002"
+    },
+    "research/rfc-gap-04-cic-kb--cic-kb-dynamic-gap-c9bd97e8-d.md": {
+      "sha256": "88ec9126a21de50d3282d8edf02672fcfd828398cdb2ec3c2378ecea767461f3"
+    },
+    "research/rfc-gap-04-cic-kb--cic-kb-dynamic-gap-fdb3fecc-s.md": {
+      "sha256": "838ae1fd4c6af6423230efc8c299410b0e6279155100389a409df0c0dbe1f730"
     },
     "research/rfc-gap-04-cic-kb--cic-kb-follow-up-1-disproving.md": {
       "sha256": "839a77c21f22cfeddb36ee24a2a1d52b126a33c144497ec8fe2f4e7be2bf10a5"
@@ -6123,8 +6360,20 @@
     "research/rfc-gap-04-cic-kb--cic-kb-under-sourced-1-softwa.md": {
       "sha256": "1a26f1dab2b2ee21d56191e98589b239ca7226ba9787d79752618166a7a43bcf"
     },
+    "research/rfc-gap-04-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "299d9af5f272375c8de43420f650e332491da87ce9db461654981c6ea989e588"
+    },
+    "research/rfc-gap-04-cic-post-war--cic-post-war-dynamic-gap-5195.md": {
+      "sha256": "b2f19767fb44a8ab852a1ef37ac88049d8b17809eba80a7a5f9e7523b1d8ffce"
+    },
+    "research/rfc-gap-04-cic-post-war--cic-post-war-dynamic-gap-b81d.md": {
+      "sha256": "e291508cce62587d4f555e423130b92fa8e2639efa4aa0400460005dedacd78c"
+    },
     "research/rfc-gap-04-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "e043bc7a8829889a6107725a5bb55e8ba7dbc3afbaceab1fba9c8a630fff9919"
+    },
+    "research/rfc-gap-04-cic-reddit--cic-reddit-dynamic-gap-47ac40.md": {
+      "sha256": "a750851fd33b94e6929172b1bb345970023738f0262ac340c259b6a12ccf8c95"
     },
     "research/rfc-gap-04-cic-reddit--cic-reddit-follow-up-1.md": {
       "sha256": "a86ca896130fbd7c0fb1c5842684037b38db929b52650485e8d928da67185114"
@@ -6154,19 +6403,49 @@
       "sha256": "96f894cc631715166360a4f198dcd91b222e3f4c3d1b91601d39ba96da197258"
     },
     "research/rfc-gap-04-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "6fb6b729686b6691c0a78d5c750470517edad756b2bfd40a758ee72500a3479d"
+      "sha256": "19d12a77c23f0f14877bf0af3cb40316a609ab7778c9d3fc314f137e36c10083"
+    },
+    "research/rfc-gap-04-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "e8abf7daf8cfef31f4ef0a190ec18605847f18f4a047d8d32532613d03bb6071"
     },
     "research/rfc-gap-04-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "d061c0a11f51743b38562434c060ce6b2b39e7f34ba23e204befa52bdb584270"
+      "sha256": "106a15fcffd8ea223689cf43214f650a5b14e35a98f924c7c8d7678ba5f25048"
+    },
+    "research/rfc-gap-04-cic-willys-overland--cic-willys-overland-adjacent.md": {
+      "sha256": "7383dea0a103a70cc391d9588cc43c50e76bfb1952d5f9cd639328bb6b351e93"
+    },
+    "research/rfc-gap-04-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "96f7b4bf5e98f066f99d91b150543c3833c361f56e6304f6fc5b0eb41def03e1"
     },
     "research/rfc-gap-04-dodge-brothers-vs-henry-ford-g.md": {
       "sha256": "0be5a37bb948582648e2a69324a2d6851cafb272438703d9c2038f17e3e8b7b2"
     },
+    "research/rfc-gap-04-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "7e51592b0177c10f30e79cf720223de598542d1087ec57d183a05b82b3a0fb2c"
+    },
+    "research/rfc-gap-04-ironledger-architecture--ironledger-architecture-open.md": {
+      "sha256": "adb06ffdd95e1cc1ac32d58bc7445f335d864342d3d796d4371a12c4651b0fa5"
+    },
+    "research/rfc-gap-04-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "c49b0c0c2e59597ecf019a31410e904eb24479ef1e6a03c75ce9dff7bcbf534f"
+    },
+    "research/rfc-gap-04-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "f0b39ebb7518c6a3a66d097e8f7b15216ca81780f8a11d4cbe9980dc1df826c6"
+    },
+    "research/rfc-gap-04-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "7e6572a80371b9be21fe6461c240278fb733dd6ce7a493a00afe9cfe75b9e5ea"
+    },
+    "research/rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
+      "sha256": "c4756e117e2c4890bffb92172c01dcfcac88869324c29005d56a7eec701eefbe"
+    },
+    "research/rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "5e91a7cb683dc15b2e4ea2be38580bce277ccf13a1cb8122bc5c87368a4410d5"
+    },
     "research/rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "4d3096671b229489f697f8ee2c04ba9c8f29f920ef335eee693c7cf86ed8b516"
+      "sha256": "f45dd6ae0c3aff9c3be6bd3b91286d00d240439521efdf92967b9f182cef3d24"
     },
     "research/rfc-gap-04-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "e122187072243ac26a6d8978b496e19ac5ce8a60bb33af2958fadc2d5b08d312"
+      "sha256": "515a4d6a3714fb24dc4291f098240999fa59e7d4f4c2af06fead358aa8f91795"
     },
     "research/rfc-gap-04-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "e5bd427e9c78106b44518b1279bc17ca4d86f4df9c4ab40d20770a929c79aec9"
@@ -6192,8 +6471,14 @@
     "research/rfc-gap-04.md": {
       "sha256": "958d2c06f4ae0b7a1454cfbe4d9826a74eb28360ca7ca8efc67275996e79cd7d"
     },
+    "research/rfc-gap-05-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "c0e6919a343c8fda1482a330c434f54ef70dc90c39ca1e65c38e2a98cdebba4f"
+    },
     "research/rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "85799f3c33b4e4ac3e4e6c82c3a7751a428031e11d826821a27c18ddd15f4f3c"
+      "sha256": "73519d935f6ee9ae0c46341e6a2a4ed4d42ad9f2b069f2bf679a98dcab1db1b6"
+    },
+    "research/rfc-gap-05-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "706a41195a0960214ed47190e6f6ac74a5961e9a92c7de074fd03a4aeade1288"
     },
     "research/rfc-gap-05-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "2ec186d86bf92d0a1acfdfbad417e37d3889f6c8832a99cf273b17aee22dcc72"
@@ -6202,10 +6487,13 @@
       "sha256": "f63e90745c675c8ee3fff0d1294d9f998263192736994cb8fc22dac38d1caaed"
     },
     "research/rfc-gap-05-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "a62df830917533c0fa4aed66f8c7f3d63645c221105555b7cbea4fdcacf08368"
+      "sha256": "6e175c2431bfe069581beace08cd8947b57c5e581d54935c1cacf00c209bf278"
     },
     "research/rfc-gap-05-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "5c5c710e752f104f328c6d52d61e361eb41b90238b9e12820a53813ccef2e674"
+    },
+    "research/rfc-gap-05-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "8ea6fea5acc35045e0c8aeb5c56aaf1fe0038e7c76382efa284d6245df97fb48"
     },
     "research/rfc-gap-05-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "b7be4fe28c905b5c2a19d56fc7c9622134ec5201cdddab76307208d469178d86"
@@ -6217,13 +6505,22 @@
       "sha256": "9a062cf8faae3349c77b83b7814450bcb09e8df1d8189f36fd9f9535e59559a9"
     },
     "research/rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "f6878d3fb85e62975a516557e7f66dcdc7e2ceb015a61597614af954df14900f"
+      "sha256": "d2327903809d43d0fbb744ced871b59bdc4d1278a6abb6dbd5ad9e6cc702bae8"
     },
     "research/rfc-gap-05-cic-kb--cic-kb-adjacent-topics-3-dedi.md": {
       "sha256": "30e9c7293d8498e78b1922aa981487613f05a72782021530e39f1a33f9939dde"
     },
     "research/rfc-gap-05-cic-kb--cic-kb-adjacent-topics-a-comm.md": {
       "sha256": "10c7cf3de86a702c6be4df692a43b26db2031d8a023a3eb75688b504c9292486"
+    },
+    "research/rfc-gap-05-cic-kb--cic-kb-dynamic-gap-50faea74-d.md": {
+      "sha256": "1f11a76fa61ff354826fd7f9d183fbc92fba1436aace92b1e27c3cb5571bc6b5"
+    },
+    "research/rfc-gap-05-cic-kb--cic-kb-dynamic-gap-c9bd97e8-s.md": {
+      "sha256": "ad0018cfa36dba9fff631f3859e0a16054f6a0cceedd1f1a237b309ded78c63a"
+    },
+    "research/rfc-gap-05-cic-kb--cic-kb-dynamic-gap-db82f187-t.md": {
+      "sha256": "86899bf79df392a7a8ebf0a13344b611aa1c6264c1ba8c21734ed5dc3163aba2"
     },
     "research/rfc-gap-05-cic-kb--cic-kb-follow-up-2.md": {
       "sha256": "8ed85cfe43b7613b4edd016f7da6a9b2c40a6be59d4f9e21f84f268561a2eacc"
@@ -6246,11 +6543,20 @@
     "research/rfc-gap-05-cic-kb--cic-kb-under-sourced-2-histor.md": {
       "sha256": "5df2e892cc133aa4e14240ea0ff185837c651eca336f84db75bb5ec2aed8b55c"
     },
+    "research/rfc-gap-05-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "04198621a769e639e14045deaef076ca28ec112bf51cd0e57c8ebcff3bcaaf35"
+    },
+    "research/rfc-gap-05-cic-post-war--cic-post-war-dynamic-gap-5195.md": {
+      "sha256": "92e9397dfeae3e4343583861cf4db9c1b9343f1068ac71164adde1c61157501b"
+    },
     "research/rfc-gap-05-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "f23f9265eb748ac7bfa6356901a0dcb2a3cf93e71400a384fb6f20c7d41db681"
     },
     "research/rfc-gap-05-cic-reddit--cic-reddit-adjacent-topics-1.md": {
       "sha256": "db5d9215fd59a98fe00831ddfb4cec14c9450b00de5e706aeb4757d12e99540e"
+    },
+    "research/rfc-gap-05-cic-reddit--cic-reddit-dynamic-gap-a24c33.md": {
+      "sha256": "5a9d54ee2d957f0cfbabc1c4dca7ccccebad7fff577be5c0dc063d772b6c8771"
     },
     "research/rfc-gap-05-cic-reddit--cic-reddit-follow-up-audit-de.md": {
       "sha256": "765c8fc4fcd04f4077d5f0c86e7b2c708939de22cfcf4c7b092f7b71d686288a"
@@ -6280,22 +6586,52 @@
       "sha256": "a29c61ad7be170492e48310d141e4b6b0e27cc94f38842a0a54c3b8bf3f8a04f"
     },
     "research/rfc-gap-05-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "fdc1e299067cb6dd92f935eef0f6e9196d0ef62408f14fc544aa41362e0159a4"
+      "sha256": "0ef6c99dad51a38936783a669ef6900e969a6879d95d689704b97d26a8b06b4a"
+    },
+    "research/rfc-gap-05-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "ce328348711d7b7da8eaa7e4562fd424c33c9d1b7e060bce936995e2807271b5"
     },
     "research/rfc-gap-05-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "fc13b72b66981c93c8622a6d34be3328b89cac1c55a5e235351f6454e404b14f"
+      "sha256": "5459e29d40dc4d9124151049216b6598eb4eff0fc512d35f4fa40edf882ac5e4"
+    },
+    "research/rfc-gap-05-cic-willys-overland--cic-willys-overland-adjacent.md": {
+      "sha256": "7bf7d217d23dd6a102255359f116725ab0d84b9ec1b846af08fd197d0a846778"
+    },
+    "research/rfc-gap-05-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "34b2ca2083bc732ae8b3bdd70821a4692ee5ef9804d50b03d2e579523480a12c"
     },
     "research/rfc-gap-05-harry-bennett-service-departme.md": {
       "sha256": "35924c8120f1cf8452ab2494f976859e5206290376100c976a180fcd9e2e8b80"
     },
+    "research/rfc-gap-05-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "97031be9660d3892e2fc1d712973f151b03398f8adc397649ad8335ed7837da4"
+    },
+    "research/rfc-gap-05-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "d33da2b58f4265e1c43ea9bcf8539994e51942fb4ae055f4886c28567af89056"
+    },
+    "research/rfc-gap-05-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "a4ce6803f16176f5c096233feabb75f926343d67cfaa3b483d7a8a5084f2861b"
+    },
+    "research/rfc-gap-05-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "fb99662bd07a28cd2312947505ae5b9e21e33a43d038fef7e2b484f2e3dc1cee"
+    },
+    "research/rfc-gap-05-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "e703861d20efce5a61d780001020041daeb7f05e4bff58af1e69ceb7d8fc189f"
+    },
+    "research/rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "49abb3a30d960a019b71e221750ac637fac4f9f6971eb1d7de57ed92049f3af8"
+    },
+    "research/rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-und.md": {
+      "sha256": "a9fff80bf9b662b2015cf162bb515efd8d26a1ee17620e8e01177d7dfef947da"
+    },
     "research/rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "9dfc14f82e141358939c5d8a38fa198374e652d99aa73746cdb5676b7c678406"
+      "sha256": "123bb0f0f7127cd68e5dc0aa7b77de4176d745fe2966f357c781fea4743fb04c"
     },
     "research/rfc-gap-05-websocket-heartbeat-throttling.md": {
       "sha256": "44b393c206c9c0df62fa517d0e264ba2960ecdada2372dc9bcde52c96e169a4e"
     },
     "research/rfc-gap-05-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "84af4f57089d42456439fd9745c142ca27e65ef3e507501c699e696a353af9b0"
+      "sha256": "c2f2ed529cea6110a2ff0b698ca7d9da0d95f42b76ed4fc177f778320cc803f3"
     },
     "research/rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-2.md": {
       "sha256": "f8128bc2ec21d78856c372414d981db856fa0d0862524357eabb459e1c381ee5"
@@ -6321,8 +6657,14 @@
     "research/rfc-gap-05.md": {
       "sha256": "db61b9fb8072581f3b38eb6af60df832215cc419cc3ca935db254baf249121b0"
     },
+    "research/rfc-gap-06-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "75e41756f327a65a7368a3d8e6b62dfc867db33dc13cd08de0a12d65cdb8e3dc"
+    },
     "research/rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "e38ccc5e2b98d42b29c85288ef141a3568c2e814fc508efe4e318fefe5095739"
+      "sha256": "d59e4de7551296511dd6a705cb2c0b937da915cfefefb1998ab629799fa235de"
+    },
+    "research/rfc-gap-06-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "d3e3fe043ca67b5d54b3ec4c579648ef860d6718aa88c5fa787e11d665e143b2"
     },
     "research/rfc-gap-06-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "c8535abd30ec7c8c2be27f3183622da2bb4c45c17f0fd2539746ef9472ebbc19"
@@ -6331,10 +6673,13 @@
       "sha256": "bafc4b533d1057e8ce8903905b8a6555a533d0feac06d4fd6853c9b01046d4b2"
     },
     "research/rfc-gap-06-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "9f7f138017b4febea78f5b156f7fba94dc43ee3dafc0261a191599c5294e566f"
+      "sha256": "ae418228f4b40457596a2581d7eb90ceb18d840a2a8ec232424717a578cc8054"
     },
     "research/rfc-gap-06-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "971b275d517c69b903ad09f07bd644d4ed27aa162fdf166fa938b5eeb7420e28"
+    },
+    "research/rfc-gap-06-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "3c70cc37376dc5915dd356cf853c458a9c58eed40c3c7f339cb801706c280b4f"
     },
     "research/rfc-gap-06-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "1796ddca0c4c5bc458e9273c46196252307eb5ba0841ed35ae2695c2cc665b95"
@@ -6346,7 +6691,7 @@
       "sha256": "2a49be748652bdad6dccd3c107a1e83f7706e5520ddddca6be3628da41f0a624"
     },
     "research/rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "9b1d070e5e1857a90dd032fc6a1b7ac00b208e1d73869906e99bc2e410fc2018"
+      "sha256": "a7a38c317c401c304a32cdf3211b0069c8d82d6f4452379eed7ffb555d047248"
     },
     "research/rfc-gap-06-cic-kb--cic-kb-adjacent-topics-govern.md": {
       "sha256": "ba73dbb750b8050381d917730ea2c48a2bef028edf9ed92e13a9079ac9e53369"
@@ -6356,6 +6701,12 @@
     },
     "research/rfc-gap-06-cic-kb--cic-kb-adjacent-topics-the-cl.md": {
       "sha256": "f1d4dc01e9b5421c48e655cfdf001bbe6e165500d7901696724e8a63bc08449d"
+    },
+    "research/rfc-gap-06-cic-kb--cic-kb-dynamic-gap-608636b2-1.md": {
+      "sha256": "919b38bf60340495260988f8dce2980490297734187d6483207f3be81521b291"
+    },
+    "research/rfc-gap-06-cic-kb--cic-kb-dynamic-gap-db82f187-e.md": {
+      "sha256": "330bfacdc8462c94bee5a128212202d4fc745c9ae451d818cd061e122d02daef"
     },
     "research/rfc-gap-06-cic-kb--cic-kb-follow-up-2-archival-b.md": {
       "sha256": "db3b9b9ad279825cc34c20b623249f53d0fa3b718b09378f46c485ca8423ad43"
@@ -6371,6 +6722,12 @@
     },
     "research/rfc-gap-06-cic-kb--cic-kb-follow-up-source-cover.md": {
       "sha256": "3ada5440ff495870909a8bfd333a05b258b96f575cefe0e40899aa00cc4871b9"
+    },
+    "research/rfc-gap-06-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "dc22e5e736307ce9d0e4561ad471b0a96089145d4e9a2055be86983114090550"
+    },
+    "research/rfc-gap-06-cic-post-war--cic-post-war-dynamic-gap-308c.md": {
+      "sha256": "31ea7a12d65f38c5685ca76711dbce9e6bc6a1cb8b7de73e03807d8ea14d6cff"
     },
     "research/rfc-gap-06-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "fa9e16cdce563226681662cff628fda9e0ef314d2743ac40cf8f74f9198dac85"
@@ -6400,10 +6757,40 @@
       "sha256": "72b62478f271f986a9774555012a8eb8c42bc63440c50220c0a734cfd60b6abd"
     },
     "research/rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "1d3e4f0962a27062dc91a40b55d9b035af4b70884f18383ebd9e52ea01251ea2"
+      "sha256": "ef83e881d3495987f88f1f26ff2dbddb99e3038415889d3ed20bfcd7fc567bb0"
+    },
+    "research/rfc-gap-06-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "edddfead3632ed135565ee9ee35a7449ae9d480e648e0e77541294a872e5246e"
     },
     "research/rfc-gap-06-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "241b720343a5e5f834ff70bfe3d7dbe57af78122b8b812cb994740815e372e29"
+      "sha256": "320a24690c8c79c420be7b2c604d9f2b352789db8be13f2fb9a56405406e889b"
+    },
+    "research/rfc-gap-06-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "fe48a5e2fd28b20c686f6498b1dd8e544001b62e919766a519d0e5cb3ccb1500"
+    },
+    "research/rfc-gap-06-cic-willys-overland--cic-willys-overland-under-sou.md": {
+      "sha256": "0b5eb575d10d3b3b1c00c1ec994c6c7aa9b93e005fcbc785e352607d3c8d6038"
+    },
+    "research/rfc-gap-06-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "7202ece81ff894d77e18b45cf2b57ea048658ffb2e50e36b2d8fc95722f7b0a9"
+    },
+    "research/rfc-gap-06-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "844c07de3643259bbf62700c8b784437bf186bcba3155c8968b713adbd1e02eb"
+    },
+    "research/rfc-gap-06-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "e6b190569b9fe1e4a574a87789ca89d640d89cd1c3b52d4e1340350803f8dfed"
+    },
+    "research/rfc-gap-06-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "8de2fb76025bfd1037a72bdb863f81bcbbc713055c654a17ef78268857738883"
+    },
+    "research/rfc-gap-06-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "da3861e2cdff24f4f4d2cf6ccce78072c074747c8da33d4435bff487f2f986bf"
+    },
+    "research/rfc-gap-06-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "d604477aae66ea9bd0ed49f4f9581b2012a099570c270fb560cc0755fe0598bd"
+    },
+    "research/rfc-gap-06-sigil-protocol-federation--sigil-protocol-federation-ope.md": {
+      "sha256": "658468dbbf40ebe934c6aa2230e16cd41447cc3cfa82660cd964d5753cb06649"
     },
     "research/rfc-gap-06-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "bd8d747c507921e3e988272a260ec7d11da2350e89328126cf473f50f8ff34d7"
@@ -6412,7 +6799,7 @@
       "sha256": "33272cfe5fd484f0d0c48f576e36b0fe7248a19a68b6d5504816e05478543748"
     },
     "research/rfc-gap-06-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "a8080a2e8865bf51d4e1fbbfe31d0dea553fee84e7f06ba51e3fd336fa0c63fa"
+      "sha256": "364816c3b784e10069cd148da56e1718f304677e00234ec9a6a2ccd5ec2c3a9a"
     },
     "research/rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-c.md": {
       "sha256": "cb46f34d292ea3be298771672cbaac56cae59a67f8ca8fa8932a086f85b5c1b5"
@@ -6438,11 +6825,17 @@
     "research/rfc-gap-06.md": {
       "sha256": "fd4d35c51ab480155dbde151bf5d67b44417bff9475c710010b7cb17e0b13065"
     },
+    "research/rfc-gap-07-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "f974646588a8f093971081de3fcff436d03edf3787aeb61a11d192c64f79dae7"
+    },
     "research/rfc-gap-07-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "0a7f1260f4050c54765373d1997492a7ca772cd0b028d1b6b71991022be347df"
+      "sha256": "4a7c6fcb2b337cb04438becf4d2bcf920712578e16f802d0a9075913dea325a5"
     },
     "research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "f9915318660572929438e75a58e8e1fd7a9577f0303eba82b013593a2c28f1b6"
+    },
+    "research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "5d6f94c8590e3ed7a8834b63587bebf7cef8547dd75d114f2d78c4e00d8edbd6"
     },
     "research/rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "d24e10a8bb83b38ea6700f9bc5d7049fc07d40598060a4758932a2c1e8d70dbb"
@@ -6451,10 +6844,13 @@
       "sha256": "17cf5d3110a070880f9c76f65cce5ac72626b0a64670882303d498cd70ab37e2"
     },
     "research/rfc-gap-07-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "71fd747155e456107ebc22c9ea6683ceccfa573e21ace342035d522e8b5bc99a"
+      "sha256": "5ed2d5db4e779a055209d6dc3b526b00ecd81fd929dc9e59f549b794b02e7a90"
     },
     "research/rfc-gap-07-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "e7d1c608749d2f9eb6dd884f875fc4f8838a50a6459fcd365d4e43b66d001eb1"
+    },
+    "research/rfc-gap-07-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "b0c1865140e032504666ac1c7c9129a59685f627da91ad980a8e99461d0edc57"
     },
     "research/rfc-gap-07-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "a65710ef57e6af7d086eb019222348e36104a0a593b0d07293fd7a021ef04416"
@@ -6466,7 +6862,7 @@
       "sha256": "53e963d7216a1696953093371b351791043fc588cef44a71c8858838161c8607"
     },
     "research/rfc-gap-07-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "0d4c5ac94e210455e96a415c854dceba0f0bbe89da81fef2c82e8030ab7a4689"
+      "sha256": "2b0bebf1b6240def0a8fb9469ac4ccf16094273c4222dee8208d8fb958d3138f"
     },
     "research/rfc-gap-07-cic-kb--cic-kb-adjacent-topics-1-exte.md": {
       "sha256": "23fda969ac30b2d53c059db8753fdd924f44da985c7ae493c660a2fca505b9ce"
@@ -6480,6 +6876,9 @@
     "research/rfc-gap-07-cic-kb--cic-kb-adjacent-topics-geneal.md": {
       "sha256": "e22e4dd00124dbd403668e5fab8465efbe19572d71a67127ae4affe9ae82fd30"
     },
+    "research/rfc-gap-07-cic-kb--cic-kb-dynamic-gap-c94eab82-t.md": {
+      "sha256": "e6dc7b79177b50befe459d7af4b02e545148c1552380aadbeedd73b083e66280"
+    },
     "research/rfc-gap-07-cic-kb--cic-kb-follow-up-fcsc-cuban-c.md": {
       "sha256": "2a8c98929e751a21fb304b1e2506ad312bb21a76dde9b1636cc34abd62ed0fd2"
     },
@@ -6488,6 +6887,12 @@
     },
     "research/rfc-gap-07-cic-kb--cic-kb-under-sourced-1.md": {
       "sha256": "d51fecc50ce31c343e57c7a94798329cd14f45de4bb4cc9bc18850d67b8915e1"
+    },
+    "research/rfc-gap-07-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "f563e262b944ed1dc361e141c5784533fe23ced7d0138d7fdfe34029078e2b15"
+    },
+    "research/rfc-gap-07-cic-post-war--cic-post-war-dynamic-gap-308c.md": {
+      "sha256": "1f559024f0711bae1ece75f9d0bc9b47b69104376583d24fb5538a21f12db2da"
     },
     "research/rfc-gap-07-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "9f024683da0e63f58d456d061d765f5abc2b76952eca939d5050a9a0321926bf"
@@ -6523,13 +6928,37 @@
       "sha256": "e8f2f29930b88d7c4451dab0cb04f46201409cfab8ca8b4ef82b182003f99ae5"
     },
     "research/rfc-gap-07-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "88279f990cca99f8f1ea8414b00404e5b6c4f0398d5294889fdc4759e083d2fd"
+      "sha256": "5d7983535eb005753c355df4bc58b453fe16ec809ab881f55934c31c50b39209"
+    },
+    "research/rfc-gap-07-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "ff6ba707cd24e662f81cf8b294f3be23dac5f8bbf904f738a1b360643ed44e3c"
     },
     "research/rfc-gap-07-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "ff910b4396e3723b973ec36add0bfb23edfdcf81bf421dd6e02d072b94d88139"
+      "sha256": "a984f61c2f30225770c82158065c2fc26c722dba11a7d4159415ce4bc1a898c2"
+    },
+    "research/rfc-gap-07-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "23431d6f6cc40f7e6c03bce5b526791f100d87f96f1ac88edf1381cec91339d5"
+    },
+    "research/rfc-gap-07-cic-willys-overland--cic-willys-overland-under-sou.md": {
+      "sha256": "1d38387b87eff55eeb081c7170e1c276c06a829b380b0190ea2ced46f8380478"
     },
     "research/rfc-gap-07-ford-5-day-wage-increase-impac.md": {
       "sha256": "b92a38b7f9e0449076f174c379cc29d59aab12807213613d6af386cc04f2e7d3"
+    },
+    "research/rfc-gap-07-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "d956c89dfd5a735ae78021acc79f4f0f5548677b02e6a3dfd53d20a77da84116"
+    },
+    "research/rfc-gap-07-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "f5c483af6103d8333b9e0292446de4ce8b0e241999ff81b13da564442f8ad79e"
+    },
+    "research/rfc-gap-07-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "914b50643341ea91b4f6468187009f6dd35a0557d50013ed256a1fbcdf1122a5"
+    },
+    "research/rfc-gap-07-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "74ffbd71e0e1df4b0c33ec9dc8e791e04d7f359848b61b947c40f99b5a132ea1"
+    },
+    "research/rfc-gap-07-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "878a7705b30969f683a6de4a30aed6708a12ee7cf6daf4f075124fb08e2de8ee"
     },
     "research/rfc-gap-07-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "f33e9181a27def50a267da0ccef385618ea65c446d7e859fb5761fc0c9fd88f9"
@@ -6538,7 +6967,7 @@
       "sha256": "c55c5275acd7d00f259b439a25d6035c3a7d1b0fc98c6c607ffb84e693ce369d"
     },
     "research/rfc-gap-07-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "ca3492ae06b422bcf2704aa91022e83fd8003ef10c9fa69ed351e17832f88268"
+      "sha256": "50320b5cd39050393432185fab2a0643b7e20014191a28a0845db0d403df293a"
     },
     "research/rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "9c6e4293aa5cd67985c7256ef4b1d342216b31f9640a1b01799b8af379ecfddc"
@@ -6564,8 +6993,11 @@
     "research/rfc-gap-07.md": {
       "sha256": "3d6412116c93f03ee46488d52bdaeb8f280cac1246049709f3bc33d23590eecd"
     },
+    "research/rfc-gap-08-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "055b1b7d9fbeac2664cd03a65ee7c4be213f2f1b0282f2a22b4cdd07ee821811"
+    },
     "research/rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "c5c12422aa2a69ddc4e2b54061564fb63dcba65df991cf6a8dc0a1f2fe87f524"
+      "sha256": "cf037c3e04557cdef6be674c81998e70b6cef7d5c0ba2858643b9f9b70e1d0b8"
     },
     "research/rfc-gap-08-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "8bc818744ce53955a7196d2df7b4acbfbb842815f0c23781363fe13e38099ef6"
@@ -6577,7 +7009,7 @@
       "sha256": "db26b14827150aee2df00fd5ff48ef809bf5380f6ecc0d2b44d64bac58e3bb43"
     },
     "research/rfc-gap-08-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "0f2a0e87182155790124e79c1d9df124562857f0d5f94a6faeba52ca75ff6a13"
+      "sha256": "d8e1ab6ac85ea762ca810f3106c2c423333c45f5db8f9ecb7404b7813668e0dd"
     },
     "research/rfc-gap-08-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "ca190fdf75ca85d464f9637e932eb16aff7a650ca70734cc01f0b67bb9efdefe"
@@ -6592,7 +7024,7 @@
       "sha256": "e2bf065b7adad23ad38daee0cf7783c3446ccdddfc4e92f402083c8f0038f911"
     },
     "research/rfc-gap-08-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "850becdb3ae1b0d7e82774ff7e908fb66e96394bf390bd656140c75a3cf7ec63"
+      "sha256": "dc0032fa9eb913e99c940dc3a119a86830f0a56a3a55b8eaf58e3da4b07de16c"
     },
     "research/rfc-gap-08-cic-kb--cic-kb-adjacent-topics-ancest.md": {
       "sha256": "b4dec1e0910916a73006f3cf9ca98c8cfe64f0d0295eaa619439adc13169cc24"
@@ -6617,6 +7049,12 @@
     },
     "research/rfc-gap-08-cic-kb--cic-kb-under-sourced-rejectio.md": {
       "sha256": "63dafac8770b0dd29c5d1833acfc0304eaf23afb5837446520fe105b40ecb056"
+    },
+    "research/rfc-gap-08-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "630ff84987545135e8f2444813308c75e68dcc1ae9229e44bec20cd21353e377"
+    },
+    "research/rfc-gap-08-cic-post-war--cic-post-war-dynamic-gap-5d76.md": {
+      "sha256": "ce4dfa6d5ccd5cafa8344b2a12616e9c2200b6cdc9f962bf26ab0238929dddfa"
     },
     "research/rfc-gap-08-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "92ca467c715016ca67c6feb5896bb21e5ffd3cec79ba39f01896ea88fa8385e3"
@@ -6648,8 +7086,26 @@
     "research/rfc-gap-08-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
       "sha256": "1a1e45c3736ffd838ec920ceb83737e1fc1ea412f1aa381cc6b7be5853b5068c"
     },
+    "research/rfc-gap-08-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "003387910c10f58b22445356c3c8e7df2f7b653d2a909a76afa830beb0ec83ed"
+    },
     "research/rfc-gap-08-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "53ca2a02200cf6886c9c668308ca95b773c2f5eb57f706999d130eb323d50edf"
+      "sha256": "bbbc57eb56a5e98322b232cc87bd7c70779a04ce6cd9aa408bcae5120f494a5f"
+    },
+    "research/rfc-gap-08-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "31fce0fdd6c4bd9d6a2e43223c045e268777db0a9cf4e1e9254a9e0c9db29754"
+    },
+    "research/rfc-gap-08-cic-willys-overland--cic-willys-overland-open-cont.md": {
+      "sha256": "0aac6fe2762654323f77edf987f9507d14935798541a5deb7727820001e5c48d"
+    },
+    "research/rfc-gap-08-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "f5207cfaa9832da5ab213fef4ee6b59558d00a8fc42b67d19f13b5a3b981b239"
+    },
+    "research/rfc-gap-08-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "bb561440b95935c636e8f6b963e95be7d2fb27451a86e79be921639388f1006f"
+    },
+    "research/rfc-gap-08-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "555c57b21d144aea441742ed3f25c4127a9cd3a9d61c0119d3c00c19600205cf"
     },
     "research/rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "04a7ba1e59b46e2ce664d047a99464ba86bbd9b4ce1dd9ef839d343e735e83d1"
@@ -6658,7 +7114,7 @@
       "sha256": "39bd42461f351e1c286a856f41b3d749ec5ade6710a486515b0a45315b0f15d1"
     },
     "research/rfc-gap-08-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "31be622068bf5e59f26e6f1e9a7b672e3bece5c755983fef1d2c2f2657eb041e"
+      "sha256": "ff1ad4750352d38221bcd6c032e0f824aca9b7103972910931e1bdc42f00cf67"
     },
     "research/rfc-gap-08-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "e0491349b24526abe2456e7cb48987f994a854dedbf6be5dcd07d38d66f9f339"
@@ -6682,7 +7138,7 @@
       "sha256": "23715a7f3aa8408af3c1486ad8fe95c6458018b8c5cc4254a355ceeca20b4ae2"
     },
     "research/rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "65bbffef779b09dc5d6cbc2854c8b29b47bba2b8245f4a6cc6149c8826b15153"
+      "sha256": "9f5359275fc17b86940a48552c9e552ebf5e3ecef1d9f5b8b09d34e0929937d0"
     },
     "research/rfc-gap-09-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "40bf752c23406b81782102c956bd6824a580c3146739e7a65a24871825ef3a83"
@@ -6691,7 +7147,7 @@
       "sha256": "81ef45547f5224010d2083b52120191fb89b42a5fca21aa6edd1e8519d44bd7d"
     },
     "research/rfc-gap-09-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "a41df899e2f47cae8f8f9a1c2fac0a722bd3bf5533d99ca50492ab30081f353f"
+      "sha256": "c5537987b9ce77afbad37fd7bef5611add2074beb17cacdd01861b362748a45e"
     },
     "research/rfc-gap-09-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "01a70b59759c64bf89910bade10d101e875f68cdc7d04c68ebc219a6d3216609"
@@ -6706,7 +7162,7 @@
       "sha256": "7fda2760a5416d8da3917b5ff1c30a9d0feb9a5a089d95160953b93a30ad8017"
     },
     "research/rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "651181c6e5051656100c155a3e517dcd6ba3486319e0e0bbce90623211c72abf"
+      "sha256": "da8acf08f25c4912ff7bb61baf8c1b66f24b2bc8b8af465f82b7f3e4f8084c45"
     },
     "research/rfc-gap-09-cic-kb--cic-kb-adjacent-topics-2.md": {
       "sha256": "70d817340862a1c5d78a9f0d12c5fc9051c5ac877be87daa4c2b482487404e6b"
@@ -6728,6 +7184,9 @@
     },
     "research/rfc-gap-09-cic-kb--cic-kb-under-sourced-what-the.md": {
       "sha256": "6139eb6236fe4b25e085fbbba356f2e9e1d0372fb55e7790df43271e8dd93095"
+    },
+    "research/rfc-gap-09-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "08a2e8df3f36766ef0181208aacdd2def2cd62bc4b9f96d03ba77385d8200559"
     },
     "research/rfc-gap-09-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "76e0073375f11dd850191ff69b51fac51dd50d9a43ec6fe5cf1989a1dfc00f43"
@@ -6762,6 +7221,15 @@
     "research/rfc-gap-09-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "429079ed808b27d0c9976c42f8ce63074c14b2a5455809b4d40bea6f26ee6018"
     },
+    "research/rfc-gap-09-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "0c955d487341a344a24c21bc5485cb9037fcf630844a37aec82f89c950d247f4"
+    },
+    "research/rfc-gap-09-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "85c0c2a60bd34af5a51280684ba42cb550f03e7d573194b970d2fa11ce5d05db"
+    },
+    "research/rfc-gap-09-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "f2c16d713b9661d619ba7149fd34d076771e48688ae4f8779622d5c581141373"
+    },
     "research/rfc-gap-09-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "b02fb4a1d538d5e28f08993153f7743599b1b4b6dd712bfe442eb74abca67cd9"
     },
@@ -6790,7 +7258,7 @@
       "sha256": "d65f170118b1fdebca441218a6dbbe95817fcd52f6a430626b179fc1c3f9df13"
     },
     "research/rfc-gap-10-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "3ce2e3e54ebe4821516142d020fd3dc611e444c2cb16e973d8f778a8360d2f4f"
+      "sha256": "e067a06bd500c44188b059f3229059346649489f692d78e3e6420c7c7eb722b0"
     },
     "research/rfc-gap-10-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "daec4818e1be823eee4fbac36f22c5abb365796bef1b66a59a6b3c7b142c411d"
@@ -6799,7 +7267,7 @@
       "sha256": "4954b93ae7898d1ed5925ca1107e67f89da90bee730a5d1ea6e40a9ed9a43d87"
     },
     "research/rfc-gap-10-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "f7ffffc433416022ea350a45ca995d72f9bc30243b6a80feac0c12c826effaf2"
+      "sha256": "f4398cd349d323e90876e9187af97639d7a03feff0f7dc8ebd10b2749b4b4ba7"
     },
     "research/rfc-gap-10-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "8c2548820f687998b210a732e61f3f09c51dcc4a5a7bdefbdebb3fbd9f3018fe"
@@ -6814,7 +7282,7 @@
       "sha256": "be537fb12ae63121cbdb024be93e197c3914db801cb5cc71b465b6e8c3dd5396"
     },
     "research/rfc-gap-10-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "632ea3205c7c6dc982238c4f6f57e58a889898f4490d8e62b42e1806aca35458"
+      "sha256": "913895936d8485c4adf366d91683c9bb946e881356e7ebbc6e58597342e4e6b7"
     },
     "research/rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu.md": {
       "sha256": "454ec18f54575e219f6326638eeb281d3dd2fa96ee66cc513844b394cb148232"
@@ -6833,6 +7301,9 @@
     },
     "research/rfc-gap-10-cic-kb--cic-kb-under-sourced-sigil-fe.md": {
       "sha256": "a67da0c65f6cb37366293582723b72384dfa11af4281e707153255806fb944fd"
+    },
+    "research/rfc-gap-10-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "1390680ffb5a7f909280b99c9c0546ae7db6d066eae56f42ccca1f55921575af"
     },
     "research/rfc-gap-10-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "4013488f9f4ffb499c373770f69301b090cb2624b255fd5c39f9782416b32f35"
@@ -6869,6 +7340,15 @@
     },
     "research/rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "38b147078abbe866e2b37ec6393717b2168de34a2a81c3cf01ac37d4568dbecd"
+    },
+    "research/rfc-gap-10-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "e48d496f0bdb22e9172d8d2e064a9a0c961ff1ccd5d27f45b7e817f181a0cd83"
+    },
+    "research/rfc-gap-10-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "7eb27eb9f9c52b7badf6ff1e5170cad2257eed4776a4f47067743dab1551da47"
+    },
+    "research/rfc-gap-10-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "992c210ca4d8709e24c0910ce1e7e0ef5257aa2eada52c4b0ea3ba3707a575ca"
     },
     "research/rfc-gap-10-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "3dc809f366d9fe2cf3a8ab32ea048e6b31976bb5e558e2fba72f8c8ec2c96a35"
@@ -7048,7 +7528,7 @@
       "sha256": "3b6ed58fecd10572372d93ba94cba8e6d02c748379a578cb49d6cfb0b6934303"
     },
     "research/rfc-gap-11-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "5cccc873faea9853b8469ca69ac84148fd1d1f4e630190233e6f153f7f9d90d7"
+      "sha256": "12f3de4fc0f9dd15131d122a86a70b40ac053ab3c348b6df5f716cefb78a6cce"
     },
     "research/rfc-gap-11-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "efd96a8fa48fc24bb727e289c62038261011f210b3036b4d7bbf55424c56dfc3"
@@ -7303,7 +7783,7 @@
       "sha256": "259ceed0953a2c3d52d40e4fbee2cba91e4f3befa48c0885b7c540faa2df977a"
     },
     "research/rfc-gap-12-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "f30c8dc64bd15a7440fe880a03813a56a3c88ff8b3444cd74b0287d08fbf509b"
+      "sha256": "4e264eb9c3fbb9046b54ccbe09e6489fb2389f3370cb3fb5c65bf0fd8b630698"
     },
     "research/rfc-gap-12-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "17d81b6fe7b38e2128fbc163f8a99d1d6d797f446659337614dc9e2e3c4daa8b"
@@ -7760,6 +8240,9 @@
     },
     "research/rfc-gap-141-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "68122a2e29427aa282735ff57eb9646f681d72fa8c131f4ead0785b829387cd0"
+    },
+    "research/rfc-gap-141.md": {
+      "sha256": "d41854cb52bc2397a06903df1af14e59ae81b82973e6dbaa4551ace44dc45fb2"
     },
     "research/rfc-gap-142-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "55ed3d05894061ead6f369701de5b10d8c35df80f59e3a5c5e1cc86fad18ab4d"
@@ -11703,6 +12186,9 @@
     "rfc-act-04-junior-developer-displacement-dynamics.md": {
       "sha256": "5c9c8fe71b2b9ae907502e9e11629390d4d7de029ea163b22e89b66b5e2b2b5a"
     },
+    "rfc-act-sigil-offline-agent-memory-dreaming-consolidation.md": {
+      "sha256": "40cc72ca04c2d22b9e58bf387dcabc98a30da748dd97f2f51249d1c4879343f3"
+    },
     "rfc-act-toolforge-decoupled-post-promote-enricher-and-spike-runner.md": {
       "sha256": "e169f0f3380792d13327744bb8c4b6fb0a730858382bf7b79d4111c94db7edd3"
     },
@@ -11754,8 +12240,14 @@
     "rfc-gap-01--willow-run-videos-under-sourc.md": {
       "sha256": "2211c341dcf50bd8947e82889f205bace81da4afb6b2b533a582f4368f04a02c"
     },
+    "rfc-gap-01-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "b53b8562eb3dc5464c7b18add9e327a00ab2e8d94845ecaf9fa4b93939cd2b9f"
+    },
     "rfc-gap-01-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "d7ab698d3b401adf3e5f51167f2244d6867ee0b0783fcf3956930fcf9b8f1da2"
+      "sha256": "9453e3f0d88c09c0bfb46f2d06dc7d50ca97598277524f96e4b2e9455bbf37ed"
+    },
+    "rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-dyn.md": {
+      "sha256": "ec052ef3f05a40921a3825d2d8236aa1301b86fff13c3b3f83c1e4dace9a3a31"
     },
     "rfc-gap-01-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "f6b78742a507a0ca9f352ee1668440bf4f5da8ca03ca72045d81b52c94edfb7f"
@@ -11767,10 +12259,13 @@
       "sha256": "665ed0c75b7472ee50923ffef09f45496b838a12f459b1ea1f9a0e770a664e37"
     },
     "rfc-gap-01-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "dcb95a12b2a3b065df04906f5f355c29276d505f1aa67603e383979c4b3bcef0"
+      "sha256": "d50279fdf813fca7a813ca7452c47e0cb7db8f9c5a9d8753b19a36c5789a24f4"
     },
     "rfc-gap-01-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "f77718f3ead5a3f808f480592c6e389172c26b7e1e356db21980414ef8746e3c"
+    },
+    "rfc-gap-01-cic-daily-research--cic-daily-research-dyn-src-08.md": {
+      "sha256": "00f9480473a50cbc52bbd6b219eb60b5865ca766f89e64c424ca98e244e6c99c"
     },
     "rfc-gap-01-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "02a0b7c32631a0283af6344d413ec5b42659c1b428e3ccfd1373b19bd49f1b83"
@@ -11785,10 +12280,19 @@
       "sha256": "ec8b7ebde8bbd5c746bc6fd84fcb7c0e6cbc9c0c2885f684accf26416ca6e20b"
     },
     "rfc-gap-01-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "5de4e5ce211bc502f90be36a4d5dfc885b4d110bfcc1191533bacf7e8af8054b"
+      "sha256": "1b382de931424d0b4f7c828dc35c0f8b75d196b9a36c238da2006f1d16d79002"
     },
     "rfc-gap-01-cic-kb--cic-kb-adjacent-topics-1-virt.md": {
       "sha256": "427ab287668c187d00ccec9dabda81d6ed50bd7c5029f9ec322b9a4855054e24"
+    },
+    "rfc-gap-01-cic-kb--cic-kb-dyn-src-35fbdb4c-deter.md": {
+      "sha256": "a43dd904c62c2c33a830c9b764f6eaf025ab2519e91971560c5cdb56acbfa6c7"
+    },
+    "rfc-gap-01-cic-kb--cic-kb-dyn-src-35fbdb4c-inges.md": {
+      "sha256": "7b53118a34dbfd6410835177b5525276da2bf3e369a146036fe38b433b4a9eec"
+    },
+    "rfc-gap-01-cic-kb--cic-kb-dyn-src-35fbdb4c-topic.md": {
+      "sha256": "c48089b3990d0f4ab764310d959d3f8b919c9d3841337c65bee170591be72468"
     },
     "rfc-gap-01-cic-kb--cic-kb-follow-up-1-software-a.md": {
       "sha256": "6245131a57b0277531f031ed1bab8c1ca0f41c8b95185160a3d419cb84e4b752"
@@ -11796,8 +12300,20 @@
     "rfc-gap-01-cic-kb--cic-kb-non-obvious-connection.md": {
       "sha256": "3274f8ad61537ce8606664dbc04234ea0a438f11f8682e23edd6bdea2e4da268"
     },
+    "rfc-gap-01-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "4ac847be766f08d45ced9b9dd3cc2e323f06658fc65c970d963541ac4b334dc0"
+    },
+    "rfc-gap-01-cic-post-war--cic-post-war-dyn-src-85652703.md": {
+      "sha256": "e4a0d5f9fa7fd0c6f4b35d62954c4be9c37ddb07a13d4f35846ba56916493728"
+    },
     "rfc-gap-01-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "41ffd23568f8a047df28643407eca51269e55ca06c3fffca229f2620ce1e083d"
+    },
+    "rfc-gap-01-cic-reddit--cic-reddit-dyn-src-30c1804e-c.md": {
+      "sha256": "502b880e3cedb92d0c536ce1675a85b981d576f66aa2621424c32dccda62b1dd"
+    },
+    "rfc-gap-01-cic-reddit--cic-reddit-dyn-src-30c1804e-i.md": {
+      "sha256": "fb5858a0bf4e9414cb46aba56ea55f12b29c2ce5dd1f12a7bb5049004398a488"
     },
     "rfc-gap-01-cic-reddit--cic-reddit-follow-up-1-archiv.md": {
       "sha256": "1f4da50c41c679970d0818692b28d98febc72655c894fc3dc4bc908593e07375"
@@ -11824,19 +12340,52 @@
       "sha256": "e591c8e41056f5541c31b03e7d4d25ec3ed89fd553d99b235e5a01801ab737ea"
     },
     "rfc-gap-01-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "440d79f026e99977b026af673bac56faeb43b30715f45a592cdfa2dc86e83b6b"
+      "sha256": "c67563c23a6459a275c9c8c7b5130f1cb38583bfdebaef0b26ac20e39bb27555"
+    },
+    "rfc-gap-01-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "33ce7359b0612a075b15c8ef81e181cc027bb0146bed1dd796bb964fd96fa4d7"
     },
     "rfc-gap-01-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "db5c26e19892e8a96d6812471c5d0e6920f7a3efa0e7b4bb7a9813faf43e3417"
+      "sha256": "7a4077adbf65f274414c368ffffabec2f8ca0a721046892648b710688d87019f"
+    },
+    "rfc-gap-01-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "28bddeb875f47801dd78ee4b47e2c3fe98ee55b9a9d4e6b39559615dfde94232"
+    },
+    "rfc-gap-01-cic-willys-overland--cic-willys-overland-follow-up.md": {
+      "sha256": "89dc96c3effc1800834b8209b82532aef5a8bf669680a21306d2f3f31390da50"
     },
     "rfc-gap-01-fail-soft-recovery-during-conc.md": {
       "sha256": "095e964e31cd814f649f5254afe1acb8b5e9e81a7571395dba9cf12c987bdb44"
     },
+    "rfc-gap-01-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "2a230e32956933439ba1729cb7ecc43bff01bba6c6a3fc2679656c425b0512cc"
+    },
+    "rfc-gap-01-ironledger-architecture--ironledger-architecture-follo.md": {
+      "sha256": "30e3f52aac428654dd8353e4fadddcbfc591ed0af3f1c7a812ed220768f4ef8a"
+    },
+    "rfc-gap-01-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "847ad7a19c5fd7c2424438ef41d67640ec79393e3afad24b953168f637230509"
+    },
+    "rfc-gap-01-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "32041cfff5d1380058368a00a9b44377d4bb82a5debd6fd476db964f1708e205"
+    },
+    "rfc-gap-01-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "5df56c00b67850e405ec29902e7dd95ac91f0c8db62b77e16dc13d57da316c8b"
+    },
+    "rfc-gap-01-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "cb41fa84d70e600113b01f2ddb2b724ee730ee2e703a9269a79bf0cbd1031a38"
+    },
+    "rfc-gap-01-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
+      "sha256": "a62f965d97cc2baeb1ab38e578bfeb783791a739e16b5ba3cec25fe84ff1f7e1"
+    },
     "rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "0264189ba252324e478fdf24c7e7ae2afbc2b00e1145d9f3d35e3fdea6c0b5e1"
+      "sha256": "d2f36a98ba14bcc2d62afc40fe71f7a646ed5c7648c1aff0d22799f4b891380a"
     },
     "rfc-gap-01-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "fc248cc5bf9ab54f659bf414f9c75a9852c472e49730e9e7f527fb4e3361f7fd"
+    },
+    "rfc-gap-01-willow-run-videos--willow-run-videos-dyn-src-1fa.md": {
+      "sha256": "f476c7f512032fed8027cde1fb771926ab41c917671cd9e8e468c57a9b63c4a8"
     },
     "rfc-gap-01-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "f2ea43fabd71d71b4f7b751a32ba17a941712dce35b70241e7dcb488cc06893d"
@@ -11898,8 +12447,14 @@
     "rfc-gap-02--willow-run-videos-open-contra.md": {
       "sha256": "d75e9644b32a90f835f47abfde42ae4367996a6ea145894a0ade99cd9500378f"
     },
+    "rfc-gap-02-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "e3f8b4a04e5084e3404389d0a964008fcc0966fe2a0b30c2a6b76f6c64534351"
+    },
     "rfc-gap-02-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "37b0799c052fac17641eac10e14b16b46f4db057a7a1a9229f93adc3355a4106"
+      "sha256": "b35fe523e17a6df3b37fc8c76de5c3697b2e9dc58fdb9e4f7941cf08df980995"
+    },
+    "rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-dyn.md": {
+      "sha256": "5433733f41d15f8a4261fa4a028a9d05693e9d01652b3c2eefc9c37d319199ba"
     },
     "rfc-gap-02-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "fed3c4583f57c7721f4d91c38904ecde7c69a3eb7c33f8e7f1b01f75839c4303"
@@ -11911,10 +12466,13 @@
       "sha256": "41014255736dd8a425dd779773f26ea028d558567431e45496e5a75838d90dd5"
     },
     "rfc-gap-02-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "2f04d671a3eb535ff09f6abaf5287d5fb26de0cbfefac765ee05b977c6cf5576"
+      "sha256": "1e9f5709e14b8ec3075270404a7310c5c785c14cb8f47bbd314066430ace836c"
     },
     "rfc-gap-02-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "679eb2698474f6e4f36c712d05bb467526f1b899921944e65d9355899b5cf3eb"
+    },
+    "rfc-gap-02-cic-daily-research--cic-daily-research-dyn-src-08.md": {
+      "sha256": "1c60e8f530ea676ff021071a82bb6fc64a9ae6292acb55cdbfc048005300bdbe"
     },
     "rfc-gap-02-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "3a5268b1a753b5382f91d953ad6d29324bf807f0be1e8f5cc63b631227df6e90"
@@ -11929,7 +12487,7 @@
       "sha256": "71a2f562100d97c40f781db1d82fa24e0e16f3a24845ba43905586c2ffd48a51"
     },
     "rfc-gap-02-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "5d3e6c9dff64fefff78daf2ff1223195480433c72187bc627cb436e5dc295bd6"
+      "sha256": "b512eacdf5f541608bcecc8c5a594dd72e640f642878616dca913766b618f981"
     },
     "rfc-gap-02-cic-kb--cic-kb-adjacent-topics-3-dedi.md": {
       "sha256": "3fb747863fa7f4fa0cd6f9e541edd85766ceb41263c38837d63263d47ab1f4db"
@@ -11937,14 +12495,35 @@
     "rfc-gap-02-cic-kb--cic-kb-adjacent-topics-libp2p.md": {
       "sha256": "3b58f7f680f14df93b5f24601cdaac0f234a9ce74bd23dad784cbfcbd2e678b4"
     },
+    "rfc-gap-02-cic-kb--cic-kb-dyn-src-35fbdb4c-cic-i.md": {
+      "sha256": "a00a675908217851d63706f002146efca0cb5812acdccb0a3024c3534c7e4a90"
+    },
+    "rfc-gap-02-cic-kb--cic-kb-dyn-src-35fbdb4c-digit.md": {
+      "sha256": "298febce7c3940716e42fe202dccd3d6e13fbbfed9ec9a0ccd14f03a11242df3"
+    },
+    "rfc-gap-02-cic-kb--cic-kb-dyn-src-35fbdb4c-linea.md": {
+      "sha256": "f07ae0afd01694f7b26e87a58f3427a308a52c73b156a688624910017054caf1"
+    },
     "rfc-gap-02-cic-kb--cic-kb-follow-up-empirical-pe.md": {
       "sha256": "b30793c77457956a1dabc444077a0f56a3294fdf460e4790a7e730716395c21d"
     },
     "rfc-gap-02-cic-kb--cic-kb-non-obvious-connection.md": {
       "sha256": "a7f2992de24d56cd9bbca5a42be9035cfa79b3e5418fb2d50ed36a792e3e1f2b"
     },
+    "rfc-gap-02-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "935e5ca03c90d7e504914ad63115cb59677fa6c6cfee3a822f637975c4e28082"
+    },
+    "rfc-gap-02-cic-post-war--cic-post-war-dyn-src-85652703.md": {
+      "sha256": "48e7419b1cd1e893357098edc3fab109853c12bf16d27b1eab1987771c2938d9"
+    },
     "rfc-gap-02-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "726a24faab2af1f3ba3d706f4165debb0b9f983f5e33bf1b768e976a43d9bb1f"
+    },
+    "rfc-gap-02-cic-reddit--cic-reddit-dyn-src-30c1804e-a.md": {
+      "sha256": "3f01c0b4e8cd977f8a5ef1330dfe0c24517ccf20a3d5a3467716f5a6a2df76d6"
+    },
+    "rfc-gap-02-cic-reddit--cic-reddit-dyn-src-30c1804e-w.md": {
+      "sha256": "8701a7bed5fa203fd3131d90a4c58f1b3c0e8ac861f228c6c89a43526a2036fd"
     },
     "rfc-gap-02-cic-reddit--cic-reddit-follow-up-benson-f.md": {
       "sha256": "d4c5b2df8ff261bc6dec373fee60cd5343ede5908c57b42af291d826bcd11bb1"
@@ -11965,19 +12544,52 @@
       "sha256": "87e0b17c835683481b921eb44187e4a72846fda135d27cf9cf0cfc2c04bb7ea4"
     },
     "rfc-gap-02-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "c152a8de3194ad0610bc66f40b364dc3c7f287cb6c2ebf1216e145668b364e6e"
+      "sha256": "9b42c29fb0bc1731599e8bc2510a67c9b60b9a7e40f679a329d5ddf6cc8268eb"
+    },
+    "rfc-gap-02-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "336b862c5f923a4bbca61eea24ce3804f4216354f634d7caaed48756d3058199"
     },
     "rfc-gap-02-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "49109513103bee0cbae4f2aacd9cfc1998b22b1b6214d72372c9b1bc302cb102"
+      "sha256": "6ea1b5f4cf676afb559c205fc7e2cbbe97ec1706c173d63a16f1d790923f78b1"
+    },
+    "rfc-gap-02-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "173112ee8cc4c2508b2b477102c829fd0b5d2ee8294479ecbde9964ca28b1479"
+    },
+    "rfc-gap-02-cic-willys-overland--cic-willys-overland-follow-up.md": {
+      "sha256": "f15abfdcb9c4b45b853babda7d765931b29f81a9d9272f76f2202ac31d6c4422"
     },
     "rfc-gap-02-cross-platform-path-normalizat.md": {
       "sha256": "6fcb6e7b8cb15f5fece31745273d4fff41802605a2ed1d0422489027c88f578c"
     },
+    "rfc-gap-02-ironledger-architecture--ironledger-architecture-adjac.md": {
+      "sha256": "651a2e5abfc227e8178b6f69a196f76137e5e255b6c8cce3da95fbb35f747736"
+    },
+    "rfc-gap-02-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "63d79877fa49033d41f97be1ac9179e6afa704cfb8df7bfca5e6cf99ee5fde94"
+    },
+    "rfc-gap-02-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "a3f911b82a17e5ac6db29e19d15281cd8e909b40a6dff6ff84a16e5b92bc6e4f"
+    },
+    "rfc-gap-02-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "758e888adc5efbc1a4a9c8ab2d8369e7be6eda92f2411eca5c00f610ecd802fa"
+    },
+    "rfc-gap-02-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "8e6c610a7c91351952013df3fd9ee1b566ce90ca10c78836bf7f1a4ebfe20573"
+    },
+    "rfc-gap-02-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "eda0e12b91d06a0df33c9e03cd9b92d1d93bf09a27aa20f8f4ae7d8540d78342"
+    },
+    "rfc-gap-02-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
+      "sha256": "a32150c0a4f92a369d8bd700b4ae4a5c7678872454e7a7bf8eac7e4dcbb86659"
+    },
     "rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "49bbb218132f5db8f17bfed3dfd1b7bf0693d8b91ccd002204dfb2ed4eed6050"
+      "sha256": "4a982f7d9965e684b73e9688c95867b88752200075ce9fbae7b4371d079d3cf6"
     },
     "rfc-gap-02-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "6f650a04a521a57f6c659a270f7e4de2f4e46b93a6d59281c2e1dc2d13cf4183"
+    },
+    "rfc-gap-02-willow-run-videos--willow-run-videos-dyn-src-1fa.md": {
+      "sha256": "9352164367596de1437c0609def363e65b236efe5274fe961723e29645dadb5a"
     },
     "rfc-gap-02-willow-run-videos--willow-run-videos-dynamic-gap.md": {
       "sha256": "b77ca169ad0cd0da19e4d296f6c97780657c94bdb7f11728b7fb5e6656f6e2fb"
@@ -12036,11 +12648,20 @@
     "rfc-gap-03--willow-run-videos-under-sourc.md": {
       "sha256": "63970a62f6fd71f661d23e3b50da483f8a228704731fd12c87f2787b9454cba4"
     },
+    "rfc-gap-03-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "f90252ccacba41dddeac09a129f34effb6b72ce765010bb8a5d575ef800c3478"
+    },
     "rfc-gap-03-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "13df28d07ca9e61022fb61c83d9b9221c3fb0bb11e881a06b11f883a321587ab"
+      "sha256": "06a163acaa5dde10658c5981d8c3fdad004b0d017672cff8fa2025f832c98a23"
     },
     "rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "7409e4ed0c63ad4772dd0c41b6a96010fe24db128ed3635fb2ddd31089cd1fb1"
+    },
+    "rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-dyn.md": {
+      "sha256": "39d68ff3b6a1c32aeb4e88903b9c2e1bcfdc02c068a1e800eb3ccdb1c9ce2a3b"
+    },
+    "rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "16902c046acb02668b28004db6d253c79cbbc0dbc6c1f24d03a714b4cecd24bf"
     },
     "rfc-gap-03-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "28b924f3e8622779614ad99fa0194b303f2d9b1cadf87f2e387b7bdb870230d2"
@@ -12052,10 +12673,16 @@
       "sha256": "696cb54638d3a7428c5a7a99f12648890a717f8a40ea834f9edcf5bcbec7c7cd"
     },
     "rfc-gap-03-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "5c54bf74596250d6a69b909bdcb889b1cd985742d1cd15634619594f4a9b9482"
+      "sha256": "3a80e15a8519eadd62d6e589e8bf70fcea03b06a007bf34a9643262192c6d3c2"
     },
     "rfc-gap-03-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "30c47165baf21433649940b5c9852a4b76bba508eb14d8f7ece6b0a0e04b7527"
+    },
+    "rfc-gap-03-cic-daily-research--cic-daily-research-dyn-src-08.md": {
+      "sha256": "736db17738d1091edb275ae1d170159b7a385be1e43841fff168b5222e920004"
+    },
+    "rfc-gap-03-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "1796f9be5310cf47b819356d1d51d81a99114d505ef2fcf367a552f8e20a6cda"
     },
     "rfc-gap-03-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "e77b2645536f2261fb483d50400a4a40d73580684e23a2da39aeebfba5f5cfd4"
@@ -12070,13 +12697,22 @@
       "sha256": "aca8a9f11ef8118f9a0565f96348ae9fd890bb584cbcd6cf38f1543829456b6e"
     },
     "rfc-gap-03-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "335f28acff18d95f22abfd79d3c00a4b02e45118439a3ffec29a7ee287e214a5"
+      "sha256": "5b482cd5cea6c0a6cade7517b817407c4964f3bdfe300705fb11365a7db3a148"
     },
     "rfc-gap-03-cic-kb--cic-kb-adjacent-topics-george.md": {
       "sha256": "96817b9bc4b3b215c7fb391bf41d1563636b0e27f6119fd17f4b6b12ca8e8dfe"
     },
     "rfc-gap-03-cic-kb--cic-kb-adjacent-topics-nostr.md": {
       "sha256": "a3897da94baadd04da0707a272e7c811d70e70db9e1abdc20732790d1cd7ee44"
+    },
+    "rfc-gap-03-cic-kb--cic-kb-dyn-src-35fbdb4c-autom.md": {
+      "sha256": "895d8cc622f4cc7ebd57eaea0011067ddd707b97ab880cae451e28ca4199c696"
+    },
+    "rfc-gap-03-cic-kb--cic-kb-dyn-src-35fbdb4c-charl.md": {
+      "sha256": "19d2daf21e9ab59453d5a3f5c9f2045976b2fea3fc5a95c23a7700d2d8042ce7"
+    },
+    "rfc-gap-03-cic-kb--cic-kb-dyn-src-35fbdb4c-topic.md": {
+      "sha256": "ea70217afa2b852d02197b5ba0b05dbc378b8892c1a6bbcc465bf14ae0c1fb9b"
     },
     "rfc-gap-03-cic-kb--cic-kb-follow-up-1.md": {
       "sha256": "e488f788491d83a417e6c2d3cf060c5d30f6d06afee6fc8905c631e0de79fea8"
@@ -12087,8 +12723,23 @@
     "rfc-gap-03-cic-kb--cic-kb-non-obvious-connection.md": {
       "sha256": "75f1468f64eeb6f4e9eae85b454baa95961b56b28482bb323296fc6da2876d64"
     },
+    "rfc-gap-03-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "bdb6c8769007eec6abfb10535a7c8cffe2000a4b16308cea60f249348adab727"
+    },
+    "rfc-gap-03-cic-post-war--cic-post-war-dynamic-gap-5195.md": {
+      "sha256": "7bd6fae2f20abee96e3bffe697226850880c219910ed3a4a0763f50b92ae9cd6"
+    },
+    "rfc-gap-03-cic-post-war--cic-post-war-dynamic-gap-cf35.md": {
+      "sha256": "f7fcc4543185c7a17186a1330bb3fb0488112f7420cba24b87964139ade565a0"
+    },
     "rfc-gap-03-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "22fe27e49ee5ec9ef0965483c52c54f294fc7d7c7244f13ef90eb4cf62345ec4"
+    },
+    "rfc-gap-03-cic-reddit--cic-reddit-dynamic-gap-349968.md": {
+      "sha256": "1e204bc872657da1a40d4c8b7ca03c4decfb55aa01e9d541afc859381c24965b"
+    },
+    "rfc-gap-03-cic-reddit--cic-reddit-dynamic-gap-a98243.md": {
+      "sha256": "4812eeba5aa07249293361facc9115f6872610acd81475e5a7e0a9b585955ef4"
     },
     "rfc-gap-03-cic-reddit--cic-reddit-follow-up-2-b-24-k.md": {
       "sha256": "f0e51284f5559ad310d6605bff7ae8f47873d06989270b5cf543ad6713b3a053"
@@ -12118,22 +12769,52 @@
       "sha256": "ca66ffe08677119a300d0ae38e10ad00e882e043f1a435b1f8ae3bc626096521"
     },
     "rfc-gap-03-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "5d322bb424362aba358216e88654b44ab51159db2b757b52d19d5489ead044ec"
+      "sha256": "bd0b1dc42dfaaa8a7cf410e310ed7d0ec0b0139124f304f944a76a81bcbc58e6"
+    },
+    "rfc-gap-03-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "b8328e5adef1af3ec2eeb68c79ca157a06f98dd7675d503bf5feceee3fdb9b48"
     },
     "rfc-gap-03-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "5488000c83ce7fb3bec62efbf61a2f13574bacb50ec6ba57133fe473849aa5a3"
+      "sha256": "1ec0f0120e060aad12426c5af61b69bc7bbbe2127d548841f413d0f49ab086ce"
+    },
+    "rfc-gap-03-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "c89b1c246ba3370b8e867fdace94c73f6519b44e99884df30ab43a8ad625f578"
+    },
+    "rfc-gap-03-cic-willys-overland--cic-willys-overland-follow-up.md": {
+      "sha256": "fcdf0648855ac3d0121a64c2bf880abf1a02d99229bb01537bfb687278a73134"
     },
     "rfc-gap-03-deterministic-ast-parsing-and.md": {
       "sha256": "9c91ca3824fe684532b55a55630d2d27b9117ad475c415c99f93eeadad505886"
     },
+    "rfc-gap-03-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "321e9b7361639903e9abf72ec69c06605619b67f92dad9814154cd3b773976cd"
+    },
+    "rfc-gap-03-ironledger-architecture--ironledger-architecture-under.md": {
+      "sha256": "51f68a1d018918d79fefea66a52bdaf0303e198dbdb68bd794048d6013d0176f"
+    },
+    "rfc-gap-03-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "86e2cd08be15dd21f9d497345ca63a81855dbab0c86f4fb7639e42ea957b396b"
+    },
+    "rfc-gap-03-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "25e73a2785b5d4cbc82d779231980fcd795551a5d42f14bc69a52d4d092a0880"
+    },
+    "rfc-gap-03-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "541a4f3fdf2b25530b227c27b1fb34e6c258518fbd0536afde5bdc19aa95e6ad"
+    },
+    "rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
+      "sha256": "f889a5dc36e247c5b190f9d9a295c4cc9e397e37d07d94574b4d16c75074063e"
+    },
+    "rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "e57f81a89419e0a5015c56cf10719375733459714f2355b0619563af32d3fd3a"
+    },
     "rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "0f89c7fcb2608de693ab29a365999b857b3fe4724dd54ba4a03458eb7263b3c2"
+      "sha256": "cb3a153e9fcf5dd6de5dd55188b4f2b3ad52b2687d0106e0e3555d78cf12573f"
     },
     "rfc-gap-03-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "1a17d5252540596ca079d4dfce95b4c7afa0a0063a9dc3cccb1e5e6647f61755"
     },
     "rfc-gap-03-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "de0fc12d2e8b4cbf0a7dc0a2fc90f2be513b30e34a734406f845f0c3ae6d5e35"
+      "sha256": "d8bda494e3e2631716c38bf46540aa1bad4d4349c9aa7e947dc4744f8eb08c8d"
     },
     "rfc-gap-03-willow-run-videos--willow-run-videos-follow-up-i.md": {
       "sha256": "89ab9d87f553fb4debf9d5491a293d6fa93dc172119e47642ddba005acb589fc"
@@ -12186,20 +12867,29 @@
     "rfc-gap-04--willow-run-videos-open-contra.md": {
       "sha256": "00c1d1b49621242ffdc0ab7b5d85a0384e5c0deaad225f7fb3abe5611b6d7ea1"
     },
+    "rfc-gap-04-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "46a4da30f5dfea1a21e00513800fcfd891c294de3aacb4a7a9ae8f2f6b95d441"
+    },
     "rfc-gap-04-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "7d830e12de0fc51cfa0de780203bd635eff78a040477657163e442b8b1f72eb0"
+      "sha256": "a4928c05652923a98e4ca1b561ae9ea9e272cef04c88976f2098ed5a8b7c869d"
     },
     "rfc-gap-04-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "7927bee31c733370fb34a0fa8cf4f3397d7b61a199f277bedf30f27054ef8e79"
+    },
+    "rfc-gap-04-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "4795017bbac4ce5a2a7d3bd1cd3b36dd0c462074ad1deb06f4ff139fef81eeb7"
     },
     "rfc-gap-04-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "d26ca4602b699a65cd6c1faf6fd45f62bdf5c4a3e039bf0a760adaeb1f09f1a8"
     },
     "rfc-gap-04-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "615eee873d49e483332ab003533cf6f3b02ea4b9d9a13251651b8086ab75cd94"
+      "sha256": "2677f711eeb18f89f6f3f855c6f192923124540a70be091ac8a88a0540c317b1"
     },
     "rfc-gap-04-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "543033f6d8d3c8aad544ebfbf8a21d360dd9c5d069e30e10ef2ba61beec289dd"
+    },
+    "rfc-gap-04-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "ba09663b8d470f946634dfbb11aa99b6efc5b45357a7a92b315a860f2b483d5f"
     },
     "rfc-gap-04-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "0e203eb9ebbeb4988e66a4f1e98bf0cdc982876d72a9d529d1e965ce72855bca"
@@ -12211,13 +12901,22 @@
       "sha256": "d690152a7ec34cfe40c320148b7defbf93bf22351994f8fcb11a6bcf028a86f9"
     },
     "rfc-gap-04-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "6e17b0ae7a28a9fe4552cbe2162cc9877d48b18334711e5d0969ae341619bd16"
+      "sha256": "9fee84e347495e3b4415027659d2795b5b6f77838042ffa4099ef3e89fb2f021"
     },
     "rfc-gap-04-cic-kb--cic-kb-adjacent-topics-govern.md": {
       "sha256": "ff2e2549266c8b5aea134e4c51b08ab2eb92f593e1471878c7176768cee090f7"
     },
     "rfc-gap-04-cic-kb--cic-kb-adjacent-topics-real-t.md": {
       "sha256": "1ad071d7582dbf47533d4c32d0e121cc655032d2d3cdce225791dbb2768d6533"
+    },
+    "rfc-gap-04-cic-kb--cic-kb-dynamic-gap-b6ae20f5-1.md": {
+      "sha256": "6f5c73e42c54166504974be1482e4e8e34a687010bc78f5e890ea02e42a3a002"
+    },
+    "rfc-gap-04-cic-kb--cic-kb-dynamic-gap-c9bd97e8-d.md": {
+      "sha256": "88ec9126a21de50d3282d8edf02672fcfd828398cdb2ec3c2378ecea767461f3"
+    },
+    "rfc-gap-04-cic-kb--cic-kb-dynamic-gap-fdb3fecc-s.md": {
+      "sha256": "838ae1fd4c6af6423230efc8c299410b0e6279155100389a409df0c0dbe1f730"
     },
     "rfc-gap-04-cic-kb--cic-kb-follow-up-1-disproving.md": {
       "sha256": "839a77c21f22cfeddb36ee24a2a1d52b126a33c144497ec8fe2f4e7be2bf10a5"
@@ -12240,8 +12939,20 @@
     "rfc-gap-04-cic-kb--cic-kb-under-sourced-1-softwa.md": {
       "sha256": "1a26f1dab2b2ee21d56191e98589b239ca7226ba9787d79752618166a7a43bcf"
     },
+    "rfc-gap-04-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "299d9af5f272375c8de43420f650e332491da87ce9db461654981c6ea989e588"
+    },
+    "rfc-gap-04-cic-post-war--cic-post-war-dynamic-gap-5195.md": {
+      "sha256": "b2f19767fb44a8ab852a1ef37ac88049d8b17809eba80a7a5f9e7523b1d8ffce"
+    },
+    "rfc-gap-04-cic-post-war--cic-post-war-dynamic-gap-b81d.md": {
+      "sha256": "e291508cce62587d4f555e423130b92fa8e2639efa4aa0400460005dedacd78c"
+    },
     "rfc-gap-04-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "e043bc7a8829889a6107725a5bb55e8ba7dbc3afbaceab1fba9c8a630fff9919"
+    },
+    "rfc-gap-04-cic-reddit--cic-reddit-dynamic-gap-47ac40.md": {
+      "sha256": "a750851fd33b94e6929172b1bb345970023738f0262ac340c259b6a12ccf8c95"
     },
     "rfc-gap-04-cic-reddit--cic-reddit-follow-up-1.md": {
       "sha256": "a86ca896130fbd7c0fb1c5842684037b38db929b52650485e8d928da67185114"
@@ -12271,19 +12982,49 @@
       "sha256": "96f894cc631715166360a4f198dcd91b222e3f4c3d1b91601d39ba96da197258"
     },
     "rfc-gap-04-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "6fb6b729686b6691c0a78d5c750470517edad756b2bfd40a758ee72500a3479d"
+      "sha256": "19d12a77c23f0f14877bf0af3cb40316a609ab7778c9d3fc314f137e36c10083"
+    },
+    "rfc-gap-04-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "e8abf7daf8cfef31f4ef0a190ec18605847f18f4a047d8d32532613d03bb6071"
     },
     "rfc-gap-04-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "d061c0a11f51743b38562434c060ce6b2b39e7f34ba23e204befa52bdb584270"
+      "sha256": "106a15fcffd8ea223689cf43214f650a5b14e35a98f924c7c8d7678ba5f25048"
+    },
+    "rfc-gap-04-cic-willys-overland--cic-willys-overland-adjacent.md": {
+      "sha256": "7383dea0a103a70cc391d9588cc43c50e76bfb1952d5f9cd639328bb6b351e93"
+    },
+    "rfc-gap-04-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "96f7b4bf5e98f066f99d91b150543c3833c361f56e6304f6fc5b0eb41def03e1"
     },
     "rfc-gap-04-dodge-brothers-vs-henry-ford-g.md": {
       "sha256": "0be5a37bb948582648e2a69324a2d6851cafb272438703d9c2038f17e3e8b7b2"
     },
+    "rfc-gap-04-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "7e51592b0177c10f30e79cf720223de598542d1087ec57d183a05b82b3a0fb2c"
+    },
+    "rfc-gap-04-ironledger-architecture--ironledger-architecture-open.md": {
+      "sha256": "adb06ffdd95e1cc1ac32d58bc7445f335d864342d3d796d4371a12c4651b0fa5"
+    },
+    "rfc-gap-04-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "c49b0c0c2e59597ecf019a31410e904eb24479ef1e6a03c75ce9dff7bcbf534f"
+    },
+    "rfc-gap-04-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "f0b39ebb7518c6a3a66d097e8f7b15216ca81780f8a11d4cbe9980dc1df826c6"
+    },
+    "rfc-gap-04-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "7e6572a80371b9be21fe6461c240278fb733dd6ce7a493a00afe9cfe75b9e5ea"
+    },
+    "rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
+      "sha256": "c4756e117e2c4890bffb92172c01dcfcac88869324c29005d56a7eec701eefbe"
+    },
+    "rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "5e91a7cb683dc15b2e4ea2be38580bce277ccf13a1cb8122bc5c87368a4410d5"
+    },
     "rfc-gap-04-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "4d3096671b229489f697f8ee2c04ba9c8f29f920ef335eee693c7cf86ed8b516"
+      "sha256": "f45dd6ae0c3aff9c3be6bd3b91286d00d240439521efdf92967b9f182cef3d24"
     },
     "rfc-gap-04-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "e122187072243ac26a6d8978b496e19ac5ce8a60bb33af2958fadc2d5b08d312"
+      "sha256": "515a4d6a3714fb24dc4291f098240999fa59e7d4f4c2af06fead358aa8f91795"
     },
     "rfc-gap-04-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "e5bd427e9c78106b44518b1279bc17ca4d86f4df9c4ab40d20770a929c79aec9"
@@ -12309,8 +13050,14 @@
     "rfc-gap-04.md": {
       "sha256": "958d2c06f4ae0b7a1454cfbe4d9826a74eb28360ca7ca8efc67275996e79cd7d"
     },
+    "rfc-gap-05-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "c0e6919a343c8fda1482a330c434f54ef70dc90c39ca1e65c38e2a98cdebba4f"
+    },
     "rfc-gap-05-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "85799f3c33b4e4ac3e4e6c82c3a7751a428031e11d826821a27c18ddd15f4f3c"
+      "sha256": "73519d935f6ee9ae0c46341e6a2a4ed4d42ad9f2b069f2bf679a98dcab1db1b6"
+    },
+    "rfc-gap-05-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "706a41195a0960214ed47190e6f6ac74a5961e9a92c7de074fd03a4aeade1288"
     },
     "rfc-gap-05-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "2ec186d86bf92d0a1acfdfbad417e37d3889f6c8832a99cf273b17aee22dcc72"
@@ -12319,10 +13066,13 @@
       "sha256": "f63e90745c675c8ee3fff0d1294d9f998263192736994cb8fc22dac38d1caaed"
     },
     "rfc-gap-05-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "a62df830917533c0fa4aed66f8c7f3d63645c221105555b7cbea4fdcacf08368"
+      "sha256": "6e175c2431bfe069581beace08cd8947b57c5e581d54935c1cacf00c209bf278"
     },
     "rfc-gap-05-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "5c5c710e752f104f328c6d52d61e361eb41b90238b9e12820a53813ccef2e674"
+    },
+    "rfc-gap-05-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "8ea6fea5acc35045e0c8aeb5c56aaf1fe0038e7c76382efa284d6245df97fb48"
     },
     "rfc-gap-05-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "b7be4fe28c905b5c2a19d56fc7c9622134ec5201cdddab76307208d469178d86"
@@ -12334,13 +13084,22 @@
       "sha256": "9a062cf8faae3349c77b83b7814450bcb09e8df1d8189f36fd9f9535e59559a9"
     },
     "rfc-gap-05-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "f6878d3fb85e62975a516557e7f66dcdc7e2ceb015a61597614af954df14900f"
+      "sha256": "d2327903809d43d0fbb744ced871b59bdc4d1278a6abb6dbd5ad9e6cc702bae8"
     },
     "rfc-gap-05-cic-kb--cic-kb-adjacent-topics-3-dedi.md": {
       "sha256": "30e9c7293d8498e78b1922aa981487613f05a72782021530e39f1a33f9939dde"
     },
     "rfc-gap-05-cic-kb--cic-kb-adjacent-topics-a-comm.md": {
       "sha256": "10c7cf3de86a702c6be4df692a43b26db2031d8a023a3eb75688b504c9292486"
+    },
+    "rfc-gap-05-cic-kb--cic-kb-dynamic-gap-50faea74-d.md": {
+      "sha256": "1f11a76fa61ff354826fd7f9d183fbc92fba1436aace92b1e27c3cb5571bc6b5"
+    },
+    "rfc-gap-05-cic-kb--cic-kb-dynamic-gap-c9bd97e8-s.md": {
+      "sha256": "ad0018cfa36dba9fff631f3859e0a16054f6a0cceedd1f1a237b309ded78c63a"
+    },
+    "rfc-gap-05-cic-kb--cic-kb-dynamic-gap-db82f187-t.md": {
+      "sha256": "86899bf79df392a7a8ebf0a13344b611aa1c6264c1ba8c21734ed5dc3163aba2"
     },
     "rfc-gap-05-cic-kb--cic-kb-follow-up-2.md": {
       "sha256": "8ed85cfe43b7613b4edd016f7da6a9b2c40a6be59d4f9e21f84f268561a2eacc"
@@ -12363,11 +13122,20 @@
     "rfc-gap-05-cic-kb--cic-kb-under-sourced-2-histor.md": {
       "sha256": "5df2e892cc133aa4e14240ea0ff185837c651eca336f84db75bb5ec2aed8b55c"
     },
+    "rfc-gap-05-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "04198621a769e639e14045deaef076ca28ec112bf51cd0e57c8ebcff3bcaaf35"
+    },
+    "rfc-gap-05-cic-post-war--cic-post-war-dynamic-gap-5195.md": {
+      "sha256": "92e9397dfeae3e4343583861cf4db9c1b9343f1068ac71164adde1c61157501b"
+    },
     "rfc-gap-05-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "f23f9265eb748ac7bfa6356901a0dcb2a3cf93e71400a384fb6f20c7d41db681"
     },
     "rfc-gap-05-cic-reddit--cic-reddit-adjacent-topics-1.md": {
       "sha256": "db5d9215fd59a98fe00831ddfb4cec14c9450b00de5e706aeb4757d12e99540e"
+    },
+    "rfc-gap-05-cic-reddit--cic-reddit-dynamic-gap-a24c33.md": {
+      "sha256": "5a9d54ee2d957f0cfbabc1c4dca7ccccebad7fff577be5c0dc063d772b6c8771"
     },
     "rfc-gap-05-cic-reddit--cic-reddit-follow-up-audit-de.md": {
       "sha256": "765c8fc4fcd04f4077d5f0c86e7b2c708939de22cfcf4c7b092f7b71d686288a"
@@ -12397,22 +13165,52 @@
       "sha256": "a29c61ad7be170492e48310d141e4b6b0e27cc94f38842a0a54c3b8bf3f8a04f"
     },
     "rfc-gap-05-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "fdc1e299067cb6dd92f935eef0f6e9196d0ef62408f14fc544aa41362e0159a4"
+      "sha256": "0ef6c99dad51a38936783a669ef6900e969a6879d95d689704b97d26a8b06b4a"
+    },
+    "rfc-gap-05-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "ce328348711d7b7da8eaa7e4562fd424c33c9d1b7e060bce936995e2807271b5"
     },
     "rfc-gap-05-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "fc13b72b66981c93c8622a6d34be3328b89cac1c55a5e235351f6454e404b14f"
+      "sha256": "5459e29d40dc4d9124151049216b6598eb4eff0fc512d35f4fa40edf882ac5e4"
+    },
+    "rfc-gap-05-cic-willys-overland--cic-willys-overland-adjacent.md": {
+      "sha256": "7bf7d217d23dd6a102255359f116725ab0d84b9ec1b846af08fd197d0a846778"
+    },
+    "rfc-gap-05-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "34b2ca2083bc732ae8b3bdd70821a4692ee5ef9804d50b03d2e579523480a12c"
     },
     "rfc-gap-05-harry-bennett-service-departme.md": {
       "sha256": "35924c8120f1cf8452ab2494f976859e5206290376100c976a180fcd9e2e8b80"
     },
+    "rfc-gap-05-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "97031be9660d3892e2fc1d712973f151b03398f8adc397649ad8335ed7837da4"
+    },
+    "rfc-gap-05-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "d33da2b58f4265e1c43ea9bcf8539994e51942fb4ae055f4886c28567af89056"
+    },
+    "rfc-gap-05-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "a4ce6803f16176f5c096233feabb75f926343d67cfaa3b483d7a8a5084f2861b"
+    },
+    "rfc-gap-05-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "fb99662bd07a28cd2312947505ae5b9e21e33a43d038fef7e2b484f2e3dc1cee"
+    },
+    "rfc-gap-05-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "e703861d20efce5a61d780001020041daeb7f05e4bff58af1e69ceb7d8fc189f"
+    },
+    "rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "49abb3a30d960a019b71e221750ac637fac4f9f6971eb1d7de57ed92049f3af8"
+    },
+    "rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-und.md": {
+      "sha256": "a9fff80bf9b662b2015cf162bb515efd8d26a1ee17620e8e01177d7dfef947da"
+    },
     "rfc-gap-05-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
-      "sha256": "9dfc14f82e141358939c5d8a38fa198374e652d99aa73746cdb5676b7c678406"
+      "sha256": "123bb0f0f7127cd68e5dc0aa7b77de4176d745fe2966f357c781fea4743fb04c"
     },
     "rfc-gap-05-websocket-heartbeat-throttling.md": {
       "sha256": "44b393c206c9c0df62fa517d0e264ba2960ecdada2372dc9bcde52c96e169a4e"
     },
     "rfc-gap-05-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "84af4f57089d42456439fd9745c142ca27e65ef3e507501c699e696a353af9b0"
+      "sha256": "c2f2ed529cea6110a2ff0b698ca7d9da0d95f42b76ed4fc177f778320cc803f3"
     },
     "rfc-gap-05-willow-run-videos--willow-run-videos-follow-up-2.md": {
       "sha256": "f8128bc2ec21d78856c372414d981db856fa0d0862524357eabb459e1c381ee5"
@@ -12438,8 +13236,14 @@
     "rfc-gap-05.md": {
       "sha256": "db61b9fb8072581f3b38eb6af60df832215cc419cc3ca935db254baf249121b0"
     },
+    "rfc-gap-06-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "75e41756f327a65a7368a3d8e6b62dfc867db33dc13cd08de0a12d65cdb8e3dc"
+    },
     "rfc-gap-06-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "e38ccc5e2b98d42b29c85288ef141a3568c2e814fc508efe4e318fefe5095739"
+      "sha256": "d59e4de7551296511dd6a705cb2c0b937da915cfefefb1998ab629799fa235de"
+    },
+    "rfc-gap-06-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "d3e3fe043ca67b5d54b3ec4c579648ef860d6718aa88c5fa787e11d665e143b2"
     },
     "rfc-gap-06-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "c8535abd30ec7c8c2be27f3183622da2bb4c45c17f0fd2539746ef9472ebbc19"
@@ -12448,10 +13252,13 @@
       "sha256": "bafc4b533d1057e8ce8903905b8a6555a533d0feac06d4fd6853c9b01046d4b2"
     },
     "rfc-gap-06-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "9f7f138017b4febea78f5b156f7fba94dc43ee3dafc0261a191599c5294e566f"
+      "sha256": "ae418228f4b40457596a2581d7eb90ceb18d840a2a8ec232424717a578cc8054"
     },
     "rfc-gap-06-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "971b275d517c69b903ad09f07bd644d4ed27aa162fdf166fa938b5eeb7420e28"
+    },
+    "rfc-gap-06-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "3c70cc37376dc5915dd356cf853c458a9c58eed40c3c7f339cb801706c280b4f"
     },
     "rfc-gap-06-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "1796ddca0c4c5bc458e9273c46196252307eb5ba0841ed35ae2695c2cc665b95"
@@ -12463,7 +13270,7 @@
       "sha256": "2a49be748652bdad6dccd3c107a1e83f7706e5520ddddca6be3628da41f0a624"
     },
     "rfc-gap-06-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "9b1d070e5e1857a90dd032fc6a1b7ac00b208e1d73869906e99bc2e410fc2018"
+      "sha256": "a7a38c317c401c304a32cdf3211b0069c8d82d6f4452379eed7ffb555d047248"
     },
     "rfc-gap-06-cic-kb--cic-kb-adjacent-topics-govern.md": {
       "sha256": "ba73dbb750b8050381d917730ea2c48a2bef028edf9ed92e13a9079ac9e53369"
@@ -12473,6 +13280,12 @@
     },
     "rfc-gap-06-cic-kb--cic-kb-adjacent-topics-the-cl.md": {
       "sha256": "f1d4dc01e9b5421c48e655cfdf001bbe6e165500d7901696724e8a63bc08449d"
+    },
+    "rfc-gap-06-cic-kb--cic-kb-dynamic-gap-608636b2-1.md": {
+      "sha256": "919b38bf60340495260988f8dce2980490297734187d6483207f3be81521b291"
+    },
+    "rfc-gap-06-cic-kb--cic-kb-dynamic-gap-db82f187-e.md": {
+      "sha256": "330bfacdc8462c94bee5a128212202d4fc745c9ae451d818cd061e122d02daef"
     },
     "rfc-gap-06-cic-kb--cic-kb-follow-up-2-archival-b.md": {
       "sha256": "db3b9b9ad279825cc34c20b623249f53d0fa3b718b09378f46c485ca8423ad43"
@@ -12488,6 +13301,12 @@
     },
     "rfc-gap-06-cic-kb--cic-kb-follow-up-source-cover.md": {
       "sha256": "3ada5440ff495870909a8bfd333a05b258b96f575cefe0e40899aa00cc4871b9"
+    },
+    "rfc-gap-06-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "dc22e5e736307ce9d0e4561ad471b0a96089145d4e9a2055be86983114090550"
+    },
+    "rfc-gap-06-cic-post-war--cic-post-war-dynamic-gap-308c.md": {
+      "sha256": "31ea7a12d65f38c5685ca76711dbce9e6bc6a1cb8b7de73e03807d8ea14d6cff"
     },
     "rfc-gap-06-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "fa9e16cdce563226681662cff628fda9e0ef314d2743ac40cf8f74f9198dac85"
@@ -12517,10 +13336,40 @@
       "sha256": "72b62478f271f986a9774555012a8eb8c42bc63440c50220c0a734cfd60b6abd"
     },
     "rfc-gap-06-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "1d3e4f0962a27062dc91a40b55d9b035af4b70884f18383ebd9e52ea01251ea2"
+      "sha256": "ef83e881d3495987f88f1f26ff2dbddb99e3038415889d3ed20bfcd7fc567bb0"
+    },
+    "rfc-gap-06-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "edddfead3632ed135565ee9ee35a7449ae9d480e648e0e77541294a872e5246e"
     },
     "rfc-gap-06-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "241b720343a5e5f834ff70bfe3d7dbe57af78122b8b812cb994740815e372e29"
+      "sha256": "320a24690c8c79c420be7b2c604d9f2b352789db8be13f2fb9a56405406e889b"
+    },
+    "rfc-gap-06-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "fe48a5e2fd28b20c686f6498b1dd8e544001b62e919766a519d0e5cb3ccb1500"
+    },
+    "rfc-gap-06-cic-willys-overland--cic-willys-overland-under-sou.md": {
+      "sha256": "0b5eb575d10d3b3b1c00c1ec994c6c7aa9b93e005fcbc785e352607d3c8d6038"
+    },
+    "rfc-gap-06-ironledger-architecture--ironledger-architecture-dyn-s.md": {
+      "sha256": "7202ece81ff894d77e18b45cf2b57ea048658ffb2e50e36b2d8fc95722f7b0a9"
+    },
+    "rfc-gap-06-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "844c07de3643259bbf62700c8b784437bf186bcba3155c8968b713adbd1e02eb"
+    },
+    "rfc-gap-06-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "e6b190569b9fe1e4a574a87789ca89d640d89cd1c3b52d4e1340350803f8dfed"
+    },
+    "rfc-gap-06-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "8de2fb76025bfd1037a72bdb863f81bcbbc713055c654a17ef78268857738883"
+    },
+    "rfc-gap-06-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "da3861e2cdff24f4f4d2cf6ccce78072c074747c8da33d4435bff487f2f986bf"
+    },
+    "rfc-gap-06-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "d604477aae66ea9bd0ed49f4f9581b2012a099570c270fb560cc0755fe0598bd"
+    },
+    "rfc-gap-06-sigil-protocol-federation--sigil-protocol-federation-ope.md": {
+      "sha256": "658468dbbf40ebe934c6aa2230e16cd41447cc3cfa82660cd964d5753cb06649"
     },
     "rfc-gap-06-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "bd8d747c507921e3e988272a260ec7d11da2350e89328126cf473f50f8ff34d7"
@@ -12529,7 +13378,7 @@
       "sha256": "33272cfe5fd484f0d0c48f576e36b0fe7248a19a68b6d5504816e05478543748"
     },
     "rfc-gap-06-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "a8080a2e8865bf51d4e1fbbfe31d0dea553fee84e7f06ba51e3fd336fa0c63fa"
+      "sha256": "364816c3b784e10069cd148da56e1718f304677e00234ec9a6a2ccd5ec2c3a9a"
     },
     "rfc-gap-06-willow-run-videos--willow-run-videos-follow-up-c.md": {
       "sha256": "cb46f34d292ea3be298771672cbaac56cae59a67f8ca8fa8932a086f85b5c1b5"
@@ -12555,11 +13404,17 @@
     "rfc-gap-06.md": {
       "sha256": "fd4d35c51ab480155dbde151bf5d67b44417bff9475c710010b7cb17e0b13065"
     },
+    "rfc-gap-07-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "f974646588a8f093971081de3fcff436d03edf3787aeb61a11d192c64f79dae7"
+    },
     "rfc-gap-07-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "0a7f1260f4050c54765373d1997492a7ca772cd0b028d1b6b71991022be347df"
+      "sha256": "4a7c6fcb2b337cb04438becf4d2bcf920712578e16f802d0a9075913dea325a5"
     },
     "rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "f9915318660572929438e75a58e8e1fd7a9577f0303eba82b013593a2c28f1b6"
+    },
+    "rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-dyna.md": {
+      "sha256": "5d6f94c8590e3ed7a8834b63587bebf7cef8547dd75d114f2d78c4e00d8edbd6"
     },
     "rfc-gap-07-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "d24e10a8bb83b38ea6700f9bc5d7049fc07d40598060a4758932a2c1e8d70dbb"
@@ -12568,10 +13423,13 @@
       "sha256": "17cf5d3110a070880f9c76f65cce5ac72626b0a64670882303d498cd70ab37e2"
     },
     "rfc-gap-07-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "71fd747155e456107ebc22c9ea6683ceccfa573e21ace342035d522e8b5bc99a"
+      "sha256": "5ed2d5db4e779a055209d6dc3b526b00ecd81fd929dc9e59f549b794b02e7a90"
     },
     "rfc-gap-07-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "e7d1c608749d2f9eb6dd884f875fc4f8838a50a6459fcd365d4e43b66d001eb1"
+    },
+    "rfc-gap-07-cic-daily-research--cic-daily-research-dynamic-ga.md": {
+      "sha256": "b0c1865140e032504666ac1c7c9129a59685f627da91ad980a8e99461d0edc57"
     },
     "rfc-gap-07-cic-daily-research--cic-daily-research-follow-up.md": {
       "sha256": "a65710ef57e6af7d086eb019222348e36104a0a593b0d07293fd7a021ef04416"
@@ -12583,7 +13441,7 @@
       "sha256": "53e963d7216a1696953093371b351791043fc588cef44a71c8858838161c8607"
     },
     "rfc-gap-07-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "0d4c5ac94e210455e96a415c854dceba0f0bbe89da81fef2c82e8030ab7a4689"
+      "sha256": "2b0bebf1b6240def0a8fb9469ac4ccf16094273c4222dee8208d8fb958d3138f"
     },
     "rfc-gap-07-cic-kb--cic-kb-adjacent-topics-1-exte.md": {
       "sha256": "23fda969ac30b2d53c059db8753fdd924f44da985c7ae493c660a2fca505b9ce"
@@ -12597,6 +13455,9 @@
     "rfc-gap-07-cic-kb--cic-kb-adjacent-topics-geneal.md": {
       "sha256": "e22e4dd00124dbd403668e5fab8465efbe19572d71a67127ae4affe9ae82fd30"
     },
+    "rfc-gap-07-cic-kb--cic-kb-dynamic-gap-c94eab82-t.md": {
+      "sha256": "e6dc7b79177b50befe459d7af4b02e545148c1552380aadbeedd73b083e66280"
+    },
     "rfc-gap-07-cic-kb--cic-kb-follow-up-fcsc-cuban-c.md": {
       "sha256": "2a8c98929e751a21fb304b1e2506ad312bb21a76dde9b1636cc34abd62ed0fd2"
     },
@@ -12605,6 +13466,12 @@
     },
     "rfc-gap-07-cic-kb--cic-kb-under-sourced-1.md": {
       "sha256": "d51fecc50ce31c343e57c7a94798329cd14f45de4bb4cc9bc18850d67b8915e1"
+    },
+    "rfc-gap-07-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "f563e262b944ed1dc361e141c5784533fe23ced7d0138d7fdfe34029078e2b15"
+    },
+    "rfc-gap-07-cic-post-war--cic-post-war-dynamic-gap-308c.md": {
+      "sha256": "1f559024f0711bae1ece75f9d0bc9b47b69104376583d24fb5538a21f12db2da"
     },
     "rfc-gap-07-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "9f024683da0e63f58d456d061d765f5abc2b76952eca939d5050a9a0321926bf"
@@ -12640,13 +13507,37 @@
       "sha256": "e8f2f29930b88d7c4451dab0cb04f46201409cfab8ca8b4ef82b182003f99ae5"
     },
     "rfc-gap-07-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
-      "sha256": "88279f990cca99f8f1ea8414b00404e5b6c4f0398d5294889fdc4759e083d2fd"
+      "sha256": "5d7983535eb005753c355df4bc58b453fe16ec809ab881f55934c31c50b39209"
+    },
+    "rfc-gap-07-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "ff6ba707cd24e662f81cf8b294f3be23dac5f8bbf904f738a1b360643ed44e3c"
     },
     "rfc-gap-07-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "ff910b4396e3723b973ec36add0bfb23edfdcf81bf421dd6e02d072b94d88139"
+      "sha256": "a984f61c2f30225770c82158065c2fc26c722dba11a7d4159415ce4bc1a898c2"
+    },
+    "rfc-gap-07-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "23431d6f6cc40f7e6c03bce5b526791f100d87f96f1ac88edf1381cec91339d5"
+    },
+    "rfc-gap-07-cic-willys-overland--cic-willys-overland-under-sou.md": {
+      "sha256": "1d38387b87eff55eeb081c7170e1c276c06a829b380b0190ea2ced46f8380478"
     },
     "rfc-gap-07-ford-5-day-wage-increase-impac.md": {
       "sha256": "b92a38b7f9e0449076f174c379cc29d59aab12807213613d6af386cc04f2e7d3"
+    },
+    "rfc-gap-07-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "d956c89dfd5a735ae78021acc79f4f0f5548677b02e6a3dfd53d20a77da84116"
+    },
+    "rfc-gap-07-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "f5c483af6103d8333b9e0292446de4ce8b0e241999ff81b13da564442f8ad79e"
+    },
+    "rfc-gap-07-personal-os--personal-os-household-utiliti.md": {
+      "sha256": "914b50643341ea91b4f6468187009f6dd35a0557d50013ed256a1fbcdf1122a5"
+    },
+    "rfc-gap-07-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "74ffbd71e0e1df4b0c33ec9dc8e791e04d7f359848b61b947c40f99b5a132ea1"
+    },
+    "rfc-gap-07-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
+      "sha256": "878a7705b30969f683a6de4a30aed6708a12ee7cf6daf4f075124fb08e2de8ee"
     },
     "rfc-gap-07-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "f33e9181a27def50a267da0ccef385618ea65c446d7e859fb5761fc0c9fd88f9"
@@ -12655,7 +13546,7 @@
       "sha256": "c55c5275acd7d00f259b439a25d6035c3a7d1b0fc98c6c607ffb84e693ce369d"
     },
     "rfc-gap-07-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "ca3492ae06b422bcf2704aa91022e83fd8003ef10c9fa69ed351e17832f88268"
+      "sha256": "50320b5cd39050393432185fab2a0643b7e20014191a28a0845db0d403df293a"
     },
     "rfc-gap-07-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "9c6e4293aa5cd67985c7256ef4b1d342216b31f9640a1b01799b8af379ecfddc"
@@ -12681,8 +13572,11 @@
     "rfc-gap-07.md": {
       "sha256": "3d6412116c93f03ee46488d52bdaeb8f280cac1246049709f3bc33d23590eecd"
     },
+    "rfc-gap-08-agent-harnesses-local-execution--agent-harnesses-local-executi.md": {
+      "sha256": "055b1b7d9fbeac2664cd03a65ee7c4be213f2f1b0282f2a22b4cdd07ee821811"
+    },
     "rfc-gap-08-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "c5c12422aa2a69ddc4e2b54061564fb63dcba65df991cf6a8dc0a1f2fe87f524"
+      "sha256": "cf037c3e04557cdef6be674c81998e70b6cef7d5c0ba2858643b9f9b70e1d0b8"
     },
     "rfc-gap-08-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "8bc818744ce53955a7196d2df7b4acbfbb842815f0c23781363fe13e38099ef6"
@@ -12694,7 +13588,7 @@
       "sha256": "db26b14827150aee2df00fd5ff48ef809bf5380f6ecc0d2b44d64bac58e3bb43"
     },
     "rfc-gap-08-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "0f2a0e87182155790124e79c1d9df124562857f0d5f94a6faeba52ca75ff6a13"
+      "sha256": "d8e1ab6ac85ea762ca810f3106c2c423333c45f5db8f9ecb7404b7813668e0dd"
     },
     "rfc-gap-08-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "ca190fdf75ca85d464f9637e932eb16aff7a650ca70734cc01f0b67bb9efdefe"
@@ -12709,7 +13603,7 @@
       "sha256": "e2bf065b7adad23ad38daee0cf7783c3446ccdddfc4e92f402083c8f0038f911"
     },
     "rfc-gap-08-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "850becdb3ae1b0d7e82774ff7e908fb66e96394bf390bd656140c75a3cf7ec63"
+      "sha256": "dc0032fa9eb913e99c940dc3a119a86830f0a56a3a55b8eaf58e3da4b07de16c"
     },
     "rfc-gap-08-cic-kb--cic-kb-adjacent-topics-ancest.md": {
       "sha256": "b4dec1e0910916a73006f3cf9ca98c8cfe64f0d0295eaa619439adc13169cc24"
@@ -12734,6 +13628,12 @@
     },
     "rfc-gap-08-cic-kb--cic-kb-under-sourced-rejectio.md": {
       "sha256": "63dafac8770b0dd29c5d1833acfc0304eaf23afb5837446520fe105b40ecb056"
+    },
+    "rfc-gap-08-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "630ff84987545135e8f2444813308c75e68dcc1ae9229e44bec20cd21353e377"
+    },
+    "rfc-gap-08-cic-post-war--cic-post-war-dynamic-gap-5d76.md": {
+      "sha256": "ce4dfa6d5ccd5cafa8344b2a12616e9c2200b6cdc9f962bf26ab0238929dddfa"
     },
     "rfc-gap-08-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "92ca467c715016ca67c6feb5896bb21e5ffd3cec79ba39f01896ea88fa8385e3"
@@ -12765,8 +13665,26 @@
     "rfc-gap-08-cic-research-deltas-living-matrix--cic-research-deltas-living-ma.md": {
       "sha256": "1a1e45c3736ffd838ec920ceb83737e1fc1ea412f1aa381cc6b7be5853b5068c"
     },
+    "rfc-gap-08-cic-rouge-model-t-moving-assembly-line--cic-rouge-model-t-moving-asse.md": {
+      "sha256": "003387910c10f58b22445356c3c8e7df2f7b653d2a909a76afa830beb0ec83ed"
+    },
     "rfc-gap-08-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
-      "sha256": "53ca2a02200cf6886c9c668308ca95b773c2f5eb57f706999d130eb323d50edf"
+      "sha256": "bbbc57eb56a5e98322b232cc87bd7c70779a04ce6cd9aa408bcae5120f494a5f"
+    },
+    "rfc-gap-08-cic-willys-overland--cic-willys-overland-dynamic-g.md": {
+      "sha256": "31fce0fdd6c4bd9d6a2e43223c045e268777db0a9cf4e1e9254a9e0c9db29754"
+    },
+    "rfc-gap-08-cic-willys-overland--cic-willys-overland-open-cont.md": {
+      "sha256": "0aac6fe2762654323f77edf987f9507d14935798541a5deb7727820001e5c48d"
+    },
+    "rfc-gap-08-ironledger-architecture--ironledger-architecture-dynam.md": {
+      "sha256": "f5207cfaa9832da5ab213fef4ee6b59558d00a8fc42b67d19f13b5a3b981b239"
+    },
+    "rfc-gap-08-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "bb561440b95935c636e8f6b963e95be7d2fb27451a86e79be921639388f1006f"
+    },
+    "rfc-gap-08-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "555c57b21d144aea441742ed3f25c4127a9cd3a9d61c0119d3c00c19600205cf"
     },
     "rfc-gap-08-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "04a7ba1e59b46e2ce664d047a99464ba86bbd9b4ce1dd9ef839d343e735e83d1"
@@ -12775,7 +13693,7 @@
       "sha256": "39bd42461f351e1c286a856f41b3d749ec5ade6710a486515b0a45315b0f15d1"
     },
     "rfc-gap-08-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "31be622068bf5e59f26e6f1e9a7b672e3bece5c755983fef1d2c2f2657eb041e"
+      "sha256": "ff1ad4750352d38221bcd6c032e0f824aca9b7103972910931e1bdc42f00cf67"
     },
     "rfc-gap-08-willow-run-videos--willow-run-videos-follow-up-3.md": {
       "sha256": "e0491349b24526abe2456e7cb48987f994a854dedbf6be5dcd07d38d66f9f339"
@@ -12799,7 +13717,7 @@
       "sha256": "23715a7f3aa8408af3c1486ad8fe95c6458018b8c5cc4254a355ceeca20b4ae2"
     },
     "rfc-gap-09-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "65bbffef779b09dc5d6cbc2854c8b29b47bba2b8245f4a6cc6149c8826b15153"
+      "sha256": "9f5359275fc17b86940a48552c9e552ebf5e3ecef1d9f5b8b09d34e0929937d0"
     },
     "rfc-gap-09-castironcharlie-facebook--castironcharlie-facebook-adja.md": {
       "sha256": "40bf752c23406b81782102c956bd6824a580c3146739e7a65a24871825ef3a83"
@@ -12808,7 +13726,7 @@
       "sha256": "81ef45547f5224010d2083b52120191fb89b42a5fca21aa6edd1e8519d44bd7d"
     },
     "rfc-gap-09-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "a41df899e2f47cae8f8f9a1c2fac0a722bd3bf5533d99ca50492ab30081f353f"
+      "sha256": "c5537987b9ce77afbad37fd7bef5611add2074beb17cacdd01861b362748a45e"
     },
     "rfc-gap-09-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "01a70b59759c64bf89910bade10d101e875f68cdc7d04c68ebc219a6d3216609"
@@ -12823,7 +13741,7 @@
       "sha256": "7fda2760a5416d8da3917b5ff1c30a9d0feb9a5a089d95160953b93a30ad8017"
     },
     "rfc-gap-09-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "651181c6e5051656100c155a3e517dcd6ba3486319e0e0bbce90623211c72abf"
+      "sha256": "da8acf08f25c4912ff7bb61baf8c1b66f24b2bc8b8af465f82b7f3e4f8084c45"
     },
     "rfc-gap-09-cic-kb--cic-kb-adjacent-topics-2.md": {
       "sha256": "70d817340862a1c5d78a9f0d12c5fc9051c5ac877be87daa4c2b482487404e6b"
@@ -12845,6 +13763,9 @@
     },
     "rfc-gap-09-cic-kb--cic-kb-under-sourced-what-the.md": {
       "sha256": "6139eb6236fe4b25e085fbbba356f2e9e1d0372fb55e7790df43271e8dd93095"
+    },
+    "rfc-gap-09-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "08a2e8df3f36766ef0181208aacdd2def2cd62bc4b9f96d03ba77385d8200559"
     },
     "rfc-gap-09-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "76e0073375f11dd850191ff69b51fac51dd50d9a43ec6fe5cf1989a1dfc00f43"
@@ -12879,6 +13800,15 @@
     "rfc-gap-09-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "429079ed808b27d0c9976c42f8ce63074c14b2a5455809b4d40bea6f26ee6018"
     },
+    "rfc-gap-09-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "0c955d487341a344a24c21bc5485cb9037fcf630844a37aec82f89c950d247f4"
+    },
+    "rfc-gap-09-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "85c0c2a60bd34af5a51280684ba42cb550f03e7d573194b970d2fa11ce5d05db"
+    },
+    "rfc-gap-09-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "f2c16d713b9661d619ba7149fd34d076771e48688ae4f8779622d5c581141373"
+    },
     "rfc-gap-09-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "b02fb4a1d538d5e28f08993153f7743599b1b4b6dd712bfe442eb74abca67cd9"
     },
@@ -12907,7 +13837,7 @@
       "sha256": "d65f170118b1fdebca441218a6dbbe95817fcd52f6a430626b179fc1c3f9df13"
     },
     "rfc-gap-10-cast-iron-charlie-research-logs--cast-iron-charlie-research-lo.md": {
-      "sha256": "3ce2e3e54ebe4821516142d020fd3dc611e444c2cb16e973d8f778a8360d2f4f"
+      "sha256": "e067a06bd500c44188b059f3229059346649489f692d78e3e6420c7c7eb722b0"
     },
     "rfc-gap-10-castironcharlie-facebook--castironcharlie-facebook-foll.md": {
       "sha256": "daec4818e1be823eee4fbac36f22c5abb365796bef1b66a59a6b3c7b142c411d"
@@ -12916,7 +13846,7 @@
       "sha256": "4954b93ae7898d1ed5925ca1107e67f89da90bee730a5d1ea6e40a9ed9a43d87"
     },
     "rfc-gap-10-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "f7ffffc433416022ea350a45ca995d72f9bc30243b6a80feac0c12c826effaf2"
+      "sha256": "f4398cd349d323e90876e9187af97639d7a03feff0f7dc8ebd10b2749b4b4ba7"
     },
     "rfc-gap-10-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "8c2548820f687998b210a732e61f3f09c51dcc4a5a7bdefbdebb3fbd9f3018fe"
@@ -12931,7 +13861,7 @@
       "sha256": "be537fb12ae63121cbdb024be93e197c3914db801cb5cc71b465b6e8c3dd5396"
     },
     "rfc-gap-10-cic-ford-executive-dynamics-politics--cic-ford-executive-dynamics-p.md": {
-      "sha256": "632ea3205c7c6dc982238c4f6f57e58a889898f4490d8e62b42e1806aca35458"
+      "sha256": "913895936d8485c4adf366d91683c9bb946e881356e7ebbc6e58597342e4e6b7"
     },
     "rfc-gap-10-cic-kb--cic-kb-follow-up-village-indu.md": {
       "sha256": "454ec18f54575e219f6326638eeb281d3dd2fa96ee66cc513844b394cb148232"
@@ -12950,6 +13880,9 @@
     },
     "rfc-gap-10-cic-kb--cic-kb-under-sourced-sigil-fe.md": {
       "sha256": "a67da0c65f6cb37366293582723b72384dfa11af4281e707153255806fb944fd"
+    },
+    "rfc-gap-10-cic-miami-estate-florida-retirement--cic-miami-estate-florida-reti.md": {
+      "sha256": "1390680ffb5a7f909280b99c9c0546ae7db6d066eae56f42ccca1f55921575af"
     },
     "rfc-gap-10-cic-post-war-willys-overland--cic-post-war-willys-overland.md": {
       "sha256": "4013488f9f4ffb499c373770f69301b090cb2624b255fd5c39f9782416b32f35"
@@ -12986,6 +13919,15 @@
     },
     "rfc-gap-10-cic-willow-run-aviation-engineering--cic-willow-run-aviation-engin.md": {
       "sha256": "38b147078abbe866e2b37ec6393717b2168de34a2a81c3cf01ac37d4568dbecd"
+    },
+    "rfc-gap-10-cic-willys-overland--cic-willys-overland-dyn-src-e.md": {
+      "sha256": "e48d496f0bdb22e9172d8d2e064a9a0c961ff1ccd5d27f45b7e817f181a0cd83"
+    },
+    "rfc-gap-10-open-dev-issues--open-dev-issues-ci-cd-triage.md": {
+      "sha256": "7eb27eb9f9c52b7badf6ff1e5170cad2257eed4776a4f47067743dab1551da47"
+    },
+    "rfc-gap-10-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
+      "sha256": "992c210ca4d8709e24c0910ce1e7e0ef5257aa2eada52c4b0ea3ba3707a575ca"
     },
     "rfc-gap-10-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "3dc809f366d9fe2cf3a8ab32ea048e6b31976bb5e558e2fba72f8c8ec2c96a35"
@@ -13165,7 +14107,7 @@
       "sha256": "3b6ed58fecd10572372d93ba94cba8e6d02c748379a578cb49d6cfb0b6934303"
     },
     "rfc-gap-11-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "5cccc873faea9853b8469ca69ac84148fd1d1f4e630190233e6f153f7f9d90d7"
+      "sha256": "12f3de4fc0f9dd15131d122a86a70b40ac053ab3c348b6df5f716cefb78a6cce"
     },
     "rfc-gap-11-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "efd96a8fa48fc24bb727e289c62038261011f210b3036b4d7bbf55424c56dfc3"
@@ -13420,7 +14362,7 @@
       "sha256": "259ceed0953a2c3d52d40e4fbee2cba91e4f3befa48c0885b7c540faa2df977a"
     },
     "rfc-gap-12-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
-      "sha256": "f30c8dc64bd15a7440fe880a03813a56a3c88ff8b3444cd74b0287d08fbf509b"
+      "sha256": "4e264eb9c3fbb9046b54ccbe09e6489fb2389f3370cb3fb5c65bf0fd8b630698"
     },
     "rfc-gap-12-cic-daily-research--cic-daily-research-adjacent-t.md": {
       "sha256": "17d81b6fe7b38e2128fbc163f8a99d1d6d797f446659337614dc9e2e3c4daa8b"
@@ -13877,6 +14819,9 @@
     },
     "rfc-gap-141-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "68122a2e29427aa282735ff57eb9646f681d72fa8c131f4ead0785b829387cd0"
+    },
+    "rfc-gap-141.md": {
+      "sha256": "d41854cb52bc2397a06903df1af14e59ae81b82973e6dbaa4551ace44dc45fb2"
     },
     "rfc-gap-142-cic-cuban-seizures-retired-assets--cic-cuban-seizures-retired-as.md": {
       "sha256": "55ed3d05894061ead6f369701de5b10d8c35df80f59e3a5c5e1cc86fad18ab4d"
