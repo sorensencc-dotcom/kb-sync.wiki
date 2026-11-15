@@ -204,7 +204,7 @@
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-ai-telemetry.ps1--fdf2f780.md]] — Metadata inventory for modules/review-capacity/scripts/extract-ai-telemetry.ps1 in kb-sync (508 lines).
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-github-prs.ps1--16d26cbf.md]] — Metadata inventory for modules/review-capacity/scripts/extract-github-prs.ps1 in kb-sync (146 lines).
 - [[entities/kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md]] — Metadata inventory for modules/review-capacity/tests/test-ai-telemetry.ps1 in kb-sync (648 lines).
-- [[entities/kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md]] — Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-sync (116 lines).
+- [[entities/kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md]] — Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-sync (115 lines).
 - [[entities/kb-sync--modules-telemetry-spur-content-telemetry.mjs--201e08b0.md]] — Metadata inventory for modules/telemetry/spur-content-telemetry.mjs in kb-sync (426 lines). Exports: SPUR_SCHEMA_VERSION, SUPPORTED_EVENT_T…
 - [[entities/kb-sync--modules-telemetry-spur-content-telemetry.test.mjs--7dd87ab6.md]] — Metadata inventory for modules/telemetry/spur-content-telemetry.test.mjs in kb-sync (220 lines).
 - [[entities/kb-sync--modules-trm-ast-grounding.mjs--f23d898e.md]] — Metadata inventory for modules/trm/ast-grounding.mjs in kb-sync (205 lines). Exports: extractCodeSymbols, isSafeGraftSymbol, fetchSymbolAst…
@@ -220,7 +220,7 @@
 - [[entities/kb-sync--modules-wiki-_ds-cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e-_ds_bundle.js--1bd1f4ce.md]] — Metadata inventory for modules/wiki/_ds/cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e/_ds_bundle.js in kb-sync (2518…
 - [[entities/kb-sync--modules-wiki-_ds-cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e-_ds_manifest.j--990900e3.md]] — Metadata inventory for modules/wiki/_ds/cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e/_ds_manifest.json in kb-sync (…
 - [[entities/kb-sync--modules-wiki-autoheal-sweeper-v2.mjs--e4b07306.md]] — Metadata inventory for modules/wiki/autoheal-sweeper-v2.mjs in kb-sync (430 lines). Exports: DETERMINISTIC_RULES, SEMANTIC_RULES, validateT…
-- [[entities/kb-sync--modules-wiki-autoheal-sweeper.mjs--ea5d43e5.md]] — Metadata inventory for modules/wiki/autoheal-sweeper.mjs in kb-sync (429 lines). Exports: DETERMINISTIC_RULES, SEMANTIC_RULES, validateTime…
+- [[entities/kb-sync--modules-wiki-autoheal-sweeper.mjs--ea5d43e5.md]] — Metadata inventory for modules/wiki/autoheal-sweeper.mjs in kb-sync (456 lines). Exports: DETERMINISTIC_RULES, SEMANTIC_RULES, validateTime…
 - [[entities/kb-sync--modules-wiki-cleanup-staging-archives.mjs--a975b4ea.md]] — Metadata inventory for modules/wiki/cleanup-staging-archives.mjs in kb-sync (174 lines).
 - [[entities/kb-sync--modules-wiki-config-loader.mjs--8cbbaaa8.md]] — Metadata inventory for modules/wiki/config-loader.mjs in kb-sync (28 lines). Exports: resolveVaultPaths.
 - [[entities/kb-sync--modules-wiki-credential-redaction.mjs--69e834e6.md]] — Metadata inventory for modules/wiki/credential-redaction.mjs in kb-sync (45 lines). Exports: redactRemoteUrl, redactCredentialsInText.
@@ -236,19 +236,19 @@
 - [[entities/kb-sync--modules-wiki-generated-ownership.mjs--660354f4.md]] — Metadata inventory for modules/wiki/generated-ownership.mjs in kb-sync (161 lines). Exports: OWNERSHIP_MANIFEST_VERSION, PUBLISH_MANIFEST_N…
 - [[entities/kb-sync--modules-wiki-ingest-wiki.sh--41eee419.md]] — Metadata inventory for modules/wiki/ingest-wiki.sh in kb-sync (115 lines).
 - [[entities/kb-sync--modules-wiki-link-sanitizer.ts--0bf99ca1.md]] — Metadata inventory for modules/wiki/link-sanitizer.ts in kb-sync (162 lines). Exports: LinkValidationFinding, LinkSanitizerResult, sanitize…
-- [[entities/kb-sync--modules-wiki-lint-rules.md--b803f889.md]] — Metadata inventory for modules/wiki/lint-rules.md in kb-sync (141 lines).
+- [[entities/kb-sync--modules-wiki-lint-rules.md--b803f889.md]] — Metadata inventory for modules/wiki/lint-rules.md in kb-sync (140 lines).
 - [[entities/kb-sync--modules-wiki-materialize-approved-result.mjs--ca70ac23.md]] — Metadata inventory for modules/wiki/materialize-approved-result.mjs in kb-sync (18 lines). Exports: materializeApprovedResult.
 - [[entities/kb-sync--modules-wiki-normalized-diff-guard.mjs--6372c63b.md]] — Metadata inventory for modules/wiki/normalized-diff-guard.mjs in kb-sync (155 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, parseD…
-- [[entities/kb-sync--modules-wiki-operator-workflow.md--9b2e9bb5.md]] — Metadata inventory for modules/wiki/operator-workflow.md in kb-sync (701 lines).
+- [[entities/kb-sync--modules-wiki-operator-workflow.md--9b2e9bb5.md]] — Metadata inventory for modules/wiki/operator-workflow.md in kb-sync (700 lines).
 - [[entities/kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md]] — Metadata inventory for modules/wiki/pipeline-runner.ts in kb-sync (509 lines). Exports: STAGES, StageName, StageRecord, PipelineOverall, Pi…
 - [[entities/kb-sync--modules-wiki-repair-provider.mjs--2950c184.md]] — Metadata inventory for modules/wiki/repair-provider.mjs in kb-sync (133 lines). Exports: RepairProvider, OllamaRepairProvider, applyFrontma…
 - [[entities/kb-sync--modules-wiki-run-sibling-check.mjs--49273a72.md]] — Metadata inventory for modules/wiki/run-sibling-check.mjs in kb-sync (177 lines).
 - [[entities/kb-sync--modules-wiki-schedule-task-wrapper-Autoheal.ps1--01dcf9dd.md]] — Metadata inventory for modules/wiki/schedule-task-wrapper-Autoheal.ps1 in kb-sync (161 lines).
-- [[entities/kb-sync--modules-wiki-schema.md--dde78ba7.md]] — Metadata inventory for modules/wiki/schema.md in kb-sync (225 lines).
+- [[entities/kb-sync--modules-wiki-schema.md--dde78ba7.md]] — Metadata inventory for modules/wiki/schema.md in kb-sync (224 lines).
 - [[entities/kb-sync--modules-wiki-sibling-checker.mjs--8038bab6.md]] — Metadata inventory for modules/wiki/sibling-checker.mjs in kb-sync (435 lines). Exports: loadObsidianConfig, mapSourceToWikiSibling, extrac…
 - [[entities/kb-sync--modules-wiki-support.js--ba100eb2.md]] — Metadata inventory for modules/wiki/support.js in kb-sync (1912 lines).
-- [[entities/kb-sync--modules-wiki-templates-concept.md--aeef3547.md]] — Metadata inventory for modules/wiki/templates/concept.md in kb-sync (141 lines).
-- [[entities/kb-sync--modules-wiki-templates-entity.md--7715d695.md]] — Metadata inventory for modules/wiki/templates/entity.md in kb-sync (92 lines).
+- [[entities/kb-sync--modules-wiki-templates-concept.md--aeef3547.md]] — Metadata inventory for modules/wiki/templates/concept.md in kb-sync (140 lines).
+- [[entities/kb-sync--modules-wiki-templates-entity.md--7715d695.md]] — Metadata inventory for modules/wiki/templates/entity.md in kb-sync (91 lines).
 - [[entities/kb-sync--modules-wiki-templates-index.md--c096c948.md]] — Metadata inventory for modules/wiki/templates/index.md in kb-sync (113 lines).
 - [[entities/kb-sync--modules-wiki-templates-lesson.md--4f382a84.md]] — Metadata inventory for modules/wiki/templates/lesson.md in kb-sync (24 lines).
 - [[entities/kb-sync--modules-wiki-toolforge-kbsync-contract.json--d674c42b.md]] — Metadata inventory for modules/wiki/toolforge-kbsync-contract.json in kb-sync (124 lines).
@@ -256,9 +256,9 @@
 - [[entities/kb-sync--modules-wiki-trm_history-2026-09-18.json--6dae1c33.md]] — Metadata inventory for modules/wiki/trm_history/2026-09-18.json in kb-sync (980 lines).
 - [[entities/kb-sync--modules-wiki-trm_history-2026-09-19.json--6deabad7.md]] — Metadata inventory for modules/wiki/trm_history/2026-09-19.json in kb-sync (2057 lines).
 - [[entities/kb-sync--modules-wiki-trm_history-2026-09-20.json--f281032b.md]] — Metadata inventory for modules/wiki/trm_history/2026-09-20.json in kb-sync (2057 lines).
-- [[entities/kb-sync--modules-wiki-update-rules.md--af6df14a.md]] — Metadata inventory for modules/wiki/update-rules.md in kb-sync (227 lines).
+- [[entities/kb-sync--modules-wiki-update-rules.md--af6df14a.md]] — Metadata inventory for modules/wiki/update-rules.md in kb-sync (226 lines).
 - [[entities/kb-sync--modules-wiki-validate-contract.mjs--17323309.md]] — Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (478 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, resolveCan…
-- [[entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md]] — Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-sync (972 lines).
+- [[entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md]] — Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-sync (974 lines).
 - [[entities/kb-sync--modules-wiki-validate-trm-semantics.mjs--c1922eae.md]] — Metadata inventory for modules/wiki/validate-trm-semantics.mjs in kb-sync (206 lines). Exports: normalizePath, computeStreamHash, validateT…
 - [[entities/kb-sync--modules-wiki-verify-frontmatter.mjs--1d86e897.md]] — Metadata inventory for modules/wiki/verify-frontmatter.mjs in kb-sync (388 lines).
 - [[entities/kb-sync--modules-wiki-viking-vfs-mount-v4.mjs--f42a6450.md]] — Metadata inventory for modules/wiki/viking-vfs-mount-v4.mjs in kb-sync (258 lines). Exports: VikingVFSMount, provisionSampleFixtures.

@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-operator-workflow.md--9b2e9bb5
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: a312a31b90330edd2f730bec936699d0adaf74fc33507c3ef63b4538bbe855e6
-sha256: 2274e33549c6743df47c39fed6c96473a9245012570616113ef8db467c225d0b
-lastCommit: 2026-08-06T09:29:21-04:00
-summary: Metadata inventory for modules/wiki/operator-workflow.md in kb-sync (701 lines).
+inputHash: 8eae085020a149b003e2140fa172bd7b7289cc6817475288631a7ce66133048a
+sha256: 80510582f57bf3de128df9b3361c91ed17155d4690c7508777b0c19794bc5648
+lastCommit: 2026-11-15T00:22:12-05:00
+summary: Metadata inventory for modules/wiki/operator-workflow.md in kb-sync (700 lines).
 ---
 
 # operator-workflow.md
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/operator-workflow.md in kb-sync (70
 Metadata inventory for `modules/wiki/operator-workflow.md` in **kb-sync**.
 
 - **File Path:** `modules/wiki/operator-workflow.md`
-- **Lines of Code:** 701
-- **Last Modified:** `2026-08-06T09:29:21-04:00`
-- **SHA-256:** `2274e33549c6743df47c39fed6c96473a9245012570616113ef8db467c225d0b`
+- **Lines of Code:** 700
+- **Last Modified:** `2026-11-15T00:22:12-05:00`
+- **SHA-256:** `80510582f57bf3de128df9b3361c91ed17155d4690c7508777b0c19794bc5648`
 
 ## Source Citations
 - Source: `modules/wiki/operator-workflow.md`

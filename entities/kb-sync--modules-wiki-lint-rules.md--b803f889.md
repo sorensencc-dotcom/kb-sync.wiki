@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-lint-rules.md--b803f889
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: a53a12044a918f0963f47fd36f037a19e520932651dd5fbbd7ed40820dd1515f
-sha256: 4691ee0b8cf891e03d1e0f952469c48fb52324d519c7de7fd8fdda40d7f359cf
-lastCommit: 2026-07-11T07:40:52-04:00
-summary: Metadata inventory for modules/wiki/lint-rules.md in kb-sync (141 lines).
+inputHash: 56e58347410ee0e44d323c42fef7dee052df4f240e24eb9d823e2abf2c728a4c
+sha256: 16151f95ce8facadd3028ebae1b04c833ca12b30ff9690d5047fe762b102a8e5
+lastCommit: 2026-11-15T00:22:12-05:00
+summary: Metadata inventory for modules/wiki/lint-rules.md in kb-sync (140 lines).
 ---
 
 # lint-rules.md
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/lint-rules.md in kb-sync (141 lines
 Metadata inventory for `modules/wiki/lint-rules.md` in **kb-sync**.
 
 - **File Path:** `modules/wiki/lint-rules.md`
-- **Lines of Code:** 141
-- **Last Modified:** `2026-07-11T07:40:52-04:00`
-- **SHA-256:** `4691ee0b8cf891e03d1e0f952469c48fb52324d519c7de7fd8fdda40d7f359cf`
+- **Lines of Code:** 140
+- **Last Modified:** `2026-11-15T00:22:12-05:00`
+- **SHA-256:** `16151f95ce8facadd3028ebae1b04c833ca12b30ff9690d5047fe762b102a8e5`
 
 ## Source Citations
 - Source: `modules/wiki/lint-rules.md`

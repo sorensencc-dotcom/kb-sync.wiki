@@ -8,10 +8,10 @@ entityId: kb-sync--modules-review-capacity-weekly-metrics.md--7105422b
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: ec1b4fa396183d674b94f5cc5c238978cb6ba436e458d85d1fb7343fcf2544ef
-sha256: cb34efb255132c6d2af549cd20a6fff9466bd70c1a11e95e18ddb6edf2d641dc
-lastCommit: 2026-08-08T23:55:00-04:00
-summary: Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-sync (116 lines).
+inputHash: 667349cb585e185c92106fa72c0d76254ac6b9d19725d3f8fd5107f41c0cdccd
+sha256: 26814fc52e25563535b82bbf87141d56d93cb892e88acf3f7a9c37814a8dc6bf
+lastCommit: 2026-11-15T00:22:12-05:00
+summary: Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-sync (115 lines).
 ---
 
 # weekly-metrics.md
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-
 Metadata inventory for `modules/review-capacity/weekly-metrics.md` in **kb-sync**.
 
 - **File Path:** `modules/review-capacity/weekly-metrics.md`
-- **Lines of Code:** 116
-- **Last Modified:** `2026-08-08T23:55:00-04:00`
-- **SHA-256:** `cb34efb255132c6d2af549cd20a6fff9466bd70c1a11e95e18ddb6edf2d641dc`
+- **Lines of Code:** 115
+- **Last Modified:** `2026-11-15T00:22:12-05:00`
+- **SHA-256:** `26814fc52e25563535b82bbf87141d56d93cb892e88acf3f7a9c37814a8dc6bf`
 
 ## Source Citations
 - Source: `modules/review-capacity/weekly-metrics.md`

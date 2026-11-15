@@ -1,6 +1,5 @@
 # RFC: GAP-28
 
-
 ## Candidate Evidence: Remote Agent Finding (2026-10-20T02:59:04.116Z)
 
 - **Agent Origin**: `grok`

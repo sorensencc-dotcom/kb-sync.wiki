@@ -1,6 +1,5 @@
 # RFC: GAP-141
 
-
 ## Candidate Evidence: Remote Agent Finding (2026-11-09T04:35:36.273Z)
 
 - **Agent Origin**: `grok`
