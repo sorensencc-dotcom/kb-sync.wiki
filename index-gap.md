@@ -13,8 +13,10 @@
 - [[entities/kb-sync--tests-trm-gap-normalizer.test.mjs--c043bc7c.md]] — Metadata inventory for tests/trm/gap-normalizer.test.mjs in kb-sync (35 lines).
 - [[entities/kb-sync--tests-trm-gap-triage-engine.test.mjs--aac28213.md]] — Metadata inventory for tests/trm/gap-triage-engine.test.mjs in kb-sync (136 lines).
 - [[entities/kb-sync--tests-trm-gap-triage.test.ts--2cf8bf72.md]] — Metadata inventory for tests/trm-gap-triage.test.ts in kb-sync (393 lines).
+- [[entities/kb-sync--tests-trm-gaps-rfc-links.test.mjs--91b03395.md]] — Metadata inventory for tests/trm-gaps-rfc-links.test.mjs in kb-sync (31 lines).
 - [[entities/trm-export-gaps.mjs.md]] — Legacy page name for trm-export-gaps.mjs; redirects to 1 entity page.
 - [[entities/trm-gap-triage.test.ts.md]] — Legacy page name for trm-gap-triage.test.ts; redirects to 1 entity page.
+- [[entities/trm-gaps-rfc-links.test.mjs.md]] — Legacy page name for trm-gaps-rfc-links.test.mjs; redirects to 1 entity page.
 - [[research/2026-09-25/rfc-gap-01]] — Asked to find live public discourse around RFC-GAP-01. That identifier is internal to the CIC/TRM vault, not an IETF or industry RFC.
 - [[research/rfc-gap-01--cast-iron-charlie-research-lo]] — To turn the current documentary leads into historically rigorous proof, the research logs outline several highly targeted, actionable follo…
 - [[research/rfc-gap-01--castironcharlie-facebook-adja]] — The expanded archives in the notebook point directly to several highly technical, logistical, and social adjacent histories that remain ric…

@@ -48,6 +48,7 @@
 - [[entities/cloud-budget.mjs.md]] — Legacy page name for cloud-budget.mjs; redirects to 1 entity page.
 - [[entities/cloud-budget.test.mjs.md]] — Legacy page name for cloud-budget.test.mjs; redirects to 1 entity page.
 - [[entities/cluster-sync-consolidate-step.test.mjs.md]] — Legacy page name for cluster-sync-consolidate-step.test.mjs; redirects to 1 entity page.
+- [[entities/cluster-sync-query-retry.test.mjs.md]] — Legacy page name for cluster-sync-query-retry.test.mjs; redirects to 1 entity page.
 - [[entities/cluster-sync-runner.mjs.md]] — Legacy page name for cluster-sync-runner.mjs; redirects to 1 entity page.
 - [[entities/cluster-sync-staging.test.mjs.md]] — Legacy page name for cluster-sync-staging.test.mjs; redirects to 1 entity page.
 - [[entities/compactor-integration.test.mjs.md]] — Legacy page name for compactor-integration.test.mjs; redirects to 1 entity page.
@@ -308,7 +309,7 @@
 - [[entities/kb-sync--scripts-notebooklm-scan-nlm-deletion-policy.mjs--69b1ef1b.md]] — Metadata inventory for scripts/notebooklm/scan-nlm-deletion-policy.mjs in kb-sync (42 lines). Exports: scanDeletionPolicy.
 - [[entities/kb-sync--scripts-notebooklm-setup-auth.mjs--16bdcfb7.md]] — Metadata inventory for scripts/notebooklm/setup-auth.mjs in kb-sync (97 lines).
 - [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (125 lines). Exports: GROUNDING_PROMPT, resolveGroundingProm…
-- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (558 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
+- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (570 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
 - [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (121 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
 - [[entities/kb-sync--scripts-prune-studio-notes.mjs--eb7c9b36.md]] — Metadata inventory for scripts/prune-studio-notes.mjs in kb-sync (77 lines).
@@ -359,6 +360,7 @@
 - [[entities/kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md]] — Metadata inventory for tests/build-dag-cli.test.mjs in kb-sync (73 lines).
 - [[entities/kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md]] — Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync (402 lines).
 - [[entities/kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md]] — Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in kb-sync (37 lines).
+- [[entities/kb-sync--tests-cluster-sync-query-retry.test.mjs--78b92107.md]] — Metadata inventory for tests/cluster-sync-query-retry.test.mjs in kb-sync (79 lines).
 - [[entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md]] — Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (426 lines).
 - [[entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md]] — Metadata inventory for tests/compactor-integration.test.mjs in kb-sync (59 lines).
 - [[entities/kb-sync--tests-config-loader-array.test.mjs--3b2a1372.md]] — Metadata inventory for tests/config-loader-array.test.mjs in kb-sync (32 lines).
@@ -398,6 +400,7 @@
 - [[entities/kb-sync--tests-jev-filter.test.mjs--73ab4924.md]] — Metadata inventory for tests/jev-filter.test.mjs in kb-sync (113 lines).
 - [[entities/kb-sync--tests-kb-file-back-and-lint.test.mjs--a233b3cf.md]] — Metadata inventory for tests/kb-file-back-and-lint.test.mjs in kb-sync (51 lines).
 - [[entities/kb-sync--tests-kb-sync-cli-integration.test.ts--8179068e.md]] — Metadata inventory for tests/kb-sync-cli-integration.test.ts in kb-sync (191 lines).
+- [[entities/kb-sync--tests-kb-sync-nightly-cli-args.test.mjs--8a99f3bd.md]] — Metadata inventory for tests/kb-sync-nightly-cli-args.test.mjs in kb-sync (49 lines).
 - [[entities/kb-sync--tests-kb-testing-sandbox.test.mjs--64305ff0.md]] — Metadata inventory for tests/kb-testing-sandbox.test.mjs in kb-sync (106 lines).
 - [[entities/kb-sync--tests-link-sanitizer.test.ts--88db243b.md]] — Metadata inventory for tests/link-sanitizer.test.ts in kb-sync (43 lines).
 - [[entities/kb-sync--tests-lint-question-configs.test.mjs--81510275.md]] — Metadata inventory for tests/lint-question-configs.test.mjs in kb-sync (65 lines).
@@ -503,6 +506,7 @@
 - [[entities/kb-sync--tests-wiki-metadata-root-causes.test.mjs--2893608c.md]] — Metadata inventory for tests/wiki-metadata-root-causes.test.mjs in kb-sync (76 lines).
 - [[entities/kb-sync--tests-wiki-vault-root-default.test.mjs--45b3e0a8.md]] — Metadata inventory for tests/wiki-vault-root-default.test.mjs in kb-sync (55 lines).
 - [[entities/kb-sync-cli-integration.test.ts.md]] — Legacy page name for kb-sync-cli-integration.test.ts; redirects to 1 entity page.
+- [[entities/kb-sync-nightly-cli-args.test.mjs.md]] — Legacy page name for kb-sync-nightly-cli-args.test.mjs; redirects to 1 entity page.
 - [[entities/kb-sync-nightly.ps1.md]] — Legacy page name for kb-sync-nightly.ps1; redirects to 1 entity page.
 - [[entities/kb-sync-nightly.sh.md]] — Legacy page name for kb-sync-nightly.sh; redirects to 1 entity page.
 - [[entities/kb-testing-sandbox.test.mjs.md]] — Legacy page name for kb-testing-sandbox.test.mjs; redirects to 1 entity page.
