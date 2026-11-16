@@ -627,11 +627,11 @@
     "audit-spur.mjs.md": {
       "sha256": "71f26df9f0c604a40bef33e11d7afe5eebda3b0529f944fb78572f4f81f0093c"
     },
-    "autoheal-sweeper-v2.mjs.md": {
-      "sha256": "48d2c072444e59a5f7499f13b6debe4af6e2d8f0b8c1abb04ad0b958d95028b9"
+    "autoheal-engine.mjs.md": {
+      "sha256": "b1347552d7a1cddb679527e324201479e1c5362b9e8195702f3ee9d91d07ac38"
     },
-    "autoheal-sweeper.mjs.md": {
-      "sha256": "638d6c172fa9595968384904aab1d094f0dc9b432a4f9bc8b68366e2059240d3"
+    "autoheal-engine.test.mjs.md": {
+      "sha256": "fdc2e4c33e53e626b9e32c41a74a1383d3ae6d9067fbfc2c5c6b5fb2e3d88a25"
     },
     "autoheal-sweeper.test.mjs.md": {
       "sha256": "8338a5b6da13c95899b1574d5c5bbf289828f8b3ec3375cb24bc2d6729613aab"
@@ -1089,11 +1089,11 @@
     "entities/audit-spur.mjs.md": {
       "sha256": "71f26df9f0c604a40bef33e11d7afe5eebda3b0529f944fb78572f4f81f0093c"
     },
-    "entities/autoheal-sweeper-v2.mjs.md": {
-      "sha256": "48d2c072444e59a5f7499f13b6debe4af6e2d8f0b8c1abb04ad0b958d95028b9"
+    "entities/autoheal-engine.mjs.md": {
+      "sha256": "b1347552d7a1cddb679527e324201479e1c5362b9e8195702f3ee9d91d07ac38"
     },
-    "entities/autoheal-sweeper.mjs.md": {
-      "sha256": "638d6c172fa9595968384904aab1d094f0dc9b432a4f9bc8b68366e2059240d3"
+    "entities/autoheal-engine.test.mjs.md": {
+      "sha256": "fdc2e4c33e53e626b9e32c41a74a1383d3ae6d9067fbfc2c5c6b5fb2e3d88a25"
     },
     "entities/autoheal-sweeper.test.mjs.md": {
       "sha256": "8338a5b6da13c95899b1574d5c5bbf289828f8b3ec3375cb24bc2d6729613aab"
@@ -1713,11 +1713,8 @@
     "entities/kb-sync--modules-wiki-audit-coverage.ts--53a81a6a.md": {
       "sha256": "ecc43e294527d2b512f99105132e9315409e6f8984d1c5d87bb5f885fe8c17c1"
     },
-    "entities/kb-sync--modules-wiki-autoheal-sweeper-v2.mjs--e4b07306.md": {
-      "sha256": "9c5e08e19b6d46bf44860fb09e71e1bd94a0c3cf10c4b073da29664ffa62b62f"
-    },
-    "entities/kb-sync--modules-wiki-autoheal-sweeper.mjs--ea5d43e5.md": {
-      "sha256": "3e2f337139a963e31fca66b4ced73fa93afcba52a70b326874fc6d393b7a85d8"
+    "entities/kb-sync--modules-wiki-autoheal-engine.mjs--351fe787.md": {
+      "sha256": "5aee78ca1b8c61e6f205823e573f139279ea93d359f5164d06693cc7ac99a721"
     },
     "entities/kb-sync--modules-wiki-cleanup-staging-archives.mjs--a975b4ea.md": {
       "sha256": "d60dae9cf7ad14e10b0b588378d90343699c61d0815cc9b34082d10e221ade7f"
@@ -1747,10 +1744,10 @@
       "sha256": "4df6f9028290a7440cd307902568541964876c0a66c7485a728bf7f57032ad93"
     },
     "entities/kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md": {
-      "sha256": "f4898bf2d5971b75d8a4036f117bedc3351ac0b1ceffdd64f0aafe03b6339542"
+      "sha256": "d9772eb75cbbc48b8cdd54b04dd46ee562dbae8f660d86ecfdc37b41b2a78a4d"
     },
     "entities/kb-sync--modules-wiki-gated-climb-repair.mjs--366e9d5f.md": {
-      "sha256": "860f002f935fe1dfc58b1b1223a1b6064b4ad41ca53c074021edf3dfc5905b47"
+      "sha256": "111f5cc2b12b06a3eef86a30ce8c3d03861c8c80fd2b1ef3408af6d2b9f5102c"
     },
     "entities/kb-sync--modules-wiki-generate-delta-summary.ts--8150cf46.md": {
       "sha256": "6fb6b05ae8b2f446fadc85fa4603c3c2e38e119f51165bcafbd626e2a36bfdf5"
@@ -1786,7 +1783,7 @@
       "sha256": "66565e4f6b10702c82323951fa0a8d1c3d2c20780f95166c1059b94c40b14e04"
     },
     "entities/kb-sync--modules-wiki-schedule-task-wrapper-Autoheal.ps1--01dcf9dd.md": {
-      "sha256": "48f79cb600c637f080e65a966b6c320cc71b5da351d2c879b760031c1cc407a8"
+      "sha256": "e062179519800bb3b8655bfe7a420c33fe1d5822791a9a56f3b7ffc3b6be556e"
     },
     "entities/kb-sync--modules-wiki-schema.md--dde78ba7.md": {
       "sha256": "d957e19f0545c1c3ecb3aa095255547a0173c7bd605918dcb8529de8b14ec002"
@@ -1834,7 +1831,7 @@
       "sha256": "c024ac543ad112f73642476f7729e83baafd36616bd5aaba4f384781f06f9735"
     },
     "entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md": {
-      "sha256": "c2f3203cd147d0f444ef2401bf1671ed1674699277f9c18acd567aa9c5204d22"
+      "sha256": "35173a6c94c0cbe59e112f4beaa2d40ec9bb25a8cb2b90e0f9bde1d87a8b79ee"
     },
     "entities/kb-sync--modules-wiki-validate-trm-semantics.mjs--c1922eae.md": {
       "sha256": "53cdb7700f5e3dd587ddcfdd7988205491592ee9e04a00236cf196f3ff3828de"
@@ -1876,10 +1873,10 @@
       "sha256": "4aec9789bc5f79909317f3e72eb24f7acf198312251b7ed9eeed42eb626db77f"
     },
     "entities/kb-sync--scripts-fix-wiki-frontmatter.mjs--56c14522.md": {
-      "sha256": "6d215402743c7d5bcf7c7acdec35eac34e9865f325f7c75c6a8c32568917bb25"
+      "sha256": "fe9dfd32d56cb7ed424ac9db55f827132dd02fcc2098f40ec649bd0e591e73bd"
     },
     "entities/kb-sync--scripts-fix-wiki-links.mjs--35762777.md": {
-      "sha256": "c8f23d376e38b7199cafd708159c896326da960d5f3ee90482432b4b95efe119"
+      "sha256": "12082b44b9ff01c0bd9c238b1bdbbb9c0d712869d663ed0025eaa61351789adf"
     },
     "entities/kb-sync--scripts-generate-mermaid-maps.mjs--51841dd4.md": {
       "sha256": "0f74ca564cde0bd37937b573e3408d521c0c85c39a890d4233035651e68f120e"
@@ -2101,7 +2098,7 @@
       "sha256": "c35dec03fc90a7ad3360e4472191513890011c9789bcb7a2d3eb9caddd13a1d8"
     },
     "entities/kb-sync--scripts-trm-trigger-research.sh--1b78e652.md": {
-      "sha256": "069d4ac6b3ef343f37b3ada67e92277f99d675e93fbf7dab5e0647e9cbcdeb02"
+      "sha256": "392be7948cbf8cb2d79472d35da78e61acaf066cd507ba08490483b2d44e47c2"
     },
     "entities/kb-sync--scripts-validate-chunks.mjs--0cc731ff.md": {
       "sha256": "95a69ac16d764473077c8c587645dd3d0f199ff37da69961b85e5205a82f27b1"
@@ -2325,8 +2322,11 @@
     "entities/kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md": {
       "sha256": "28e7f091f6eb6879eb918cec9302df3aab0a25181d932db6f93233186edc5bdd"
     },
+    "entities/kb-sync--tests-modules-wiki-autoheal-engine.test.mjs--a35ed504.md": {
+      "sha256": "72e5b87c812c6219a699c2f27f6fea6922da40e1930b23e91a3a6c32dec62077"
+    },
     "entities/kb-sync--tests-modules-wiki-autoheal-sweeper.test.mjs--46036eeb.md": {
-      "sha256": "91326956604f5521ea2b16023e4fb5bde1cd6999efc16f89ddc47b713459da8b"
+      "sha256": "fd2981a9d6d8280f2e0a829c499f0331a1ccb94ccbed16fa772883d5fe91de9a"
     },
     "entities/kb-sync--tests-modules-wiki-config-loader.test.mjs--5a12e94a.md": {
       "sha256": "ad71a48df1415d6b053e0fb1781a469a29a70967d1b4e1cbff0c00ccc5975a8e"
@@ -2335,10 +2335,10 @@
       "sha256": "2d38287f7f75b2d325c38bc97fb39980e069dbfadc1c6e76e64d1e57c5c96a22"
     },
     "entities/kb-sync--tests-modules-wiki-validation-gate-autoheal.test.mjs--93b2202b.md": {
-      "sha256": "cfb2cc715473de1ec4975ee29f92df7f263bb7fea6973a728452128ea1d52289"
+      "sha256": "730ececd095a7bf935f6977be46e3c38288ee064972687b3d8b72525c6f75091"
     },
     "entities/kb-sync--tests-modules-wiki-viking-vfs-mount-v4.test.mjs--437a938f.md": {
-      "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
+      "sha256": "f68dc09536c6fb97a049924eb8f684aaef68cce42c6f55a3f9e04369145419aa"
     },
     "entities/kb-sync--tests-nlm-enobufs-chunking.test.mjs--d8be29a6.md": {
       "sha256": "f91f768fd4f171f2234b859a47574fb866d40c397e17bb60d1e5d7ef5188e07f"
@@ -2596,7 +2596,7 @@
       "sha256": "11f9fc37c067328dac85b24af31956f03386c782957c02259cfc81b615f02336"
     },
     "entities/kb-sync--tests-wiki-dashboard-cli.test.mjs--e1ed2b44.md": {
-      "sha256": "58de656d8529008139a39d76181252a590f8106253a014b4d814d91e1e62ffe8"
+      "sha256": "fb646857c3c2314555c4c51af4f7f3ca057d12a86a55974b30e6d847919a058b"
     },
     "entities/kb-sync--tests-wiki-drift-hook-autoheal.test.mjs--b7e369ae.md": {
       "sha256": "c28752c4e1328e6c8659e524efc61cc757890f387e9952eecaba61bc886d7221"
@@ -2605,7 +2605,7 @@
       "sha256": "91844d8e94c56e4a7e0adecfc4708b4679c952befea6f78b374e6f2e6afc9c22"
     },
     "entities/kb-sync--tests-wiki-metadata-root-causes.test.mjs--2893608c.md": {
-      "sha256": "a0ecc62cfe0d48777f4557435438bc5bfc30628ce7d2098fed3f7f72ea0c8cb7"
+      "sha256": "9324a8a3269cafec6fe668154dadd9879573e90bd08d5262f7b0f8bcdcebea91"
     },
     "entities/kb-sync--tests-wiki-vault-root-default.test.mjs--45b3e0a8.md": {
       "sha256": "7407a8a986c491d5ac125ca65b70877275b6782ae3a7f6cae6de2474291710cf"
@@ -3493,7 +3493,7 @@
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
     },
     "index-research.md": {
-      "sha256": "306243b6179169309952d3a68ca8f8e9a19ccbeb058ee1acc02da5f1007e15a8"
+      "sha256": "6bb108de9d3f61659793835888ddcc35d6d7b0ffb86ac1c27ff1e86cae505bde"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3804,11 +3804,8 @@
     "kb-sync--modules-wiki-audit-coverage.ts--53a81a6a.md": {
       "sha256": "ecc43e294527d2b512f99105132e9315409e6f8984d1c5d87bb5f885fe8c17c1"
     },
-    "kb-sync--modules-wiki-autoheal-sweeper-v2.mjs--e4b07306.md": {
-      "sha256": "9c5e08e19b6d46bf44860fb09e71e1bd94a0c3cf10c4b073da29664ffa62b62f"
-    },
-    "kb-sync--modules-wiki-autoheal-sweeper.mjs--ea5d43e5.md": {
-      "sha256": "3e2f337139a963e31fca66b4ced73fa93afcba52a70b326874fc6d393b7a85d8"
+    "kb-sync--modules-wiki-autoheal-engine.mjs--351fe787.md": {
+      "sha256": "5aee78ca1b8c61e6f205823e573f139279ea93d359f5164d06693cc7ac99a721"
     },
     "kb-sync--modules-wiki-cleanup-staging-archives.mjs--a975b4ea.md": {
       "sha256": "d60dae9cf7ad14e10b0b588378d90343699c61d0815cc9b34082d10e221ade7f"
@@ -3838,10 +3835,10 @@
       "sha256": "4df6f9028290a7440cd307902568541964876c0a66c7485a728bf7f57032ad93"
     },
     "kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md": {
-      "sha256": "f4898bf2d5971b75d8a4036f117bedc3351ac0b1ceffdd64f0aafe03b6339542"
+      "sha256": "d9772eb75cbbc48b8cdd54b04dd46ee562dbae8f660d86ecfdc37b41b2a78a4d"
     },
     "kb-sync--modules-wiki-gated-climb-repair.mjs--366e9d5f.md": {
-      "sha256": "860f002f935fe1dfc58b1b1223a1b6064b4ad41ca53c074021edf3dfc5905b47"
+      "sha256": "111f5cc2b12b06a3eef86a30ce8c3d03861c8c80fd2b1ef3408af6d2b9f5102c"
     },
     "kb-sync--modules-wiki-generate-delta-summary.ts--8150cf46.md": {
       "sha256": "6fb6b05ae8b2f446fadc85fa4603c3c2e38e119f51165bcafbd626e2a36bfdf5"
@@ -3877,7 +3874,7 @@
       "sha256": "66565e4f6b10702c82323951fa0a8d1c3d2c20780f95166c1059b94c40b14e04"
     },
     "kb-sync--modules-wiki-schedule-task-wrapper-Autoheal.ps1--01dcf9dd.md": {
-      "sha256": "48f79cb600c637f080e65a966b6c320cc71b5da351d2c879b760031c1cc407a8"
+      "sha256": "e062179519800bb3b8655bfe7a420c33fe1d5822791a9a56f3b7ffc3b6be556e"
     },
     "kb-sync--modules-wiki-schema.md--dde78ba7.md": {
       "sha256": "d957e19f0545c1c3ecb3aa095255547a0173c7bd605918dcb8529de8b14ec002"
@@ -3925,7 +3922,7 @@
       "sha256": "c024ac543ad112f73642476f7729e83baafd36616bd5aaba4f384781f06f9735"
     },
     "kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md": {
-      "sha256": "c2f3203cd147d0f444ef2401bf1671ed1674699277f9c18acd567aa9c5204d22"
+      "sha256": "35173a6c94c0cbe59e112f4beaa2d40ec9bb25a8cb2b90e0f9bde1d87a8b79ee"
     },
     "kb-sync--modules-wiki-validate-trm-semantics.mjs--c1922eae.md": {
       "sha256": "53cdb7700f5e3dd587ddcfdd7988205491592ee9e04a00236cf196f3ff3828de"
@@ -3967,10 +3964,10 @@
       "sha256": "4aec9789bc5f79909317f3e72eb24f7acf198312251b7ed9eeed42eb626db77f"
     },
     "kb-sync--scripts-fix-wiki-frontmatter.mjs--56c14522.md": {
-      "sha256": "6d215402743c7d5bcf7c7acdec35eac34e9865f325f7c75c6a8c32568917bb25"
+      "sha256": "fe9dfd32d56cb7ed424ac9db55f827132dd02fcc2098f40ec649bd0e591e73bd"
     },
     "kb-sync--scripts-fix-wiki-links.mjs--35762777.md": {
-      "sha256": "c8f23d376e38b7199cafd708159c896326da960d5f3ee90482432b4b95efe119"
+      "sha256": "12082b44b9ff01c0bd9c238b1bdbbb9c0d712869d663ed0025eaa61351789adf"
     },
     "kb-sync--scripts-generate-mermaid-maps.mjs--51841dd4.md": {
       "sha256": "0f74ca564cde0bd37937b573e3408d521c0c85c39a890d4233035651e68f120e"
@@ -4192,7 +4189,7 @@
       "sha256": "c35dec03fc90a7ad3360e4472191513890011c9789bcb7a2d3eb9caddd13a1d8"
     },
     "kb-sync--scripts-trm-trigger-research.sh--1b78e652.md": {
-      "sha256": "069d4ac6b3ef343f37b3ada67e92277f99d675e93fbf7dab5e0647e9cbcdeb02"
+      "sha256": "392be7948cbf8cb2d79472d35da78e61acaf066cd507ba08490483b2d44e47c2"
     },
     "kb-sync--scripts-validate-chunks.mjs--0cc731ff.md": {
       "sha256": "95a69ac16d764473077c8c587645dd3d0f199ff37da69961b85e5205a82f27b1"
@@ -4416,8 +4413,11 @@
     "kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md": {
       "sha256": "28e7f091f6eb6879eb918cec9302df3aab0a25181d932db6f93233186edc5bdd"
     },
+    "kb-sync--tests-modules-wiki-autoheal-engine.test.mjs--a35ed504.md": {
+      "sha256": "72e5b87c812c6219a699c2f27f6fea6922da40e1930b23e91a3a6c32dec62077"
+    },
     "kb-sync--tests-modules-wiki-autoheal-sweeper.test.mjs--46036eeb.md": {
-      "sha256": "91326956604f5521ea2b16023e4fb5bde1cd6999efc16f89ddc47b713459da8b"
+      "sha256": "fd2981a9d6d8280f2e0a829c499f0331a1ccb94ccbed16fa772883d5fe91de9a"
     },
     "kb-sync--tests-modules-wiki-config-loader.test.mjs--5a12e94a.md": {
       "sha256": "ad71a48df1415d6b053e0fb1781a469a29a70967d1b4e1cbff0c00ccc5975a8e"
@@ -4426,10 +4426,10 @@
       "sha256": "2d38287f7f75b2d325c38bc97fb39980e069dbfadc1c6e76e64d1e57c5c96a22"
     },
     "kb-sync--tests-modules-wiki-validation-gate-autoheal.test.mjs--93b2202b.md": {
-      "sha256": "cfb2cc715473de1ec4975ee29f92df7f263bb7fea6973a728452128ea1d52289"
+      "sha256": "730ececd095a7bf935f6977be46e3c38288ee064972687b3d8b72525c6f75091"
     },
     "kb-sync--tests-modules-wiki-viking-vfs-mount-v4.test.mjs--437a938f.md": {
-      "sha256": "93d2271277a22a7b8c5e17c0cbe7c737fdefc37d3f55c9511694fdc199febcb7"
+      "sha256": "f68dc09536c6fb97a049924eb8f684aaef68cce42c6f55a3f9e04369145419aa"
     },
     "kb-sync--tests-nlm-enobufs-chunking.test.mjs--d8be29a6.md": {
       "sha256": "f91f768fd4f171f2234b859a47574fb866d40c397e17bb60d1e5d7ef5188e07f"
@@ -4687,7 +4687,7 @@
       "sha256": "11f9fc37c067328dac85b24af31956f03386c782957c02259cfc81b615f02336"
     },
     "kb-sync--tests-wiki-dashboard-cli.test.mjs--e1ed2b44.md": {
-      "sha256": "58de656d8529008139a39d76181252a590f8106253a014b4d814d91e1e62ffe8"
+      "sha256": "fb646857c3c2314555c4c51af4f7f3ca057d12a86a55974b30e6d847919a058b"
     },
     "kb-sync--tests-wiki-drift-hook-autoheal.test.mjs--b7e369ae.md": {
       "sha256": "c28752c4e1328e6c8659e524efc61cc757890f387e9952eecaba61bc886d7221"
@@ -4696,7 +4696,7 @@
       "sha256": "91844d8e94c56e4a7e0adecfc4708b4679c952befea6f78b374e6f2e6afc9c22"
     },
     "kb-sync--tests-wiki-metadata-root-causes.test.mjs--2893608c.md": {
-      "sha256": "a0ecc62cfe0d48777f4557435438bc5bfc30628ce7d2098fed3f7f72ea0c8cb7"
+      "sha256": "9324a8a3269cafec6fe668154dadd9879573e90bd08d5262f7b0f8bcdcebea91"
     },
     "kb-sync--tests-wiki-vault-root-default.test.mjs--45b3e0a8.md": {
       "sha256": "7407a8a986c491d5ac125ca65b70877275b6782ae3a7f6cae6de2474291710cf"

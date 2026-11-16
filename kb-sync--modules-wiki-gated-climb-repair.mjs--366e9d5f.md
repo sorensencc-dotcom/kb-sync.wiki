@@ -8,9 +8,9 @@ entityId: kb-sync--modules-wiki-gated-climb-repair.mjs--366e9d5f
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 86e165553565a65c1b7c8b852340060257050bdf30a9eb556571cbd767804ced
-sha256: 77fa034078d54b4624de535a7c34ed0ddb993786913f9c0bda4e0af2bc464105
-lastCommit: 2026-09-18T17:57:54-04:00
+inputHash: a1e51ca666aded2305631d52d21963f5b5d80f93df9c585d62c25dae0ce53681
+sha256: d58a03c20426c2e60d01c55557ce06fbb45f02fef41d8eb23efb7e1c30d7d429
+lastCommit: 2026-11-16T10:36:51-05:00
 summary: Metadata inventory for modules/wiki/gated-climb-repair.mjs in kb-sync (645 lines). Exports: acquireLock, verifyPathContainment, runGatedClimbRepair, generateLessonFromFailure.
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `modules/wiki/gated-climb-repair.mjs` in **kb-sync**.
 
 - **File Path:** `modules/wiki/gated-climb-repair.mjs`
 - **Lines of Code:** 645
-- **Last Modified:** `2026-09-18T17:57:54-04:00`
-- **SHA-256:** `77fa034078d54b4624de535a7c34ed0ddb993786913f9c0bda4e0af2bc464105`
+- **Last Modified:** `2026-11-16T10:36:51-05:00`
+- **SHA-256:** `d58a03c20426c2e60d01c55557ce06fbb45f02fef41d8eb23efb7e1c30d7d429`
 
 ## Exported Symbols & API
 - `acquireLock`
