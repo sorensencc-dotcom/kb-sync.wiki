@@ -8,10 +8,10 @@ entityId: kb-sync--tests-consolidate-pack-filename-buckets.test.mjs--b35c2800
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 4a8d960bffb5adbf581751c17a7e34a255038df212e6907deec128ed4eb4c3d7
-sha256: 8c4d3d2dfc817932fc10d8a0f9e65cd7b6c47c80bd5456dd939319504901e484
-lastCommit: 2026-11-13T16:52:37-05:00
-summary: Metadata inventory for tests/consolidate-pack-filename-buckets.test.mjs in kb-sync (79 lines).
+inputHash: 48fe8785e81e3eb1a956e52040b16cc20f77a2968d99bf1b19312c988b889992
+sha256: 5319d64a3a52a2df17e282d62fe2f28de124156c4b9ec526948ceca52c5b0bf5
+lastCommit: 2026-11-17T12:36:37-05:00
+summary: Metadata inventory for tests/consolidate-pack-filename-buckets.test.mjs in kb-sync (121 lines).
 ---
 
 # consolidate-pack-filename-buckets.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/consolidate-pack-filename-buckets.test.mjs
 Metadata inventory for `tests/consolidate-pack-filename-buckets.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/consolidate-pack-filename-buckets.test.mjs`
-- **Lines of Code:** 79
-- **Last Modified:** `2026-11-13T16:52:37-05:00`
-- **SHA-256:** `8c4d3d2dfc817932fc10d8a0f9e65cd7b6c47c80bd5456dd939319504901e484`
+- **Lines of Code:** 121
+- **Last Modified:** `2026-11-17T12:36:37-05:00`
+- **SHA-256:** `5319d64a3a52a2df17e282d62fe2f28de124156c4b9ec526948ceca52c5b0bf5`
 
 ## Source Citations
 - Source: `tests/consolidate-pack-filename-buckets.test.mjs`

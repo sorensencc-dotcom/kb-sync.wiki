@@ -1864,7 +1864,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "a4a34d7c61c7189c96fc7700ef3020846ae754aae44cd4ecb6fe363c008f95b7"
+      "sha256": "09aaf7dcf4ab35096908651ed1ac51a606fb34da4533e496c9e1d466c51a0e92"
     },
     "entities/kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -2158,7 +2158,7 @@
       "sha256": "108b6ce2c96024ac3cff9e111ce309834f04cdec54766d0a0fc7ff85d77cd65e"
     },
     "entities/kb-sync--tests-consolidate-pack-filename-buckets.test.mjs--b35c2800.md": {
-      "sha256": "1379ed8837470f2eed9b0b64e6120d16a92142a95c95cd8c38177cf329da7282"
+      "sha256": "256923a4525448ce7e9c133f2cfe3abf931fc7966ebdb4bead1c370840a5bcbb"
     },
     "entities/kb-sync--tests-consolidate-pack-sharding.test.mjs--6938b066.md": {
       "sha256": "2d29103d8adee4ae230e5559351c8ea01571677885883dea521419e6517b950b"
@@ -3499,7 +3499,7 @@
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
     },
     "index-research.md": {
-      "sha256": "56a2a0d39e336d8f4d18967024d5d768e89870647d163637fad5408a7b480bc8"
+      "sha256": "f1824eee42ae4bccf6c17720def73af827037ca49e3646473d70eef3994c045d"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3961,7 +3961,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "a4a34d7c61c7189c96fc7700ef3020846ae754aae44cd4ecb6fe363c008f95b7"
+      "sha256": "09aaf7dcf4ab35096908651ed1ac51a606fb34da4533e496c9e1d466c51a0e92"
     },
     "kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -4255,7 +4255,7 @@
       "sha256": "108b6ce2c96024ac3cff9e111ce309834f04cdec54766d0a0fc7ff85d77cd65e"
     },
     "kb-sync--tests-consolidate-pack-filename-buckets.test.mjs--b35c2800.md": {
-      "sha256": "1379ed8837470f2eed9b0b64e6120d16a92142a95c95cd8c38177cf329da7282"
+      "sha256": "256923a4525448ce7e9c133f2cfe3abf931fc7966ebdb4bead1c370840a5bcbb"
     },
     "kb-sync--tests-consolidate-pack-sharding.test.mjs--6938b066.md": {
       "sha256": "2d29103d8adee4ae230e5559351c8ea01571677885883dea521419e6517b950b"
