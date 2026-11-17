@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "532f562e21ac0a1dbf9eb3b1742ab0199cfed88056b3243c257fc6a3f82f4bfb"
+      "sha256": "75024efe794c99a1ebc49668808b1348d20eac3cc8e015fd9556d67ef281b16e"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -1744,7 +1744,7 @@
       "sha256": "4df6f9028290a7440cd307902568541964876c0a66c7485a728bf7f57032ad93"
     },
     "entities/kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md": {
-      "sha256": "d9772eb75cbbc48b8cdd54b04dd46ee562dbae8f660d86ecfdc37b41b2a78a4d"
+      "sha256": "1b13e2e2f5866d2703c31d19f0f160d9465e552531091588851fca43fad7efcc"
     },
     "entities/kb-sync--modules-wiki-gated-climb-repair.mjs--366e9d5f.md": {
       "sha256": "111f5cc2b12b06a3eef86a30ce8c3d03861c8c80fd2b1ef3408af6d2b9f5102c"
@@ -1987,7 +1987,7 @@
       "sha256": "ba7fce6f545a624f6d07038622da473163b28231dec0058a980c5e3896f0cdc7"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "a0a1994ff054311ce1c34575cd1c5dfc290a7fa8cd9b25d03ef635cb49a197d4"
+      "sha256": "8999a4069f980772a4ffdc25693556e3109fcfbe2a2d22407e509146a196dc1a"
     },
     "entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "a665c94030afea4b23a80007cc0a41e6eb4a6e3d3e1b35766c364a940ed09d77"
@@ -2603,6 +2603,9 @@
     },
     "entities/kb-sync--tests-wiki-drift-repair.test.mjs--00b74805.md": {
       "sha256": "91844d8e94c56e4a7e0adecfc4708b4679c952befea6f78b374e6f2e6afc9c22"
+    },
+    "entities/kb-sync--tests-wiki-frontmatter-sanitization.test.mjs--f6d89727.md": {
+      "sha256": "78874d50c6f715d126ac04198fe6cf02066bd9766b0ce7677c5f8d029108ea13"
     },
     "entities/kb-sync--tests-wiki-metadata-root-causes.test.mjs--2893608c.md": {
       "sha256": "9324a8a3269cafec6fe668154dadd9879573e90bd08d5262f7b0f8bcdcebea91"
@@ -3291,6 +3294,9 @@
     "entities/wiki-drift-repair.test.mjs.md": {
       "sha256": "0d67106a0407659eba0a67f61279ec3cf16b50e96c267e219410bc0ad773d89f"
     },
+    "entities/wiki-frontmatter-sanitization.test.mjs.md": {
+      "sha256": "a23b8ae3ca95de359750432d121c4176938abea70b3095e3726380cda727159c"
+    },
     "entities/wiki-metadata-root-causes.test.mjs.md": {
       "sha256": "938fa511bef4e1cb2de16727f6d612edd5ff7eebe9f100d52a2f6f1bdd547d34"
     },
@@ -3493,7 +3499,7 @@
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
     },
     "index-research.md": {
-      "sha256": "31deae777c95ee3c6f666e6eaafcf978cf5f593afb56be3398d886ebc5c79879"
+      "sha256": "56a2a0d39e336d8f4d18967024d5d768e89870647d163637fad5408a7b480bc8"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3835,7 +3841,7 @@
       "sha256": "4df6f9028290a7440cd307902568541964876c0a66c7485a728bf7f57032ad93"
     },
     "kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md": {
-      "sha256": "d9772eb75cbbc48b8cdd54b04dd46ee562dbae8f660d86ecfdc37b41b2a78a4d"
+      "sha256": "1b13e2e2f5866d2703c31d19f0f160d9465e552531091588851fca43fad7efcc"
     },
     "kb-sync--modules-wiki-gated-climb-repair.mjs--366e9d5f.md": {
       "sha256": "111f5cc2b12b06a3eef86a30ce8c3d03861c8c80fd2b1ef3408af6d2b9f5102c"
@@ -4078,7 +4084,7 @@
       "sha256": "ba7fce6f545a624f6d07038622da473163b28231dec0058a980c5e3896f0cdc7"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "a0a1994ff054311ce1c34575cd1c5dfc290a7fa8cd9b25d03ef635cb49a197d4"
+      "sha256": "8999a4069f980772a4ffdc25693556e3109fcfbe2a2d22407e509146a196dc1a"
     },
     "kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md": {
       "sha256": "a665c94030afea4b23a80007cc0a41e6eb4a6e3d3e1b35766c364a940ed09d77"
@@ -4694,6 +4700,9 @@
     },
     "kb-sync--tests-wiki-drift-repair.test.mjs--00b74805.md": {
       "sha256": "91844d8e94c56e4a7e0adecfc4708b4679c952befea6f78b374e6f2e6afc9c22"
+    },
+    "kb-sync--tests-wiki-frontmatter-sanitization.test.mjs--f6d89727.md": {
+      "sha256": "78874d50c6f715d126ac04198fe6cf02066bd9766b0ce7677c5f8d029108ea13"
     },
     "kb-sync--tests-wiki-metadata-root-causes.test.mjs--2893608c.md": {
       "sha256": "9324a8a3269cafec6fe668154dadd9879573e90bd08d5262f7b0f8bcdcebea91"
@@ -12187,7 +12196,7 @@
       "sha256": "f9dbbaf367ec78312be797d40be9cc545d0f1a581540bcd875ce8d05294ada93"
     },
     "research/the-henry-ford-sorensen-photographic-accessions.md": {
-      "sha256": "d9e0ef5c35f962b5157ce95689073176ec3fa28b0cfbd6f0f805505fde8da080"
+      "sha256": "bc2a1e877461ced0a9597abbbcc21aa29488b25b555a56eeea2ca3d90e7bb48b"
     },
     "research/trm-drive-transport-adapter-spec.md": {
       "sha256": "c6a58a33e82614a5161e9a9b125327966e0174fe80909cc69c0879f1162516b3"
@@ -18955,7 +18964,7 @@
       "sha256": "a4c4d1727ffbf6c0b0886a4351fe5db7ba2340a1fcd4cdaf190a6d64aa784130"
     },
     "the-henry-ford-sorensen-photographic-accessions.md": {
-      "sha256": "d9e0ef5c35f962b5157ce95689073176ec3fa28b0cfbd6f0f805505fde8da080"
+      "sha256": "bc2a1e877461ced0a9597abbbcc21aa29488b25b555a56eeea2ca3d90e7bb48b"
     },
     "toolforge-kbsync-contract.json.md": {
       "sha256": "b7975af0351998c7e7f690e9efdd6c63ee4d33d170ca07be092061ff0b175031"
@@ -19205,6 +19214,9 @@
     },
     "wiki-drift-repair.test.mjs.md": {
       "sha256": "0d67106a0407659eba0a67f61279ec3cf16b50e96c267e219410bc0ad773d89f"
+    },
+    "wiki-frontmatter-sanitization.test.mjs.md": {
+      "sha256": "a23b8ae3ca95de359750432d121c4176938abea70b3095e3726380cda727159c"
     },
     "wiki-metadata-root-causes.test.mjs.md": {
       "sha256": "938fa511bef4e1cb2de16727f6d612edd5ff7eebe9f100d52a2f6f1bdd547d34"

@@ -230,7 +230,7 @@
 - [[entities/kb-sync--modules-wiki-detect-drift.ts--5238c655.md]] — Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (938 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptio…
 - [[entities/kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md]] — Metadata inventory for modules/wiki/entity-synthesizer.ts in kb-sync (614 lines). Exports: ENTITY_GENERATOR_VERSION, ENTITY_SCAN_DIRS, ENTI…
 - [[entities/kb-sync--modules-wiki-fleet-wiki-reconciler.ts--128dc843.md]] — Metadata inventory for modules/wiki/fleet-wiki-reconciler.ts in kb-sync (718 lines). Exports: PRODUCT_SIDEBAR_ALLOWLISTS, KB_SYNC_ONLY_SIDE…
-- [[entities/kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md]] — Metadata inventory for modules/wiki/frontmatter.mjs in kb-sync (55 lines). Exports: parseWikiFrontmatter, formatWikiFrontmatter.
+- [[entities/kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md]] — Metadata inventory for modules/wiki/frontmatter.mjs in kb-sync (68 lines). Exports: parseWikiFrontmatter, formatWikiFrontmatter.
 - [[entities/kb-sync--modules-wiki-gated-climb-repair.mjs--366e9d5f.md]] — Metadata inventory for modules/wiki/gated-climb-repair.mjs in kb-sync (645 lines). Exports: acquireLock, verifyPathContainment, runGatedCli…
 - [[entities/kb-sync--modules-wiki-generate-delta-summary.ts--8150cf46.md]] — Metadata inventory for modules/wiki/generate-delta-summary.ts in kb-sync (170 lines). Exports: FileDiff, DeltaSummaryResult, generateDeltaS…
 - [[entities/kb-sync--modules-wiki-generated-ownership.mjs--660354f4.md]] — Metadata inventory for modules/wiki/generated-ownership.mjs in kb-sync (161 lines). Exports: OWNERSHIP_MANIFEST_VERSION, PUBLISH_MANIFEST_N…
@@ -503,6 +503,7 @@
 - [[entities/kb-sync--tests-wiki-dashboard-cli.test.mjs--e1ed2b44.md]] — Metadata inventory for tests/wiki-dashboard-cli.test.mjs in kb-sync (65 lines).
 - [[entities/kb-sync--tests-wiki-drift-hook-autoheal.test.mjs--b7e369ae.md]] — Metadata inventory for tests/wiki-drift-hook-autoheal.test.mjs in kb-sync (104 lines).
 - [[entities/kb-sync--tests-wiki-drift-repair.test.mjs--00b74805.md]] — Metadata inventory for tests/wiki-drift-repair.test.mjs in kb-sync (45 lines).
+- [[entities/kb-sync--tests-wiki-frontmatter-sanitization.test.mjs--f6d89727.md]] — Metadata inventory for tests/wiki-frontmatter-sanitization.test.mjs in kb-sync (24 lines).
 - [[entities/kb-sync--tests-wiki-metadata-root-causes.test.mjs--2893608c.md]] — Metadata inventory for tests/wiki-metadata-root-causes.test.mjs in kb-sync (76 lines).
 - [[entities/kb-sync--tests-wiki-vault-root-default.test.mjs--45b3e0a8.md]] — Metadata inventory for tests/wiki-vault-root-default.test.mjs in kb-sync (55 lines).
 - [[entities/kb-sync-cli-integration.test.ts.md]] — Legacy page name for kb-sync-cli-integration.test.ts; redirects to 1 entity page.
@@ -723,6 +724,7 @@
 - [[entities/wiki-drift-hook-autoheal.test.mjs.md]] — Legacy page name for wiki-drift-hook-autoheal.test.mjs; redirects to 1 entity page.
 - [[entities/wiki-drift-repair.mjs.md]] — Legacy page name for wiki-drift-repair.mjs; redirects to 1 entity page.
 - [[entities/wiki-drift-repair.test.mjs.md]] — Legacy page name for wiki-drift-repair.test.mjs; redirects to 1 entity page.
+- [[entities/wiki-frontmatter-sanitization.test.mjs.md]] — Legacy page name for wiki-frontmatter-sanitization.test.mjs; redirects to 1 entity page.
 - [[entities/wiki-metadata-root-causes.test.mjs.md]] — Legacy page name for wiki-metadata-root-causes.test.mjs; redirects to 1 entity page.
 - [[entities/wiki-validate-precommit.sh.md]] — Legacy page name for wiki-validate-precommit.sh; redirects to 1 entity page.
 - [[entities/wiki-validate-prepush.sh.md]] — Legacy page name for wiki-validate-prepush.sh; redirects to 1 entity page.
