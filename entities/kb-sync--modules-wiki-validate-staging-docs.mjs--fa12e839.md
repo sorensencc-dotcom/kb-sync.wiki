@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 6c6349f181b7bb53b368c492fda9fa3c63696667cbe1d9d1970c2c19f3fd7da7
-sha256: 562ac1f535f04f6a420b3f85f39815b78c1b5e53a0fcd2410506ae394c3e8cfa
-lastCommit: 2026-11-16T10:36:51-05:00
-summary: Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-sync (974 lines).
+inputHash: dfe3804108ef73f58067df846a72a82ed90d6f5c1b4c8ff081572a48dccfce44
+sha256: d844c3d6b48c1febb6caf33fa92b7783d1a313e10c9406e0b944a3950891d8d9
+lastCommit: 2026-11-17T18:06:47-05:00
+summary: Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-sync (976 lines).
 ---
 
 # validate-staging-docs.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-syn
 Metadata inventory for `modules/wiki/validate-staging-docs.mjs` in **kb-sync**.
 
 - **File Path:** `modules/wiki/validate-staging-docs.mjs`
-- **Lines of Code:** 974
-- **Last Modified:** `2026-11-16T10:36:51-05:00`
-- **SHA-256:** `562ac1f535f04f6a420b3f85f39815b78c1b5e53a0fcd2410506ae394c3e8cfa`
+- **Lines of Code:** 976
+- **Last Modified:** `2026-11-17T18:06:47-05:00`
+- **SHA-256:** `d844c3d6b48c1febb6caf33fa92b7783d1a313e10c9406e0b944a3950891d8d9`
 
 ## Source Citations
 - Source: `modules/wiki/validate-staging-docs.mjs`

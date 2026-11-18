@@ -134,6 +134,7 @@
 - [[entities/ingest-nlm-runner.test.mjs.md]] — Legacy page name for ingest-nlm-runner.test.mjs; redirects to 1 entity page.
 - [[entities/ingest-notebooklm.sh.md]] — Legacy page name for ingest-notebooklm.sh; redirects to 1 entity page.
 - [[entities/ingest-obsidian.sh.md]] — Legacy page name for ingest-obsidian.sh; redirects to 1 entity page.
+- [[entities/ingest-wiki-drift-gate.test.mjs.md]] — Legacy page name for ingest-wiki-drift-gate.test.mjs; redirects to 1 entity page.
 - [[entities/ingest-wiki.sh.md]] — Legacy page name for ingest-wiki.sh; redirects to 2 entity pages.
 - [[entities/install-git-hooks.mjs.md]] — Legacy page name for install-git-hooks.mjs; redirects to 1 entity page.
 - [[entities/invoke-process-janitor.ps1.md]] — Legacy page name for invoke-process-janitor.ps1; redirects to 1 entity page.
@@ -195,7 +196,7 @@
 - [[entities/kb-sync--modules-notebooklm-lib-nlm-cli.sh--63c25f85.md]] — Metadata inventory for modules/notebooklm/lib/nlm-cli.sh in kb-sync (208 lines).
 - [[entities/kb-sync--modules-notebooklm-session-health-check.mjs--9a3aafb9.md]] — Metadata inventory for modules/notebooklm/session-health-check.mjs in kb-sync (52 lines). Exports: checkSessionHealth.
 - [[entities/kb-sync--modules-obsidian-ingest-obsidian.sh--07e021cf.md]] — Metadata inventory for modules/obsidian/ingest-obsidian.sh in kb-sync (340 lines).
-- [[entities/kb-sync--modules-obsidian-ingest-wiki.sh--f9ccb6f0.md]] — Metadata inventory for modules/obsidian/ingest-wiki.sh in kb-sync (337 lines).
+- [[entities/kb-sync--modules-obsidian-ingest-wiki.sh--f9ccb6f0.md]] — Metadata inventory for modules/obsidian/ingest-wiki.sh in kb-sync (358 lines).
 - [[entities/kb-sync--modules-obsidian-providers-anthropicProvider.ts--d4de665a.md]] — Metadata inventory for modules/obsidian/providers/anthropicProvider.ts in kb-sync (162 lines). Exports: AnthropicProvider.
 - [[entities/kb-sync--modules-obsidian-providers-index.ts--57f292cc.md]] — Metadata inventory for modules/obsidian/providers/index.ts in kb-sync (70 lines). Exports: ProviderError, SynthesisProposal, ProviderOutput…
 - [[entities/kb-sync--modules-obsidian-providers-localProvider.ts--0442308d.md]] — Metadata inventory for modules/obsidian/providers/localProvider.ts in kb-sync (344 lines). Exports: LocalProvider.
@@ -258,7 +259,7 @@
 - [[entities/kb-sync--modules-wiki-trm_history-2026-09-20.json--f281032b.md]] — Metadata inventory for modules/wiki/trm_history/2026-09-20.json in kb-sync (2057 lines).
 - [[entities/kb-sync--modules-wiki-update-rules.md--af6df14a.md]] — Metadata inventory for modules/wiki/update-rules.md in kb-sync (226 lines).
 - [[entities/kb-sync--modules-wiki-validate-contract.mjs--17323309.md]] — Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (478 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, resolveCan…
-- [[entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md]] — Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-sync (974 lines).
+- [[entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md]] — Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-sync (976 lines).
 - [[entities/kb-sync--modules-wiki-validate-trm-semantics.mjs--c1922eae.md]] — Metadata inventory for modules/wiki/validate-trm-semantics.mjs in kb-sync (206 lines). Exports: normalizePath, computeStreamHash, validateT…
 - [[entities/kb-sync--modules-wiki-verify-frontmatter.mjs--1d86e897.md]] — Metadata inventory for modules/wiki/verify-frontmatter.mjs in kb-sync (388 lines).
 - [[entities/kb-sync--modules-wiki-viking-vfs-mount-v4.mjs--f42a6450.md]] — Metadata inventory for modules/wiki/viking-vfs-mount-v4.mjs in kb-sync (258 lines). Exports: VikingVFSMount, provisionSampleFixtures.
@@ -394,6 +395,7 @@
 - [[entities/kb-sync--tests-incremental-delta-sync.test.ts--d7f41d79.md]] — Metadata inventory for tests/incremental-delta-sync.test.ts in kb-sync (231 lines).
 - [[entities/kb-sync--tests-ingest-nlm-reconciliation.test.mjs--e56ee7f3.md]] — Metadata inventory for tests/ingest-nlm-reconciliation.test.mjs in kb-sync (213 lines).
 - [[entities/kb-sync--tests-ingest-nlm-runner.test.mjs--d055d60b.md]] — Metadata inventory for tests/ingest-nlm-runner.test.mjs in kb-sync (252 lines).
+- [[entities/kb-sync--tests-ingest-wiki-drift-gate.test.mjs--116893a1.md]] — Metadata inventory for tests/ingest-wiki-drift-gate.test.mjs in kb-sync (50 lines).
 - [[entities/kb-sync--tests-integration-nlm-live.test.mjs--f5fcb6f4.md]] — Metadata inventory for tests/integration/nlm-live.test.mjs in kb-sync (337 lines).
 - [[entities/kb-sync--tests-ironbot-task-monitor.test.mjs--1e49d728.md]] — Metadata inventory for tests/ironbot-task-monitor.test.mjs in kb-sync (58 lines).
 - [[entities/kb-sync--tests-jev-filter.test.mjs--73ab4924.md]] — Metadata inventory for tests/jev-filter.test.mjs in kb-sync (113 lines).
@@ -489,6 +491,7 @@
 - [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (111 lines).
 - [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (193 lines).
 - [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (80 lines).
+- [[entities/kb-sync--tests-validate-staging-diff-subdir.test.mjs--b61b5f12.md]] — Metadata inventory for tests/validate-staging-diff-subdir.test.mjs in kb-sync (28 lines).
 - [[entities/kb-sync--tests-validate-staging-v12-features.ts--6c9da47a.md]] — Metadata inventory for tests/validate-staging-v12-features.ts in kb-sync (277 lines).
 - [[entities/kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md]] — Metadata inventory for tests/vector-store.test.mjs in kb-sync (189 lines).
 - [[entities/kb-sync--tests-verify-grounding-gate.test.mjs--d0579497.md]] — Metadata inventory for tests/verify-grounding-gate.test.mjs in kb-sync (43 lines).
@@ -690,6 +693,7 @@
 - [[entities/validate-drive-findings.mjs.md]] — Legacy page name for validate-drive-findings.mjs; redirects to 1 entity page.
 - [[entities/validate-drive-findings.test.mjs.md]] — Legacy page name for validate-drive-findings.test.mjs; redirects to 1 entity page.
 - [[entities/validate-proposal-schema.test.ts.md]] — Legacy page name for validate-proposal-schema.test.ts; redirects to 1 entity page.
+- [[entities/validate-staging-diff-subdir.test.mjs.md]] — Legacy page name for validate-staging-diff-subdir.test.mjs; redirects to 1 entity page.
 - [[entities/validate-staging-docs.mjs.md]] — Legacy page name for validate-staging-docs.mjs; redirects to 1 entity page.
 - [[entities/validate-staging-v12-features.ts.md]] — Legacy page name for validate-staging-v12-features.ts; redirects to 1 entity page.
 - [[entities/validate-trm-semantics.mjs.md]] — Legacy page name for validate-trm-semantics.mjs; redirects to 1 entity page.
