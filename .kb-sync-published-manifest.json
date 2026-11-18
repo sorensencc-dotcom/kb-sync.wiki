@@ -1783,7 +1783,7 @@
       "sha256": "cc1c39f3b52480cf127350c6dc2640182fa73bd99f1ba4fb272be5cf68b16234"
     },
     "entities/kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md": {
-      "sha256": "7c214adcf425fea2acdcb630d84c1ce312b46e6dc042150818405d8f1f76f942"
+      "sha256": "819c0a01c37bebc17a1d489c6e8d0d2e563515f42f5968f68b559410a4740e96"
     },
     "entities/kb-sync--modules-wiki-repair-provider.mjs--2950c184.md": {
       "sha256": "5223696b8743070ad9a7868e201b2fb645709e7968f49da898d7aff0c0308cdd"
@@ -2434,7 +2434,7 @@
       "sha256": "f1181058263bcc63eaab00fbe6d53adfa72d0c2719f8d9284372518d50e32360"
     },
     "entities/kb-sync--tests-pipeline-freshness.test.ts--716166f2.md": {
-      "sha256": "f538a019385632e8c35673095a7eac8a104724f33f2028483ae1dc6b75978089"
+      "sha256": "cd6978989983a24b1ed77d18e3bfbe555f58e77a0437040b53e415717521d879"
     },
     "entities/kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md": {
       "sha256": "889e506516f67bdb5f591121e210346b1dfc26d60921685c09e8047c92ed21c5"
@@ -3520,7 +3520,7 @@
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
     },
     "index-research.md": {
-      "sha256": "c3301591be13b0158eeb074d470f9de81623515256e97407e88f0d7143ce6a20"
+      "sha256": "664d4177ad258170f1804e29d100d902cac21af415caa9c8703a8f32ebb1561f"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3895,7 +3895,7 @@
       "sha256": "cc1c39f3b52480cf127350c6dc2640182fa73bd99f1ba4fb272be5cf68b16234"
     },
     "kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md": {
-      "sha256": "7c214adcf425fea2acdcb630d84c1ce312b46e6dc042150818405d8f1f76f942"
+      "sha256": "819c0a01c37bebc17a1d489c6e8d0d2e563515f42f5968f68b559410a4740e96"
     },
     "kb-sync--modules-wiki-repair-provider.mjs--2950c184.md": {
       "sha256": "5223696b8743070ad9a7868e201b2fb645709e7968f49da898d7aff0c0308cdd"
@@ -4546,7 +4546,7 @@
       "sha256": "f1181058263bcc63eaab00fbe6d53adfa72d0c2719f8d9284372518d50e32360"
     },
     "kb-sync--tests-pipeline-freshness.test.ts--716166f2.md": {
-      "sha256": "f538a019385632e8c35673095a7eac8a104724f33f2028483ae1dc6b75978089"
+      "sha256": "cd6978989983a24b1ed77d18e3bfbe555f58e77a0437040b53e415717521d879"
     },
     "kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md": {
       "sha256": "889e506516f67bdb5f591121e210346b1dfc26d60921685c09e8047c92ed21c5"
