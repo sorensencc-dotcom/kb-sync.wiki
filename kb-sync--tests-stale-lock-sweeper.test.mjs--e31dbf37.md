@@ -8,10 +8,10 @@ entityId: kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 7d3c78c1799460e8344dbfd98e7c5891a1dd8cbc6c5f6176dac6ed13a637125d
-sha256: 67147a7014a8c9cd1d2d2121c82a46bc10498952d2d4aed9f5d95840978d366d
-lastCommit: 2026-10-17T12:14:49-04:00
-summary: Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (196 lines).
+inputHash: 04b97cf30e24e8b604bb98ca1e40f770fa7bd7a3f55018c31b45bf8525103734
+sha256: 3523059afedf62aee7e96c9b0e1f92d151450adf443591df454f6f1e4fa39aad
+lastCommit: 2026-11-21T18:15:38-05:00
+summary: Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (220 lines).
 ---
 
 # stale-lock-sweeper.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (19
 Metadata inventory for `tests/stale-lock-sweeper.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/stale-lock-sweeper.test.mjs`
-- **Lines of Code:** 196
-- **Last Modified:** `2026-10-17T12:14:49-04:00`
-- **SHA-256:** `67147a7014a8c9cd1d2d2121c82a46bc10498952d2d4aed9f5d95840978d366d`
+- **Lines of Code:** 220
+- **Last Modified:** `2026-11-21T18:15:38-05:00`
+- **SHA-256:** `3523059afedf62aee7e96c9b0e1f92d151450adf443591df454f6f1e4fa39aad`
 
 ## Source Citations
 - Source: `tests/stale-lock-sweeper.test.mjs`

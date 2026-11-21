@@ -160,6 +160,7 @@
 - [[entities/kb-sync--core-migrate-categories-schema.mjs--44bb4109.md]] — Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (207 lines).
 - [[entities/kb-sync--core-nlm-chunker.mjs--e319568a.md]] — Metadata inventory for core/nlm-chunker.mjs in kb-sync (234 lines). Exports: MAX_PACK_BYTES, MAX_FACT_REGISTRY_BYTES, computeSha256, format…
 - [[entities/kb-sync--core-path-normalizer.mjs--d4cbb8c9.md]] — Metadata inventory for core/path-normalizer.mjs in kb-sync (59 lines). Exports: toPosixPath, toWindowsPath, toWslPath, normalizeNativePath.
+- [[entities/kb-sync--core-pid-lock.mjs--c6b274e6.md]] — Metadata inventory for core/pid-lock.mjs in kb-sync (118 lines). Exports: isPidAlive, processStartToken, ownProcessStartToken, isSameOwner,…
 - [[entities/kb-sync--core-property_entities.json--82efbf93.md]] — Metadata inventory for core/property_entities.json in kb-sync (59 lines).
 - [[entities/kb-sync--core-property_input_modalities.json--68e07af6.md]] — Metadata inventory for core/property_input_modalities.json in kb-sync (16 lines).
 - [[entities/kb-sync--core-research_pipeline.json--b4873759.md]] — Metadata inventory for core/research_pipeline.json in kb-sync (55 lines).
@@ -189,7 +190,7 @@
 - [[entities/kb-sync--modules-compactor-skeletonizer.mjs--f99e6e6d.md]] — Metadata inventory for modules/compactor/skeletonizer.mjs in kb-sync (155 lines). Exports: skeletonizeFile.
 - [[entities/kb-sync--modules-compactor-telemetry.mjs--466ee4ee.md]] — Metadata inventory for modules/compactor/telemetry.mjs in kb-sync (26 lines). Exports: countTokens.
 - [[entities/kb-sync--modules-graph-sync-cli.mjs--beae5e68.md]] — Metadata inventory for modules/graph-sync/cli.mjs in kb-sync (103 lines). Exports: CLI_EXIT_CODES, runCli.
-- [[entities/kb-sync--modules-graph-sync-queue.mjs--51729b27.md]] — Metadata inventory for modules/graph-sync/queue.mjs in kb-sync (532 lines). Exports: GRAPH_FORMAT, GraphSyncError, hashSnapshot, canonicali…
+- [[entities/kb-sync--modules-graph-sync-queue.mjs--51729b27.md]] — Metadata inventory for modules/graph-sync/queue.mjs in kb-sync (545 lines). Exports: GRAPH_FORMAT, GraphSyncError, hashSnapshot, canonicali…
 - [[entities/kb-sync--modules-notebooklm-cleanup-pack-dir.sh--77554626.md]] — Metadata inventory for modules/notebooklm/cleanup-pack-dir.sh in kb-sync (26 lines).
 - [[entities/kb-sync--modules-notebooklm-ingest-notebooklm.sh--da452df9.md]] — Metadata inventory for modules/notebooklm/ingest-notebooklm.sh in kb-sync (630 lines).
 - [[entities/kb-sync--modules-notebooklm-lib-bash-resolver.mjs--63bd8339.md]] — Metadata inventory for modules/notebooklm/lib/bash-resolver.mjs in kb-sync (33 lines). Exports: resolveBashExecutable.
@@ -300,7 +301,7 @@
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.ts--27bd2004.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.ts in kb-sync (475 lines).
-- [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (452 lines). Exports: acquireIngestLock.
+- [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (436 lines). Exports: acquireIngestLock.
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.ps1--f2b2a9bc.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.ps1 in kb-sync (265 lines).
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.sh--33234b22.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.sh in kb-sync (134 lines).
 - [[entities/kb-sync--scripts-notebooklm-post-commit-hook-example.sh--c3ee04e2.md]] — Metadata inventory for scripts/notebooklm/post-commit-hook-example.sh in kb-sync (28 lines).
@@ -315,7 +316,7 @@
 - [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (121 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
 - [[entities/kb-sync--scripts-prune-studio-notes.mjs--eb7c9b36.md]] — Metadata inventory for scripts/prune-studio-notes.mjs in kb-sync (77 lines).
-- [[entities/kb-sync--scripts-reconciler-stale-lock-sweeper.mjs--89ab2301.md]] — Metadata inventory for scripts/reconciler/stale-lock-sweeper.mjs in kb-sync (138 lines). Exports: KB_SYNC_ROOT, DEFAULT_LOCK_MAX_AGE_MS, is…
+- [[entities/kb-sync--scripts-reconciler-stale-lock-sweeper.mjs--89ab2301.md]] — Metadata inventory for scripts/reconciler/stale-lock-sweeper.mjs in kb-sync (113 lines). Exports: KB_SYNC_ROOT, DEFAULT_LOCK_MAX_AGE_MS, no…
 - [[entities/kb-sync--scripts-register-dashboard-server-task.ps1--c178cbb0.md]] — Metadata inventory for scripts/register-dashboard-server-task.ps1 in kb-sync (58 lines).
 - [[entities/kb-sync--scripts-register-kb-sync-task.ps1--4a878ca1.md]] — Metadata inventory for scripts/register-kb-sync-task.ps1 in kb-sync (64 lines).
 - [[entities/kb-sync--scripts-register-nlm-pack-count-task.ps1--52f202df.md]] — Metadata inventory for scripts/register-nlm-pack-count-task.ps1 in kb-sync (82 lines).
@@ -391,13 +392,13 @@
 - [[entities/kb-sync--tests-generate-wiki-index.test.mjs--d4b1e4fc.md]] — Metadata inventory for tests/generate-wiki-index.test.mjs in kb-sync (48 lines).
 - [[entities/kb-sync--tests-git-inspector.test.mjs--d5950a07.md]] — Metadata inventory for tests/git-inspector.test.mjs in kb-sync (46 lines).
 - [[entities/kb-sync--tests-graph-sync-cli.test.mjs--e293004f.md]] — Metadata inventory for tests/graph-sync-cli.test.mjs in kb-sync (84 lines).
-- [[entities/kb-sync--tests-graph-sync-queue.test.mjs--fb6ddf0b.md]] — Metadata inventory for tests/graph-sync-queue.test.mjs in kb-sync (132 lines).
+- [[entities/kb-sync--tests-graph-sync-queue.test.mjs--fb6ddf0b.md]] — Metadata inventory for tests/graph-sync-queue.test.mjs in kb-sync (192 lines).
 - [[entities/kb-sync--tests-grounding-citations.test.mjs--33046ac5.md]] — Metadata inventory for tests/grounding-citations.test.mjs in kb-sync (81 lines).
 - [[entities/kb-sync--tests-harness-safeguards-verification.ts--2ad89ef1.md]] — Metadata inventory for tests/harness-safeguards-verification.ts in kb-sync (99 lines).
-- [[entities/kb-sync--tests-implicit-sm-races.test.mjs--506e4b16.md]] — Metadata inventory for tests/implicit-sm-races.test.mjs in kb-sync (340 lines).
+- [[entities/kb-sync--tests-implicit-sm-races.test.mjs--506e4b16.md]] — Metadata inventory for tests/implicit-sm-races.test.mjs in kb-sync (463 lines).
 - [[entities/kb-sync--tests-incremental-delta-sync.test.ts--d7f41d79.md]] — Metadata inventory for tests/incremental-delta-sync.test.ts in kb-sync (231 lines).
 - [[entities/kb-sync--tests-ingest-nlm-reconciliation.test.mjs--e56ee7f3.md]] — Metadata inventory for tests/ingest-nlm-reconciliation.test.mjs in kb-sync (213 lines).
-- [[entities/kb-sync--tests-ingest-nlm-runner.test.mjs--d055d60b.md]] — Metadata inventory for tests/ingest-nlm-runner.test.mjs in kb-sync (252 lines).
+- [[entities/kb-sync--tests-ingest-nlm-runner.test.mjs--d055d60b.md]] — Metadata inventory for tests/ingest-nlm-runner.test.mjs in kb-sync (271 lines).
 - [[entities/kb-sync--tests-ingest-wiki-drift-gate.test.mjs--116893a1.md]] — Metadata inventory for tests/ingest-wiki-drift-gate.test.mjs in kb-sync (50 lines).
 - [[entities/kb-sync--tests-integration-nlm-live.test.mjs--f5fcb6f4.md]] — Metadata inventory for tests/integration/nlm-live.test.mjs in kb-sync (337 lines).
 - [[entities/kb-sync--tests-ironbot-task-monitor.test.mjs--1e49d728.md]] — Metadata inventory for tests/ironbot-task-monitor.test.mjs in kb-sync (58 lines).
@@ -460,7 +461,7 @@
 - [[entities/kb-sync--tests-schema-validation.test.ts--e6db9ef6.md]] — Metadata inventory for tests/schema-validation.test.ts in kb-sync (40 lines).
 - [[entities/kb-sync--tests-sibling-checking-verification.test.ts--7a1e244f.md]] — Metadata inventory for tests/sibling-checking-verification.test.ts in kb-sync (136 lines). Exports: toPosixPath, toWindowsPath, PathNormali…
 - [[entities/kb-sync--tests-skeletonizer.test.mjs--906bdc7c.md]] — Metadata inventory for tests/skeletonizer.test.mjs in kb-sync (70 lines). Exports: add.
-- [[entities/kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37.md]] — Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (196 lines).
+- [[entities/kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37.md]] — Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (220 lines).
 - [[entities/kb-sync--tests-sync-cache-prefix.test.mjs--5fa9979e.md]] — Metadata inventory for tests/sync-cache-prefix.test.mjs in kb-sync (47 lines).
 - [[entities/kb-sync--tests-sync-rolling-ledgers.test.mjs--8e75cb39.md]] — Metadata inventory for tests/sync-rolling-ledgers.test.mjs in kb-sync (377 lines).
 - [[entities/kb-sync--tests-synthesize-lessons-enrichment.test.ts--21b650ee.md]] — Metadata inventory for tests/synthesize-lessons-enrichment.test.ts in kb-sync (221 lines).
@@ -578,6 +579,7 @@
 - [[entities/path-utils.mjs.md]] — Legacy page name for path-utils.mjs; redirects to 1 entity page.
 - [[entities/performance-benchmark-harness.mjs.md]] — Legacy page name for performance-benchmark-harness.mjs; redirects to 1 entity page.
 - [[entities/performance-benchmark.ts.md]] — Legacy page name for performance-benchmark.ts; redirects to 1 entity page.
+- [[entities/pid-lock.mjs.md]] — Legacy page name for pid-lock.mjs; redirects to 1 entity page.
 - [[entities/pipeline-fallback.test.mjs.md]] — Legacy page name for pipeline-fallback.test.mjs; redirects to 1 entity page.
 - [[entities/pipeline-freshness.test.ts.md]] — Legacy page name for pipeline-freshness.test.ts; redirects to 1 entity page.
 - [[entities/pipeline-runner.ts.md]] — Legacy page name for pipeline-runner.ts; redirects to 1 entity page.

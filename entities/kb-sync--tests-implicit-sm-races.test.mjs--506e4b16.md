@@ -8,10 +8,10 @@ entityId: kb-sync--tests-implicit-sm-races.test.mjs--506e4b16
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: e016936709725b9cdf0d43cfb1b7db67d3bedd2c8fa6c52bbc8e56b95f8f2921
-sha256: 822668fa9a6c500b376fc7fbbfede45f6255ffa6188c8aaa9b978c0a8ac1abba
-lastCommit: 2026-11-10T00:50:27-05:00
-summary: Metadata inventory for tests/implicit-sm-races.test.mjs in kb-sync (340 lines).
+inputHash: a64399acc417bbf974ef6da668e2121019c472a3f882a16df527c59dee5fb47d
+sha256: e606254d863a362017853f60e324899536bd3b8f6ca87a328511d41a05c037b0
+lastCommit: 2026-11-21T18:15:38-05:00
+summary: Metadata inventory for tests/implicit-sm-races.test.mjs in kb-sync (463 lines).
 ---
 
 # implicit-sm-races.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/implicit-sm-races.test.mjs in kb-sync (340
 Metadata inventory for `tests/implicit-sm-races.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/implicit-sm-races.test.mjs`
-- **Lines of Code:** 340
-- **Last Modified:** `2026-11-10T00:50:27-05:00`
-- **SHA-256:** `822668fa9a6c500b376fc7fbbfede45f6255ffa6188c8aaa9b978c0a8ac1abba`
+- **Lines of Code:** 463
+- **Last Modified:** `2026-11-21T18:15:38-05:00`
+- **SHA-256:** `e606254d863a362017853f60e324899536bd3b8f6ca87a328511d41a05c037b0`
 
 ## Source Citations
 - Source: `tests/implicit-sm-races.test.mjs`

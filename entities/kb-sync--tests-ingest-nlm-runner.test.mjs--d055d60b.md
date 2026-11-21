@@ -8,10 +8,10 @@ entityId: kb-sync--tests-ingest-nlm-runner.test.mjs--d055d60b
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: d5bede8d28386970ceb1a8649aa4e3ccada2cac4ed01fa6b68d73024bfe6523e
-sha256: ea92c6652bc02a7528f917fe4f473153c617bfc5d21dfb50a9f5f8bd4152f637
-lastCommit: 2026-10-15T16:06:03-04:00
-summary: Metadata inventory for tests/ingest-nlm-runner.test.mjs in kb-sync (252 lines).
+inputHash: 6ba45da5dd2a63a1fe4c81ce80df993903028c2ef33e159d0dcf7a834331796c
+sha256: d7928fb9eb42767ac458c6a0ed9dbf07b0a2ab487fa90f1bb2894fc7a10859f7
+lastCommit: 2026-11-21T18:15:38-05:00
+summary: Metadata inventory for tests/ingest-nlm-runner.test.mjs in kb-sync (271 lines).
 ---
 
 # ingest-nlm-runner.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/ingest-nlm-runner.test.mjs in kb-sync (252
 Metadata inventory for `tests/ingest-nlm-runner.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/ingest-nlm-runner.test.mjs`
-- **Lines of Code:** 252
-- **Last Modified:** `2026-10-15T16:06:03-04:00`
-- **SHA-256:** `ea92c6652bc02a7528f917fe4f473153c617bfc5d21dfb50a9f5f8bd4152f637`
+- **Lines of Code:** 271
+- **Last Modified:** `2026-11-21T18:15:38-05:00`
+- **SHA-256:** `d7928fb9eb42767ac458c6a0ed9dbf07b0a2ab487fa90f1bb2894fc7a10859f7`
 
 ## Source Citations
 - Source: `tests/ingest-nlm-runner.test.mjs`
