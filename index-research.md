@@ -205,7 +205,7 @@
 - [[entities/kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md]] — Metadata inventory for modules/obsidian/synthesize-wiki.ts in kb-sync (1051 lines). Exports: RecoveryManifest, validateProposalSchema, Less…
 - [[entities/kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md]] — Metadata inventory for modules/review-capacity/scripts/compute-weekly-metrics.ps1 in kb-sync (70 lines).
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-ai-telemetry.ps1--fdf2f780.md]] — Metadata inventory for modules/review-capacity/scripts/extract-ai-telemetry.ps1 in kb-sync (508 lines).
-- [[entities/kb-sync--modules-review-capacity-scripts-extract-github-prs.ps1--16d26cbf.md]] — Metadata inventory for modules/review-capacity/scripts/extract-github-prs.ps1 in kb-sync (146 lines).
+- [[entities/kb-sync--modules-review-capacity-scripts-extract-github-prs.ps1--16d26cbf.md]] — Metadata inventory for modules/review-capacity/scripts/extract-github-prs.ps1 in kb-sync (156 lines).
 - [[entities/kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md]] — Metadata inventory for modules/review-capacity/tests/test-ai-telemetry.ps1 in kb-sync (648 lines).
 - [[entities/kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md]] — Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-sync (115 lines).
 - [[entities/kb-sync--modules-telemetry-spur-content-telemetry.mjs--201e08b0.md]] — Metadata inventory for modules/telemetry/spur-content-telemetry.mjs in kb-sync (426 lines). Exports: SPUR_SCHEMA_VERSION, SUPPORTED_EVENT_T…
@@ -310,7 +310,8 @@
 - [[entities/kb-sync--scripts-notebooklm-scan-nlm-deletion-policy.mjs--69b1ef1b.md]] — Metadata inventory for scripts/notebooklm/scan-nlm-deletion-policy.mjs in kb-sync (42 lines). Exports: scanDeletionPolicy.
 - [[entities/kb-sync--scripts-notebooklm-setup-auth.mjs--16bdcfb7.md]] — Metadata inventory for scripts/notebooklm/setup-auth.mjs in kb-sync (97 lines).
 - [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (151 lines). Exports: GROUNDING_PROMPT, resolveGroundingProm…
-- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (589 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
+- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (618 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
+- [[entities/kb-sync--scripts-pipeline-sync-rolling-ledgers.mjs--883dc84c.md]] — Metadata inventory for scripts/pipeline/sync-rolling-ledgers.mjs in kb-sync (679 lines). Exports: spawnResolvedCli, DEFAULT_STATE_FILE, ROL…
 - [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (121 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
 - [[entities/kb-sync--scripts-prune-studio-notes.mjs--eb7c9b36.md]] — Metadata inventory for scripts/prune-studio-notes.mjs in kb-sync (77 lines).
@@ -461,6 +462,7 @@
 - [[entities/kb-sync--tests-skeletonizer.test.mjs--906bdc7c.md]] — Metadata inventory for tests/skeletonizer.test.mjs in kb-sync (70 lines). Exports: add.
 - [[entities/kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37.md]] — Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (196 lines).
 - [[entities/kb-sync--tests-sync-cache-prefix.test.mjs--5fa9979e.md]] — Metadata inventory for tests/sync-cache-prefix.test.mjs in kb-sync (47 lines).
+- [[entities/kb-sync--tests-sync-rolling-ledgers.test.mjs--8e75cb39.md]] — Metadata inventory for tests/sync-rolling-ledgers.test.mjs in kb-sync (377 lines).
 - [[entities/kb-sync--tests-synthesize-lessons-enrichment.test.ts--21b650ee.md]] — Metadata inventory for tests/synthesize-lessons-enrichment.test.ts in kb-sync (221 lines).
 - [[entities/kb-sync--tests-synthesize-worker-verification.ts--6194af24.md]] — Metadata inventory for tests/synthesize-worker-verification.ts in kb-sync (411 lines).
 - [[entities/kb-sync--tests-targets.test.mjs--1d15c3cf.md]] — Metadata inventory for tests/targets.test.mjs in kb-sync (53 lines).
@@ -645,6 +647,8 @@
 - [[entities/sync-cache.mjs.md]] — Legacy page name for sync-cache.mjs; redirects to 1 entity page.
 - [[entities/sync-github-wiki.mjs.md]] — Legacy page name for sync-github-wiki.mjs; redirects to 1 entity page.
 - [[entities/sync-kb-cache.mjs.md]] — Legacy page name for sync-kb-cache.mjs; redirects to 1 entity page.
+- [[entities/sync-rolling-ledgers.mjs.md]] — Legacy page name for sync-rolling-ledgers.mjs; redirects to 1 entity page.
+- [[entities/sync-rolling-ledgers.test.mjs.md]] — Legacy page name for sync-rolling-ledgers.test.mjs; redirects to 1 entity page.
 - [[entities/synthesize-lessons-enrichment.test.ts.md]] — Legacy page name for synthesize-lessons-enrichment.test.ts; redirects to 1 entity page.
 - [[entities/synthesize-wiki.test.ts.md]] — Legacy page name for synthesize-wiki.test.ts; redirects to 1 entity page.
 - [[entities/synthesize-wiki.ts.md]] — Legacy page name for synthesize-wiki.ts; redirects to 1 entity page.
