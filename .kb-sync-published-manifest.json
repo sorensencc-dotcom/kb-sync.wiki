@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "5383f9ebcee63335e10d75955a42cddb1fba1660cfd4eef5235576faf3046659"
+      "sha256": "5c8ea15ac566cb6d20d7ce86075fe28e6a51e5d10d753803ead69cd2c664ccdb"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -2481,6 +2481,9 @@
     "entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
     },
+    "entities/kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md": {
+      "sha256": "b1278107964c901220128b7032e9f7ab47ee93f5dc3ff03e5c9e8016804ce953"
+    },
     "entities/kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md": {
       "sha256": "aadc47dafa757a31942512f0a33ad142d2cf7cafcaa3163ee9bbad2192a42cf4"
     },
@@ -3096,6 +3099,9 @@
     "entities/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
     },
+    "entities/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs.md": {
+      "sha256": "10f780639548239e4da7ce2ba9faab7feab26eef075fe07bec28b0d33bc3fc2a"
+    },
     "entities/trm-act-kbsync-spur-content-telemetry-attribution.test.mjs.md": {
       "sha256": "cee1e2d04fb80a3eee4215199ace7a63009625c34200e65cdb8d6575aeefc5bc"
     },
@@ -3514,7 +3520,7 @@
       "sha256": "1556477af278706c65a983b10b8787ffdd95e4c6621c5fb76d972901812b623b"
     },
     "index-audit.md": {
-      "sha256": "20bf3d393f8f0da042b7d2b898330bd843e9c67abcb2e3085d6b11b957fba8c6"
+      "sha256": "0b5e1e92925557c1b519d6bc1e7df4702fca0c98050bf09fc95a8229bbf7ceae"
     },
     "index-gap.md": {
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
@@ -4592,6 +4598,9 @@
     },
     "kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
+    },
+    "kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md": {
+      "sha256": "b1278107964c901220128b7032e9f7ab47ee93f5dc3ff03e5c9e8016804ce953"
     },
     "kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md": {
       "sha256": "aadc47dafa757a31942512f0a33ad142d2cf7cafcaa3163ee9bbad2192a42cf4"
@@ -19013,6 +19022,9 @@
     },
     "trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
+    },
+    "trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs.md": {
+      "sha256": "10f780639548239e4da7ce2ba9faab7feab26eef075fe07bec28b0d33bc3fc2a"
     },
     "trm-act-kbsync-spur-content-telemetry-attribution.test.mjs.md": {
       "sha256": "cee1e2d04fb80a3eee4215199ace7a63009625c34200e65cdb8d6575aeefc5bc"

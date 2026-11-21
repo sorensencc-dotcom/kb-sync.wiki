@@ -16,6 +16,8 @@
 - [[entities/kb-sync--tests-cluster-sync-quarantine-audit.test.mjs--d34d38a7.md]] — Metadata inventory for tests/cluster-sync-quarantine-audit.test.mjs in kb-sync (220 lines).
 - [[entities/kb-sync--tests-coverage-audit.test.ts--f8287fe9.md]] — Metadata inventory for tests/coverage-audit.test.ts in kb-sync (42 lines).
 - [[entities/kb-sync--tests-cross-audit.test.mjs--e068cecc.md]] — Metadata inventory for tests/cross-audit.test.mjs in kb-sync (50 lines).
+- [[entities/kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md]] — Metadata inventory for tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs in kb-sync (87 lines).
 - [[entities/repair-audit-gate.test.ts.md]] — Legacy page name for repair-audit-gate.test.ts; redirects to 1 entity page.
 - [[entities/repair-audit-gate.ts.md]] — Legacy page name for repair-audit-gate.ts; redirects to 1 entity page.
+- [[entities/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs.md]] — Legacy page name for trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs; redirects to 1 entity page.
 - [[research/cic-archival-audit-cork-operations-investigation]] — Processed the Charles E. Sorensen Archival Audit & Reconstruction (Landscape Edition, 4 pp.) for the Cast Iron Charlie project. Resolved de…
