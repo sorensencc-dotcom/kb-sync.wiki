@@ -1669,7 +1669,7 @@
       "sha256": "dc2a8e1c6e6cf88d029c2b57cfa3e144b47f677dd6996a8b106e1d264554b0aa"
     },
     "entities/kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md": {
-      "sha256": "04815f77e86c8be44cc33654bea180f90f0a3e377ec7ec077f34a96fd43d0925"
+      "sha256": "a0a4db47181ba8c2a2d7f581b63f92d956cc1e54b564dfef1fc033658cea1f2f"
     },
     "entities/kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md": {
       "sha256": "79aff54f09aca674bc4a0cf52d23cb1566e65229f003b23150b0ab7f3c3c3dcb"
@@ -3544,7 +3544,7 @@
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
     },
     "index-research.md": {
-      "sha256": "16478559a13905f25a1afb31a19d71fd75ff6efaeac8c6da6b3871b4d4b8df64"
+      "sha256": "a5b1d0b522f7d27c422ee7179493289099dbc2c24551799174b8fb39ff1093e2"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3805,7 +3805,7 @@
       "sha256": "dc2a8e1c6e6cf88d029c2b57cfa3e144b47f677dd6996a8b106e1d264554b0aa"
     },
     "kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md": {
-      "sha256": "04815f77e86c8be44cc33654bea180f90f0a3e377ec7ec077f34a96fd43d0925"
+      "sha256": "a0a4db47181ba8c2a2d7f581b63f92d956cc1e54b564dfef1fc033658cea1f2f"
     },
     "kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md": {
       "sha256": "79aff54f09aca674bc4a0cf52d23cb1566e65229f003b23150b0ab7f3c3c3dcb"

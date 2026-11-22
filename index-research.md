@@ -207,7 +207,7 @@
 - [[entities/kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md]] — Metadata inventory for modules/review-capacity/scripts/compute-weekly-metrics.ps1 in kb-sync (70 lines).
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-ai-telemetry.ps1--fdf2f780.md]] — Metadata inventory for modules/review-capacity/scripts/extract-ai-telemetry.ps1 in kb-sync (508 lines).
 - [[entities/kb-sync--modules-review-capacity-scripts-extract-github-prs.ps1--16d26cbf.md]] — Metadata inventory for modules/review-capacity/scripts/extract-github-prs.ps1 in kb-sync (156 lines).
-- [[entities/kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md]] — Metadata inventory for modules/review-capacity/tests/test-ai-telemetry.ps1 in kb-sync (648 lines).
+- [[entities/kb-sync--modules-review-capacity-tests-test-ai-telemetry.ps1--daa7ca8a.md]] — Metadata inventory for modules/review-capacity/tests/test-ai-telemetry.ps1 in kb-sync (673 lines).
 - [[entities/kb-sync--modules-review-capacity-weekly-metrics.md--7105422b.md]] — Metadata inventory for modules/review-capacity/weekly-metrics.md in kb-sync (115 lines).
 - [[entities/kb-sync--modules-telemetry-spur-content-telemetry.mjs--201e08b0.md]] — Metadata inventory for modules/telemetry/spur-content-telemetry.mjs in kb-sync (426 lines). Exports: SPUR_SCHEMA_VERSION, SUPPORTED_EVENT_T…
 - [[entities/kb-sync--modules-telemetry-spur-content-telemetry.test.mjs--7dd87ab6.md]] — Metadata inventory for modules/telemetry/spur-content-telemetry.test.mjs in kb-sync (220 lines).
