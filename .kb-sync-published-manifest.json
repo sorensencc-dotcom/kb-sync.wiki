@@ -2491,7 +2491,7 @@
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
     },
     "entities/kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md": {
-      "sha256": "b1278107964c901220128b7032e9f7ab47ee93f5dc3ff03e5c9e8016804ce953"
+      "sha256": "842badc6501c982c35cf6e45a93df31e2e14e8fb34eb6ccac7859f798d46c7d5"
     },
     "entities/kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md": {
       "sha256": "aadc47dafa757a31942512f0a33ad142d2cf7cafcaa3163ee9bbad2192a42cf4"
@@ -3538,7 +3538,7 @@
       "sha256": "1556477af278706c65a983b10b8787ffdd95e4c6621c5fb76d972901812b623b"
     },
     "index-audit.md": {
-      "sha256": "0b5e1e92925557c1b519d6bc1e7df4702fca0c98050bf09fc95a8229bbf7ceae"
+      "sha256": "ad93896a425f9d9345115ae33a68cb0b9eb100f5b3103f21ee40d66f75f8b0b7"
     },
     "index-gap.md": {
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
@@ -4627,7 +4627,7 @@
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
     },
     "kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md": {
-      "sha256": "b1278107964c901220128b7032e9f7ab47ee93f5dc3ff03e5c9e8016804ce953"
+      "sha256": "842badc6501c982c35cf6e45a93df31e2e14e8fb34eb6ccac7859f798d46c7d5"
     },
     "kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md": {
       "sha256": "aadc47dafa757a31942512f0a33ad142d2cf7cafcaa3163ee9bbad2192a42cf4"

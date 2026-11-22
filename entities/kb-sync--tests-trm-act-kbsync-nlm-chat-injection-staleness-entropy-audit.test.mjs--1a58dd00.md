@@ -8,10 +8,10 @@ entityId: kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-aud
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: e86070c76973a45341354f42c49452a14dc9156f6312fcd233868fae8726ee73
-sha256: 0472c524e98d0a284f3b472f491b92f7c894126d3fb22da7a06369c995e4b459
-lastCommit: 2026-11-20T21:46:32-05:00
-summary: Metadata inventory for tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs in kb-sync (87 lines).
+inputHash: b08f1ce6d9e5146356fdf0a43c1ac564f7aa907e90080eb65aed5b0034acb56f
+sha256: 69da205db542b4b4716cee5dad79bfa9983283ac2b549745985000e050515e2c
+lastCommit: 2026-11-21T21:15:20-05:00
+summary: Metadata inventory for tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs in kb-sync (86 lines).
 ---
 
 # trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/trm-act-kbsync-nlm-chat-injection-stalenes
 Metadata inventory for `tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs`
-- **Lines of Code:** 87
-- **Last Modified:** `2026-11-20T21:46:32-05:00`
-- **SHA-256:** `0472c524e98d0a284f3b472f491b92f7c894126d3fb22da7a06369c995e4b459`
+- **Lines of Code:** 86
+- **Last Modified:** `2026-11-21T21:15:20-05:00`
+- **SHA-256:** `69da205db542b4b4716cee5dad79bfa9983283ac2b549745985000e050515e2c`
 
 ## Source Citations
 - Source: `tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs`
