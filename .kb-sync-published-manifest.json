@@ -1657,7 +1657,7 @@
       "sha256": "1b81742d5893871331a1ea7f8763cb31ea476886ddbcd421e32694b919d4bf1a"
     },
     "entities/kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md": {
-      "sha256": "a392b93cb9d15630acbb30eddc8de680639557fc517f27f6ab5240203e4930cb"
+      "sha256": "edca8ff0bffbb0d097ae5fd4eb2c96598b9e9a0fe65455532c8107d7b6552382"
     },
     "entities/kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md": {
       "sha256": "0b82ea36b01b16ab0ee3557da7762edbbcf3f32ac9047e9d6a7d909703d4be58"
@@ -1957,7 +1957,7 @@
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "5e28f272b2e69e5f5258e8021096a70a279375703075d0c59045c826ca6b6aba"
+      "sha256": "41d8a4ebcd755c3c0a48edfdf6499215ff361561d9a478288e47cd9cff2a440e"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
@@ -3562,7 +3562,7 @@
       "sha256": "c1f320f363d1d11db470254056f41e07f1f0cc3a208438101398b6544292d951"
     },
     "index-research.md": {
-      "sha256": "8c9b2a884d8cdc5ce780ace800e10370f8c51335b1b78abf07a9576b67621dbd"
+      "sha256": "bedc48be71e01bc117f53514ac3c8d84706965f8dd94d57b37ce31529a963e0a"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3811,7 +3811,7 @@
       "sha256": "1b81742d5893871331a1ea7f8763cb31ea476886ddbcd421e32694b919d4bf1a"
     },
     "kb-sync--modules-obsidian-synthesize-wiki.ts--90e04332.md": {
-      "sha256": "a392b93cb9d15630acbb30eddc8de680639557fc517f27f6ab5240203e4930cb"
+      "sha256": "edca8ff0bffbb0d097ae5fd4eb2c96598b9e9a0fe65455532c8107d7b6552382"
     },
     "kb-sync--modules-review-capacity-scripts-compute-weekly-metrics.ps1--76110de8.md": {
       "sha256": "0b82ea36b01b16ab0ee3557da7762edbbcf3f32ac9047e9d6a7d909703d4be58"
@@ -4111,7 +4111,7 @@
       "sha256": "c22b4d2594d1a478785c0d42337d54c810cacffd7ca14c7149b26adb5149f8d6"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "5e28f272b2e69e5f5258e8021096a70a279375703075d0c59045c826ca6b6aba"
+      "sha256": "41d8a4ebcd755c3c0a48edfdf6499215ff361561d9a478288e47cd9cff2a440e"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
