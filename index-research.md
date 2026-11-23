@@ -297,7 +297,7 @@
 - [[entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md]] — Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (459 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDo…
 - [[entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md]] — Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (333 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PAT…
 - [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (556 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
-- [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (983 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
+- [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (996 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
 - [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (969 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTRO…
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
@@ -330,9 +330,9 @@
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1 in kb-sync (32 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1--2b3caaaf.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1 in kb-sync (98 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops-Audit.ps1--f061b351.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Ops-Audit.ps1 in kb-sync (68 lines).
-- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops.ps1--6e5e04d4.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Ops.ps1 in kb-sync (62 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops.ps1--6e5e04d4.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Ops.ps1 in kb-sync (63 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research-Audit.ps1--44709308.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research-Audit.ps1 in kb-sync (82 lines).
-- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research.ps1 in kb-sync (62 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research.ps1 in kb-sync (63 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1--3e9c82e3.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1 in kb-sync (46 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Drive-Sync.ps1--813323b1.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Drive-Sync.ps1 in kb-sync (108 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Triage.ps1--887d6fbc.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Triage.ps1 in kb-sync (143 lines).
@@ -421,7 +421,7 @@
 - [[entities/kb-sync--tests-modules-notebooklm-lib-bash-resolver.test.mjs--e3658739.md]] — Metadata inventory for tests/modules/notebooklm/lib/bash-resolver.test.mjs in kb-sync (106 lines).
 - [[entities/kb-sync--tests-modules-obsidian-providers-anthropicProvider.test.ts--5c5310cc.md]] — Metadata inventory for tests/modules/obsidian/providers/anthropicProvider.test.ts in kb-sync (61 lines).
 - [[entities/kb-sync--tests-modules-obsidian-providers-index.test.ts--72945bc5.md]] — Metadata inventory for tests/modules/obsidian/providers/index.test.ts in kb-sync (54 lines).
-- [[entities/kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4.md]] — Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts in kb-sync (117 lines).
+- [[entities/kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4.md]] — Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts in kb-sync (128 lines).
 - [[entities/kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md]] — Metadata inventory for tests/modules/test-notebooklm-ingest.sh in kb-sync (267 lines).
 - [[entities/kb-sync--tests-modules-wiki-autoheal-engine.test.mjs--a35ed504.md]] — Metadata inventory for tests/modules/wiki/autoheal-engine.test.mjs in kb-sync (76 lines).
 - [[entities/kb-sync--tests-modules-wiki-autoheal-sweeper.test.mjs--46036eeb.md]] — Metadata inventory for tests/modules/wiki/autoheal-sweeper.test.mjs in kb-sync (232 lines).
@@ -433,7 +433,7 @@
 - [[entities/kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md]] — Metadata inventory for tests/nlm-pack-count-check.test.mjs in kb-sync (643 lines).
 - [[entities/kb-sync--tests-nlm-pack-family-contract.test.mjs--35094371.md]] — Metadata inventory for tests/nlm-pack-family-contract.test.mjs in kb-sync (94 lines).
 - [[entities/kb-sync--tests-nlm-pack-replace-cutover-failure.test.mjs--f4f260e3.md]] — Metadata inventory for tests/nlm-pack-replace-cutover-failure.test.mjs in kb-sync (52 lines).
-- [[entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md]] — Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync (1183 lines).
+- [[entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md]] — Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync (1226 lines).
 - [[entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md]] — Metadata inventory for tests/normalized-diff-guard.test.js in kb-sync (163 lines).
 - [[entities/kb-sync--tests-notebooklm-chat-timestamp.test.mjs--b1a84ce1.md]] — Metadata inventory for tests/notebooklm-chat-timestamp.test.mjs in kb-sync (27 lines).
 - [[entities/kb-sync--tests-notebooklm-deletion-policy.test.mjs--68b0435b.md]] — Metadata inventory for tests/notebooklm-deletion-policy.test.mjs in kb-sync (22 lines).
@@ -458,6 +458,7 @@
 - [[entities/kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md]] — Metadata inventory for tests/process-unenriched-lessons.test.ts in kb-sync (184 lines).
 - [[entities/kb-sync--tests-query-expander.test.mjs--e9ce2121.md]] — Metadata inventory for tests/query-expander.test.mjs in kb-sync (335 lines).
 - [[entities/kb-sync--tests-review-capacity.test.ts--209d3776.md]] — Metadata inventory for tests/review-capacity.test.ts in kb-sync (50 lines).
+- [[entities/kb-sync--tests-scheduled-cluster-sync-stale-guide.test.mjs--de5bc6b0.md]] — Metadata inventory for tests/scheduled-cluster-sync-stale-guide.test.mjs in kb-sync (19 lines).
 - [[entities/kb-sync--tests-scheduled-task-wrappers.test.mjs--6f30b633.md]] — Metadata inventory for tests/scheduled-task-wrappers.test.mjs in kb-sync (78 lines).
 - [[entities/kb-sync--tests-schema-validation.test.mjs--33de216e.md]] — Metadata inventory for tests/schema-validation.test.mjs in kb-sync (11 lines).
 - [[entities/kb-sync--tests-schema-validation.test.ts--e6db9ef6.md]] — Metadata inventory for tests/schema-validation.test.ts in kb-sync (40 lines).
@@ -497,7 +498,7 @@
 - [[entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md]] — Metadata inventory for tests/trm/trm-diff-ingestion.test.mjs in kb-sync (357 lines).
 - [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (111 lines).
 - [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (193 lines).
-- [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (80 lines).
+- [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (88 lines).
 - [[entities/kb-sync--tests-validate-staging-diff-subdir.test.mjs--b61b5f12.md]] — Metadata inventory for tests/validate-staging-diff-subdir.test.mjs in kb-sync (28 lines).
 - [[entities/kb-sync--tests-validate-staging-v12-features.ts--6c9da47a.md]] — Metadata inventory for tests/validate-staging-v12-features.ts in kb-sync (277 lines).
 - [[entities/kb-sync--tests-vector-store.test.mjs--7f5a7e3f.md]] — Metadata inventory for tests/vector-store.test.mjs in kb-sync (189 lines).
@@ -627,6 +628,7 @@
 - [[entities/schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1.md]] — Legacy page name for schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1; redirects to 1 entity page.
 - [[entities/schedule-task-wrapper-TRM-Drive-Sync.ps1.md]] — Legacy page name for schedule-task-wrapper-TRM-Drive-Sync.ps1; redirects to 1 entity page.
 - [[entities/schedule-task-wrapper-TRM-Triage.ps1.md]] — Legacy page name for schedule-task-wrapper-TRM-Triage.ps1; redirects to 1 entity page.
+- [[entities/scheduled-cluster-sync-stale-guide.test.mjs.md]] — Legacy page name for scheduled-cluster-sync-stale-guide.test.mjs; redirects to 1 entity page.
 - [[entities/scheduled-task-wrappers.test.mjs.md]] — Legacy page name for scheduled-task-wrappers.test.mjs; redirects to 1 entity page.
 - [[entities/scheduler.test.ps1.md]] — Legacy page name for scheduler.test.ps1; redirects to 1 entity page.
 - [[entities/schema-validation.test.mjs.md]] — Legacy page name for schema-validation.test.mjs; redirects to 1 entity page.
