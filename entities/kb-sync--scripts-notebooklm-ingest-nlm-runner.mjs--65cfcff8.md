@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 67afc1d15ea6abc8faf496036f2e1e212181c122e6e180ece0058b203bb2c45a
-sha256: 5a9551d12893cc1500f1ec0eb901c8f712e4ef1ca8f0dcebd87641ce22dfad01
-lastCommit: 2026-11-21T18:15:38-05:00
-summary: Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (436 lines). Exports: acquireIngestLock.
+inputHash: 533aeb2ceda0d3b8e43fb736fbadf6a4bcac70b61be77c3be75612af1952a569
+sha256: b5b26bc064c54ebd9d0e7becf2f0a93d1992c4413efd5ccc711714ca56704773
+lastCommit: 2026-11-22T21:46:28-05:00
+summary: Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (437 lines). Exports: acquireIngestLock.
 ---
 
 # ingest-nlm-runner.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-s
 Metadata inventory for `scripts/notebooklm/ingest-nlm-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/ingest-nlm-runner.mjs`
-- **Lines of Code:** 436
-- **Last Modified:** `2026-11-21T18:15:38-05:00`
-- **SHA-256:** `5a9551d12893cc1500f1ec0eb901c8f712e4ef1ca8f0dcebd87641ce22dfad01`
+- **Lines of Code:** 437
+- **Last Modified:** `2026-11-22T21:46:28-05:00`
+- **SHA-256:** `b5b26bc064c54ebd9d0e7becf2f0a93d1992c4413efd5ccc711714ca56704773`
 
 ## Exported Symbols & API
 - `acquireIngestLock`

@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-trm-audio-drop.mjs--9215b68e
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: e7058eadc09a8ff1b24deb6e92ae6dbed249f9f5ec6a0846b002c3bf92484580
-sha256: 7ec5b0212cf2fc28d6cb0e8deb99ee01261562797de95af98c5d2a0645da5c0d
-lastCommit: 2026-10-30T12:57:17-04:00
-summary: Metadata inventory for scripts/trm-audio-drop.mjs in kb-sync (117 lines). Exports: AUDIO_EXTS, isAudioFile, hashFileStream, whisperTranscribe, buildVoiceNote, ingestAudioDrop.
+inputHash: ef7cc0259ebad4757e9b35c3711c61232463e8f14caa0a8e9cea1c5ecb22ed5d
+sha256: 0b48a7b0d4882379422697a26f82762b34008364def3ca7b1915075e75c85f6c
+lastCommit: 2026-11-22T21:46:28-05:00
+summary: Metadata inventory for scripts/trm-audio-drop.mjs in kb-sync (119 lines). Exports: AUDIO_EXTS, isAudioFile, hashFileStream, whisperTranscribe, buildVoiceNote, ingestAudioDrop.
 ---
 
 # trm-audio-drop.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/trm-audio-drop.mjs in kb-sync (117 lines
 Metadata inventory for `scripts/trm-audio-drop.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/trm-audio-drop.mjs`
-- **Lines of Code:** 117
-- **Last Modified:** `2026-10-30T12:57:17-04:00`
-- **SHA-256:** `7ec5b0212cf2fc28d6cb0e8deb99ee01261562797de95af98c5d2a0645da5c0d`
+- **Lines of Code:** 119
+- **Last Modified:** `2026-11-22T21:46:28-05:00`
+- **SHA-256:** `0b48a7b0d4882379422697a26f82762b34008364def3ca7b1915075e75c85f6c`
 
 ## Exported Symbols & API
 - `AUDIO_EXTS`
