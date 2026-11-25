@@ -325,7 +325,7 @@
 - [[entities/kb-sync--scripts-run-closed-loop-research-v2.mjs--97f95973.md]] — Metadata inventory for scripts/run-closed-loop-research-v2.mjs in kb-sync (659 lines). Exports: computeManifestHash, evaluateSourceDelta, c…
 - [[entities/kb-sync--scripts-run-closed-loop-research.mjs--fe2330ec.md]] — Metadata inventory for scripts/run-closed-loop-research.mjs in kb-sync (248 lines).
 - [[entities/kb-sync--scripts-run-closed-loop-research.py--392c6b33.md]] — Metadata inventory for scripts/run-closed-loop-research.py in kb-sync (276 lines). Exports: _load_notebook_targets, resolve_notebook_id, ex…
-- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Catchup.ps1 in kb-sync (62 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Catchup.ps1 in kb-sync (68 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Master.ps1 in kb-sync (303 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1 in kb-sync (32 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1--2b3caaaf.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1 in kb-sync (98 lines).
@@ -334,7 +334,7 @@
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research-Audit.ps1--44709308.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research-Audit.ps1 in kb-sync (82 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research.ps1 in kb-sync (63 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1--3e9c82e3.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1 in kb-sync (46 lines).
-- [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Drive-Sync.ps1--813323b1.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Drive-Sync.ps1 in kb-sync (108 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Drive-Sync.ps1--813323b1.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Drive-Sync.ps1 in kb-sync (113 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Triage.ps1--887d6fbc.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Triage.ps1 in kb-sync (143 lines).
 - [[entities/kb-sync--scripts-secret-scan-hook.sh--544b19bf.md]] — Metadata inventory for scripts/secret-scan-hook.sh in kb-sync (36 lines).
 - [[entities/kb-sync--scripts-secret-scan.mjs--4e399018.md]] — Metadata inventory for scripts/secret-scan.mjs in kb-sync (51 lines).
@@ -346,7 +346,7 @@
 - [[entities/kb-sync--scripts-test-frontier-rescue.ts--990f4abd.md]] — Metadata inventory for scripts/test-frontier-rescue.ts in kb-sync (63 lines).
 - [[entities/kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md]] — Metadata inventory for scripts/trm-audio-drop.mjs in kb-sync (119 lines). Exports: AUDIO_EXTS, isAudioFile, hashFileStream, whisperTranscri…
 - [[entities/kb-sync--scripts-trm-drive-common.mjs--a5d1e8b3.md]] — Metadata inventory for scripts/trm-drive-common.mjs in kb-sync (46 lines). Exports: KB_SYNC_ROOT, DEFAULT_CONFIG, loadDriveConfig.
-- [[entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md]] — Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (462 lines). Exports: detectReadySignal, resolveTopicTargetDir, hashFile, ba…
+- [[entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md]] — Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (489 lines). Exports: detectReadySignal, resolveTopicTargetDir, hashFile, ba…
 - [[entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md]] — Metadata inventory for scripts/trm-review-queue.mjs in kb-sync (64 lines). Exports: listCandidateEvidence, promoteCandidateEvidence.
 - [[entities/kb-sync--scripts-trm-triage.mjs--b359105a.md]] — Metadata inventory for scripts/trm-triage.mjs in kb-sync (68 lines).
 - [[entities/kb-sync--scripts-trm-trigger-research.sh--1b78e652.md]] — Metadata inventory for scripts/trm-trigger-research.sh in kb-sync (56 lines).
@@ -458,7 +458,7 @@
 - [[entities/kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md]] — Metadata inventory for tests/process-unenriched-lessons.test.ts in kb-sync (184 lines).
 - [[entities/kb-sync--tests-query-expander.test.mjs--e9ce2121.md]] — Metadata inventory for tests/query-expander.test.mjs in kb-sync (335 lines).
 - [[entities/kb-sync--tests-review-capacity.test.ts--209d3776.md]] — Metadata inventory for tests/review-capacity.test.ts in kb-sync (50 lines).
-- [[entities/kb-sync--tests-scheduled-cluster-sync-stale-guide.test.mjs--de5bc6b0.md]] — Metadata inventory for tests/scheduled-cluster-sync-stale-guide.test.mjs in kb-sync (19 lines).
+- [[entities/kb-sync--tests-scheduled-cluster-sync-stale-guide.test.mjs--de5bc6b0.md]] — Metadata inventory for tests/scheduled-cluster-sync-stale-guide.test.mjs in kb-sync (29 lines).
 - [[entities/kb-sync--tests-scheduled-task-wrappers.test.mjs--6f30b633.md]] — Metadata inventory for tests/scheduled-task-wrappers.test.mjs in kb-sync (78 lines).
 - [[entities/kb-sync--tests-schema-validation.test.mjs--33de216e.md]] — Metadata inventory for tests/schema-validation.test.mjs in kb-sync (11 lines).
 - [[entities/kb-sync--tests-schema-validation.test.ts--e6db9ef6.md]] — Metadata inventory for tests/schema-validation.test.ts in kb-sync (40 lines).
@@ -483,7 +483,7 @@
 - [[entities/kb-sync--tests-trm-drive-export.test.mjs--21c01ac5.md]] — Metadata inventory for tests/trm-drive-export.test.mjs in kb-sync (122 lines).
 - [[entities/kb-sync--tests-trm-drive-gdoc-auth-failure.test.mjs--72b329c7.md]] — Metadata inventory for tests/trm-drive-gdoc-auth-failure.test.mjs in kb-sync (82 lines).
 - [[entities/kb-sync--tests-trm-drive-gdoc-export.test.mjs--8ccc5edd.md]] — Metadata inventory for tests/trm-drive-gdoc-export.test.mjs in kb-sync (63 lines).
-- [[entities/kb-sync--tests-trm-drive-ingest.test.mjs--dc969da5.md]] — Metadata inventory for tests/trm-drive-ingest.test.mjs in kb-sync (48 lines).
+- [[entities/kb-sync--tests-trm-drive-ingest.test.mjs--dc969da5.md]] — Metadata inventory for tests/trm-drive-ingest.test.mjs in kb-sync (93 lines).
 - [[entities/kb-sync--tests-trm-drive-merge-abort.test.mjs--7a6107de.md]] — Metadata inventory for tests/trm-drive-merge-abort.test.mjs in kb-sync (47 lines).
 - [[entities/kb-sync--tests-trm-drive-mixed-agent.test.mjs--5cdfb75b.md]] — Metadata inventory for tests/trm-drive-mixed-agent.test.mjs in kb-sync (14 lines).
 - [[entities/kb-sync--tests-trm-drive-mobile-inbox.test.mjs--deabb1b7.md]] — Metadata inventory for tests/trm-drive-mobile-inbox.test.mjs in kb-sync (296 lines).
