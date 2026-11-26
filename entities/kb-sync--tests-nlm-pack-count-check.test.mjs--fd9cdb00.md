@@ -8,10 +8,10 @@ entityId: kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: de7ce94509b970157ccdaa9ae694c931dbc2458df85dcbf06f96df7260ec2975
-sha256: a312c7e3f4757e35562c9061c968c3974d93617f1c890077ae39f768772c5787
-lastCommit: 2026-10-20T22:40:00-04:00
-summary: Metadata inventory for tests/nlm-pack-count-check.test.mjs in kb-sync (643 lines).
+inputHash: 5100c9267fcfbcfbfa4d76f36a84c46d0e542fe94898385a80a95a4a0b286654
+sha256: 554a292c2601786b8a72d343ce54b5b57811a4af96ba6978f3d50c88904d6b0e
+lastCommit: 2026-11-26T00:46:28-05:00
+summary: Metadata inventory for tests/nlm-pack-count-check.test.mjs in kb-sync (660 lines).
 ---
 
 # nlm-pack-count-check.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/nlm-pack-count-check.test.mjs in kb-sync (
 Metadata inventory for `tests/nlm-pack-count-check.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/nlm-pack-count-check.test.mjs`
-- **Lines of Code:** 643
-- **Last Modified:** `2026-10-20T22:40:00-04:00`
-- **SHA-256:** `a312c7e3f4757e35562c9061c968c3974d93617f1c890077ae39f768772c5787`
+- **Lines of Code:** 660
+- **Last Modified:** `2026-11-26T00:46:28-05:00`
+- **SHA-256:** `554a292c2601786b8a72d343ce54b5b57811a4af96ba6978f3d50c88904d6b0e`
 
 ## Source Citations
 - Source: `tests/nlm-pack-count-check.test.mjs`
