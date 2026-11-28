@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "2a2729f7cff85204d6c09cc2b97da18397108b78aba40fdbf7c583894af1144f"
+      "sha256": "4ddf690acdc9e1223ea1dbe6b0df697df063852dd5143304ad020dff10515afc"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -1951,7 +1951,10 @@
       "sha256": "0bc0162ab87ef0592c9c7452571b7f510e724ac8fd4d81d8972dd0256dec9ee8"
     },
     "entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "02fea931377be2c42857fa0011dab60540811d7d255a1c1b96e95b8d5e353cd9"
+      "sha256": "0a0f136e6f3b3d94810482e6477e070794b922193c758aa599f061895f85b4b3"
+    },
+    "entities/kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md": {
+      "sha256": "03f576ac5e59ba0614b94651aa6d9003f6127ebeccd923efd20a6bd69a681a82"
     },
     "entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
       "sha256": "9199d6105f2be2dda76481adbc2258e2e844dcab77a5ba017a8933a50a0081ae"
@@ -2002,7 +2005,7 @@
       "sha256": "b440f8dd3779d47ec2bc70fa06a0c4b910fac1d29c9e3aab60f7eb6fb9f6c74f"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "d62172f49c093400e874e763c0f76358cd21787dadc53d2efe3dad31ef6e4e35"
+      "sha256": "3213f79d93ce90c5458a4c33fc5b889142f5fba79a1539f7692bae5682463a2d"
     },
     "entities/kb-sync--scripts-pipeline-sync-rolling-ledgers.mjs--883dc84c.md": {
       "sha256": "1f7b14ec0b71f41726bc6a667fa7ca4d7383abfafdacc6f2bb63c902f01d890b"
@@ -2167,7 +2170,7 @@
       "sha256": "efe7fc65bdae5788f5bcec25e6e30f71198d6679b960261e4972e39138044e66"
     },
     "entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "5835d4d17584f69261dcf695b43fa20a68b2a5979159e3fec5712ecc33eabeda"
+      "sha256": "378babca0b2ab6069c7d057eae7ed9ba05b1315ffcc31257b69ed9300bb7c346"
     },
     "entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -2224,7 +2227,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "entities/kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "29671a2aa45d5aeb1492cce807f570606431913da2bf2ec454ce393e23de0c4b"
+      "sha256": "1e57a5a51665f4355daad7d9c24a759ce37b11f649da4731067300c5679c1832"
     },
     "entities/kb-sync--tests-enrich-pending-lessons.test.mjs--0e5891b8.md": {
       "sha256": "9a16746b944b273dbad3e94d1cbd2291366b5eb04a96a5112ed972f5f36b3d19"
@@ -2741,6 +2744,9 @@
     },
     "entities/migrate-categories-schema.mjs.md": {
       "sha256": "f799225f92c0abb62c487c9ef9776d16a707852953e3821c5d47351876aff5f5"
+    },
+    "entities/mining-question-manifest.mjs.md": {
+      "sha256": "10e8982192cb7308c2f6557ff1673dfdf3704c07df359e0453c74fa9378ca07a"
     },
     "entities/mock-nlm-cli.mjs.md": {
       "sha256": "1c0ee8daaac934e47e091d9e36a5e6d1124e47686d0d2042bd215473b79ec696"
@@ -3562,7 +3568,7 @@
       "sha256": "9bc3e20e9bad4165e0b0e2e00384d07d1f087f163884f4aca9c7edb5c21abc06"
     },
     "index-research.md": {
-      "sha256": "2cfe171ed5e89eaa07ae60109136d49e8354e863e19ccced004fbaed99f7abf0"
+      "sha256": "b31c879ce1b2b72541ca521cbf86841fd1f0badb016b5b21f504321c77c42b6f"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4105,7 +4111,10 @@
       "sha256": "0bc0162ab87ef0592c9c7452571b7f510e724ac8fd4d81d8972dd0256dec9ee8"
     },
     "kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "02fea931377be2c42857fa0011dab60540811d7d255a1c1b96e95b8d5e353cd9"
+      "sha256": "0a0f136e6f3b3d94810482e6477e070794b922193c758aa599f061895f85b4b3"
+    },
+    "kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md": {
+      "sha256": "03f576ac5e59ba0614b94651aa6d9003f6127ebeccd923efd20a6bd69a681a82"
     },
     "kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
       "sha256": "9199d6105f2be2dda76481adbc2258e2e844dcab77a5ba017a8933a50a0081ae"
@@ -4156,7 +4165,7 @@
       "sha256": "b440f8dd3779d47ec2bc70fa06a0c4b910fac1d29c9e3aab60f7eb6fb9f6c74f"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "d62172f49c093400e874e763c0f76358cd21787dadc53d2efe3dad31ef6e4e35"
+      "sha256": "3213f79d93ce90c5458a4c33fc5b889142f5fba79a1539f7692bae5682463a2d"
     },
     "kb-sync--scripts-pipeline-sync-rolling-ledgers.mjs--883dc84c.md": {
       "sha256": "1f7b14ec0b71f41726bc6a667fa7ca4d7383abfafdacc6f2bb63c902f01d890b"
@@ -4321,7 +4330,7 @@
       "sha256": "efe7fc65bdae5788f5bcec25e6e30f71198d6679b960261e4972e39138044e66"
     },
     "kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "5835d4d17584f69261dcf695b43fa20a68b2a5979159e3fec5712ecc33eabeda"
+      "sha256": "378babca0b2ab6069c7d057eae7ed9ba05b1315ffcc31257b69ed9300bb7c346"
     },
     "kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -4378,7 +4387,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "29671a2aa45d5aeb1492cce807f570606431913da2bf2ec454ce393e23de0c4b"
+      "sha256": "1e57a5a51665f4355daad7d9c24a759ce37b11f649da4731067300c5679c1832"
     },
     "kb-sync--tests-enrich-pending-lessons.test.mjs--0e5891b8.md": {
       "sha256": "9a16746b944b273dbad3e94d1cbd2291366b5eb04a96a5112ed972f5f36b3d19"
@@ -5474,6 +5483,9 @@
     },
     "migrate-categories-schema.mjs.md": {
       "sha256": "f799225f92c0abb62c487c9ef9776d16a707852953e3821c5d47351876aff5f5"
+    },
+    "mining-question-manifest.mjs.md": {
+      "sha256": "10e8982192cb7308c2f6557ff1673dfdf3704c07df359e0453c74fa9378ca07a"
     },
     "mobile-websocket-heartbeats.md": {
       "sha256": "a1c1b9e14fcf12f9c5f698a5654f92fc75c4c955d6c24a46b13dabea049d41b9"

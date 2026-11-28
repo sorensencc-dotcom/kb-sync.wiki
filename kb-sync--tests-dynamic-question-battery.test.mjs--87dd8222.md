@@ -8,10 +8,10 @@ entityId: kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 4c7c06723d957fa0e5f99d88a4562988228369862131a9622e4c6ec74c3c9335
-sha256: 43eda49c99ffb5f1dc65e3b3d41bf470d6e30398cc79170b16990c075dab75d5
-lastCommit: 2026-10-25T12:59:02-04:00
-summary: Metadata inventory for tests/dynamic-question-battery.test.mjs in kb-sync (116 lines).
+inputHash: 3ea923b4c6656eb7c6feea2100e3fa467f32b7f50c665c2070ae4f757788f86d
+sha256: 865efad678f83b74d97b8d6e654c09d93788711d54beb4263329d810a078ef33
+lastCommit: 2026-11-27T20:16:15-05:00
+summary: Metadata inventory for tests/dynamic-question-battery.test.mjs in kb-sync (122 lines).
 ---
 
 # dynamic-question-battery.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/dynamic-question-battery.test.mjs in kb-sy
 Metadata inventory for `tests/dynamic-question-battery.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/dynamic-question-battery.test.mjs`
-- **Lines of Code:** 116
-- **Last Modified:** `2026-10-25T12:59:02-04:00`
-- **SHA-256:** `43eda49c99ffb5f1dc65e3b3d41bf470d6e30398cc79170b16990c075dab75d5`
+- **Lines of Code:** 122
+- **Last Modified:** `2026-11-27T20:16:15-05:00`
+- **SHA-256:** `865efad678f83b74d97b8d6e654c09d93788711d54beb4263329d810a078ef33`
 
 ## Source Citations
 - Source: `tests/dynamic-question-battery.test.mjs`

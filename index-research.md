@@ -295,7 +295,8 @@
 - [[entities/kb-sync--scripts-mcp-loopback-watchdog.mjs--46a7cca6.md]] — Metadata inventory for scripts/mcp/loopback-watchdog.mjs in kb-sync (248 lines). Exports: DEFAULT_PORT, DEFAULT_INTERVAL_MS, DEFAULT_TIMEOU…
 - [[entities/kb-sync--scripts-mcp-memory-daemon.mjs--882034a3.md]] — Metadata inventory for scripts/mcp-memory-daemon.mjs in kb-sync (291 lines). Exports: CALLER_SUBJECT, assertDaemonAuth, createHealthRespons…
 - [[entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md]] — Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (459 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDo…
-- [[entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md]] — Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (333 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PAT…
+- [[entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md]] — Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (334 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PAT…
+- [[entities/kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md]] — Metadata inventory for scripts/mining/mining-question-manifest.mjs in kb-sync (53 lines). Exports: DEFAULT_MINING_QUESTION_MANIFEST_PATH, m…
 - [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (558 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
 - [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (984 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
 - [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (969 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTRO…
@@ -312,7 +313,7 @@
 - [[entities/kb-sync--scripts-notebooklm-scan-nlm-deletion-policy.mjs--69b1ef1b.md]] — Metadata inventory for scripts/notebooklm/scan-nlm-deletion-policy.mjs in kb-sync (42 lines). Exports: scanDeletionPolicy.
 - [[entities/kb-sync--scripts-notebooklm-setup-auth.mjs--16bdcfb7.md]] — Metadata inventory for scripts/notebooklm/setup-auth.mjs in kb-sync (97 lines).
 - [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (151 lines). Exports: GROUNDING_PROMPT, resolveGroundingProm…
-- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (618 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
+- [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (626 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
 - [[entities/kb-sync--scripts-pipeline-sync-rolling-ledgers.mjs--883dc84c.md]] — Metadata inventory for scripts/pipeline/sync-rolling-ledgers.mjs in kb-sync (679 lines). Exports: spawnResolvedCli, DEFAULT_STATE_FILE, ROL…
 - [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (121 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
@@ -365,7 +366,7 @@
 - [[entities/kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md]] — Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync (402 lines).
 - [[entities/kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md]] — Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in kb-sync (37 lines).
 - [[entities/kb-sync--tests-cluster-sync-query-retry.test.mjs--78b92107.md]] — Metadata inventory for tests/cluster-sync-query-retry.test.mjs in kb-sync (79 lines).
-- [[entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md]] — Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (426 lines).
+- [[entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md]] — Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (466 lines).
 - [[entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md]] — Metadata inventory for tests/compactor-integration.test.mjs in kb-sync (59 lines).
 - [[entities/kb-sync--tests-config-loader-array.test.mjs--3b2a1372.md]] — Metadata inventory for tests/config-loader-array.test.mjs in kb-sync (32 lines).
 - [[entities/kb-sync--tests-consolidate-pack-filename-buckets.test.mjs--b35c2800.md]] — Metadata inventory for tests/consolidate-pack-filename-buckets.test.mjs in kb-sync (163 lines).
@@ -382,7 +383,7 @@
 - [[entities/kb-sync--tests-dependency-sync.test.mjs--c914ea4e.md]] — Metadata inventory for tests/dependency-sync.test.mjs in kb-sync (113 lines).
 - [[entities/kb-sync--tests-drift-classify.test.ts--4dd53441.md]] — Metadata inventory for tests/drift-classify.test.ts in kb-sync (45 lines).
 - [[entities/kb-sync--tests-drift-detection.test.ts--07b9d42c.md]] — Metadata inventory for tests/drift-detection.test.ts in kb-sync (40 lines).
-- [[entities/kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md]] — Metadata inventory for tests/dynamic-question-battery.test.mjs in kb-sync (116 lines).
+- [[entities/kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md]] — Metadata inventory for tests/dynamic-question-battery.test.mjs in kb-sync (122 lines).
 - [[entities/kb-sync--tests-enrich-pending-lessons.test.mjs--0e5891b8.md]] — Metadata inventory for tests/enrich-pending-lessons.test.mjs in kb-sync (129 lines).
 - [[entities/kb-sync--tests-fact-extraction-pack.test.mjs--5c878e45.md]] — Metadata inventory for tests/fact-extraction-pack.test.mjs in kb-sync (135 lines).
 - [[entities/kb-sync--tests-flatten-manifest.test.mjs--01f5ccaf.md]] — Metadata inventory for tests/flatten-manifest.test.mjs in kb-sync (239 lines). Exports: a, add.
@@ -547,6 +548,7 @@
 - [[entities/mcp-memory-daemon.mjs.md]] — Legacy page name for mcp-memory-daemon.mjs; redirects to 1 entity page.
 - [[entities/mcp-memory-server.mjs.md]] — Legacy page name for mcp-memory-server.mjs; redirects to 1 entity page.
 - [[entities/migrate-categories-schema.mjs.md]] — Legacy page name for migrate-categories-schema.mjs; redirects to 1 entity page.
+- [[entities/mining-question-manifest.mjs.md]] — Legacy page name for mining-question-manifest.mjs; redirects to 1 entity page.
 - [[entities/mock-nlm-cli.mjs.md]] — Legacy page name for mock-nlm-cli.mjs; redirects to 1 entity page.
 - [[entities/nlm-chunker.mjs.md]] — Legacy page name for nlm-chunker.mjs; redirects to 1 entity page.
 - [[entities/nlm-cli.sh.md]] — Legacy page name for nlm-cli.sh; redirects to 1 entity page.
