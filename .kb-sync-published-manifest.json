@@ -1963,7 +1963,7 @@
       "sha256": "41d8a4ebcd755c3c0a48edfdf6499215ff361561d9a478288e47cd9cff2a440e"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
-      "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
+      "sha256": "a535413fc7b73c169370ff5babfd6a3a554a764e3aad6e7886c846a5e3b9addf"
     },
     "entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md": {
       "sha256": "635849d2f9314478e8fc95c9cfc16195ebfbf7d7084658d879aaf9bf3cba914d"
@@ -2158,7 +2158,7 @@
       "sha256": "ba12e896b7343c168ea75f4d606a815f45a28198099403dc16cee989e5b3e0f2"
     },
     "entities/kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md": {
-      "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
+      "sha256": "ddfb5e87f92d7e07e6b04c5382d48809a9b05d7d1e1c495dcc3bc8fa5bc1766e"
     },
     "entities/kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md": {
       "sha256": "03c1f07007b961b9c71d9216299913c45eed73337576a578423fd32ff7fef0b0"
@@ -3568,7 +3568,7 @@
       "sha256": "9bc3e20e9bad4165e0b0e2e00384d07d1f087f163884f4aca9c7edb5c21abc06"
     },
     "index-research.md": {
-      "sha256": "b31c879ce1b2b72541ca521cbf86841fd1f0badb016b5b21f504321c77c42b6f"
+      "sha256": "7205a1a345235f84bfd59d9a024040f723a5e7c09b29e5a612430dc451cde20a"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4123,7 +4123,7 @@
       "sha256": "41d8a4ebcd755c3c0a48edfdf6499215ff361561d9a478288e47cd9cff2a440e"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
-      "sha256": "b506c9053b4f476160b60964df696247e9c5189117baaf4ee59d339f71dcf0e9"
+      "sha256": "a535413fc7b73c169370ff5babfd6a3a554a764e3aad6e7886c846a5e3b9addf"
     },
     "kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md": {
       "sha256": "635849d2f9314478e8fc95c9cfc16195ebfbf7d7084658d879aaf9bf3cba914d"
@@ -4318,7 +4318,7 @@
       "sha256": "ba12e896b7343c168ea75f4d606a815f45a28198099403dc16cee989e5b3e0f2"
     },
     "kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md": {
-      "sha256": "2f066344eaaa6fbc91891327e13dfe61ce10f848d1da063ed16a11108a4794e3"
+      "sha256": "ddfb5e87f92d7e07e6b04c5382d48809a9b05d7d1e1c495dcc3bc8fa5bc1766e"
     },
     "kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md": {
       "sha256": "03c1f07007b961b9c71d9216299913c45eed73337576a578423fd32ff7fef0b0"
