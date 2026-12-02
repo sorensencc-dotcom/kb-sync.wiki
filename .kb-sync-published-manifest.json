@@ -2005,7 +2005,7 @@
       "sha256": "b440f8dd3779d47ec2bc70fa06a0c4b910fac1d29c9e3aab60f7eb6fb9f6c74f"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "3213f79d93ce90c5458a4c33fc5b889142f5fba79a1539f7692bae5682463a2d"
+      "sha256": "d0de36728abf4ea6686e29329136704d9033dae606c63078bf1c88a43296fb6b"
     },
     "entities/kb-sync--scripts-pipeline-sync-rolling-ledgers.mjs--883dc84c.md": {
       "sha256": "1f7b14ec0b71f41726bc6a667fa7ca4d7383abfafdacc6f2bb63c902f01d890b"
@@ -2170,7 +2170,7 @@
       "sha256": "efe7fc65bdae5788f5bcec25e6e30f71198d6679b960261e4972e39138044e66"
     },
     "entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "378babca0b2ab6069c7d057eae7ed9ba05b1315ffcc31257b69ed9300bb7c346"
+      "sha256": "12cc481fc3012e3fc5baf0e31d50011c796892c9c96b7a586a4f7d4e8654ca0b"
     },
     "entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
@@ -3568,7 +3568,7 @@
       "sha256": "9bc3e20e9bad4165e0b0e2e00384d07d1f087f163884f4aca9c7edb5c21abc06"
     },
     "index-research.md": {
-      "sha256": "7205a1a345235f84bfd59d9a024040f723a5e7c09b29e5a612430dc451cde20a"
+      "sha256": "64f10c53ab48f7f184d453bf4c3922e5477eadd4bde2a2e613976c21ea2e78d1"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4165,7 +4165,7 @@
       "sha256": "b440f8dd3779d47ec2bc70fa06a0c4b910fac1d29c9e3aab60f7eb6fb9f6c74f"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
-      "sha256": "3213f79d93ce90c5458a4c33fc5b889142f5fba79a1539f7692bae5682463a2d"
+      "sha256": "d0de36728abf4ea6686e29329136704d9033dae606c63078bf1c88a43296fb6b"
     },
     "kb-sync--scripts-pipeline-sync-rolling-ledgers.mjs--883dc84c.md": {
       "sha256": "1f7b14ec0b71f41726bc6a667fa7ca4d7383abfafdacc6f2bb63c902f01d890b"
@@ -4330,7 +4330,7 @@
       "sha256": "efe7fc65bdae5788f5bcec25e6e30f71198d6679b960261e4972e39138044e66"
     },
     "kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md": {
-      "sha256": "378babca0b2ab6069c7d057eae7ed9ba05b1315ffcc31257b69ed9300bb7c346"
+      "sha256": "12cc481fc3012e3fc5baf0e31d50011c796892c9c96b7a586a4f7d4e8654ca0b"
     },
     "kb-sync--tests-compactor-integration.test.mjs--be18bee6.md": {
       "sha256": "6196cd87c0762c057419981beab6b61e1f6206277d819d01cf8e73b489c71a76"
