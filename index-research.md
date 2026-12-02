@@ -497,7 +497,7 @@
 - [[entities/kb-sync--tests-trm-scheduler.test.ps1--79717717.md]] — Metadata inventory for tests/trm/scheduler.test.ps1 in kb-sync (16 lines).
 - [[entities/kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md]] — Metadata inventory for tests/trm/transaction-manager.test.mjs in kb-sync (47 lines).
 - [[entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md]] — Metadata inventory for tests/trm/trm-diff-ingestion.test.mjs in kb-sync (357 lines).
-- [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (111 lines).
+- [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (131 lines).
 - [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (193 lines).
 - [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (88 lines).
 - [[entities/kb-sync--tests-validate-staging-diff-subdir.test.mjs--b61b5f12.md]] — Metadata inventory for tests/validate-staging-diff-subdir.test.mjs in kb-sync (28 lines).
