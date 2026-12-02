@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 01207d17034f1e923163469bd0b64525d654593fcacc99c38e14ecb18bd347f6
-sha256: b8c572c15abb98faf06f16a0a19f859e591bfc2cc8b140cf87e317e063ef045a
-lastCommit: 2026-12-01T22:05:40-05:00
-summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (630 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine, persistClusterTelemetry, getClusterNotebooks, PACK_FAMILY_ALIASES.
+inputHash: 584002cd86e549d1d4c5c036d1c6ef7792b268fee1a28e5933bbc80e1622c86b
+sha256: 45e3b34d35044c4da9ee473765e47499cfa25650d03843f7eee3ddce839fcd1c
+lastCommit: 2026-12-02T03:25:36-05:00
+summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (639 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine, persistClusterTelemetry, getClusterNotebooks, PACK_FAMILY_ALIASES.
 ---
 
 # cluster-sync-runner.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-s
 Metadata inventory for `scripts/pipeline/cluster-sync-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/pipeline/cluster-sync-runner.mjs`
-- **Lines of Code:** 630
-- **Last Modified:** `2026-12-01T22:05:40-05:00`
-- **SHA-256:** `b8c572c15abb98faf06f16a0a19f859e591bfc2cc8b140cf87e317e063ef045a`
+- **Lines of Code:** 639
+- **Last Modified:** `2026-12-02T03:25:36-05:00`
+- **SHA-256:** `45e3b34d35044c4da9ee473765e47499cfa25650d03843f7eee3ddce839fcd1c`
 
 ## Exported Symbols & API
 - `MANIFEST_PATHS`
