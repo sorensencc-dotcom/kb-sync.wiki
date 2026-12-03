@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 70cd5288fccf504ac19170dc400d0928330f9570be78bd3a2a542ec8085224a8
-sha256: f1b2ad817f0a6a4d26aca0d7382fee6245ddfa3abdcf7a539b8a4d29227d8335
-lastCommit: 2026-11-25T11:31:15-05:00
-summary: Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (489 lines). Exports: detectReadySignal, resolveTopicTargetDir, hashFile, batchDebounceFiles, resolveGoogleDocId, fetchGoogleDocContent, updateRegistryRow, ingestDriveFindings.
+inputHash: e9fc659aa5eca92af534b12d33b01aaa4ace8c746e4c1dada625e5c9b40fecf8
+sha256: 44ed6f3851b3afbf921e9b9661263b2be83619e4c24bdff5a9f466b9fd882744
+lastCommit: 2026-12-03T06:03:31-05:00
+summary: Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (512 lines). Exports: detectReadySignal, resolveTopicTargetDir, hashFile, batchDebounceFiles, resolveGoogleDocId, fetchGoogleDocContent, updateRegistryRow, ingestDriveFindings.
 ---
 
 # trm-ingest-drive.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (489 lin
 Metadata inventory for `scripts/trm-ingest-drive.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/trm-ingest-drive.mjs`
-- **Lines of Code:** 489
-- **Last Modified:** `2026-11-25T11:31:15-05:00`
-- **SHA-256:** `f1b2ad817f0a6a4d26aca0d7382fee6245ddfa3abdcf7a539b8a4d29227d8335`
+- **Lines of Code:** 512
+- **Last Modified:** `2026-12-03T06:03:31-05:00`
+- **SHA-256:** `44ed6f3851b3afbf921e9b9661263b2be83619e4c24bdff5a9f466b9fd882744`
 
 ## Exported Symbols & API
 - `detectReadySignal`

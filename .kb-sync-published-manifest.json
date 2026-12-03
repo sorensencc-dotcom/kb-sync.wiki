@@ -2110,7 +2110,7 @@
       "sha256": "3016c0fce5a01024a3e163ac3d4f4ecd0f4321eb1d331c34cf940b6ecb07f997"
     },
     "entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "a8a718bc082367b303bf306418e56fd01a390436f31892dc2242a1d6dc45c1d8"
+      "sha256": "fc2a2624793e582c0b9403ad5c5f9eb2796bfbec0385e43213cd7dcf1f8592ec"
     },
     "entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -2548,7 +2548,7 @@
       "sha256": "41bdceff00155f7bd642cb603c73ce779426e2d325dacf948cdb13e0b9cff16e"
     },
     "entities/kb-sync--tests-trm-drive-mobile-inbox.test.mjs--deabb1b7.md": {
-      "sha256": "7d2ee54e51800b153e04af2593456657d66c259f83fc1ced5156229985e517a2"
+      "sha256": "e73e99f74e82a4fcc5e0a4f0b799b9d4e39a8cbb37a46b850a65c7d9a0de603a"
     },
     "entities/kb-sync--tests-trm-drive-ready-precedence.test.mjs--e924860b.md": {
       "sha256": "372184fc228f330e617640d04ea2822bdc9b04ea3c18feb314fefb724c57d5ca"
@@ -3568,7 +3568,7 @@
       "sha256": "9bc3e20e9bad4165e0b0e2e00384d07d1f087f163884f4aca9c7edb5c21abc06"
     },
     "index-research.md": {
-      "sha256": "c762ac5a2a335d90eae919af57aa0cae7dbefa9532da6b3f296428e2d9458ff3"
+      "sha256": "30d74dcb305942e7f75f86deb9c47d990361910542784178bc2bc40b097e459e"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4270,7 +4270,7 @@
       "sha256": "3016c0fce5a01024a3e163ac3d4f4ecd0f4321eb1d331c34cf940b6ecb07f997"
     },
     "kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "a8a718bc082367b303bf306418e56fd01a390436f31892dc2242a1d6dc45c1d8"
+      "sha256": "fc2a2624793e582c0b9403ad5c5f9eb2796bfbec0385e43213cd7dcf1f8592ec"
     },
     "kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -4708,7 +4708,7 @@
       "sha256": "41bdceff00155f7bd642cb603c73ce779426e2d325dacf948cdb13e0b9cff16e"
     },
     "kb-sync--tests-trm-drive-mobile-inbox.test.mjs--deabb1b7.md": {
-      "sha256": "7d2ee54e51800b153e04af2593456657d66c259f83fc1ced5156229985e517a2"
+      "sha256": "e73e99f74e82a4fcc5e0a4f0b799b9d4e39a8cbb37a46b850a65c7d9a0de603a"
     },
     "kb-sync--tests-trm-drive-ready-precedence.test.mjs--e924860b.md": {
       "sha256": "372184fc228f330e617640d04ea2822bdc9b04ea3c18feb314fefb724c57d5ca"

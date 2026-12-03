@@ -347,7 +347,7 @@
 - [[entities/kb-sync--scripts-test-frontier-rescue.ts--990f4abd.md]] — Metadata inventory for scripts/test-frontier-rescue.ts in kb-sync (63 lines).
 - [[entities/kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md]] — Metadata inventory for scripts/trm-audio-drop.mjs in kb-sync (119 lines). Exports: AUDIO_EXTS, isAudioFile, hashFileStream, whisperTranscri…
 - [[entities/kb-sync--scripts-trm-drive-common.mjs--a5d1e8b3.md]] — Metadata inventory for scripts/trm-drive-common.mjs in kb-sync (46 lines). Exports: KB_SYNC_ROOT, DEFAULT_CONFIG, loadDriveConfig.
-- [[entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md]] — Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (489 lines). Exports: detectReadySignal, resolveTopicTargetDir, hashFile, ba…
+- [[entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md]] — Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (512 lines). Exports: detectReadySignal, resolveTopicTargetDir, hashFile, ba…
 - [[entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md]] — Metadata inventory for scripts/trm-review-queue.mjs in kb-sync (64 lines). Exports: listCandidateEvidence, promoteCandidateEvidence.
 - [[entities/kb-sync--scripts-trm-triage.mjs--b359105a.md]] — Metadata inventory for scripts/trm-triage.mjs in kb-sync (68 lines).
 - [[entities/kb-sync--scripts-trm-trigger-research.sh--1b78e652.md]] — Metadata inventory for scripts/trm-trigger-research.sh in kb-sync (56 lines).
@@ -487,7 +487,7 @@
 - [[entities/kb-sync--tests-trm-drive-ingest.test.mjs--dc969da5.md]] — Metadata inventory for tests/trm-drive-ingest.test.mjs in kb-sync (93 lines).
 - [[entities/kb-sync--tests-trm-drive-merge-abort.test.mjs--7a6107de.md]] — Metadata inventory for tests/trm-drive-merge-abort.test.mjs in kb-sync (47 lines).
 - [[entities/kb-sync--tests-trm-drive-mixed-agent.test.mjs--5cdfb75b.md]] — Metadata inventory for tests/trm-drive-mixed-agent.test.mjs in kb-sync (14 lines).
-- [[entities/kb-sync--tests-trm-drive-mobile-inbox.test.mjs--deabb1b7.md]] — Metadata inventory for tests/trm-drive-mobile-inbox.test.mjs in kb-sync (296 lines).
+- [[entities/kb-sync--tests-trm-drive-mobile-inbox.test.mjs--deabb1b7.md]] — Metadata inventory for tests/trm-drive-mobile-inbox.test.mjs in kb-sync (345 lines).
 - [[entities/kb-sync--tests-trm-drive-ready-precedence.test.mjs--e924860b.md]] — Metadata inventory for tests/trm-drive-ready-precedence.test.mjs in kb-sync (18 lines).
 - [[entities/kb-sync--tests-trm-evaluators.test.mjs--10d6419a.md]] — Metadata inventory for tests/trm/evaluators.test.mjs in kb-sync (17 lines).
 - [[entities/kb-sync--tests-trm-ingest-audio.test.mjs--96ae3a84.md]] — Metadata inventory for tests/trm-ingest-audio.test.mjs in kb-sync (93 lines).
