@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: cccc1ad57e2d93d99b5017933abf2cd844f2e17291c36e5001a68946d7b2d900
-sha256: 261b0f7d527f5ddc5b8b3632023c118d01281bb6cf0189221b89687005496a2e
-lastCommit: 2026-12-03T05:59:30-05:00
-summary: Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (980 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTROPY_THRESHOLD, calculateQuestionEntropy, loadClusterRegistry, selectChatTargets, ensureSyncDirectories, getRecentGitCommits, synthesizeDynamicQuestions, SYNTHETIC_SOURCE_PATTERNS, isSyntheticSource, filterPrimarySources, estimateSourceTokens.
+inputHash: 8ccec4d2efc2f16725ca0cdd8b3501919a6b680a6b5e06396201554038d543e1
+sha256: c7eea32f3e100df212cc401ee3e989ca86cb173418dc882b99c93c73651d5317
+lastCommit: 2026-12-04T05:26:32-05:00
+summary: Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1015 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTROPY_THRESHOLD, calculateQuestionEntropy, loadClusterRegistry, selectChatTargets, ensureSyncDirectories, getRecentGitCommits, synthesizeDynamicQuestions, SYNTHETIC_SOURCE_PATTERNS, isSyntheticSource, filterPrimarySources, estimateSourceTokens.
 ---
 
 # chat-injection-runner.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in 
 Metadata inventory for `scripts/notebooklm/chat-injection-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/chat-injection-runner.mjs`
-- **Lines of Code:** 980
-- **Last Modified:** `2026-12-03T05:59:30-05:00`
-- **SHA-256:** `261b0f7d527f5ddc5b8b3632023c118d01281bb6cf0189221b89687005496a2e`
+- **Lines of Code:** 1015
+- **Last Modified:** `2026-12-04T05:26:32-05:00`
+- **SHA-256:** `c7eea32f3e100df212cc401ee3e989ca86cb173418dc882b99c93c73651d5317`
 
 ## Exported Symbols & API
 - `BANNED_BOILERPLATE_PATTERNS`
