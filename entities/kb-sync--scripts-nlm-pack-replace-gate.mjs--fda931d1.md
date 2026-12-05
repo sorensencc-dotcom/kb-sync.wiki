@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: b9123c35f8949abb8c9d8a3dae7e7c28fd3e5599911028349ce452dc74b6fa51
-sha256: 856529d69b3f015a1b142dd0df0047f1e6fcc7d6d61ed11813ecdef39465aa63
-lastCommit: 2026-12-02T03:24:05-05:00
-summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (984 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources, deleteNotebookSource.
+inputHash: ca615cddc5e043cafd523fb7b29b7630e045136282f4fe977b3d9853a631f0a6
+sha256: cf301210d2043895b244be2f82af8ec036b4aa7734520b773652f9e32165f7be
+lastCommit: 2026-12-05T04:47:58-05:00
+summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (989 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources, deleteNotebookSource.
 ---
 
 # nlm-pack-replace-gate.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (98
 Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/nlm-pack-replace-gate.mjs`
-- **Lines of Code:** 984
-- **Last Modified:** `2026-12-02T03:24:05-05:00`
-- **SHA-256:** `856529d69b3f015a1b142dd0df0047f1e6fcc7d6d61ed11813ecdef39465aa63`
+- **Lines of Code:** 989
+- **Last Modified:** `2026-12-05T04:47:58-05:00`
+- **SHA-256:** `cf301210d2043895b244be2f82af8ec036b4aa7734520b773652f9e32165f7be`
 
 ## Exported Symbols & API
 - `PACK_FAMILY_TITLE_RE`
@@ -49,6 +49,9 @@ Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 - `uploadAndReplacePack`
 - `replaceSandboxPack`
 - `pollFamilyUntilActive`
+- `isErrorSourceStatus`
+- `isInFlightSourceStatus`
+- `isActiveSourceStatus`
 - `probeExistingPackSource`
 - `readPackFileCount`
 - `isPackEmpty`
