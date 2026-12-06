@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-lint-invariants.mjs--aa74ea88
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 61082ffa8111817b086ed30796b53dd2d9c48c240d45b8af22f78bd643c6f4f7
-sha256: d91f7c0bc7d73fe16aa18b190f00a4b21d0738934328e2f385e6bebd00cb0d82
-lastCommit: 2026-12-05T04:47:58-05:00
-summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (210 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkImmutableStagingChanges.
+inputHash: 991951d4e4fdfcb6182fcbce761afd01e537755cb950e61296608e50218a46dd
+sha256: acfa77d47092d7bbf10d109b61615676a9d27883c24b3f83842fa931ecbfa26e
+lastCommit: 2026-12-06T18:10:06-05:00
+summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (261 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkImmutableStagingChanges.
 ---
 
 # lint-invariants.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (210 line
 Metadata inventory for `scripts/lint-invariants.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/lint-invariants.mjs`
-- **Lines of Code:** 210
-- **Last Modified:** `2026-12-05T04:47:58-05:00`
-- **SHA-256:** `d91f7c0bc7d73fe16aa18b190f00a4b21d0738934328e2f385e6bebd00cb0d82`
+- **Lines of Code:** 261
+- **Last Modified:** `2026-12-06T18:10:06-05:00`
+- **SHA-256:** `acfa77d47092d7bbf10d109b61615676a9d27883c24b3f83842fa931ecbfa26e`
 
 ## Exported Symbols & API
 - `lintSourceFile`

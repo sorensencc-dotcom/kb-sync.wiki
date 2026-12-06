@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 28cb14d638927ff3f7b1fd7e94a63732858ffa5bf9934a2a104ed442fc2d893d
-sha256: a0bfd014d609702d5ca69d92895ac6abc1a8273644d86290435a323a90b24f4a
-lastCommit: 2026-11-26T00:46:28-05:00
-summary: Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (558 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyKey, looksLikePackFileTitle, classifyNotebook, runCheck, main.
+inputHash: 4ea5708db08f4aec5c63eb1d58d1d36ff0da1f25cd1e005264c63232731ef094
+sha256: a28764696f9e012b14f31cbb1c433c56086dc0c85f538127875357e9bc52a116
+lastCommit: 2026-12-06T18:10:06-05:00
+summary: Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (549 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyKey, looksLikePackFileTitle, classifyNotebook, runCheck, main.
 ---
 
 # nlm-pack-count-check.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (558
 Metadata inventory for `scripts/nlm-pack-count-check.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/nlm-pack-count-check.mjs`
-- **Lines of Code:** 558
-- **Last Modified:** `2026-11-26T00:46:28-05:00`
-- **SHA-256:** `a0bfd014d609702d5ca69d92895ac6abc1a8273644d86290435a323a90b24f4a`
+- **Lines of Code:** 549
+- **Last Modified:** `2026-12-06T18:10:06-05:00`
+- **SHA-256:** `a28764696f9e012b14f31cbb1c433c56086dc0c85f538127875357e9bc52a116`
 
 ## Exported Symbols & API
 - `loadNotebooks`
