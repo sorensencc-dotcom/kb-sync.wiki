@@ -324,7 +324,7 @@
 - [[entities/kb-sync--scripts-run-closed-loop-research.mjs--fe2330ec.md]] — Metadata inventory for scripts/run-closed-loop-research.mjs in kb-sync (248 lines).
 - [[entities/kb-sync--scripts-run-closed-loop-research.py--392c6b33.md]] — Metadata inventory for scripts/run-closed-loop-research.py in kb-sync (276 lines). Exports: _load_notebook_targets, resolve_notebook_id, ex…
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Catchup.ps1 in kb-sync (68 lines).
-- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Master.ps1 in kb-sync (303 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Master.ps1 in kb-sync (322 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1 in kb-sync (32 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1--2b3caaaf.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1 in kb-sync (98 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops-Audit.ps1--f061b351.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Ops-Audit.ps1 in kb-sync (68 lines).

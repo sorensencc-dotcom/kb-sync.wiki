@@ -2038,7 +2038,7 @@
       "sha256": "6d0481445319a8ef8682d488133dccc56775c21e5dc1a308dfff45682905d979"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
-      "sha256": "102eda91c411b82061430795760c5d634b9b303d6abb0e2dc73a6d5e708d6096"
+      "sha256": "a1675e19db2eb88a5f233fc6e234b3583dc454a2e8c3d7f4384aa0d853838c73"
     },
     "entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md": {
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"
@@ -3550,7 +3550,7 @@
       "sha256": "9bc3e20e9bad4165e0b0e2e00384d07d1f087f163884f4aca9c7edb5c21abc06"
     },
     "index-research.md": {
-      "sha256": "fe7e1980a5e1009ec7f2ff082df15a157c250f85539b419b2a60a3651efd7eba"
+      "sha256": "d823ce24ce71c5acb5d4cb0453c68c6b3b67b47d15d89023ec58da35d7234982"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4180,7 +4180,7 @@
       "sha256": "6d0481445319a8ef8682d488133dccc56775c21e5dc1a308dfff45682905d979"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md": {
-      "sha256": "102eda91c411b82061430795760c5d634b9b303d6abb0e2dc73a6d5e708d6096"
+      "sha256": "a1675e19db2eb88a5f233fc6e234b3583dc454a2e8c3d7f4384aa0d853838c73"
     },
     "kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md": {
       "sha256": "d650ebcbffb6cd4e88e830589c0301845305c93b17536461031277f7b49b8896"
