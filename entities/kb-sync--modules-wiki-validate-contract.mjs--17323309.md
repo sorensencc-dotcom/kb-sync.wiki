@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-validate-contract.mjs--17323309
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 0c102d6ffd2f472457303f0a5562981e78dd96333f49472c28831c49b0fa881a
-sha256: f2681043fa8025938db98924c8ed13b0d6b260e4c2c48576e0e6b5b884814d46
-lastCommit: 2026-12-02T08:24:12-05:00
-summary: Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (478 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, resolveCanonicalVaultPath, validateLessonSchema.
+inputHash: 19018eb49a1fa2b15dd2560d96e3a1ce9dae84bc0ed12d666f2c00638be397d7
+sha256: 7d97d4403684e25b532ac32d25e29e908e3acf8520082a489e0c73eafcdf8fd7
+lastCommit: 2026-12-06T15:02:05-05:00
+summary: Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (481 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, resolveCanonicalVaultPath, validateLessonSchema.
 ---
 
 # validate-contract.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (4
 Metadata inventory for `modules/wiki/validate-contract.mjs` in **kb-sync**.
 
 - **File Path:** `modules/wiki/validate-contract.mjs`
-- **Lines of Code:** 478
-- **Last Modified:** `2026-12-02T08:24:12-05:00`
-- **SHA-256:** `f2681043fa8025938db98924c8ed13b0d6b260e4c2c48576e0e6b5b884814d46`
+- **Lines of Code:** 481
+- **Last Modified:** `2026-12-06T15:02:05-05:00`
+- **SHA-256:** `7d97d4403684e25b532ac32d25e29e908e3acf8520082a489e0c73eafcdf8fd7`
 
 ## Exported Symbols & API
 - `ALLOWED_CATEGORIES`

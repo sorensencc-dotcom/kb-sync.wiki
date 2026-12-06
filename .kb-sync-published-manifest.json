@@ -1831,7 +1831,7 @@
       "sha256": "3be3202b7f7a8905bbca61adabe07f7273bc3a6b2bfa1106c38b32da54ee04ee"
     },
     "entities/kb-sync--modules-wiki-validate-contract.mjs--17323309.md": {
-      "sha256": "97843721da8ae9ab99f7e2daae9c907308f632ebbfdc0f27d0b9a530ea50bb8c"
+      "sha256": "e7883e9831881cf6daf48f21a2d5276c5e45912afa3ea14ad3ec350cbc68f35b"
     },
     "entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md": {
       "sha256": "8a4f092db1c418b2f0d7e8b6ae97134772cc3b450e8774c7d5bbf2cefdf371f2"
@@ -3550,7 +3550,7 @@
       "sha256": "9bc3e20e9bad4165e0b0e2e00384d07d1f087f163884f4aca9c7edb5c21abc06"
     },
     "index-research.md": {
-      "sha256": "d823ce24ce71c5acb5d4cb0453c68c6b3b67b47d15d89023ec58da35d7234982"
+      "sha256": "61b663cd75d2eb98fe38ea9d3071654104e9873c5931bd3c84fd13a4ac13edce"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3973,7 +3973,7 @@
       "sha256": "3be3202b7f7a8905bbca61adabe07f7273bc3a6b2bfa1106c38b32da54ee04ee"
     },
     "kb-sync--modules-wiki-validate-contract.mjs--17323309.md": {
-      "sha256": "97843721da8ae9ab99f7e2daae9c907308f632ebbfdc0f27d0b9a530ea50bb8c"
+      "sha256": "e7883e9831881cf6daf48f21a2d5276c5e45912afa3ea14ad3ec350cbc68f35b"
     },
     "kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md": {
       "sha256": "8a4f092db1c418b2f0d7e8b6ae97134772cc3b450e8774c7d5bbf2cefdf371f2"
