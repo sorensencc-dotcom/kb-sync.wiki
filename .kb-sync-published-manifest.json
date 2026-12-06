@@ -1711,7 +1711,7 @@
       "sha256": "d5698e2d69468b1ac0dce0792a811f3c3e430d5350aea737cf174bba40de561e"
     },
     "entities/kb-sync--modules-trm-storage-transaction-manager.mjs--6b8367ab.md": {
-      "sha256": "bdee2aa53501f9d9609f6c5dd7b412d36d2610637ca90e8983614bd1350c1d92"
+      "sha256": "bda10317df95486f5656591f1e4462cd1cb2e1c7772a99bb0278c8d573eed655"
     },
     "entities/kb-sync--modules-trm-trm-worker.mjs--7e4e7b82.md": {
       "sha256": "3274e836049545971f908a1da8e36b3203aab58797c20d68270879535f1b6f66"
@@ -1930,7 +1930,7 @@
       "sha256": "83d55822c06a51d015ef667f5b9801a4c6aa47771175f1474006ddd6d36c1639"
     },
     "entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md": {
-      "sha256": "eeb5174e02bbddefcb4124bd1f3e61d366aeba32d940c082545d8f955973baf3"
+      "sha256": "2052cd4339a5d5c50ebfa49bbe11e56ab64e9a3bab0f01a144a2b0db7956362f"
     },
     "entities/kb-sync--scripts-materialize-approved-result.mjs--63ae60c9.md": {
       "sha256": "872d1432b53675aa62ff90fbe0503fc74304759f81a796b72b7e154b5d12c991"
@@ -2311,7 +2311,7 @@
       "sha256": "f5e4f1f53ff9e5ac5ec1b48dff7ee2f091a7282b90b25ec80c46e9fcbfceb5b1"
     },
     "entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md": {
-      "sha256": "d7413122bbb52c3cdeba1318469579b8831d913e85fb108087680dcaf7ee65e2"
+      "sha256": "cceda4d4685fe1fb90df552d94ef6187a1bf5391fff42bcea5a317fd89060754"
     },
     "entities/kb-sync--tests-lint-question-configs.test.mjs--81510275.md": {
       "sha256": "b4e466270e80ac43df06fdf113a725528b74f0485d96b6eaeb3c0f8ade179851"
@@ -2398,7 +2398,7 @@
       "sha256": "01b0b06dc3e152510fef37984a19e05836e5e95d322190c87dde003fa9adaa0d"
     },
     "entities/kb-sync--tests-notebooklm-multipart.test.mjs--50358e33.md": {
-      "sha256": "ee8bd3aa2b8b9743a9921a20b249c98d5a050ecd83a7490ca1b6d600c4408692"
+      "sha256": "d73e7a282e975168d120c370aa35bc512f68b9327b1e1c4dcfb68a55b6b46b75"
     },
     "entities/kb-sync--tests-notebooklm-polling.test.sh--54629e1e.md": {
       "sha256": "02fdfab3f8055b64c1deb4784fcab25cd1aab766a2ec1aa962ccf5ef4e44628b"
@@ -2419,7 +2419,7 @@
       "sha256": "1ed72ea3637c4d56064031e53c9e43faf7d1e8712d4662c7ba48089585915d27"
     },
     "entities/kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md": {
-      "sha256": "076a2b1b5d43d8126240a165e79d76e9ba227997d062a17d25cdda5d420694fc"
+      "sha256": "98585af2141a8ae8e6b9c68caf463b369043d26da12fab4bc2c6a868057f44b3"
     },
     "entities/kb-sync--tests-obsidian-coverage-policy.test.mjs--82c060c0.md": {
       "sha256": "ccf2efaa8d50edc99de6af1eca821ccf83e0778865b1b070d17f97116abac7f3"
@@ -2587,7 +2587,7 @@
       "sha256": "aada0a9d1dba09b54ad81f3497395fd90f5edc0e25b4b076501c134c43db5599"
     },
     "entities/kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md": {
-      "sha256": "ab1c702dd1af5c3e7a22e0f0fc238b04812a3e91844d3dc475fdb6be4caed3bf"
+      "sha256": "374e790a566d5482d7c0765ba51a2e36c0cea4f1ac44eab11acd6b8f50203895"
     },
     "entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md": {
       "sha256": "e7c130bc70139573d7bb88a0b5f6ec0216f0f43b92b4b4361ace117b48965dc2"
@@ -3559,7 +3559,7 @@
       "sha256": "9bc3e20e9bad4165e0b0e2e00384d07d1f087f163884f4aca9c7edb5c21abc06"
     },
     "index-research.md": {
-      "sha256": "2dcb92d4f4fa23dc4ca74d6a20cf64f8a29a0d4a6a9e5e1fe1fadcd83c6ec3a6"
+      "sha256": "904652c25c582b2591951d27113b7a464816fa1d5b89daf5863ad5c3335b9029"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -3856,7 +3856,7 @@
       "sha256": "d5698e2d69468b1ac0dce0792a811f3c3e430d5350aea737cf174bba40de561e"
     },
     "kb-sync--modules-trm-storage-transaction-manager.mjs--6b8367ab.md": {
-      "sha256": "bdee2aa53501f9d9609f6c5dd7b412d36d2610637ca90e8983614bd1350c1d92"
+      "sha256": "bda10317df95486f5656591f1e4462cd1cb2e1c7772a99bb0278c8d573eed655"
     },
     "kb-sync--modules-trm-trm-worker.mjs--7e4e7b82.md": {
       "sha256": "3274e836049545971f908a1da8e36b3203aab58797c20d68270879535f1b6f66"
@@ -4075,7 +4075,7 @@
       "sha256": "83d55822c06a51d015ef667f5b9801a4c6aa47771175f1474006ddd6d36c1639"
     },
     "kb-sync--scripts-lint-invariants.mjs--aa74ea88.md": {
-      "sha256": "eeb5174e02bbddefcb4124bd1f3e61d366aeba32d940c082545d8f955973baf3"
+      "sha256": "2052cd4339a5d5c50ebfa49bbe11e56ab64e9a3bab0f01a144a2b0db7956362f"
     },
     "kb-sync--scripts-materialize-approved-result.mjs--63ae60c9.md": {
       "sha256": "872d1432b53675aa62ff90fbe0503fc74304759f81a796b72b7e154b5d12c991"
@@ -4456,7 +4456,7 @@
       "sha256": "f5e4f1f53ff9e5ac5ec1b48dff7ee2f091a7282b90b25ec80c46e9fcbfceb5b1"
     },
     "kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md": {
-      "sha256": "d7413122bbb52c3cdeba1318469579b8831d913e85fb108087680dcaf7ee65e2"
+      "sha256": "cceda4d4685fe1fb90df552d94ef6187a1bf5391fff42bcea5a317fd89060754"
     },
     "kb-sync--tests-lint-question-configs.test.mjs--81510275.md": {
       "sha256": "b4e466270e80ac43df06fdf113a725528b74f0485d96b6eaeb3c0f8ade179851"
@@ -4543,7 +4543,7 @@
       "sha256": "01b0b06dc3e152510fef37984a19e05836e5e95d322190c87dde003fa9adaa0d"
     },
     "kb-sync--tests-notebooklm-multipart.test.mjs--50358e33.md": {
-      "sha256": "ee8bd3aa2b8b9743a9921a20b249c98d5a050ecd83a7490ca1b6d600c4408692"
+      "sha256": "d73e7a282e975168d120c370aa35bc512f68b9327b1e1c4dcfb68a55b6b46b75"
     },
     "kb-sync--tests-notebooklm-polling.test.sh--54629e1e.md": {
       "sha256": "02fdfab3f8055b64c1deb4784fcab25cd1aab766a2ec1aa962ccf5ef4e44628b"
@@ -4564,7 +4564,7 @@
       "sha256": "1ed72ea3637c4d56064031e53c9e43faf7d1e8712d4662c7ba48089585915d27"
     },
     "kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md": {
-      "sha256": "076a2b1b5d43d8126240a165e79d76e9ba227997d062a17d25cdda5d420694fc"
+      "sha256": "98585af2141a8ae8e6b9c68caf463b369043d26da12fab4bc2c6a868057f44b3"
     },
     "kb-sync--tests-obsidian-coverage-policy.test.mjs--82c060c0.md": {
       "sha256": "ccf2efaa8d50edc99de6af1eca821ccf83e0778865b1b070d17f97116abac7f3"
@@ -4732,7 +4732,7 @@
       "sha256": "aada0a9d1dba09b54ad81f3497395fd90f5edc0e25b4b076501c134c43db5599"
     },
     "kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md": {
-      "sha256": "ab1c702dd1af5c3e7a22e0f0fc238b04812a3e91844d3dc475fdb6be4caed3bf"
+      "sha256": "374e790a566d5482d7c0765ba51a2e36c0cea4f1ac44eab11acd6b8f50203895"
     },
     "kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md": {
       "sha256": "e7c130bc70139573d7bb88a0b5f6ec0216f0f43b92b4b4361ace117b48965dc2"

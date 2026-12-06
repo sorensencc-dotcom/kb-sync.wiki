@@ -218,7 +218,7 @@
 - [[entities/kb-sync--modules-trm-evaluators-index.mjs--59776e31.md]] — Metadata inventory for modules/trm/evaluators/index.mjs in kb-sync (84 lines). Exports: dispatchEvaluator.
 - [[entities/kb-sync--modules-trm-jev-filter.mjs--869bb035.md]] — Metadata inventory for modules/trm/jev-filter.mjs in kb-sync (59 lines). Exports: filterMatchedDocuments.
 - [[entities/kb-sync--modules-trm-query-expander.mjs--3a6cbced.md]] — Metadata inventory for modules/trm/query-expander.mjs in kb-sync (376 lines). Exports: createCircuitBreaker, validateFts5Query, heuristicFa…
-- [[entities/kb-sync--modules-trm-storage-transaction-manager.mjs--6b8367ab.md]] — Metadata inventory for modules/trm/storage/transaction-manager.mjs in kb-sync (141 lines). Exports: acquireLock, atomicWriteJson, updateJso…
+- [[entities/kb-sync--modules-trm-storage-transaction-manager.mjs--6b8367ab.md]] — Metadata inventory for modules/trm/storage/transaction-manager.mjs in kb-sync (121 lines). Exports: acquireLock, atomicWriteJson, updateJso…
 - [[entities/kb-sync--modules-trm-trm-worker.mjs--7e4e7b82.md]] — Metadata inventory for modules/trm/trm-worker.mjs in kb-sync (215 lines).
 - [[entities/kb-sync--modules-trm-web-search-fallback.mjs--70c95f48.md]] — Metadata inventory for modules/trm/web-search-fallback.mjs in kb-sync (138 lines). Exports: searchWebFallback.
 - [[entities/kb-sync--modules-wiki-_ds-cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e-README.md--70f2247e.md]] — Metadata inventory for modules/wiki/_ds/cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e/README.md in kb-sync (236 line…
@@ -287,7 +287,7 @@
 - [[entities/kb-sync--scripts-kb-content-lint.mjs--6853a871.md]] — Metadata inventory for scripts/kb-content-lint.mjs in kb-sync (130 lines). Exports: DEFAULT_MAX_AGE_DAYS, gitLastCommitTimes, lintContent, …
 - [[entities/kb-sync--scripts-kb-file-answer.mjs--d1783007.md]] — Metadata inventory for scripts/kb-file-answer.mjs in kb-sync (83 lines). Exports: ANSWERS_SUBDIR, slugify, buildNote, fileAnswer.
 - [[entities/kb-sync--scripts-launch-nlm-chrome.ps1--9714e3d4.md]] — Metadata inventory for scripts/launch-nlm-chrome.ps1 in kb-sync (156 lines).
-- [[entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md]] — Metadata inventory for scripts/lint-invariants.mjs in kb-sync (261 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkIm…
+- [[entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md]] — Metadata inventory for scripts/lint-invariants.mjs in kb-sync (256 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkIm…
 - [[entities/kb-sync--scripts-materialize-approved-result.mjs--63ae60c9.md]] — Metadata inventory for scripts/materialize-approved-result.mjs in kb-sync (53 lines).
 - [[entities/kb-sync--scripts-mcp-context-server.mjs--cd342ce0.md]] — Metadata inventory for scripts/mcp-context-server.mjs in kb-sync (7 lines).
 - [[entities/kb-sync--scripts-mcp-idempotency.mjs--0787e497.md]] — Metadata inventory for scripts/mcp-idempotency.mjs in kb-sync (200 lines). Exports: CLIENT_REQUEST_ID, RETRY_AFTER_SECONDS, FAILED_RETRY_CA…
@@ -409,7 +409,7 @@
 - [[entities/kb-sync--tests-kb-sync-nightly-cli-args.test.mjs--8a99f3bd.md]] — Metadata inventory for tests/kb-sync-nightly-cli-args.test.mjs in kb-sync (49 lines).
 - [[entities/kb-sync--tests-kb-testing-sandbox.test.mjs--64305ff0.md]] — Metadata inventory for tests/kb-testing-sandbox.test.mjs in kb-sync (106 lines).
 - [[entities/kb-sync--tests-link-sanitizer.test.ts--88db243b.md]] — Metadata inventory for tests/link-sanitizer.test.ts in kb-sync (43 lines).
-- [[entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md]] — Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (102 lines). Exports: saveCategoriesData, writeFileAtomic.
+- [[entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md]] — Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (127 lines). Exports: saveCategoriesData, writeFileAtomic.
 - [[entities/kb-sync--tests-lint-question-configs.test.mjs--81510275.md]] — Metadata inventory for tests/lint-question-configs.test.mjs in kb-sync (65 lines).
 - [[entities/kb-sync--tests-local-file-adapter-transport.test.mjs--db8bbcb3.md]] — Metadata inventory for tests/local-file-adapter-transport.test.mjs in kb-sync (51 lines).
 - [[entities/kb-sync--tests-materialize-approved-result-cli.test.mjs--7acab434.md]] — Metadata inventory for tests/materialize-approved-result-cli.test.mjs in kb-sync (366 lines).
@@ -444,7 +444,7 @@
 - [[entities/kb-sync--tests-notebooklm-shell-json-contract.test.mjs--6e3912d7.md]] — Metadata inventory for tests/notebooklm-shell-json-contract.test.mjs in kb-sync (68 lines).
 - [[entities/kb-sync--tests-notebooklm-submodule-guard.test.sh--e572371d.md]] — Metadata inventory for tests/notebooklm-submodule-guard.test.sh in kb-sync (106 lines).
 - [[entities/kb-sync--tests-notebooklm-sync-verification.ts--d241ca27.md]] — Metadata inventory for tests/notebooklm-sync-verification.ts in kb-sync (465 lines).
-- [[entities/kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md]] — Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (32 lines).
+- [[entities/kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md]] — Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (34 lines).
 - [[entities/kb-sync--tests-obsidian-coverage-policy.test.mjs--82c060c0.md]] — Metadata inventory for tests/obsidian-coverage-policy.test.mjs in kb-sync (38 lines).
 - [[entities/kb-sync--tests-obsidian-providers-localProvider.test.ts--cd63164e.md]] — Metadata inventory for tests/obsidian/providers/localProvider.test.ts in kb-sync (58 lines).
 - [[entities/kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md]] — Metadata inventory for tests/obsidian-sync-verification.ts in kb-sync (272 lines).
