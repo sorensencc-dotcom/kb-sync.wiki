@@ -8,9 +8,9 @@ entityId: kb-sync--core-atomic-write.mjs--584081f5
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: bce6703bee2afcda86e9766d41e34445072178bf0b5871e02c47648cb54473d8
-sha256: 3e2aea24f82f37a59bb530dc9ccce22c35e08369021e109230f6e5cb5cb582d5
-lastCommit: 2026-12-06T18:10:06-05:00
+inputHash: 0955b988745b592e711d022d0d415e6987b9afd723cb36235c2e0ac48deaf911
+sha256: bb5c7e2c119c2f30e726a6b5682b542c221a57ebe62f3d2c67a17ac6a863218f
+lastCommit: 2026-12-07T10:54:26-05:00
 summary: Metadata inventory for core/atomic-write.mjs in kb-sync (33 lines). Exports: atomicRenameSync, writeFileAtomic.
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `core/atomic-write.mjs` in **kb-sync**.
 
 - **File Path:** `core/atomic-write.mjs`
 - **Lines of Code:** 33
-- **Last Modified:** `2026-12-06T18:10:06-05:00`
-- **SHA-256:** `3e2aea24f82f37a59bb530dc9ccce22c35e08369021e109230f6e5cb5cb582d5`
+- **Last Modified:** `2026-12-07T10:54:26-05:00`
+- **SHA-256:** `bb5c7e2c119c2f30e726a6b5682b542c221a57ebe62f3d2c67a17ac6a863218f`
 
 ## Exported Symbols & API
 - `atomicRenameSync`

@@ -8,10 +8,10 @@ entityId: kb-sync--tests-lint-invariants.test.mjs--ce248bb1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 8025fde887b3db41e484b574acef8d0911196eed609e2930057cdad586e71619
-sha256: 92364305cadb736e01b626a36e56e7db8026335d561435becf504693a1f555f8
-lastCommit: 2026-12-07T10:34:51-05:00
-summary: Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (147 lines). Exports: saveCategoriesData, writeFileAtomic.
+inputHash: 1791e9357a3e1a387af2d36c5d06a4086444be0fbaa0efd789bdc9dad1bff094
+sha256: fbdfb46c825411b294cd8584bc3405935c32cb6c23676581b6f982e9fca2e15f
+lastCommit: 2026-12-07T10:54:26-05:00
+summary: Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (219 lines). Exports: saveCategoriesData, writeFileAtomic.
 ---
 
 # lint-invariants.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (147 l
 Metadata inventory for `tests/lint-invariants.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/lint-invariants.test.mjs`
-- **Lines of Code:** 147
-- **Last Modified:** `2026-12-07T10:34:51-05:00`
-- **SHA-256:** `92364305cadb736e01b626a36e56e7db8026335d561435becf504693a1f555f8`
+- **Lines of Code:** 219
+- **Last Modified:** `2026-12-07T10:54:26-05:00`
+- **SHA-256:** `fbdfb46c825411b294cd8584bc3405935c32cb6c23676581b6f982e9fca2e15f`
 
 ## Exported Symbols & API
 - `saveCategoriesData`
