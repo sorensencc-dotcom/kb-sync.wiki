@@ -8,9 +8,9 @@ entityId: kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 718bdf155f387246a19a29e03873e7b11d762cc11641efe3da707aa91e3bd32f
-sha256: 136fecf339660fab7d4d4313c08df885abcbc024399fd37f3b4457c9c2d7528b
-lastCommit: 2026-12-02T03:24:05-05:00
+inputHash: c62c02e73992c9df5ded00ce3b411094b6ff5c88ff58cbdc46e6208623442e57
+sha256: f71e4574b4575520052e0a96ebbe5e7ff13f591bf49fa15deaeda22464b347da
+lastCommit: 2026-12-07T12:36:17-05:00
 summary: Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (340 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PATH, DEFAULT_GAPS_PATH, calculateContentEntropy, calculateBatteryEntropy, loadCategories, resolveNotebookMetadata, loadOpenGapsForNotebook, queryRecentlyModifiedEntities, generateDomainFallbackBattery, generateDynamicQuestionBattery.
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `scripts/mining/dynamic-question-battery.mjs` in **kb-syn
 
 - **File Path:** `scripts/mining/dynamic-question-battery.mjs`
 - **Lines of Code:** 340
-- **Last Modified:** `2026-12-02T03:24:05-05:00`
-- **SHA-256:** `136fecf339660fab7d4d4313c08df885abcbc024399fd37f3b4457c9c2d7528b`
+- **Last Modified:** `2026-12-07T12:36:17-05:00`
+- **SHA-256:** `f71e4574b4575520052e0a96ebbe5e7ff13f591bf49fa15deaeda22464b347da`
 
 ## Exported Symbols & API
 - `DEFAULT_DB_PATH`

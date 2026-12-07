@@ -8,10 +8,10 @@ entityId: kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 86736b74aca97c6ae28d28af5c1f21c75fb72e6f8b5af2cd4766652f7627a990
-sha256: 2375610b39a39337a3b15a6df53031302d8c09dd5a6f4cae80fea6ab55f114e7
-lastCommit: 2026-12-04T08:50:08-05:00
-summary: Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync (491 lines).
+inputHash: c35e54b9e1c219095dc1914e93f3770dc2ee4b88548c46d334764ee2f29778a2
+sha256: 46437d55e44acb21e0f503c3ab23ba354237d37546bd42f9725c07a75d16538f
+lastCommit: 2026-12-07T12:36:17-05:00
+summary: Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync (492 lines).
 ---
 
 # chat-injection-runner.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync 
 Metadata inventory for `tests/chat-injection-runner.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/chat-injection-runner.test.mjs`
-- **Lines of Code:** 491
-- **Last Modified:** `2026-12-04T08:50:08-05:00`
-- **SHA-256:** `2375610b39a39337a3b15a6df53031302d8c09dd5a6f4cae80fea6ab55f114e7`
+- **Lines of Code:** 492
+- **Last Modified:** `2026-12-07T12:36:17-05:00`
+- **SHA-256:** `46437d55e44acb21e0f503c3ab23ba354237d37546bd42f9725c07a75d16538f`
 
 ## Source Citations
 - Source: `tests/chat-injection-runner.test.mjs`
