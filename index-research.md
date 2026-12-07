@@ -161,6 +161,7 @@
 - [[entities/kb-sync--core-harvest_registry.json--7351b681.md]] — Metadata inventory for core/harvest_registry.json in kb-sync (60 lines).
 - [[entities/kb-sync--core-migrate-categories-schema.mjs--44bb4109.md]] — Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (199 lines).
 - [[entities/kb-sync--core-nlm-chunker.mjs--e319568a.md]] — Metadata inventory for core/nlm-chunker.mjs in kb-sync (234 lines). Exports: MAX_PACK_BYTES, MAX_FACT_REGISTRY_BYTES, computeSha256, format…
+- [[entities/kb-sync--core-notebook-manifest.mjs--fc63691c.md]] — Metadata inventory for core/notebook-manifest.mjs in kb-sync (38 lines). Exports: isRetiredNotebook, manifestNotebooks, retiredNotebookIds.
 - [[entities/kb-sync--core-path-normalizer.mjs--d4cbb8c9.md]] — Metadata inventory for core/path-normalizer.mjs in kb-sync (59 lines). Exports: toPosixPath, toWindowsPath, toWslPath, normalizeNativePath.
 - [[entities/kb-sync--core-pid-lock.mjs--c6b274e6.md]] — Metadata inventory for core/pid-lock.mjs in kb-sync (118 lines). Exports: isPidAlive, processStartToken, ownProcessStartToken, isSameOwner,…
 - [[entities/kb-sync--core-property_entities.json--82efbf93.md]] — Metadata inventory for core/property_entities.json in kb-sync (59 lines).
@@ -287,7 +288,7 @@
 - [[entities/kb-sync--scripts-kb-content-lint.mjs--6853a871.md]] — Metadata inventory for scripts/kb-content-lint.mjs in kb-sync (130 lines). Exports: DEFAULT_MAX_AGE_DAYS, gitLastCommitTimes, lintContent, …
 - [[entities/kb-sync--scripts-kb-file-answer.mjs--d1783007.md]] — Metadata inventory for scripts/kb-file-answer.mjs in kb-sync (83 lines). Exports: ANSWERS_SUBDIR, slugify, buildNote, fileAnswer.
 - [[entities/kb-sync--scripts-launch-nlm-chrome.ps1--9714e3d4.md]] — Metadata inventory for scripts/launch-nlm-chrome.ps1 in kb-sync (156 lines).
-- [[entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md]] — Metadata inventory for scripts/lint-invariants.mjs in kb-sync (256 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkIm…
+- [[entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md]] — Metadata inventory for scripts/lint-invariants.mjs in kb-sync (281 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkIm…
 - [[entities/kb-sync--scripts-materialize-approved-result.mjs--63ae60c9.md]] — Metadata inventory for scripts/materialize-approved-result.mjs in kb-sync (53 lines).
 - [[entities/kb-sync--scripts-mcp-context-server.mjs--cd342ce0.md]] — Metadata inventory for scripts/mcp-context-server.mjs in kb-sync (7 lines).
 - [[entities/kb-sync--scripts-mcp-idempotency.mjs--0787e497.md]] — Metadata inventory for scripts/mcp-idempotency.mjs in kb-sync (200 lines). Exports: CLIENT_REQUEST_ID, RETRY_AFTER_SECONDS, FAILED_RETRY_CA…
@@ -296,9 +297,9 @@
 - [[entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md]] — Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (459 lines). Exports: daemonDatabase, daemonDatabasePath, handleVfsUpsertDo…
 - [[entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md]] — Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (340 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PAT…
 - [[entities/kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md]] — Metadata inventory for scripts/mining/mining-question-manifest.mjs in kb-sync (53 lines). Exports: DEFAULT_MINING_QUESTION_MANIFEST_PATH, m…
-- [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (549 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
+- [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (545 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
 - [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (989 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SO…
-- [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1024 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTR…
+- [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1012 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTR…
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.ts--27bd2004.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.ts in kb-sync (475 lines).
@@ -409,7 +410,7 @@
 - [[entities/kb-sync--tests-kb-sync-nightly-cli-args.test.mjs--8a99f3bd.md]] — Metadata inventory for tests/kb-sync-nightly-cli-args.test.mjs in kb-sync (49 lines).
 - [[entities/kb-sync--tests-kb-testing-sandbox.test.mjs--64305ff0.md]] — Metadata inventory for tests/kb-testing-sandbox.test.mjs in kb-sync (106 lines).
 - [[entities/kb-sync--tests-link-sanitizer.test.ts--88db243b.md]] — Metadata inventory for tests/link-sanitizer.test.ts in kb-sync (43 lines).
-- [[entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md]] — Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (127 lines). Exports: saveCategoriesData, writeFileAtomic.
+- [[entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md]] — Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (147 lines). Exports: saveCategoriesData, writeFileAtomic.
 - [[entities/kb-sync--tests-lint-question-configs.test.mjs--81510275.md]] — Metadata inventory for tests/lint-question-configs.test.mjs in kb-sync (65 lines).
 - [[entities/kb-sync--tests-local-file-adapter-transport.test.mjs--db8bbcb3.md]] — Metadata inventory for tests/local-file-adapter-transport.test.mjs in kb-sync (51 lines).
 - [[entities/kb-sync--tests-materialize-approved-result-cli.test.mjs--7acab434.md]] — Metadata inventory for tests/materialize-approved-result-cli.test.mjs in kb-sync (366 lines).
@@ -435,6 +436,7 @@
 - [[entities/kb-sync--tests-nlm-pack-replace-cutover-failure.test.mjs--f4f260e3.md]] — Metadata inventory for tests/nlm-pack-replace-cutover-failure.test.mjs in kb-sync (52 lines).
 - [[entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md]] — Metadata inventory for tests/nlm-pack-replace-gate.test.mjs in kb-sync (1267 lines).
 - [[entities/kb-sync--tests-normalized-diff-guard.test.js--f6dee78a.md]] — Metadata inventory for tests/normalized-diff-guard.test.js in kb-sync (163 lines).
+- [[entities/kb-sync--tests-notebook-manifest.test.mjs--4904d87c.md]] — Metadata inventory for tests/notebook-manifest.test.mjs in kb-sync (76 lines).
 - [[entities/kb-sync--tests-notebooklm-chat-timestamp.test.mjs--b1a84ce1.md]] — Metadata inventory for tests/notebooklm-chat-timestamp.test.mjs in kb-sync (27 lines).
 - [[entities/kb-sync--tests-notebooklm-deletion-policy.test.mjs--68b0435b.md]] — Metadata inventory for tests/notebooklm-deletion-policy.test.mjs in kb-sync (22 lines).
 - [[entities/kb-sync--tests-notebooklm-multipart.test.mjs--50358e33.md]] — Metadata inventory for tests/notebooklm-multipart.test.mjs in kb-sync (173 lines).
@@ -560,6 +562,8 @@
 - [[entities/nlm-pack-replace-gate.test.mjs.md]] — Legacy page name for nlm-pack-replace-gate.test.mjs; redirects to 1 entity page.
 - [[entities/normalized-diff-guard.mjs.md]] — Legacy page name for normalized-diff-guard.mjs; redirects to 1 entity page.
 - [[entities/normalized-diff-guard.test.js.md]] — Legacy page name for normalized-diff-guard.test.js; redirects to 1 entity page.
+- [[entities/notebook-manifest.mjs.md]] — Legacy page name for notebook-manifest.mjs; redirects to 1 entity page.
+- [[entities/notebook-manifest.test.mjs.md]] — Legacy page name for notebook-manifest.test.mjs; redirects to 1 entity page.
 - [[entities/notebooklm-chat-timestamp.test.mjs.md]] — Legacy page name for notebooklm-chat-timestamp.test.mjs; redirects to 1 entity page.
 - [[entities/notebooklm-deletion-policy.test.mjs.md]] — Legacy page name for notebooklm-deletion-policy.test.mjs; redirects to 1 entity page.
 - [[entities/notebooklm-multipart.test.mjs.md]] — Legacy page name for notebooklm-multipart.test.mjs; redirects to 1 entity page.
