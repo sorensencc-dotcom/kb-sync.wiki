@@ -36,6 +36,7 @@
 - [[entities/build-dag-cli.test.mjs.md]] — Legacy page name for build-dag-cli.test.mjs; redirects to 1 entity page.
 - [[entities/build-dag.mjs.md]] — Legacy page name for build-dag.mjs; redirects to 1 entity page.
 - [[entities/build-packs.mjs.md]] — Legacy page name for build-packs.mjs; redirects to 1 entity page.
+- [[entities/categories-concurrency.test.mjs.md]] — Legacy page name for categories-concurrency.test.mjs; redirects to 1 entity page.
 - [[entities/categories.json.md]] — Legacy page name for categories.json; redirects to 1 entity page.
 - [[entities/chat-injection-runner.mjs.md]] — Legacy page name for chat-injection-runner.mjs; redirects to 1 entity page.
 - [[entities/chat-injection-runner.test.mjs.md]] — Legacy page name for chat-injection-runner.test.mjs; redirects to 1 entity page.
@@ -152,14 +153,14 @@
 - [[entities/kb-sync--core-categories.json--639163bf.md]] — Metadata inventory for core/categories.json in kb-sync (376 lines).
 - [[entities/kb-sync--core-chunk.sh--9bed1c1f.md]] — Metadata inventory for core/chunk.sh in kb-sync (126 lines).
 - [[entities/kb-sync--core-config-loader.mjs--c76876d2.md]] — Metadata inventory for core/config-loader.mjs in kb-sync (119 lines). Exports: readConfigValue.
-- [[entities/kb-sync--core-config.mjs--cc763f02.md]] — Metadata inventory for core/config.mjs in kb-sync (181 lines). Exports: loadCategoriesData, validateCategoriesData, saveCategoriesData, bui…
+- [[entities/kb-sync--core-config.mjs--cc763f02.md]] — Metadata inventory for core/config.mjs in kb-sync (196 lines). Exports: loadCategoriesData, validateCategoriesData, saveCategoriesData, upd…
 - [[entities/kb-sync--core-dag.mjs--376bc893.md]] — Metadata inventory for core/dag.mjs in kb-sync (260 lines). Exports: countNonTrivialSCCs, canonicalize, buildDagGraph.
 - [[entities/kb-sync--core-entities_cuban_seizures.json--27a12c74.md]] — Metadata inventory for core/entities_cuban_seizures.json in kb-sync (69 lines).
 - [[entities/kb-sync--core-error_taxonomy.json--e642e3ca.md]] — Metadata inventory for core/error_taxonomy.json in kb-sync (46 lines).
 - [[entities/kb-sync--core-flatten-manifest.mjs--ea9696a5.md]] — Metadata inventory for core/flatten-manifest.mjs in kb-sync (210 lines). Exports: globToRegExp, generateManifest.
 - [[entities/kb-sync--core-flatten.sh--da0a054b.md]] — Metadata inventory for core/flatten.sh in kb-sync (308 lines).
 - [[entities/kb-sync--core-harvest_registry.json--7351b681.md]] — Metadata inventory for core/harvest_registry.json in kb-sync (60 lines).
-- [[entities/kb-sync--core-migrate-categories-schema.mjs--44bb4109.md]] — Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (199 lines).
+- [[entities/kb-sync--core-migrate-categories-schema.mjs--44bb4109.md]] — Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (192 lines).
 - [[entities/kb-sync--core-nlm-chunker.mjs--e319568a.md]] — Metadata inventory for core/nlm-chunker.mjs in kb-sync (234 lines). Exports: MAX_PACK_BYTES, MAX_FACT_REGISTRY_BYTES, computeSha256, format…
 - [[entities/kb-sync--core-notebook-manifest.mjs--fc63691c.md]] — Metadata inventory for core/notebook-manifest.mjs in kb-sync (39 lines). Exports: isRetiredNotebook, manifestNotebooks, retiredNotebookIds.
 - [[entities/kb-sync--core-path-normalizer.mjs--d4cbb8c9.md]] — Metadata inventory for core/path-normalizer.mjs in kb-sync (59 lines). Exports: toPosixPath, toWindowsPath, toWslPath, normalizeNativePath.
@@ -365,6 +366,7 @@
 - [[entities/kb-sync--tests-adversarial-compactor.test.mjs--9df0e1ec.md]] — Metadata inventory for tests/adversarial-compactor.test.mjs in kb-sync (123 lines).
 - [[entities/kb-sync--tests-ast-grounding.test.mjs--6ccbda36.md]] — Metadata inventory for tests/ast-grounding.test.mjs in kb-sync (140 lines).
 - [[entities/kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md]] — Metadata inventory for tests/build-dag-cli.test.mjs in kb-sync (73 lines).
+- [[entities/kb-sync--tests-categories-concurrency.test.mjs--09145d34.md]] — Metadata inventory for tests/categories-concurrency.test.mjs in kb-sync (81 lines).
 - [[entities/kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md]] — Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync (492 lines).
 - [[entities/kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md]] — Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in kb-sync (37 lines).
 - [[entities/kb-sync--tests-cluster-sync-query-retry.test.mjs--78b92107.md]] — Metadata inventory for tests/cluster-sync-query-retry.test.mjs in kb-sync (79 lines).
@@ -411,6 +413,7 @@
 - [[entities/kb-sync--tests-kb-sync-cli-integration.test.ts--8179068e.md]] — Metadata inventory for tests/kb-sync-cli-integration.test.ts in kb-sync (191 lines).
 - [[entities/kb-sync--tests-kb-sync-nightly-cli-args.test.mjs--8a99f3bd.md]] — Metadata inventory for tests/kb-sync-nightly-cli-args.test.mjs in kb-sync (49 lines).
 - [[entities/kb-sync--tests-kb-testing-sandbox.test.mjs--64305ff0.md]] — Metadata inventory for tests/kb-testing-sandbox.test.mjs in kb-sync (106 lines).
+- [[entities/kb-sync--tests-key-registry-concurrency.test.mjs--4ddc2047.md]] — Metadata inventory for tests/key-registry-concurrency.test.mjs in kb-sync (59 lines).
 - [[entities/kb-sync--tests-link-sanitizer.test.ts--88db243b.md]] — Metadata inventory for tests/link-sanitizer.test.ts in kb-sync (43 lines).
 - [[entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md]] — Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (219 lines). Exports: saveCategoriesData, writeFileAtomic.
 - [[entities/kb-sync--tests-lint-question-configs.test.mjs--81510275.md]] — Metadata inventory for tests/lint-question-configs.test.mjs in kb-sync (65 lines).
@@ -528,6 +531,7 @@
 - [[entities/kb-sync-nightly.ps1.md]] — Legacy page name for kb-sync-nightly.ps1; redirects to 1 entity page.
 - [[entities/kb-sync-nightly.sh.md]] — Legacy page name for kb-sync-nightly.sh; redirects to 1 entity page.
 - [[entities/kb-testing-sandbox.test.mjs.md]] — Legacy page name for kb-testing-sandbox.test.mjs; redirects to 1 entity page.
+- [[entities/key-registry-concurrency.test.mjs.md]] — Legacy page name for key-registry-concurrency.test.mjs; redirects to 1 entity page.
 - [[entities/launch-nlm-chrome.ps1.md]] — Legacy page name for launch-nlm-chrome.ps1; redirects to 1 entity page.
 - [[entities/lesson.md.md]] — Legacy page name for lesson.md; redirects to 1 entity page.
 - [[entities/link-sanitizer.test.ts.md]] — Legacy page name for link-sanitizer.test.ts; redirects to 1 entity page.
