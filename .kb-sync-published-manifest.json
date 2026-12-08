@@ -1972,7 +1972,7 @@
       "sha256": "2afbfacfb66dd37e53d130a1ba9d873d30996bc5d61137cb50ba62d945d3feea"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "07c7fd29640fdb440727b17ce4cce71dc9192df1bf477157032899b7b682c237"
+      "sha256": "c74eef0da3dec4617be128740efe1e5bee828d866742074cebb66306a2a4b3d4"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "f1c64668358cf2a90156738d0bbca6466bd9d9e455ee56325f3734f1be850ce7"
@@ -2407,7 +2407,7 @@
       "sha256": "3aac555d1d08da0ee66a408ff6d0bc9ed3b5c2bf37e943b463805e84f148d395"
     },
     "entities/kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "13d7f882897d5fd1c677f1d24e028ad0fcc7f38e797621ba571dbcc8e062febd"
+      "sha256": "85cc6957dd48e02a40d62b199a85b1305f97b3d03bca0b9fb4f15a998bb61c1f"
     },
     "entities/kb-sync--tests-nlm-source-delete-retry.test.mjs--1c1eea19.md": {
       "sha256": "778a36169eda36a7333ed22caa015b84540216ae3f4194bff4741accbefb6bb5"
@@ -3616,7 +3616,7 @@
       "sha256": "bf6cbeb4e0c30eadcdd691bfd6b15f618b73fff47937664cdb207578c494b3ab"
     },
     "index-research.md": {
-      "sha256": "398ee24429c3f39b70566ff40ff53b0ab7f50141f0a15de950fb6734d5c5379b"
+      "sha256": "b011cce0a0938fcf6251c1bdcf8e017eefbb13d57a4f5ad258c039f04ef670e6"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4168,7 +4168,7 @@
       "sha256": "2afbfacfb66dd37e53d130a1ba9d873d30996bc5d61137cb50ba62d945d3feea"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
-      "sha256": "07c7fd29640fdb440727b17ce4cce71dc9192df1bf477157032899b7b682c237"
+      "sha256": "c74eef0da3dec4617be128740efe1e5bee828d866742074cebb66306a2a4b3d4"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
       "sha256": "f1c64668358cf2a90156738d0bbca6466bd9d9e455ee56325f3734f1be850ce7"
@@ -4603,7 +4603,7 @@
       "sha256": "3aac555d1d08da0ee66a408ff6d0bc9ed3b5c2bf37e943b463805e84f148d395"
     },
     "kb-sync--tests-nlm-pack-replace-gate.test.mjs--172da6cd.md": {
-      "sha256": "13d7f882897d5fd1c677f1d24e028ad0fcc7f38e797621ba571dbcc8e062febd"
+      "sha256": "85cc6957dd48e02a40d62b199a85b1305f97b3d03bca0b9fb4f15a998bb61c1f"
     },
     "kb-sync--tests-nlm-source-delete-retry.test.mjs--1c1eea19.md": {
       "sha256": "778a36169eda36a7333ed22caa015b84540216ae3f4194bff4741accbefb6bb5"
