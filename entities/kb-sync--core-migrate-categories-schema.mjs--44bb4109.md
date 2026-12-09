@@ -8,10 +8,10 @@ entityId: kb-sync--core-migrate-categories-schema.mjs--44bb4109
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 02714163b6ecf7f624b42edf7e0641aaee5c9aa6b51ecc6d2d485e75aad2880a
-sha256: aa4e12da17a24c976166768626b1c5a48ac2e4c0147f2af4249a5d56fe262302
-lastCommit: 2026-12-07T15:02:19-05:00
-summary: Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (192 lines).
+inputHash: d057bf951a81945b8a4c72fcaa57e388247e12f545bcf6e2432229fbb84d2140
+sha256: 96c590233184c96f3e83d7081bf47763fd66a9f55903e4494aefeec698c28909
+lastCommit: 2026-12-09T15:02:56-05:00
+summary: Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (170 lines).
 ---
 
 # migrate-categories-schema.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for core/migrate-categories-schema.mjs in kb-sync (1
 Metadata inventory for `core/migrate-categories-schema.mjs` in **kb-sync**.
 
 - **File Path:** `core/migrate-categories-schema.mjs`
-- **Lines of Code:** 192
-- **Last Modified:** `2026-12-07T15:02:19-05:00`
-- **SHA-256:** `aa4e12da17a24c976166768626b1c5a48ac2e4c0147f2af4249a5d56fe262302`
+- **Lines of Code:** 170
+- **Last Modified:** `2026-12-09T15:02:56-05:00`
+- **SHA-256:** `96c590233184c96f3e83d7081bf47763fd66a9f55903e4494aefeec698c28909`
 
 ## Source Citations
 - Source: `core/migrate-categories-schema.mjs`

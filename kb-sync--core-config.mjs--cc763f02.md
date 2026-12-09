@@ -8,10 +8,10 @@ entityId: kb-sync--core-config.mjs--cc763f02
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 80723950b18388b0d0c800d01b08dea89ccff888433346538548b74a5e78d026
-sha256: 7cbc6fb5e0552a8a1fb176a778e657be5db4eefea112b1eaa70fc710a7c699b4
-lastCommit: 2026-12-07T15:02:19-05:00
-summary: Metadata inventory for core/config.mjs in kb-sync (196 lines). Exports: loadCategoriesData, validateCategoriesData, saveCategoriesData, updateCategoriesData, buildNotebookTargetMap, NOTEBOOK_TARGETS, resolveCategoryKey, getMasterKbExclusions, resolveNotebookId.
+inputHash: f0f33a6a4e38adf3260adbe76ffcfe0f240dfc8afd80e966ee415286d8088219
+sha256: 976085d5136601080a74a0e232c91098aa2d87277998024049415180e38ba562
+lastCommit: 2026-12-09T15:02:56-05:00
+summary: Metadata inventory for core/config.mjs in kb-sync (207 lines). Exports: loadCategoriesData, validateCategoriesData, saveCategoriesData, updateCategoriesData, buildNotebookTargetMap, NOTEBOOK_TARGETS, resolveCategoryKey, getMasterKbExclusions, resolveNotebookId.
 ---
 
 # config.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for core/config.mjs in kb-sync (196 lines). Exports:
 Metadata inventory for `core/config.mjs` in **kb-sync**.
 
 - **File Path:** `core/config.mjs`
-- **Lines of Code:** 196
-- **Last Modified:** `2026-12-07T15:02:19-05:00`
-- **SHA-256:** `7cbc6fb5e0552a8a1fb176a778e657be5db4eefea112b1eaa70fc710a7c699b4`
+- **Lines of Code:** 207
+- **Last Modified:** `2026-12-09T15:02:56-05:00`
+- **SHA-256:** `976085d5136601080a74a0e232c91098aa2d87277998024049415180e38ba562`
 
 ## Exported Symbols & API
 - `loadCategoriesData`
