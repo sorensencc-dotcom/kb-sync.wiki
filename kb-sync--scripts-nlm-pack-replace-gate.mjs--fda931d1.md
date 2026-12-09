@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: daed60eb237c7e2f64c2a633f3763a39771e29093e5a6ef6aebb4b6d66cbf1a8
-sha256: 7757c3a5719bddd77c506751feb5e02085202e7b4d82b7b3e08970bd650fe5db
-lastCommit: 2026-12-08T16:35:38-05:00
-summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (1041 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_BLOCKED_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources.
+inputHash: 1b728e4e70d330910dda23c50c6eacf3b64a583e422647bf99d7eb25d0dc6fac
+sha256: e445fe461a4e12347ecce09d71ff3c324d0ec374b9fb4c9b6452b1232eb021bd
+lastCommit: 2026-12-09T09:01:17-05:00
+summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (1048 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, SOFTWARE_BLOCKED_NOTEBOOK_IDS, SOFTWARE_PACK_PATTERN, isSoftwarePack, assertAllowedPackNotebook, matchesPackFamily, isPackFamilyTitle, filterPackFamilySources, resolveCliInvocation, createSourceDeletionLease, listNotebookSources.
 ---
 
 # nlm-pack-replace-gate.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (10
 Metadata inventory for `scripts/nlm-pack-replace-gate.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/nlm-pack-replace-gate.mjs`
-- **Lines of Code:** 1041
-- **Last Modified:** `2026-12-08T16:35:38-05:00`
-- **SHA-256:** `7757c3a5719bddd77c506751feb5e02085202e7b4d82b7b3e08970bd650fe5db`
+- **Lines of Code:** 1048
+- **Last Modified:** `2026-12-09T09:01:17-05:00`
+- **SHA-256:** `e445fe461a4e12347ecce09d71ff3c324d0ec374b9fb4c9b6452b1232eb021bd`
 
 ## Exported Symbols & API
 - `PACK_FAMILY_TITLE_RE`
