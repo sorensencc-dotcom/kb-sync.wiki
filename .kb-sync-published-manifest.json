@@ -1996,7 +1996,7 @@
       "sha256": "5a21ac4c9d902801967acc2f763ee6f2f4d0dc9a339a232eb035293dee4f80d9"
     },
     "entities/kb-sync--scripts-notebooklm-mining-status.mjs--8bb7b3ef.md": {
-      "sha256": "e4f59898b2fd2968eca62af8a24f1579103ac8614fe52f511aafd9d21ffccc24"
+      "sha256": "d501b438408249c3948b90ca5af79e36d6eb24ed33d76d917c2ced15278d17d1"
     },
     "entities/kb-sync--scripts-notebooklm-post-commit-hook-example.sh--c3ee04e2.md": {
       "sha256": "899becfe1834031a6dac01e642ecb5e72c3b7fbfdd2672c27f188fad9f886d21"
@@ -2530,7 +2530,7 @@
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
     },
     "entities/kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md": {
-      "sha256": "6ae002008df9a67742d90ae1423dad92897c8adb9ba1474acf9995cf9f1a9add"
+      "sha256": "29a16535e97910cbcebcc8ed3d024f1b0803e903bad8bec79b95300bec77f8ad"
     },
     "entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
@@ -3616,7 +3616,7 @@
       "sha256": "bf6cbeb4e0c30eadcdd691bfd6b15f618b73fff47937664cdb207578c494b3ab"
     },
     "index-research.md": {
-      "sha256": "aa00141b5b34f97bd4c77b129af8568542b08456bfe97f2112e762ee3fd9a3de"
+      "sha256": "4c9232bf0800fc9a4a86e013e4e9708e55ed43c966521f7c9fed29f916009476"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4192,7 +4192,7 @@
       "sha256": "5a21ac4c9d902801967acc2f763ee6f2f4d0dc9a339a232eb035293dee4f80d9"
     },
     "kb-sync--scripts-notebooklm-mining-status.mjs--8bb7b3ef.md": {
-      "sha256": "e4f59898b2fd2968eca62af8a24f1579103ac8614fe52f511aafd9d21ffccc24"
+      "sha256": "d501b438408249c3948b90ca5af79e36d6eb24ed33d76d917c2ced15278d17d1"
     },
     "kb-sync--scripts-notebooklm-post-commit-hook-example.sh--c3ee04e2.md": {
       "sha256": "899becfe1834031a6dac01e642ecb5e72c3b7fbfdd2672c27f188fad9f886d21"
@@ -4726,7 +4726,7 @@
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
     },
     "kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md": {
-      "sha256": "6ae002008df9a67742d90ae1423dad92897c8adb9ba1474acf9995cf9f1a9add"
+      "sha256": "29a16535e97910cbcebcc8ed3d024f1b0803e903bad8bec79b95300bec77f8ad"
     },
     "kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"

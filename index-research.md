@@ -308,7 +308,7 @@
 - [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (438 lines). Exports: acquireIngestLock.
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.ps1--f2b2a9bc.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.ps1 in kb-sync (265 lines).
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.sh--33234b22.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.sh in kb-sync (134 lines).
-- [[entities/kb-sync--scripts-notebooklm-mining-status.mjs--8bb7b3ef.md]] — Metadata inventory for scripts/notebooklm/mining-status.mjs in kb-sync (78 lines). Exports: DEFAULT_VAULT_REGISTRY_PATH, DEFAULT_STATUS_PAT…
+- [[entities/kb-sync--scripts-notebooklm-mining-status.mjs--8bb7b3ef.md]] — Metadata inventory for scripts/notebooklm/mining-status.mjs in kb-sync (83 lines). Exports: DEFAULT_VAULT_REGISTRY_PATH, DEFAULT_STATUS_PAT…
 - [[entities/kb-sync--scripts-notebooklm-post-commit-hook-example.sh--c3ee04e2.md]] — Metadata inventory for scripts/notebooklm/post-commit-hook-example.sh in kb-sync (28 lines).
 - [[entities/kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md]] — Metadata inventory for scripts/notebooklm/replace-pack-family-cli.mjs in kb-sync (97 lines).
 - [[entities/kb-sync--scripts-notebooklm-run-nlm-chat.sh--946b3e22.md]] — Metadata inventory for scripts/notebooklm/run-nlm-chat.sh in kb-sync (48 lines).
@@ -480,7 +480,7 @@
 - [[entities/kb-sync--tests-synthesize-worker-verification.ts--6194af24.md]] — Metadata inventory for tests/synthesize-worker-verification.ts in kb-sync (411 lines).
 - [[entities/kb-sync--tests-targets.test.mjs--1d15c3cf.md]] — Metadata inventory for tests/targets.test.mjs in kb-sync (53 lines).
 - [[entities/kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md]] — Metadata inventory for tests/test_wsl_path_normalization.sh in kb-sync (136 lines).
-- [[entities/kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md]] — Metadata inventory for tests/trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs in kb-sync (217 lines).
+- [[entities/kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md]] — Metadata inventory for tests/trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs in kb-sync (233 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md]] — Metadata inventory for tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs in kb-sync (79 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md]] — Metadata inventory for tests/trm-act-kbsync-spur-content-telemetry-attribution.test.mjs in kb-sync (57 lines).
 - [[entities/kb-sync--tests-trm-cache-boundary.test.mjs--0fb9ff61.md]] — Metadata inventory for tests/trm-cache-boundary.test.mjs in kb-sync (114 lines).
