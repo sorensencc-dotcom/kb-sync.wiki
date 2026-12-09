@@ -164,7 +164,7 @@
 - [[entities/kb-sync--core-nlm-chunker.mjs--e319568a.md]] — Metadata inventory for core/nlm-chunker.mjs in kb-sync (234 lines). Exports: MAX_PACK_BYTES, MAX_FACT_REGISTRY_BYTES, computeSha256, format…
 - [[entities/kb-sync--core-notebook-manifest.mjs--fc63691c.md]] — Metadata inventory for core/notebook-manifest.mjs in kb-sync (38 lines). Exports: isRetiredNotebook, manifestNotebooks, retiredNotebookIds.
 - [[entities/kb-sync--core-path-normalizer.mjs--d4cbb8c9.md]] — Metadata inventory for core/path-normalizer.mjs in kb-sync (59 lines). Exports: toPosixPath, toWindowsPath, toWslPath, normalizeNativePath.
-- [[entities/kb-sync--core-pid-lock.mjs--c6b274e6.md]] — Metadata inventory for core/pid-lock.mjs in kb-sync (118 lines). Exports: isPidAlive, processStartToken, ownProcessStartToken, isSameOwner,…
+- [[entities/kb-sync--core-pid-lock.mjs--c6b274e6.md]] — Metadata inventory for core/pid-lock.mjs in kb-sync (227 lines). Exports: isPidAlive, processStartToken, ownProcessStartToken, isSameOwner,…
 - [[entities/kb-sync--core-property_entities.json--82efbf93.md]] — Metadata inventory for core/property_entities.json in kb-sync (59 lines).
 - [[entities/kb-sync--core-property_input_modalities.json--68e07af6.md]] — Metadata inventory for core/property_input_modalities.json in kb-sync (16 lines).
 - [[entities/kb-sync--core-research_pipeline.json--b4873759.md]] — Metadata inventory for core/research_pipeline.json in kb-sync (55 lines).
@@ -221,7 +221,7 @@
 - [[entities/kb-sync--modules-trm-evaluators-index.mjs--59776e31.md]] — Metadata inventory for modules/trm/evaluators/index.mjs in kb-sync (84 lines). Exports: dispatchEvaluator.
 - [[entities/kb-sync--modules-trm-jev-filter.mjs--869bb035.md]] — Metadata inventory for modules/trm/jev-filter.mjs in kb-sync (59 lines). Exports: filterMatchedDocuments.
 - [[entities/kb-sync--modules-trm-query-expander.mjs--3a6cbced.md]] — Metadata inventory for modules/trm/query-expander.mjs in kb-sync (376 lines). Exports: createCircuitBreaker, validateFts5Query, heuristicFa…
-- [[entities/kb-sync--modules-trm-storage-transaction-manager.mjs--6b8367ab.md]] — Metadata inventory for modules/trm/storage/transaction-manager.mjs in kb-sync (246 lines). Exports: acquireLock, atomicWriteJson, updateJso…
+- [[entities/kb-sync--modules-trm-storage-transaction-manager.mjs--6b8367ab.md]] — Metadata inventory for modules/trm/storage/transaction-manager.mjs in kb-sync (210 lines). Exports: acquireLock, atomicWriteJson, updateJso…
 - [[entities/kb-sync--modules-trm-trm-worker.mjs--7e4e7b82.md]] — Metadata inventory for modules/trm/trm-worker.mjs in kb-sync (215 lines).
 - [[entities/kb-sync--modules-trm-web-search-fallback.mjs--70c95f48.md]] — Metadata inventory for modules/trm/web-search-fallback.mjs in kb-sync (138 lines). Exports: searchWebFallback.
 - [[entities/kb-sync--modules-wiki-_ds-cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e-README.md--70f2247e.md]] — Metadata inventory for modules/wiki/_ds/cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e/README.md in kb-sync (236 line…
@@ -305,7 +305,7 @@
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.ts--27bd2004.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.ts in kb-sync (475 lines).
-- [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (438 lines). Exports: acquireIngestLock.
+- [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (439 lines). Exports: acquireIngestLock.
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.ps1--f2b2a9bc.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.ps1 in kb-sync (265 lines).
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.sh--33234b22.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.sh in kb-sync (134 lines).
 - [[entities/kb-sync--scripts-notebooklm-mining-status.mjs--8bb7b3ef.md]] — Metadata inventory for scripts/notebooklm/mining-status.mjs in kb-sync (83 lines). Exports: DEFAULT_VAULT_REGISTRY_PATH, DEFAULT_STATUS_PAT…
@@ -321,7 +321,7 @@
 - [[entities/kb-sync--scripts-process-sigil-approvals.mjs--4b1a8799.md]] — Metadata inventory for scripts/process-sigil-approvals.mjs in kb-sync (121 lines). Exports: loadPendingEnvelopes, processApprovals.
 - [[entities/kb-sync--scripts-profile-gate-baselines.ps1--a2ab1db8.md]] — Metadata inventory for scripts/profile-gate-baselines.ps1 in kb-sync (69 lines).
 - [[entities/kb-sync--scripts-prune-studio-notes.mjs--eb7c9b36.md]] — Metadata inventory for scripts/prune-studio-notes.mjs in kb-sync (77 lines).
-- [[entities/kb-sync--scripts-reconciler-stale-lock-sweeper.mjs--89ab2301.md]] — Metadata inventory for scripts/reconciler/stale-lock-sweeper.mjs in kb-sync (113 lines). Exports: KB_SYNC_ROOT, DEFAULT_LOCK_MAX_AGE_MS, no…
+- [[entities/kb-sync--scripts-reconciler-stale-lock-sweeper.mjs--89ab2301.md]] — Metadata inventory for scripts/reconciler/stale-lock-sweeper.mjs in kb-sync (114 lines). Exports: KB_SYNC_ROOT, DEFAULT_LOCK_MAX_AGE_MS, no…
 - [[entities/kb-sync--scripts-register-dashboard-server-task.ps1--c178cbb0.md]] — Metadata inventory for scripts/register-dashboard-server-task.ps1 in kb-sync (58 lines).
 - [[entities/kb-sync--scripts-register-kb-sync-task.ps1--4a878ca1.md]] — Metadata inventory for scripts/register-kb-sync-task.ps1 in kb-sync (64 lines).
 - [[entities/kb-sync--scripts-register-nlm-pack-count-task.ps1--52f202df.md]] — Metadata inventory for scripts/register-nlm-pack-count-task.ps1 in kb-sync (82 lines).
@@ -470,11 +470,11 @@
 - [[entities/kb-sync--tests-scheduled-task-wrappers.test.mjs--6f30b633.md]] — Metadata inventory for tests/scheduled-task-wrappers.test.mjs in kb-sync (78 lines).
 - [[entities/kb-sync--tests-schema-validation.test.mjs--33de216e.md]] — Metadata inventory for tests/schema-validation.test.mjs in kb-sync (11 lines).
 - [[entities/kb-sync--tests-schema-validation.test.ts--e6db9ef6.md]] — Metadata inventory for tests/schema-validation.test.ts in kb-sync (40 lines).
-- [[entities/kb-sync--tests-shared-lock-liveness.test.mjs--eb9fa97c.md]] — Metadata inventory for tests/shared-lock-liveness.test.mjs in kb-sync (153 lines).
+- [[entities/kb-sync--tests-shared-lock-liveness.test.mjs--eb9fa97c.md]] — Metadata inventory for tests/shared-lock-liveness.test.mjs in kb-sync (254 lines).
 - [[entities/kb-sync--tests-sibling-checking-verification.test.ts--7a1e244f.md]] — Metadata inventory for tests/sibling-checking-verification.test.ts in kb-sync (136 lines). Exports: toPosixPath, toWindowsPath, PathNormali…
 - [[entities/kb-sync--tests-skeletonizer.test.mjs--906bdc7c.md]] — Metadata inventory for tests/skeletonizer.test.mjs in kb-sync (70 lines). Exports: add.
 - [[entities/kb-sync--tests-sleep.test.mjs--99bb1eee.md]] — Metadata inventory for tests/sleep.test.mjs in kb-sync (26 lines).
-- [[entities/kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37.md]] — Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (220 lines).
+- [[entities/kb-sync--tests-stale-lock-sweeper.test.mjs--e31dbf37.md]] — Metadata inventory for tests/stale-lock-sweeper.test.mjs in kb-sync (224 lines).
 - [[entities/kb-sync--tests-sync-cache-prefix.test.mjs--5fa9979e.md]] — Metadata inventory for tests/sync-cache-prefix.test.mjs in kb-sync (47 lines).
 - [[entities/kb-sync--tests-sync-rolling-ledgers.test.mjs--8e75cb39.md]] — Metadata inventory for tests/sync-rolling-ledgers.test.mjs in kb-sync (377 lines).
 - [[entities/kb-sync--tests-synthesize-lessons-enrichment.test.ts--21b650ee.md]] — Metadata inventory for tests/synthesize-lessons-enrichment.test.ts in kb-sync (221 lines).
