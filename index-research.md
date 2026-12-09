@@ -262,7 +262,7 @@
 - [[entities/kb-sync--modules-wiki-trm_history-2026-09-18.json--6dae1c33.md]] — Metadata inventory for modules/wiki/trm_history/2026-09-18.json in kb-sync (980 lines).
 - [[entities/kb-sync--modules-wiki-trm_history-2026-09-19.json--6deabad7.md]] — Metadata inventory for modules/wiki/trm_history/2026-09-19.json in kb-sync (2057 lines).
 - [[entities/kb-sync--modules-wiki-trm_history-2026-09-20.json--f281032b.md]] — Metadata inventory for modules/wiki/trm_history/2026-09-20.json in kb-sync (2057 lines).
-- [[entities/kb-sync--modules-wiki-validate-contract.mjs--17323309.md]] — Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (486 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, resolveCan…
+- [[entities/kb-sync--modules-wiki-validate-contract.mjs--17323309.md]] — Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (511 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, WIKI_NAV_P…
 - [[entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md]] — Metadata inventory for modules/wiki/validate-staging-docs.mjs in kb-sync (976 lines).
 - [[entities/kb-sync--modules-wiki-validate-trm-semantics.mjs--c1922eae.md]] — Metadata inventory for modules/wiki/validate-trm-semantics.mjs in kb-sync (206 lines). Exports: normalizePath, computeStreamHash, validateT…
 - [[entities/kb-sync--modules-wiki-verify-frontmatter.mjs--1d86e897.md]] — Metadata inventory for modules/wiki/verify-frontmatter.mjs in kb-sync (388 lines).
@@ -507,7 +507,7 @@
 - [[entities/kb-sync--tests-trm-scheduler.test.ps1--79717717.md]] — Metadata inventory for tests/trm/scheduler.test.ps1 in kb-sync (16 lines).
 - [[entities/kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md]] — Metadata inventory for tests/trm/transaction-manager.test.mjs in kb-sync (47 lines).
 - [[entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md]] — Metadata inventory for tests/trm/trm-diff-ingestion.test.mjs in kb-sync (357 lines).
-- [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (131 lines).
+- [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (185 lines).
 - [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (193 lines).
 - [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (88 lines).
 - [[entities/kb-sync--tests-validate-staging-diff-subdir.test.mjs--b61b5f12.md]] — Metadata inventory for tests/validate-staging-diff-subdir.test.mjs in kb-sync (28 lines).

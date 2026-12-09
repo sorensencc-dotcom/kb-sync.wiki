@@ -1852,7 +1852,7 @@
       "sha256": "3be3202b7f7a8905bbca61adabe07f7273bc3a6b2bfa1106c38b32da54ee04ee"
     },
     "entities/kb-sync--modules-wiki-validate-contract.mjs--17323309.md": {
-      "sha256": "df9afa415aeaa581de0ae807a90de6e290f991604bf5a402934db539941863e5"
+      "sha256": "9d04102f8c604c6ed579728d91661f03ee5ea2ca04e30aa983b9e908a4d08f76"
     },
     "entities/kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md": {
       "sha256": "8a4f092db1c418b2f0d7e8b6ae97134772cc3b450e8774c7d5bbf2cefdf371f2"
@@ -2629,7 +2629,7 @@
       "sha256": "e7c130bc70139573d7bb88a0b5f6ec0216f0f43b92b4b4361ace117b48965dc2"
     },
     "entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md": {
-      "sha256": "3709bd924faa44d4a28f19a588eb61eafd8285712230f4cb772ee15b27c721c8"
+      "sha256": "f1ca6d7ff08f118fd917aae83f30a9f4fdc9eb6ff8c0a9e7c82211c55d2c1640"
     },
     "entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md": {
       "sha256": "cd4a07b19403342fc75fe37240d1a9c70b0da432989c23ce7f5162f455eae51c"
@@ -3622,7 +3622,7 @@
       "sha256": "bf6cbeb4e0c30eadcdd691bfd6b15f618b73fff47937664cdb207578c494b3ab"
     },
     "index-research.md": {
-      "sha256": "8f39602769ba6c5c9738a02e9542af6669974075637da78fb329a7ff689281e2"
+      "sha256": "668b6c4c168e695dd9964d95cd26610b3e3bd0195692bbb8de3ddac7efea86e2"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4054,7 +4054,7 @@
       "sha256": "3be3202b7f7a8905bbca61adabe07f7273bc3a6b2bfa1106c38b32da54ee04ee"
     },
     "kb-sync--modules-wiki-validate-contract.mjs--17323309.md": {
-      "sha256": "df9afa415aeaa581de0ae807a90de6e290f991604bf5a402934db539941863e5"
+      "sha256": "9d04102f8c604c6ed579728d91661f03ee5ea2ca04e30aa983b9e908a4d08f76"
     },
     "kb-sync--modules-wiki-validate-staging-docs.mjs--fa12e839.md": {
       "sha256": "8a4f092db1c418b2f0d7e8b6ae97134772cc3b450e8774c7d5bbf2cefdf371f2"
@@ -4831,7 +4831,7 @@
       "sha256": "e7c130bc70139573d7bb88a0b5f6ec0216f0f43b92b4b4361ace117b48965dc2"
     },
     "kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md": {
-      "sha256": "3709bd924faa44d4a28f19a588eb61eafd8285712230f4cb772ee15b27c721c8"
+      "sha256": "f1ca6d7ff08f118fd917aae83f30a9f4fdc9eb6ff8c0a9e7c82211c55d2c1640"
     },
     "kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md": {
       "sha256": "cd4a07b19403342fc75fe37240d1a9c70b0da432989c23ce7f5162f455eae51c"
