@@ -86,7 +86,6 @@
 - [[entities/dynamic-question-battery.test.mjs.md]] — Legacy page name for dynamic-question-battery.test.mjs; redirects to 1 entity page.
 - [[entities/enrich-pending-lessons.test.mjs.md]] — Legacy page name for enrich-pending-lessons.test.mjs; redirects to 1 entity page.
 - [[entities/ensure-dashboard-server.ps1.md]] — Legacy page name for ensure-dashboard-server.ps1; redirects to 1 entity page.
-- [[entities/entities_cuban_seizures.json.md]] — Legacy page name for entities_cuban_seizures.json; redirects to 1 entity page.
 - [[entities/entity-synthesizer.ts.md]] — Legacy page name for entity-synthesizer.ts; redirects to 1 entity page.
 - [[entities/entity.md.md]] — Legacy page name for entity.md; redirects to 1 entity page.
 - [[entities/error_taxonomy.json.md]] — Legacy page name for error_taxonomy.json; redirects to 1 entity page.
@@ -150,12 +149,11 @@
 - [[entities/kb-file-answer.mjs.md]] — Legacy page name for kb-file-answer.mjs; redirects to 1 entity page.
 - [[entities/kb-file-back-and-lint.test.mjs.md]] — Legacy page name for kb-file-back-and-lint.test.mjs; redirects to 1 entity page.
 - [[entities/kb-sync--core-atomic-write.mjs--584081f5.md]] — Metadata inventory for core/atomic-write.mjs in kb-sync (33 lines). Exports: atomicRenameSync, writeFileAtomic.
-- [[entities/kb-sync--core-categories.json--639163bf.md]] — Metadata inventory for core/categories.json in kb-sync (376 lines).
+- [[entities/kb-sync--core-categories.json--639163bf.md]] — Metadata inventory for core/categories.json in kb-sync (374 lines).
 - [[entities/kb-sync--core-chunk.sh--9bed1c1f.md]] — Metadata inventory for core/chunk.sh in kb-sync (126 lines).
 - [[entities/kb-sync--core-config-loader.mjs--c76876d2.md]] — Metadata inventory for core/config-loader.mjs in kb-sync (119 lines). Exports: readConfigValue.
 - [[entities/kb-sync--core-config.mjs--cc763f02.md]] — Metadata inventory for core/config.mjs in kb-sync (207 lines). Exports: loadCategoriesData, validateCategoriesData, saveCategoriesData, upd…
 - [[entities/kb-sync--core-dag.mjs--376bc893.md]] — Metadata inventory for core/dag.mjs in kb-sync (260 lines). Exports: countNonTrivialSCCs, canonicalize, buildDagGraph.
-- [[entities/kb-sync--core-entities_cuban_seizures.json--27a12c74.md]] — Metadata inventory for core/entities_cuban_seizures.json in kb-sync (69 lines).
 - [[entities/kb-sync--core-error_taxonomy.json--e642e3ca.md]] — Metadata inventory for core/error_taxonomy.json in kb-sync (46 lines).
 - [[entities/kb-sync--core-flatten-manifest.mjs--ea9696a5.md]] — Metadata inventory for core/flatten-manifest.mjs in kb-sync (210 lines). Exports: globToRegExp, generateManifest.
 - [[entities/kb-sync--core-flatten.sh--da0a054b.md]] — Metadata inventory for core/flatten.sh in kb-sync (308 lines).
@@ -373,7 +371,7 @@
 - [[entities/kb-sync--tests-cluster-sync-staging.test.mjs--03f3614a.md]] — Metadata inventory for tests/cluster-sync-staging.test.mjs in kb-sync (548 lines).
 - [[entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md]] — Metadata inventory for tests/compactor-integration.test.mjs in kb-sync (59 lines).
 - [[entities/kb-sync--tests-config-loader-array.test.mjs--3b2a1372.md]] — Metadata inventory for tests/config-loader-array.test.mjs in kb-sync (32 lines).
-- [[entities/kb-sync--tests-consolidate-pack-filename-buckets.test.mjs--b35c2800.md]] — Metadata inventory for tests/consolidate-pack-filename-buckets.test.mjs in kb-sync (199 lines).
+- [[entities/kb-sync--tests-consolidate-pack-filename-buckets.test.mjs--b35c2800.md]] — Metadata inventory for tests/consolidate-pack-filename-buckets.test.mjs in kb-sync (229 lines).
 - [[entities/kb-sync--tests-consolidate-pack-personal-os.test.mjs--10c1f38d.md]] — Metadata inventory for tests/consolidate-pack-personal-os.test.mjs in kb-sync (55 lines).
 - [[entities/kb-sync--tests-consolidate-pack-sharding.test.mjs--6938b066.md]] — Metadata inventory for tests/consolidate-pack-sharding.test.mjs in kb-sync (66 lines).
 - [[entities/kb-sync--tests-context-cache.test.ts--fe4ab315.md]] — Metadata inventory for tests/context-cache.test.ts in kb-sync (317 lines).
@@ -457,7 +455,7 @@
 - [[entities/kb-sync--tests-obsidian-providers-localProvider.test.ts--cd63164e.md]] — Metadata inventory for tests/obsidian/providers/localProvider.test.ts in kb-sync (58 lines).
 - [[entities/kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md]] — Metadata inventory for tests/obsidian-sync-verification.ts in kb-sync (272 lines).
 - [[entities/kb-sync--tests-offline-template-provider.test.ts--f54b8218.md]] — Metadata inventory for tests/offline-template-provider.test.ts in kb-sync (125 lines).
-- [[entities/kb-sync--tests-pack-registry-coverage.test.mjs--c6ed5d57.md]] — Metadata inventory for tests/pack-registry-coverage.test.mjs in kb-sync (46 lines).
+- [[entities/kb-sync--tests-pack-registry-coverage.test.mjs--c6ed5d57.md]] — Metadata inventory for tests/pack-registry-coverage.test.mjs in kb-sync (48 lines).
 - [[entities/kb-sync--tests-path-normalizer-verification.ts--4e501233.md]] — Metadata inventory for tests/path-normalizer-verification.ts in kb-sync (61 lines).
 - [[entities/kb-sync--tests-performance-benchmark-harness.mjs--3748e3b1.md]] — Metadata inventory for tests/performance-benchmark-harness.mjs in kb-sync (94 lines).
 - [[entities/kb-sync--tests-performance-benchmark.ts--4ecb3bf6.md]] — Metadata inventory for tests/performance-benchmark.ts in kb-sync (125 lines). Exports: PlatformThresholds, BenchmarkTarget, TARGET_DEFINITI…
