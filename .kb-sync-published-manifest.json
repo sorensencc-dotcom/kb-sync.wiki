@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "8cda108612dbea7680e7ab967b3b5bb4b005056f7afeb778e0d41a0d8b138311"
+      "sha256": "5c1879cb1713407a813bee326d8f14e6ad8f6c16eb501a32784dc9beae59433b"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -2529,6 +2529,9 @@
     "entities/kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md": {
       "sha256": "29a16535e97910cbcebcc8ed3d024f1b0803e903bad8bec79b95300bec77f8ad"
     },
+    "entities/kb-sync--tests-trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs--4fc0021e.md": {
+      "sha256": "ae6234d61b9f51c49e777fd1164ba8ce4feb42f27bba06c9a7c3d327550abc72"
+    },
     "entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
     },
@@ -3189,6 +3192,9 @@
     "entities/trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs.md": {
       "sha256": "ceb10ea61b50dbcc1f805476e699ff2b15bd16a8abcedc4d82778cb2cdcb2d2c"
     },
+    "entities/trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs.md": {
+      "sha256": "641aaccb08c5053810e233230ee8eb46970c1477ca85bb8dab59989d5696a7ee"
+    },
     "entities/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
     },
@@ -3607,7 +3613,7 @@
       "sha256": "1556477af278706c65a983b10b8787ffdd95e4c6621c5fb76d972901812b623b"
     },
     "index-audit.md": {
-      "sha256": "ad93896a425f9d9345115ae33a68cb0b9eb100f5b3103f21ee40d66f75f8b0b7"
+      "sha256": "bf7fdd49502a8930e4b55bb665b4a5c6a0a9e78ce6711cb0fc2d3c757c40282e"
     },
     "index-gap.md": {
       "sha256": "41aaed011e141ec69565d8c0b6d883cb731d84cc3e0b561c6e55ac4c060d6c76"
@@ -4724,6 +4730,9 @@
     },
     "kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md": {
       "sha256": "29a16535e97910cbcebcc8ed3d024f1b0803e903bad8bec79b95300bec77f8ad"
+    },
+    "kb-sync--tests-trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs--4fc0021e.md": {
+      "sha256": "ae6234d61b9f51c49e777fd1164ba8ce4feb42f27bba06c9a7c3d327550abc72"
     },
     "kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
@@ -19196,6 +19205,9 @@
     },
     "trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs.md": {
       "sha256": "ceb10ea61b50dbcc1f805476e699ff2b15bd16a8abcedc4d82778cb2cdcb2d2c"
+    },
+    "trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs.md": {
+      "sha256": "641aaccb08c5053810e233230ee8eb46970c1477ca85bb8dab59989d5696a7ee"
     },
     "trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
