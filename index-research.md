@@ -303,7 +303,7 @@
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.ts--27bd2004.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.ts in kb-sync (475 lines).
-- [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (478 lines). Exports: acquireIngestLock.
+- [[entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md]] — Metadata inventory for scripts/notebooklm/ingest-nlm-runner.mjs in kb-sync (493 lines). Exports: acquireIngestLock.
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.ps1--f2b2a9bc.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.ps1 in kb-sync (265 lines).
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.sh--33234b22.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.sh in kb-sync (134 lines).
 - [[entities/kb-sync--scripts-notebooklm-mining-status.mjs--8bb7b3ef.md]] — Metadata inventory for scripts/notebooklm/mining-status.mjs in kb-sync (83 lines). Exports: DEFAULT_VAULT_REGISTRY_PATH, DEFAULT_STATUS_PAT…
