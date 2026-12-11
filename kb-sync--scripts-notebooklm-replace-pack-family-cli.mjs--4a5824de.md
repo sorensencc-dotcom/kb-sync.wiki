@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: d90faef67f33e3c0edb473c1592e503f4acdc19f5a75ea52a54f956312493faf
-sha256: 6e56645b1aa5cb20329de18b65245605a22ccdfba2ed53a2ed25fe073c714335
-lastCommit: 2026-12-08T12:43:49-05:00
-summary: Metadata inventory for scripts/notebooklm/replace-pack-family-cli.mjs in kb-sync (97 lines).
+inputHash: 3ecdff60e280d47b9d3354e75837513cd7abb2bdc820318b3065c8bf8e61937f
+sha256: 8b2f57732eb76e8188ec49b72f29869d06b9e4373b7a7bd8795da15041b84ca0
+lastCommit: 2026-12-10T22:14:18-05:00
+summary: Metadata inventory for scripts/notebooklm/replace-pack-family-cli.mjs in kb-sync (95 lines).
 ---
 
 # replace-pack-family-cli.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/notebooklm/replace-pack-family-cli.mjs i
 Metadata inventory for `scripts/notebooklm/replace-pack-family-cli.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/replace-pack-family-cli.mjs`
-- **Lines of Code:** 97
-- **Last Modified:** `2026-12-08T12:43:49-05:00`
-- **SHA-256:** `6e56645b1aa5cb20329de18b65245605a22ccdfba2ed53a2ed25fe073c714335`
+- **Lines of Code:** 95
+- **Last Modified:** `2026-12-10T22:14:18-05:00`
+- **SHA-256:** `8b2f57732eb76e8188ec49b72f29869d06b9e4373b7a7bd8795da15041b84ca0`
 
 ## Source Citations
 - Source: `scripts/notebooklm/replace-pack-family-cli.mjs`
