@@ -243,8 +243,9 @@
 - [[entities/kb-sync--modules-wiki-ingest-wiki.sh--41eee419.md]] — Metadata inventory for modules/wiki/ingest-wiki.sh in kb-sync (115 lines).
 - [[entities/kb-sync--modules-wiki-link-sanitizer.ts--0bf99ca1.md]] — Metadata inventory for modules/wiki/link-sanitizer.ts in kb-sync (162 lines). Exports: LinkValidationFinding, LinkSanitizerResult, sanitize…
 - [[entities/kb-sync--modules-wiki-materialize-approved-result.mjs--ca70ac23.md]] — Metadata inventory for modules/wiki/materialize-approved-result.mjs in kb-sync (18 lines). Exports: materializeApprovedResult.
+- [[entities/kb-sync--modules-wiki-nightly-dag.ts--7c62b9b7.md]] — Metadata inventory for modules/wiki/nightly-dag.ts in kb-sync (351 lines). Exports: DagMode, NIGHTLY_STAGES, CATCHUP_STAGES, NightlyStageNa…
 - [[entities/kb-sync--modules-wiki-normalized-diff-guard.mjs--6372c63b.md]] — Metadata inventory for modules/wiki/normalized-diff-guard.mjs in kb-sync (155 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, parseD…
-- [[entities/kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md]] — Metadata inventory for modules/wiki/pipeline-runner.ts in kb-sync (538 lines). Exports: STAGES, StageName, StageRecord, PipelineOverall, Pi…
+- [[entities/kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md]] — Metadata inventory for modules/wiki/pipeline-runner.ts in kb-sync (575 lines). Exports: STAGES, StageName, StageRecord, PipelineOverall, Pi…
 - [[entities/kb-sync--modules-wiki-repair-provider.mjs--2950c184.md]] — Metadata inventory for modules/wiki/repair-provider.mjs in kb-sync (133 lines). Exports: RepairProvider, OllamaRepairProvider, applyFrontma…
 - [[entities/kb-sync--modules-wiki-run-sibling-check.mjs--49273a72.md]] — Metadata inventory for modules/wiki/run-sibling-check.mjs in kb-sync (177 lines).
 - [[entities/kb-sync--modules-wiki-schedule-task-wrapper-Autoheal.ps1--01dcf9dd.md]] — Metadata inventory for modules/wiki/schedule-task-wrapper-Autoheal.ps1 in kb-sync (161 lines).
@@ -282,7 +283,7 @@
 - [[entities/kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md]] — Metadata inventory for scripts/install-git-hooks.mjs in kb-sync (129 lines).
 - [[entities/kb-sync--scripts-invoke-process-janitor.ps1--8a359c52.md]] — Metadata inventory for scripts/invoke-process-janitor.ps1 in kb-sync (79 lines).
 - [[entities/kb-sync--scripts-ironbot-ironbot-playbooks.mjs--cb30d40b.md]] — Metadata inventory for scripts/ironbot/ironbot-playbooks.mjs in kb-sync (112 lines). Exports: REPO_ROOT, parseTaskDagConfig, getDownstreamT…
-- [[entities/kb-sync--scripts-ironbot-ironbot-task-monitor.ps1--79e20e00.md]] — Metadata inventory for scripts/ironbot/ironbot-task-monitor.ps1 in kb-sync (65 lines).
+- [[entities/kb-sync--scripts-ironbot-ironbot-task-monitor.ps1--79e20e00.md]] — Metadata inventory for scripts/ironbot/ironbot-task-monitor.ps1 in kb-sync (70 lines).
 - [[entities/kb-sync--scripts-ironbot-register-ironbot-task.ps1--2f235c45.md]] — Metadata inventory for scripts/ironbot/register-ironbot-task.ps1 in kb-sync (49 lines).
 - [[entities/kb-sync--scripts-ironbot-task-dag-definitions.json--876a3812.md]] — Metadata inventory for scripts/ironbot/task-dag-definitions.json in kb-sync (43 lines).
 - [[entities/kb-sync--scripts-kb-content-lint.mjs--6853a871.md]] — Metadata inventory for scripts/kb-content-lint.mjs in kb-sync (130 lines). Exports: DEFAULT_MAX_AGE_DAYS, gitLastCommitTimes, lintContent, …
@@ -327,8 +328,8 @@
 - [[entities/kb-sync--scripts-run-closed-loop-research-v2.mjs--97f95973.md]] — Metadata inventory for scripts/run-closed-loop-research-v2.mjs in kb-sync (659 lines). Exports: computeManifestHash, evaluateSourceDelta, c…
 - [[entities/kb-sync--scripts-run-closed-loop-research.mjs--fe2330ec.md]] — Metadata inventory for scripts/run-closed-loop-research.mjs in kb-sync (248 lines).
 - [[entities/kb-sync--scripts-run-closed-loop-research.py--392c6b33.md]] — Metadata inventory for scripts/run-closed-loop-research.py in kb-sync (276 lines). Exports: _load_notebook_targets, resolve_notebook_id, ex…
-- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Catchup.ps1 in kb-sync (68 lines).
-- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Master.ps1 in kb-sync (322 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Catchup.ps1--4a85c922.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Catchup.ps1 in kb-sync (61 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Master.ps1--f63f9dde.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Master.ps1 in kb-sync (84 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1--52f2ad1e.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Mermaid-Map.ps1 in kb-sync (32 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1--2b3caaaf.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-NLM-Pack-Count.ps1 in kb-sync (98 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Ops-Audit.ps1--f061b351.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Ops-Audit.ps1 in kb-sync (68 lines).
@@ -433,6 +434,7 @@
 - [[entities/kb-sync--tests-modules-wiki-contract-schema.test.mjs--864e8c12.md]] — Metadata inventory for tests/modules/wiki/contract-schema.test.mjs in kb-sync (49 lines).
 - [[entities/kb-sync--tests-modules-wiki-validation-gate-autoheal.test.mjs--93b2202b.md]] — Metadata inventory for tests/modules/wiki/validation-gate-autoheal.test.mjs in kb-sync (28 lines).
 - [[entities/kb-sync--tests-modules-wiki-viking-vfs-mount-v4.test.mjs--437a938f.md]] — Metadata inventory for tests/modules/wiki/viking-vfs-mount-v4.test.mjs in kb-sync (90 lines).
+- [[entities/kb-sync--tests-nightly-dag.test.ts--72b6b89a.md]] — Metadata inventory for tests/nightly-dag.test.ts in kb-sync (139 lines).
 - [[entities/kb-sync--tests-nlm-enobufs-chunking.test.mjs--d8be29a6.md]] — Metadata inventory for tests/nlm-enobufs-chunking.test.mjs in kb-sync (125 lines).
 - [[entities/kb-sync--tests-nlm-pack-count-check.test.mjs--fd9cdb00.md]] — Metadata inventory for tests/nlm-pack-count-check.test.mjs in kb-sync (660 lines).
 - [[entities/kb-sync--tests-nlm-pack-family-contract.test.mjs--35094371.md]] — Metadata inventory for tests/nlm-pack-family-contract.test.mjs in kb-sync (94 lines).
@@ -559,6 +561,8 @@
 - [[entities/mining-question-manifest.mjs.md]] — Legacy page name for mining-question-manifest.mjs; redirects to 1 entity page.
 - [[entities/mining-status.mjs.md]] — Legacy page name for mining-status.mjs; redirects to 1 entity page.
 - [[entities/mock-nlm-cli.mjs.md]] — Legacy page name for mock-nlm-cli.mjs; redirects to 1 entity page.
+- [[entities/nightly-dag.test.ts.md]] — Legacy page name for nightly-dag.test.ts; redirects to 1 entity page.
+- [[entities/nightly-dag.ts.md]] — Legacy page name for nightly-dag.ts; redirects to 1 entity page.
 - [[entities/nlm-chunker.mjs.md]] — Legacy page name for nlm-chunker.mjs; redirects to 1 entity page.
 - [[entities/nlm-cli.sh.md]] — Legacy page name for nlm-cli.sh; redirects to 1 entity page.
 - [[entities/nlm-enobufs-chunking.test.mjs.md]] — Legacy page name for nlm-enobufs-chunking.test.mjs; redirects to 1 entity page.

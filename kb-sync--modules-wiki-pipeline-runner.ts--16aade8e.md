@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-pipeline-runner.ts--16aade8e
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: cddb1400d530bba92beec53d797895d2919ec15be58a15a825c7c299a9d04a36
-sha256: 1f898675c4829b085456335b2a54f1ef9c41db8daba5f6f36c1878a67dc9192e
-lastCommit: 2026-11-22T21:46:28-05:00
-summary: Metadata inventory for modules/wiki/pipeline-runner.ts in kb-sync (538 lines). Exports: STAGES, StageName, StageRecord, PipelineOverall, PipelineState, PipelineOptions, emptyStages, runPipeline, PipelineStatus, evaluatePipelineStatus.
+inputHash: e7b338854d981b38c7cd468fe9ef731687527c8dcfb6f24aee95c73110cfb7e6
+sha256: 6706eb6d3a41612c5396568a457519bcc2bc031cb3edde8cc502fad994b736fa
+lastCommit: 2026-12-12T10:37:07-05:00
+summary: Metadata inventory for modules/wiki/pipeline-runner.ts in kb-sync (575 lines). Exports: STAGES, StageName, StageRecord, PipelineOverall, PipelineState, PipelineOptions, FileLockOptions, acquireFileLock, withFileLock, emptyStages, runPipeline, PipelineStatus.
 ---
 
 # pipeline-runner.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/pipeline-runner.ts in kb-sync (538 
 Metadata inventory for `modules/wiki/pipeline-runner.ts` in **kb-sync**.
 
 - **File Path:** `modules/wiki/pipeline-runner.ts`
-- **Lines of Code:** 538
-- **Last Modified:** `2026-11-22T21:46:28-05:00`
-- **SHA-256:** `1f898675c4829b085456335b2a54f1ef9c41db8daba5f6f36c1878a67dc9192e`
+- **Lines of Code:** 575
+- **Last Modified:** `2026-12-12T10:37:07-05:00`
+- **SHA-256:** `6706eb6d3a41612c5396568a457519bcc2bc031cb3edde8cc502fad994b736fa`
 
 ## Exported Symbols & API
 - `STAGES`
@@ -36,6 +36,9 @@ Metadata inventory for `modules/wiki/pipeline-runner.ts` in **kb-sync**.
 - `PipelineOverall`
 - `PipelineState`
 - `PipelineOptions`
+- `FileLockOptions`
+- `acquireFileLock`
+- `withFileLock`
 - `emptyStages`
 - `runPipeline`
 - `PipelineStatus`
