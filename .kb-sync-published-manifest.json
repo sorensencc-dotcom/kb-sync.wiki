@@ -1981,7 +1981,7 @@
       "sha256": "efb06879a28468b2208bc029b27c51d3692cd30117a4261f7271ead109891944"
     },
     "entities/kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md": {
-      "sha256": "73adf0c27389c73906520115f98f2824596e5b59c430edd730690f222e2c6d6c"
+      "sha256": "d836b4603302df257beb65460372d8289e0c283fd9cf01f2c013dbdcd6c184f2"
     },
     "entities/kb-sync--scripts-notebooklm-kb-sync-nightly.ps1--f2b2a9bc.md": {
       "sha256": "ed81e1a9a060fa319999957607e5d4f03239ec085afbcdb916bd47861a1f3093"
@@ -3619,7 +3619,7 @@
       "sha256": "41aaed011e141ec69565d8c0b6d883cb731d84cc3e0b561c6e55ac4c060d6c76"
     },
     "index-research.md": {
-      "sha256": "a1fe0386081626b5bb8450e9ac6bf84543548978fe5cde889a1b2be506fb9f90"
+      "sha256": "e02f4feb93db61c6571c712d7d30674afda1610c4ff84495f261abc028bd4988"
     },
     "index-source.md": {
       "sha256": "30d007e0d0ae1130ab786590bdbf7c1a28e2cbb160396ce96e8e64b285352fee"
@@ -4183,7 +4183,7 @@
       "sha256": "efb06879a28468b2208bc029b27c51d3692cd30117a4261f7271ead109891944"
     },
     "kb-sync--scripts-notebooklm-ingest-nlm-runner.mjs--65cfcff8.md": {
-      "sha256": "73adf0c27389c73906520115f98f2824596e5b59c430edd730690f222e2c6d6c"
+      "sha256": "d836b4603302df257beb65460372d8289e0c283fd9cf01f2c013dbdcd6c184f2"
     },
     "kb-sync--scripts-notebooklm-kb-sync-nightly.ps1--f2b2a9bc.md": {
       "sha256": "ed81e1a9a060fa319999957607e5d4f03239ec085afbcdb916bd47861a1f3093"
