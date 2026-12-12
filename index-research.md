@@ -226,7 +226,7 @@
 - [[entities/kb-sync--modules-wiki-_ds-cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e-_adherence.oxl--01744f36.md]] — Metadata inventory for modules/wiki/_ds/cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e/_adherence.oxlintrc.json in kb…
 - [[entities/kb-sync--modules-wiki-_ds-cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e-_ds_bundle.js--1bd1f4ce.md]] — Metadata inventory for modules/wiki/_ds/cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e/_ds_bundle.js in kb-sync (2518…
 - [[entities/kb-sync--modules-wiki-_ds-cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e-_ds_manifest.j--990900e3.md]] — Metadata inventory for modules/wiki/_ds/cast-iron-charlie-design-system-019de132-e506-71df-a7ae-fb03115c075e/_ds_manifest.json in kb-sync (…
-- [[entities/kb-sync--modules-wiki-autoheal-engine.mjs--351fe787.md]] — Metadata inventory for modules/wiki/autoheal-engine.mjs in kb-sync (646 lines). Exports: DETERMINISTIC_RULES, SEMANTIC_RULES, validateTimes…
+- [[entities/kb-sync--modules-wiki-autoheal-engine.mjs--351fe787.md]] — Metadata inventory for modules/wiki/autoheal-engine.mjs in kb-sync (652 lines). Exports: DETERMINISTIC_RULES, SEMANTIC_RULES, validateTimes…
 - [[entities/kb-sync--modules-wiki-cleanup-staging-archives.mjs--a975b4ea.md]] — Metadata inventory for modules/wiki/cleanup-staging-archives.mjs in kb-sync (174 lines).
 - [[entities/kb-sync--modules-wiki-config-loader.mjs--8cbbaaa8.md]] — Metadata inventory for modules/wiki/config-loader.mjs in kb-sync (28 lines). Exports: resolveVaultPaths.
 - [[entities/kb-sync--modules-wiki-credential-redaction.mjs--69e834e6.md]] — Metadata inventory for modules/wiki/credential-redaction.mjs in kb-sync (45 lines). Exports: redactRemoteUrl, redactCredentialsInText.
@@ -428,7 +428,7 @@
 - [[entities/kb-sync--tests-modules-obsidian-providers-index.test.ts--72945bc5.md]] — Metadata inventory for tests/modules/obsidian/providers/index.test.ts in kb-sync (54 lines).
 - [[entities/kb-sync--tests-modules-obsidian-synthesize-wiki.test.ts--273378c4.md]] — Metadata inventory for tests/modules/obsidian/synthesize-wiki.test.ts in kb-sync (128 lines).
 - [[entities/kb-sync--tests-modules-test-notebooklm-ingest.sh--3b60c961.md]] — Metadata inventory for tests/modules/test-notebooklm-ingest.sh in kb-sync (267 lines).
-- [[entities/kb-sync--tests-modules-wiki-autoheal-engine.test.mjs--a35ed504.md]] — Metadata inventory for tests/modules/wiki/autoheal-engine.test.mjs in kb-sync (76 lines).
+- [[entities/kb-sync--tests-modules-wiki-autoheal-engine.test.mjs--a35ed504.md]] — Metadata inventory for tests/modules/wiki/autoheal-engine.test.mjs in kb-sync (110 lines).
 - [[entities/kb-sync--tests-modules-wiki-autoheal-sweeper.test.mjs--46036eeb.md]] — Metadata inventory for tests/modules/wiki/autoheal-sweeper.test.mjs in kb-sync (232 lines).
 - [[entities/kb-sync--tests-modules-wiki-config-loader.test.mjs--5a12e94a.md]] — Metadata inventory for tests/modules/wiki/config-loader.test.mjs in kb-sync (71 lines).
 - [[entities/kb-sync--tests-modules-wiki-contract-schema.test.mjs--864e8c12.md]] — Metadata inventory for tests/modules/wiki/contract-schema.test.mjs in kb-sync (49 lines).

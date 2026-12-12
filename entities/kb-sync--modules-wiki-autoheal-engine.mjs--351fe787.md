@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-autoheal-engine.mjs--351fe787
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 3e49c29202c800b85d4396f2c1ab98cfc85ea940d97f4163b691f667dbea6355
-sha256: 9476a4972e3cbc0ac521d93786ef7b9831c4a64e7d73eae8c838275f1f30213d
-lastCommit: 2026-11-16T10:36:51-05:00
-summary: Metadata inventory for modules/wiki/autoheal-engine.mjs in kb-sync (646 lines). Exports: DETERMINISTIC_RULES, SEMANTIC_RULES, validateTimestamp, checkWorktreeCleanliness, resolveWikiTarget, autohealMetadata, rollbackAutohealRun, sweepStagingVault.
+inputHash: 7c7c5d69022aa676ddc396f93f14ffc207b16a665b52ab0b4d7d4f84dd77c288
+sha256: feb1098d3607855cae9ae382c20e71dfb81ab8e7288bb976b739f376ef843549
+lastCommit: 2026-12-12T14:00:35-05:00
+summary: Metadata inventory for modules/wiki/autoheal-engine.mjs in kb-sync (652 lines). Exports: DETERMINISTIC_RULES, SEMANTIC_RULES, validateTimestamp, checkWorktreeCleanliness, resolveWikiTarget, autohealMetadata, rollbackAutohealRun, sweepStagingVault.
 ---
 
 # autoheal-engine.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/autoheal-engine.mjs in kb-sync (646
 Metadata inventory for `modules/wiki/autoheal-engine.mjs` in **kb-sync**.
 
 - **File Path:** `modules/wiki/autoheal-engine.mjs`
-- **Lines of Code:** 646
-- **Last Modified:** `2026-11-16T10:36:51-05:00`
-- **SHA-256:** `9476a4972e3cbc0ac521d93786ef7b9831c4a64e7d73eae8c838275f1f30213d`
+- **Lines of Code:** 652
+- **Last Modified:** `2026-12-12T14:00:35-05:00`
+- **SHA-256:** `feb1098d3607855cae9ae382c20e71dfb81ab8e7288bb976b739f376ef843549`
 
 ## Exported Symbols & API
 - `DETERMINISTIC_RULES`
