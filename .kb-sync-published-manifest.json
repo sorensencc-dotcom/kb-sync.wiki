@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "79b6747239bfc50c1adeb6444b53cbd8b1c5104964fc896f87ba9bd5786c687d"
+      "sha256": "33263341ab6eaee6cb49d5c08ee9171d6b24828b11ad2dbb0d52b64edea5b316"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -1756,7 +1756,7 @@
       "sha256": "bc29e44b0dc38f41cecb2ff2029b25e92741847014e9b3a886197187cff8bd1e"
     },
     "entities/kb-sync--modules-wiki-daily_status.json--40ba5737.md": {
-      "sha256": "5518930b013faed1ee6748c4f6d9615b6f9784dd23e9bbc178ee0c2bc9f5b896"
+      "sha256": "e1a22f7cd0d64a70e3b00cf8bfcbc0523fb0c0841c82ce00eb599954ee7508b7"
     },
     "entities/kb-sync--modules-wiki-detect-drift.js--ff10e9c4.md": {
       "sha256": "0177cf018c3281403af016d63519778e8673e2dd0d06e5e9470bc3119925d665"
@@ -2547,6 +2547,9 @@
     "entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
     },
+    "entities/kb-sync--tests-trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs--d2e59fb4.md": {
+      "sha256": "cb5d68f02e5af47c1d8a7789e255580fb4cdce46045daa52a5cd2aa6863189fc"
+    },
     "entities/kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md": {
       "sha256": "842badc6501c982c35cf6e45a93df31e2e14e8fb34eb6ccac7859f798d46c7d5"
     },
@@ -3222,6 +3225,9 @@
     "entities/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
     },
+    "entities/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs.md": {
+      "sha256": "68a2f0c71d8bab399f0c5c6e9c86b197a7fab89c727e0f12968fa2e015872497"
+    },
     "entities/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs.md": {
       "sha256": "10f780639548239e4da7ce2ba9faab7feab26eef075fe07bec28b0d33bc3fc2a"
     },
@@ -3643,7 +3649,7 @@
       "sha256": "41aaed011e141ec69565d8c0b6d883cb731d84cc3e0b561c6e55ac4c060d6c76"
     },
     "index-research.md": {
-      "sha256": "baeba8bb3d6d3e5299171c74472d9f60276aa26b9a11e1be0c6726486fd1acdd"
+      "sha256": "8214757161dbdc13344e7692770969cd4193a5b284af146500561045177b2560"
     },
     "index-source.md": {
       "sha256": "1a927b5e888d428afb40d76fa17956c01a494f38f85bde8446d0daf56fce9532"
@@ -3982,7 +3988,7 @@
       "sha256": "bc29e44b0dc38f41cecb2ff2029b25e92741847014e9b3a886197187cff8bd1e"
     },
     "kb-sync--modules-wiki-daily_status.json--40ba5737.md": {
-      "sha256": "5518930b013faed1ee6748c4f6d9615b6f9784dd23e9bbc178ee0c2bc9f5b896"
+      "sha256": "e1a22f7cd0d64a70e3b00cf8bfcbc0523fb0c0841c82ce00eb599954ee7508b7"
     },
     "kb-sync--modules-wiki-detect-drift.js--ff10e9c4.md": {
       "sha256": "0177cf018c3281403af016d63519778e8673e2dd0d06e5e9470bc3119925d665"
@@ -4772,6 +4778,9 @@
     },
     "kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md": {
       "sha256": "3cf5a6f9cc22f93b26e678da50ce1afb12f886637be1995fd9b9147277bc0a54"
+    },
+    "kb-sync--tests-trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs--d2e59fb4.md": {
+      "sha256": "cb5d68f02e5af47c1d8a7789e255580fb4cdce46045daa52a5cd2aa6863189fc"
     },
     "kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md": {
       "sha256": "842badc6501c982c35cf6e45a93df31e2e14e8fb34eb6ccac7859f798d46c7d5"
@@ -19259,6 +19268,9 @@
     },
     "trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md": {
       "sha256": "06788fb498ae220dcca5db91347ad46192186461d27406aa8a7e44c278d72975"
+    },
+    "trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs.md": {
+      "sha256": "68a2f0c71d8bab399f0c5c6e9c86b197a7fab89c727e0f12968fa2e015872497"
     },
     "trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs.md": {
       "sha256": "10f780639548239e4da7ce2ba9faab7feab26eef075fe07bec28b0d33bc3fc2a"
