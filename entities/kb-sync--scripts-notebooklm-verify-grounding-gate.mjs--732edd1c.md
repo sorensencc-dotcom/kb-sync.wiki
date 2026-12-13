@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: cf3bf73ff5d55f444d1a4586ebed86b78da201f5a875bee42ba1677363d1a22a
-sha256: a1955fbb37505c73c4ff658ebc2fcc7ddb7c08b4731bcff11ef334457b894f23
-lastCommit: 2026-12-13T10:01:26-05:00
-summary: Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (211 lines). Exports: GROUNDING_PROMPT, resolveGroundingQuestion, resolveGroundingPrompt.
+inputHash: 58f12e119c42d73b31875dd233fb6f13e907435f0dadcc14fc3ec89498be8422
+sha256: 8aa563197ddfc0c19ec4f9c67cfd8eb90d6909879f99fa16d5f72269777df715
+lastCommit: 2026-12-13T16:35:49-05:00
+summary: Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (214 lines). Exports: GROUNDING_PROMPT, resolveGroundingQuestion, resolveGroundingPrompt.
 ---
 
 # verify-grounding-gate.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in 
 Metadata inventory for `scripts/notebooklm/verify-grounding-gate.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/verify-grounding-gate.mjs`
-- **Lines of Code:** 211
-- **Last Modified:** `2026-12-13T10:01:26-05:00`
-- **SHA-256:** `a1955fbb37505c73c4ff658ebc2fcc7ddb7c08b4731bcff11ef334457b894f23`
+- **Lines of Code:** 214
+- **Last Modified:** `2026-12-13T16:35:49-05:00`
+- **SHA-256:** `8aa563197ddfc0c19ec4f9c67cfd8eb90d6909879f99fa16d5f72269777df715`
 
 ## Exported Symbols & API
 - `GROUNDING_PROMPT`
