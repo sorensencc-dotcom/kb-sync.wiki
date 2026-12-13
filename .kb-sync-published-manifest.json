@@ -2017,7 +2017,7 @@
       "sha256": "6d9b3bb1b764b1ed96b7d8c08b23eed5153cdaa03368913ec32ab78f1bba8714"
     },
     "entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md": {
-      "sha256": "029b8c836838a80643b83ba117a366ab6251128f663dd1cb96cbc3447a6eca3e"
+      "sha256": "61f8e1d44ac29f4c70d4111c1bd9644c71f769d0614b11128f8aaf6d9ff60c3f"
     },
     "entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
       "sha256": "ad31729337a299bffa611a76d13a93111d6cc532e1853906997c990e825ff587"
@@ -2656,7 +2656,7 @@
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
     },
     "entities/kb-sync--tests-verify-grounding-gate.test.mjs--d0579497.md": {
-      "sha256": "146b28cfaac54fbc346555bf09a85407f7d8a2d02c6e86abe4dc43f71a98dca0"
+      "sha256": "f9b8043e62f4e9e787d2a597b4a59a5eee9d5ff0877ffbc4413e573c092a80b8"
     },
     "entities/kb-sync--tests-vfs-write-through.test.ts--7db0279c.md": {
       "sha256": "9187f91b5aaf48541a6ae491d5e9a698109a6613cb3e8acd399f2dcf27fe3131"
@@ -3643,7 +3643,7 @@
       "sha256": "41aaed011e141ec69565d8c0b6d883cb731d84cc3e0b561c6e55ac4c060d6c76"
     },
     "index-research.md": {
-      "sha256": "f8373574ced73aab200bccf5297a5ed2f1f946d28567a239d2b3759440f63ea3"
+      "sha256": "a04e6ea4e1df14aed6f367cab4c4ce55641285922e06eb7981904a94b5ad526b"
     },
     "index-source.md": {
       "sha256": "1a927b5e888d428afb40d76fa17956c01a494f38f85bde8446d0daf56fce9532"
@@ -4243,7 +4243,7 @@
       "sha256": "6d9b3bb1b764b1ed96b7d8c08b23eed5153cdaa03368913ec32ab78f1bba8714"
     },
     "kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md": {
-      "sha256": "029b8c836838a80643b83ba117a366ab6251128f663dd1cb96cbc3447a6eca3e"
+      "sha256": "61f8e1d44ac29f4c70d4111c1bd9644c71f769d0614b11128f8aaf6d9ff60c3f"
     },
     "kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md": {
       "sha256": "ad31729337a299bffa611a76d13a93111d6cc532e1853906997c990e825ff587"
@@ -4882,7 +4882,7 @@
       "sha256": "21a8490d3ad74f67f30f2d1555b379cd0dad21ed374b85ed4b35b1cca9e77415"
     },
     "kb-sync--tests-verify-grounding-gate.test.mjs--d0579497.md": {
-      "sha256": "146b28cfaac54fbc346555bf09a85407f7d8a2d02c6e86abe4dc43f71a98dca0"
+      "sha256": "f9b8043e62f4e9e787d2a597b4a59a5eee9d5ff0877ffbc4413e573c092a80b8"
     },
     "kb-sync--tests-vfs-write-through.test.ts--7db0279c.md": {
       "sha256": "9187f91b5aaf48541a6ae491d5e9a698109a6613cb3e8acd399f2dcf27fe3131"
