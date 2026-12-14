@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-wiki-drift-repair.mjs--e9d83513
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 12162e96bf3cc0f9586c2a41cd0d9c3bfc272b4bd4cb3899eafe10be509e2d0f
-sha256: e4d0300f7f8798d663a9897547025bdcb03681eebb8c83f87f92982fa40b44c9
-lastCommit: 2026-11-22T21:46:28-05:00
-summary: Metadata inventory for scripts/wiki-drift-repair.mjs in kb-sync (64 lines). Exports: runRepair.
+inputHash: c6262b872a3a02ffd995ff22f8019ce04a18aeba18efeff7191de8c80aa05344
+sha256: 43755551153bb2b43ca851bef082270d3b77a3a660609bb6f588e8302146df07
+lastCommit: 2026-12-14T11:37:36-05:00
+summary: Metadata inventory for scripts/wiki-drift-repair.mjs in kb-sync (62 lines). Exports: runRepair.
 ---
 
 # wiki-drift-repair.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/wiki-drift-repair.mjs in kb-sync (64 lin
 Metadata inventory for `scripts/wiki-drift-repair.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/wiki-drift-repair.mjs`
-- **Lines of Code:** 64
-- **Last Modified:** `2026-11-22T21:46:28-05:00`
-- **SHA-256:** `e4d0300f7f8798d663a9897547025bdcb03681eebb8c83f87f92982fa40b44c9`
+- **Lines of Code:** 62
+- **Last Modified:** `2026-12-14T11:37:36-05:00`
+- **SHA-256:** `43755551153bb2b43ca851bef082270d3b77a3a660609bb6f588e8302146df07`
 
 ## Exported Symbols & API
 - `runRepair`

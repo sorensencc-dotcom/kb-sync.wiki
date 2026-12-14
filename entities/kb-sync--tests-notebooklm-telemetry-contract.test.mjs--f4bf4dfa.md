@@ -8,10 +8,10 @@ entityId: kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 6c7b8b9a30c0fd1ad0783cc3b1ff1f54aeaf73f10442b136ea711f09993520ca
-sha256: 3e6b17c7d32c88c3410f7b1ab53bbfd2d742986c00f63e5cd842cdce1f76cc47
-lastCommit: 2026-12-09T10:17:48-05:00
-summary: Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (36 lines).
+inputHash: e67181a03ff6c389d1b4cca79365260495b5b4e1923d4d9301fc0be17023090b
+sha256: 05dbcee1daba776b5295e805818e6b93aac2f6550a1e4bd225c9c3686e349496
+lastCommit: 2026-12-14T11:37:36-05:00
+summary: Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (37 lines).
 ---
 
 # notebooklm-telemetry-contract.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in 
 Metadata inventory for `tests/notebooklm-telemetry-contract.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/notebooklm-telemetry-contract.test.mjs`
-- **Lines of Code:** 36
-- **Last Modified:** `2026-12-09T10:17:48-05:00`
-- **SHA-256:** `3e6b17c7d32c88c3410f7b1ab53bbfd2d742986c00f63e5cd842cdce1f76cc47`
+- **Lines of Code:** 37
+- **Last Modified:** `2026-12-14T11:37:36-05:00`
+- **SHA-256:** `05dbcee1daba776b5295e805818e6b93aac2f6550a1e4bd225c9c3686e349496`
 
 ## Source Citations
 - Source: `tests/notebooklm-telemetry-contract.test.mjs`
