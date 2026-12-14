@@ -234,7 +234,7 @@
 - [[entities/kb-sync--modules-wiki-cross-repo-drift-scanner.ts--70aa4aad.md]] — Metadata inventory for modules/wiki/cross-repo-drift-scanner.ts in kb-sync (503 lines). Exports: CanonicalRepoEntry, CANONICAL_REPOSITORIES…
 - [[entities/kb-sync--modules-wiki-daily_status.json--40ba5737.md]] — Metadata inventory for modules/wiki/daily_status.json in kb-sync (9419 lines).
 - [[entities/kb-sync--modules-wiki-detect-drift.js--ff10e9c4.md]] — Metadata inventory for modules/wiki/detect-drift.js in kb-sync (800 lines). Exports: sanitizeRelativePath, resolveStagingPaths, validateSna…
-- [[entities/kb-sync--modules-wiki-detect-drift.ts--5238c655.md]] — Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (938 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptio…
+- [[entities/kb-sync--modules-wiki-detect-drift.ts--5238c655.md]] — Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (940 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptio…
 - [[entities/kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md]] — Metadata inventory for modules/wiki/entity-synthesizer.ts in kb-sync (614 lines). Exports: ENTITY_GENERATOR_VERSION, ENTITY_SCAN_DIRS, ENTI…
 - [[entities/kb-sync--modules-wiki-fleet-wiki-reconciler.ts--128dc843.md]] — Metadata inventory for modules/wiki/fleet-wiki-reconciler.ts in kb-sync (718 lines). Exports: PRODUCT_SIDEBAR_ALLOWLISTS, KB_SYNC_ONLY_SIDE…
 - [[entities/kb-sync--modules-wiki-frontmatter.mjs--f21da93e.md]] — Metadata inventory for modules/wiki/frontmatter.mjs in kb-sync (68 lines). Exports: parseWikiFrontmatter, formatWikiFrontmatter.
@@ -248,7 +248,7 @@
 - [[entities/kb-sync--modules-wiki-normalized-diff-guard.mjs--6372c63b.md]] — Metadata inventory for modules/wiki/normalized-diff-guard.mjs in kb-sync (155 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, parseD…
 - [[entities/kb-sync--modules-wiki-pipeline-runner.ts--16aade8e.md]] — Metadata inventory for modules/wiki/pipeline-runner.ts in kb-sync (566 lines). Exports: STAGES, StageName, StageRecord, PipelineOverall, Pi…
 - [[entities/kb-sync--modules-wiki-repair-provider.mjs--2950c184.md]] — Metadata inventory for modules/wiki/repair-provider.mjs in kb-sync (133 lines). Exports: RepairProvider, OllamaRepairProvider, applyFrontma…
-- [[entities/kb-sync--modules-wiki-run-sibling-check.mjs--49273a72.md]] — Metadata inventory for modules/wiki/run-sibling-check.mjs in kb-sync (177 lines).
+- [[entities/kb-sync--modules-wiki-run-sibling-check.mjs--49273a72.md]] — Metadata inventory for modules/wiki/run-sibling-check.mjs in kb-sync (120 lines).
 - [[entities/kb-sync--modules-wiki-schedule-task-wrapper-Autoheal.ps1--01dcf9dd.md]] — Metadata inventory for modules/wiki/schedule-task-wrapper-Autoheal.ps1 in kb-sync (161 lines).
 - [[entities/kb-sync--modules-wiki-schema.md--dde78ba7.md]] — Metadata inventory for modules/wiki/schema.md in kb-sync (224 lines).
 - [[entities/kb-sync--modules-wiki-sibling-checker.mjs--8038bab6.md]] — Metadata inventory for modules/wiki/sibling-checker.mjs in kb-sync (435 lines). Exports: loadObsidianConfig, mapSourceToWikiSibling, extrac…
@@ -281,7 +281,7 @@
 - [[entities/kb-sync--scripts-generate-wiki-index.mjs--e2f20494.md]] — Metadata inventory for scripts/generate-wiki-index.mjs in kb-sync (86 lines). Exports: generateWikiIndex.
 - [[entities/kb-sync--scripts-git-sync-preflight.ps1--2dbf770d.md]] — Metadata inventory for scripts/git-sync-preflight.ps1 in kb-sync (191 lines).
 - [[entities/kb-sync--scripts-heal-frontmatter.mjs--09d01576.md]] — Metadata inventory for scripts/heal-frontmatter.mjs in kb-sync (60 lines).
-- [[entities/kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md]] — Metadata inventory for scripts/install-git-hooks.mjs in kb-sync (129 lines).
+- [[entities/kb-sync--scripts-install-git-hooks.mjs--ec0784c8.md]] — Metadata inventory for scripts/install-git-hooks.mjs in kb-sync (105 lines).
 - [[entities/kb-sync--scripts-invoke-process-janitor.ps1--8a359c52.md]] — Metadata inventory for scripts/invoke-process-janitor.ps1 in kb-sync (79 lines).
 - [[entities/kb-sync--scripts-ironbot-ironbot-playbooks.mjs--cb30d40b.md]] — Metadata inventory for scripts/ironbot/ironbot-playbooks.mjs in kb-sync (112 lines). Exports: REPO_ROOT, parseTaskDagConfig, getDownstreamT…
 - [[entities/kb-sync--scripts-ironbot-ironbot-task-monitor.ps1--79e20e00.md]] — Metadata inventory for scripts/ironbot/ironbot-task-monitor.ps1 in kb-sync (70 lines).
@@ -484,7 +484,7 @@
 - [[entities/kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md]] — Metadata inventory for tests/test_wsl_path_normalization.sh in kb-sync (136 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md]] — Metadata inventory for tests/trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs in kb-sync (233 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md]] — Metadata inventory for tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs in kb-sync (79 lines).
-- [[entities/kb-sync--tests-trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs--d2e59fb4.md]] — Metadata inventory for tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs in kb-sync (74 lines).
+- [[entities/kb-sync--tests-trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs--d2e59fb4.md]] — Metadata inventory for tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs in kb-sync (80 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md]] — Metadata inventory for tests/trm-act-kbsync-spur-content-telemetry-attribution.test.mjs in kb-sync (57 lines).
 - [[entities/kb-sync--tests-trm-cache-boundary.test.mjs--0fb9ff61.md]] — Metadata inventory for tests/trm-cache-boundary.test.mjs in kb-sync (114 lines).
 - [[entities/kb-sync--tests-trm-cache-e2e-pipeline.test.ts--7f72e70d.md]] — Metadata inventory for tests/trm-cache-e2e-pipeline.test.ts in kb-sync (113 lines).
@@ -525,7 +525,7 @@
 - [[entities/kb-sync--tests-weekly-review-capacity-workflow.test.ts--71e5d4c9.md]] — Metadata inventory for tests/weekly-review-capacity-workflow.test.ts in kb-sync (83 lines).
 - [[entities/kb-sync--tests-wiki-contract-cleanup-verification.ts--b5ffd7f0.md]] — Metadata inventory for tests/wiki-contract-cleanup-verification.ts in kb-sync (521 lines).
 - [[entities/kb-sync--tests-wiki-dashboard-cli.test.mjs--e1ed2b44.md]] — Metadata inventory for tests/wiki-dashboard-cli.test.mjs in kb-sync (65 lines).
-- [[entities/kb-sync--tests-wiki-drift-hook-autoheal.test.mjs--b7e369ae.md]] — Metadata inventory for tests/wiki-drift-hook-autoheal.test.mjs in kb-sync (104 lines).
+- [[entities/kb-sync--tests-wiki-drift-hook-autoheal.test.mjs--b7e369ae.md]] — Metadata inventory for tests/wiki-drift-hook-autoheal.test.mjs in kb-sync (127 lines).
 - [[entities/kb-sync--tests-wiki-drift-repair.test.mjs--00b74805.md]] — Metadata inventory for tests/wiki-drift-repair.test.mjs in kb-sync (45 lines).
 - [[entities/kb-sync--tests-wiki-frontmatter-sanitization.test.mjs--f6d89727.md]] — Metadata inventory for tests/wiki-frontmatter-sanitization.test.mjs in kb-sync (24 lines).
 - [[entities/kb-sync--tests-wiki-metadata-root-causes.test.mjs--2893608c.md]] — Metadata inventory for tests/wiki-metadata-root-causes.test.mjs in kb-sync (76 lines).

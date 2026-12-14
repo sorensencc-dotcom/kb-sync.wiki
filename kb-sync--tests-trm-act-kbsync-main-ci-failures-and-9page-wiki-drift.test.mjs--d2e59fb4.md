@@ -8,10 +8,10 @@ entityId: kb-sync--tests-trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.te
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 2dae2d14abdf88626bb0b6a56eeb0da1ad8c516514285a88b87104f026160649
-sha256: d130441d48352a0cfe3bd4f7ff9f9d0ca063b1051ab6eb4152199af4085461ee
-lastCommit: 2026-12-13T17:31:14-05:00
-summary: Metadata inventory for tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs in kb-sync (74 lines).
+inputHash: 1ed4136f3a20e5fb085cb0ae7b81a387ca7709e2fef23588ed03fd5dc4da1f23
+sha256: 7d69705a0443e0589b8cf85dac0929b767eab0bde1995b501e66d570bb69fe37
+lastCommit: 2026-12-14T12:04:37-05:00
+summary: Metadata inventory for tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs in kb-sync (80 lines).
 ---
 
 # trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/trm-act-kbsync-main-ci-failures-and-9page-
 Metadata inventory for `tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs`
-- **Lines of Code:** 74
-- **Last Modified:** `2026-12-13T17:31:14-05:00`
-- **SHA-256:** `d130441d48352a0cfe3bd4f7ff9f9d0ca063b1051ab6eb4152199af4085461ee`
+- **Lines of Code:** 80
+- **Last Modified:** `2026-12-14T12:04:37-05:00`
+- **SHA-256:** `7d69705a0443e0589b8cf85dac0929b767eab0bde1995b501e66d570bb69fe37`
 
 ## Source Citations
 - Source: `tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs`
