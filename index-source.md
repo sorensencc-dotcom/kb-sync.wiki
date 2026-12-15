@@ -6,6 +6,7 @@
 - [[entities/kb-sync--modules-notebooklm-push-source.sh--d0740f9d.md]] — Metadata inventory for modules/notebooklm/push-source.sh in kb-sync (44 lines).
 - [[entities/kb-sync--modules-wiki-trm-source-resolver.mjs--b5c8d39b.md]] — Metadata inventory for modules/wiki/trm-source-resolver.mjs in kb-sync (64 lines). Exports: TRMSourceResolver.
 - [[entities/kb-sync--scripts-notebooklm-nlm-source-backend.mjs--2a8d719f.md]] — Metadata inventory for scripts/notebooklm/nlm-source-backend.mjs in kb-sync (180 lines). Exports: sourceIdOf, sourceTitleOf, loadOfficialCl…
+- [[entities/kb-sync--scripts-notebooklm-source-domain-policy.mjs--234224a9.md]] — Metadata inventory for scripts/notebooklm/source-domain-policy.mjs in kb-sync (21 lines). Exports: filterDomainSources.
 - [[entities/kb-sync--tests-nlm-source-backend.test.mjs--b16d0386.md]] — Metadata inventory for tests/nlm-source-backend.test.mjs in kb-sync (164 lines). Exports: listSources.
 - [[entities/kb-sync--tests-nlm-source-delete-retry.test.mjs--1c1eea19.md]] — Metadata inventory for tests/nlm-source-delete-retry.test.mjs in kb-sync (52 lines).
 - [[entities/kb-sync--tests-trm-source-resolver.test.mjs--c53462a2.md]] — Metadata inventory for tests/trm-source-resolver.test.mjs in kb-sync (49 lines).
@@ -13,6 +14,7 @@
 - [[entities/nlm-source-backend.test.mjs.md]] — Legacy page name for nlm-source-backend.test.mjs; redirects to 1 entity page.
 - [[entities/nlm-source-delete-retry.test.mjs.md]] — Legacy page name for nlm-source-delete-retry.test.mjs; redirects to 1 entity page.
 - [[entities/push-source.sh.md]] — Legacy page name for push-source.sh; redirects to 1 entity page.
+- [[entities/source-domain-policy.mjs.md]] — Legacy page name for source-domain-policy.mjs; redirects to 1 entity page.
 - [[entities/trm-source-resolver.mjs.md]] — Legacy page name for trm-source-resolver.mjs; redirects to 1 entity page.
 - [[entities/trm-source-resolver.test.mjs.md]] — Legacy page name for trm-source-resolver.test.mjs; redirects to 1 entity page.
 - [[research/cic-ford-executive-dynamics-undersourced-assertions]] — Comprehensive evidentiary synthesis and citation grounding for contested executive assertions in Ford Motor Company leadership history.

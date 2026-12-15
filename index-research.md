@@ -232,7 +232,7 @@
 - [[entities/kb-sync--modules-wiki-config-loader.mjs--8cbbaaa8.md]] — Metadata inventory for modules/wiki/config-loader.mjs in kb-sync (28 lines). Exports: resolveVaultPaths.
 - [[entities/kb-sync--modules-wiki-credential-redaction.mjs--69e834e6.md]] — Metadata inventory for modules/wiki/credential-redaction.mjs in kb-sync (45 lines). Exports: redactRemoteUrl, redactCredentialsInText.
 - [[entities/kb-sync--modules-wiki-cross-repo-drift-scanner.ts--70aa4aad.md]] — Metadata inventory for modules/wiki/cross-repo-drift-scanner.ts in kb-sync (503 lines). Exports: CanonicalRepoEntry, CANONICAL_REPOSITORIES…
-- [[entities/kb-sync--modules-wiki-daily_status.json--40ba5737.md]] — Metadata inventory for modules/wiki/daily_status.json in kb-sync (9419 lines).
+- [[entities/kb-sync--modules-wiki-daily_status.json--40ba5737.md]] — Metadata inventory for modules/wiki/daily_status.json in kb-sync (9420 lines).
 - [[entities/kb-sync--modules-wiki-detect-drift.js--ff10e9c4.md]] — Metadata inventory for modules/wiki/detect-drift.js in kb-sync (800 lines). Exports: sanitizeRelativePath, resolveStagingPaths, validateSna…
 - [[entities/kb-sync--modules-wiki-detect-drift.ts--5238c655.md]] — Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (940 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptio…
 - [[entities/kb-sync--modules-wiki-entity-synthesizer.ts--021c75ea.md]] — Metadata inventory for modules/wiki/entity-synthesizer.ts in kb-sync (614 lines). Exports: ENTITY_GENERATOR_VERSION, ENTITY_SCAN_DIRS, ENTI…
@@ -301,7 +301,7 @@
 - [[entities/kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md]] — Metadata inventory for scripts/mining/mining-question-manifest.mjs in kb-sync (89 lines). Exports: DEFAULT_MINING_QUESTION_MANIFEST_PATH, D…
 - [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (545 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
 - [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (1044 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, S…
-- [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1094 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTR…
+- [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1095 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTR…
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.ts--27bd2004.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.ts in kb-sync (475 lines).
@@ -483,6 +483,7 @@
 - [[entities/kb-sync--tests-targets.test.mjs--1d15c3cf.md]] — Metadata inventory for tests/targets.test.mjs in kb-sync (53 lines).
 - [[entities/kb-sync--tests-test_wsl_path_normalization.sh--d936f4e7.md]] — Metadata inventory for tests/test_wsl_path_normalization.sh in kb-sync (136 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md]] — Metadata inventory for tests/trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs in kb-sync (233 lines).
+- [[entities/kb-sync--tests-trm-act-kbsync-20261214-sync-failed-9page-drift-and-entropy.test.mjs--f4eb133f.md]] — Metadata inventory for tests/trm-act-kbsync-20261214-sync-failed-9page-drift-and-entropy.test.mjs in kb-sync (69 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs--95281064.md]] — Metadata inventory for tests/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs in kb-sync (79 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs--d2e59fb4.md]] — Metadata inventory for tests/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs in kb-sync (80 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-spur-content-telemetry-attribution.test.mjs--de5a7887.md]] — Metadata inventory for tests/trm-act-kbsync-spur-content-telemetry-attribution.test.mjs in kb-sync (57 lines).
@@ -697,6 +698,7 @@
 - [[entities/transaction-manager.mjs.md]] — Legacy page name for transaction-manager.mjs; redirects to 1 entity page.
 - [[entities/transaction-manager.test.mjs.md]] — Legacy page name for transaction-manager.test.mjs; redirects to 1 entity page.
 - [[entities/trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs.md]] — Legacy page name for trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs; redirects to 1 entity page.
+- [[entities/trm-act-kbsync-20261214-sync-failed-9page-drift-and-entropy.test.mjs.md]] — Legacy page name for trm-act-kbsync-20261214-sync-failed-9page-drift-and-entropy.test.mjs; redirects to 1 entity page.
 - [[entities/trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs.md]] — Legacy page name for trm-act-kbsync-atomic-pack-replacement-guardrail.test.mjs; redirects to 1 entity page.
 - [[entities/trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs.md]] — Legacy page name for trm-act-kbsync-main-ci-failures-and-9page-wiki-drift.test.mjs; redirects to 1 entity page.
 - [[entities/trm-act-kbsync-spur-content-telemetry-attribution.test.mjs.md]] — Legacy page name for trm-act-kbsync-spur-content-telemetry-attribution.test.mjs; redirects to 1 entity page.
