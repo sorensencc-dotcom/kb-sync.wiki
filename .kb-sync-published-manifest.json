@@ -1492,7 +1492,7 @@
       "sha256": "8610481191b2d2643a7fa4da6261db6349b9f49dc19c0ec1705ed57079781db6"
     },
     "entities/kb-sync--core-categories.json--639163bf.md": {
-      "sha256": "d947e8f34cb931af6beef1cb8730a91c5e2a1075f79546cbb2732d08def81523"
+      "sha256": "1b03cf1371fddd57776c5fed584dc3118243cd56ba8f21d00b8db9fb843cc86c"
     },
     "entities/kb-sync--core-chunk.sh--9bed1c1f.md": {
       "sha256": "632b4a22552dfeefff8786b673d2521f46557dcf276ca1ad15df823fc44a1fbc"
@@ -2494,7 +2494,7 @@
       "sha256": "a484d18c513b4e1ea22ccc7b6b868a2fc6c88d3db00a08e3c0b6df5539a96727"
     },
     "entities/kb-sync--tests-pre-sync-ci-gate.test.mjs--770229a8.md": {
-      "sha256": "d2b30c9a6e47be79947f9d15c64be181b4fe7dbb97ef1d3a3f266820d12141df"
+      "sha256": "257db9e77a9748acd80682e92f57190efc3e2732f1fd83f946b688253d93f6b3"
     },
     "entities/kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md": {
       "sha256": "889e506516f67bdb5f591121e210346b1dfc26d60921685c09e8047c92ed21c5"
@@ -3685,7 +3685,7 @@
       "sha256": "bb2f7d82afc940f3a6d785a0b520bc90f293a5f5a75bb2dbd5750b5ad217cc17"
     },
     "index-research.md": {
-      "sha256": "26b2a4a54a806caecd35569909005ac063cd760f222ea28bbe33b593d371cb07"
+      "sha256": "ef206de58243e542592dbac35fd4a66fb620d0042ef76f4bab0433471028cf4f"
     },
     "index-source.md": {
       "sha256": "c945f3702b603210a8e3eff6ed00e73978482852ae18d081ea795841ffa8964a"
@@ -3760,7 +3760,7 @@
       "sha256": "8610481191b2d2643a7fa4da6261db6349b9f49dc19c0ec1705ed57079781db6"
     },
     "kb-sync--core-categories.json--639163bf.md": {
-      "sha256": "d947e8f34cb931af6beef1cb8730a91c5e2a1075f79546cbb2732d08def81523"
+      "sha256": "1b03cf1371fddd57776c5fed584dc3118243cd56ba8f21d00b8db9fb843cc86c"
     },
     "kb-sync--core-chunk.sh--9bed1c1f.md": {
       "sha256": "632b4a22552dfeefff8786b673d2521f46557dcf276ca1ad15df823fc44a1fbc"
@@ -4762,7 +4762,7 @@
       "sha256": "a484d18c513b4e1ea22ccc7b6b868a2fc6c88d3db00a08e3c0b6df5539a96727"
     },
     "kb-sync--tests-pre-sync-ci-gate.test.mjs--770229a8.md": {
-      "sha256": "d2b30c9a6e47be79947f9d15c64be181b4fe7dbb97ef1d3a3f266820d12141df"
+      "sha256": "257db9e77a9748acd80682e92f57190efc3e2732f1fd83f946b688253d93f6b3"
     },
     "kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md": {
       "sha256": "889e506516f67bdb5f591121e210346b1dfc26d60921685c09e8047c92ed21c5"

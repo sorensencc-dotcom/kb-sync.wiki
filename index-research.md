@@ -149,7 +149,7 @@
 - [[entities/kb-file-answer.mjs.md]] — Legacy page name for kb-file-answer.mjs; redirects to 1 entity page.
 - [[entities/kb-file-back-and-lint.test.mjs.md]] — Legacy page name for kb-file-back-and-lint.test.mjs; redirects to 1 entity page.
 - [[entities/kb-sync--core-atomic-write.mjs--584081f5.md]] — Metadata inventory for core/atomic-write.mjs in kb-sync (33 lines). Exports: atomicRenameSync, writeFileAtomic.
-- [[entities/kb-sync--core-categories.json--639163bf.md]] — Metadata inventory for core/categories.json in kb-sync (374 lines).
+- [[entities/kb-sync--core-categories.json--639163bf.md]] — Metadata inventory for core/categories.json in kb-sync (375 lines).
 - [[entities/kb-sync--core-chunk.sh--9bed1c1f.md]] — Metadata inventory for core/chunk.sh in kb-sync (126 lines).
 - [[entities/kb-sync--core-config-loader.mjs--c76876d2.md]] — Metadata inventory for core/config-loader.mjs in kb-sync (119 lines). Exports: readConfigValue.
 - [[entities/kb-sync--core-config.mjs--cc763f02.md]] — Metadata inventory for core/config.mjs in kb-sync (207 lines). Exports: loadCategoriesData, validateCategoriesData, saveCategoriesData, upd…
@@ -465,7 +465,7 @@
 - [[entities/kb-sync--tests-performance-benchmark.ts--4ecb3bf6.md]] — Metadata inventory for tests/performance-benchmark.ts in kb-sync (125 lines). Exports: PlatformThresholds, BenchmarkTarget, TARGET_DEFINITI…
 - [[entities/kb-sync--tests-pipeline-fallback.test.mjs--03825ac9.md]] — Metadata inventory for tests/pipeline-fallback.test.mjs in kb-sync (165 lines).
 - [[entities/kb-sync--tests-pipeline-freshness.test.ts--716166f2.md]] — Metadata inventory for tests/pipeline-freshness.test.ts in kb-sync (954 lines). Exports: login, charge, x, logout, extra, a, b, d, logoutEv…
-- [[entities/kb-sync--tests-pre-sync-ci-gate.test.mjs--770229a8.md]] — Metadata inventory for tests/pre-sync-ci-gate.test.mjs in kb-sync (191 lines).
+- [[entities/kb-sync--tests-pre-sync-ci-gate.test.mjs--770229a8.md]] — Metadata inventory for tests/pre-sync-ci-gate.test.mjs in kb-sync (192 lines).
 - [[entities/kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md]] — Metadata inventory for tests/process-unenriched-lessons.test.ts in kb-sync (184 lines).
 - [[entities/kb-sync--tests-query-expander.test.mjs--e9ce2121.md]] — Metadata inventory for tests/query-expander.test.mjs in kb-sync (335 lines).
 - [[entities/kb-sync--tests-review-capacity.test.ts--209d3776.md]] — Metadata inventory for tests/review-capacity.test.ts in kb-sync (50 lines).

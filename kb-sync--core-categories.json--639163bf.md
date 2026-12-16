@@ -8,10 +8,10 @@ entityId: kb-sync--core-categories.json--639163bf
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 1740865c60cd369c10151196f5ed0d8dfc4730a39dd6df49971cd12fff8076b3
-sha256: a40429294647180958c6b64affa6170b57a26f0c5013a042c59908f0deaef223
-lastCommit: 2026-12-10T04:36:29-05:00
-summary: Metadata inventory for core/categories.json in kb-sync (374 lines).
+inputHash: fac8347722db7147e08e76b5334d0ce8b0cb7ba05f1320a296c80fe7c63ec0c8
+sha256: 35254e926369cb29e4942e60f7a379dff63352e78a3e40d8b0097ea082b032d7
+lastCommit: 2026-12-16T12:16:58-05:00
+summary: Metadata inventory for core/categories.json in kb-sync (375 lines).
 ---
 
 # categories.json
@@ -25,9 +25,9 @@ summary: Metadata inventory for core/categories.json in kb-sync (374 lines).
 Metadata inventory for `core/categories.json` in **kb-sync**.
 
 - **File Path:** `core/categories.json`
-- **Lines of Code:** 374
-- **Last Modified:** `2026-12-10T04:36:29-05:00`
-- **SHA-256:** `a40429294647180958c6b64affa6170b57a26f0c5013a042c59908f0deaef223`
+- **Lines of Code:** 375
+- **Last Modified:** `2026-12-16T12:16:58-05:00`
+- **SHA-256:** `35254e926369cb29e4942e60f7a379dff63352e78a3e40d8b0097ea082b032d7`
 
 ## Source Citations
 - Source: `core/categories.json`
