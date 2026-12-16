@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "86281ad9f7fefee8ccec490ba337bbc79a9f9b46db99c37407c32ca4f7179366"
+      "sha256": "ea7fca80527ed5fcfc31e0d6531f5e263e8abfd05cbd43806c95a5b229023326"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -2493,6 +2493,9 @@
     "entities/kb-sync--tests-pipeline-freshness.test.ts--716166f2.md": {
       "sha256": "a484d18c513b4e1ea22ccc7b6b868a2fc6c88d3db00a08e3c0b6df5539a96727"
     },
+    "entities/kb-sync--tests-pre-sync-ci-gate.test.mjs--770229a8.md": {
+      "sha256": "d2b30c9a6e47be79947f9d15c64be181b4fe7dbb97ef1d3a3f266820d12141df"
+    },
     "entities/kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md": {
       "sha256": "889e506516f67bdb5f591121e210346b1dfc26d60921685c09e8047c92ed21c5"
     },
@@ -2960,6 +2963,9 @@
     },
     "entities/post-commit-hook-example.sh.md": {
       "sha256": "9b338d0ef972c186af1af73062b93d94abe57021e4dd8a1c89ed6d871f8151d6"
+    },
+    "entities/pre-sync-ci-gate.test.mjs.md": {
+      "sha256": "8fd5a492865327099e3533fd6e30818595064f8a20aed25f41babfe1e48e619a"
     },
     "entities/process-sigil-approvals.mjs.md": {
       "sha256": "102b1b05e1729f08483e80bd4a6837a40077295f77a27d7c728283d7c51809b6"
@@ -3679,7 +3685,7 @@
       "sha256": "bb2f7d82afc940f3a6d785a0b520bc90f293a5f5a75bb2dbd5750b5ad217cc17"
     },
     "index-research.md": {
-      "sha256": "fdcbca6cd99d646c978fd976ab53ec13d9eb7ce43b1f3c7cdd0845e3d4264a1b"
+      "sha256": "26b2a4a54a806caecd35569909005ac063cd760f222ea28bbe33b593d371cb07"
     },
     "index-source.md": {
       "sha256": "c945f3702b603210a8e3eff6ed00e73978482852ae18d081ea795841ffa8964a"
@@ -4755,6 +4761,9 @@
     "kb-sync--tests-pipeline-freshness.test.ts--716166f2.md": {
       "sha256": "a484d18c513b4e1ea22ccc7b6b868a2fc6c88d3db00a08e3c0b6df5539a96727"
     },
+    "kb-sync--tests-pre-sync-ci-gate.test.mjs--770229a8.md": {
+      "sha256": "d2b30c9a6e47be79947f9d15c64be181b4fe7dbb97ef1d3a3f266820d12141df"
+    },
     "kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md": {
       "sha256": "889e506516f67bdb5f591121e210346b1dfc26d60921685c09e8047c92ed21c5"
     },
@@ -5816,6 +5825,9 @@
     },
     "post-commit-hook-example.sh.md": {
       "sha256": "9b338d0ef972c186af1af73062b93d94abe57021e4dd8a1c89ed6d871f8151d6"
+    },
+    "pre-sync-ci-gate.test.mjs.md": {
+      "sha256": "8fd5a492865327099e3533fd6e30818595064f8a20aed25f41babfe1e48e619a"
     },
     "process-sigil-approvals.mjs.md": {
       "sha256": "102b1b05e1729f08483e80bd4a6837a40077295f77a27d7c728283d7c51809b6"

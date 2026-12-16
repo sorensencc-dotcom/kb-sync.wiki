@@ -465,6 +465,7 @@
 - [[entities/kb-sync--tests-performance-benchmark.ts--4ecb3bf6.md]] — Metadata inventory for tests/performance-benchmark.ts in kb-sync (125 lines). Exports: PlatformThresholds, BenchmarkTarget, TARGET_DEFINITI…
 - [[entities/kb-sync--tests-pipeline-fallback.test.mjs--03825ac9.md]] — Metadata inventory for tests/pipeline-fallback.test.mjs in kb-sync (165 lines).
 - [[entities/kb-sync--tests-pipeline-freshness.test.ts--716166f2.md]] — Metadata inventory for tests/pipeline-freshness.test.ts in kb-sync (954 lines). Exports: login, charge, x, logout, extra, a, b, d, logoutEv…
+- [[entities/kb-sync--tests-pre-sync-ci-gate.test.mjs--770229a8.md]] — Metadata inventory for tests/pre-sync-ci-gate.test.mjs in kb-sync (191 lines).
 - [[entities/kb-sync--tests-process-unenriched-lessons.test.ts--1b7a7641.md]] — Metadata inventory for tests/process-unenriched-lessons.test.ts in kb-sync (184 lines).
 - [[entities/kb-sync--tests-query-expander.test.mjs--e9ce2121.md]] — Metadata inventory for tests/query-expander.test.mjs in kb-sync (335 lines).
 - [[entities/kb-sync--tests-review-capacity.test.ts--209d3776.md]] — Metadata inventory for tests/review-capacity.test.ts in kb-sync (50 lines).
@@ -611,6 +612,7 @@
 - [[entities/pipeline-freshness.test.ts.md]] — Legacy page name for pipeline-freshness.test.ts; redirects to 1 entity page.
 - [[entities/pipeline-runner.ts.md]] — Legacy page name for pipeline-runner.ts; redirects to 1 entity page.
 - [[entities/post-commit-hook-example.sh.md]] — Legacy page name for post-commit-hook-example.sh; redirects to 1 entity page.
+- [[entities/pre-sync-ci-gate.test.mjs.md]] — Legacy page name for pre-sync-ci-gate.test.mjs; redirects to 1 entity page.
 - [[entities/process-sigil-approvals.mjs.md]] — Legacy page name for process-sigil-approvals.mjs; redirects to 1 entity page.
 - [[entities/process-unenriched-lessons.test.ts.md]] — Legacy page name for process-unenriched-lessons.test.ts; redirects to 1 entity page.
 - [[entities/profile-gate-baselines.ps1.md]] — Legacy page name for profile-gate-baselines.ps1; redirects to 1 entity page.
