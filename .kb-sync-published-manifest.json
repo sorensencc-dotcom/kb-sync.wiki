@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "43d8fe7d2d706b9349205c428322e70d6d14b1aad1ef4b8e1a245e9847c0e8f3"
+      "sha256": "86281ad9f7fefee8ccec490ba337bbc79a9f9b46db99c37407c32ca4f7179366"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -3676,7 +3676,7 @@
       "sha256": "bf7fdd49502a8930e4b55bb665b4a5c6a0a9e78ce6711cb0fc2d3c757c40282e"
     },
     "index-gap.md": {
-      "sha256": "7370581f59432a35b6ace123081783b32606074ad9939cf4311365685ee75ffa"
+      "sha256": "bb2f7d82afc940f3a6d785a0b520bc90f293a5f5a75bb2dbd5750b5ad217cc17"
     },
     "index-research.md": {
       "sha256": "58fdc0614cadf68b2e4cf56cfb862645f5c7f322e958c1f8cc27902cfae410b5"
@@ -6375,6 +6375,9 @@
     "research/rfc-gap-02-willow-run-videos--willow-run-videos-non-obvious.md": {
       "sha256": "54a88bbd5ea78aab02112dd0c64225206833e0c1881922c2ca6ffe7dc86c36b4"
     },
+    "research/rfc-gap-02-willow-run-videos--willow-run-videos-under-sourc.md": {
+      "sha256": "602b6d9dd10bc137206b3fe12bb6b8380a9b8766faf3d72f6979671bed6b5db6"
+    },
     "research/rfc-gap-02.md": {
       "sha256": "4de5193a065f8a8546a82cc14f27e095cb4d5b23e45bfa5aad276257cead54e2"
     },
@@ -7314,6 +7317,9 @@
     "research/rfc-gap-07-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "82705593de697d150d0c39fbdbd3f0f232388661731c81712b1b69f00a95a79a"
     },
+    "research/rfc-gap-07-willow-run-videos--willow-run-videos-dyn-src-39f.md": {
+      "sha256": "0617e1d86fd071d69038e03c017835d4797a8558bf9b9b7d91790ee767d76816"
+    },
     "research/rfc-gap-07-willow-run-videos--willow-run-videos-dynamic-gap.md": {
       "sha256": "c3cf1c57ab0e41f125bdf26b71ec6503150808c3abbb93b573faf0efbb431746"
     },
@@ -7461,6 +7467,9 @@
     "research/rfc-gap-08-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "ec513455ac70446dc51de93ced8bca7380d37bdec6f636d6e0cf898a2ea355d0"
     },
+    "research/rfc-gap-08-willow-run-videos--willow-run-videos-dyn-src-39f.md": {
+      "sha256": "efb0fdda6bce6a2bc9917b3543943ad6ffb9ebe63612ff2793fc0d2fe28c4aa3"
+    },
     "research/rfc-gap-08-willow-run-videos--willow-run-videos-dynamic-gap.md": {
       "sha256": "e9ed988dc72fe49b21fdc07ed14f85cb151655e2190cc15b53f1b83491642837"
     },
@@ -7585,7 +7594,7 @@
       "sha256": "d280f28f03ec0ae6ec8fadd41436e2fc6ef823d8675adeaab96733bdbc52e5af"
     },
     "research/rfc-gap-09-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "d6cb74f89c0803befd14a2ebb5f962c34967fb00d3351035a76cbbc399b4db74"
+      "sha256": "f069bb16b319921793b338c6598b18b6646e8476ddb6b1df0102a914e8e1a8d2"
     },
     "research/rfc-gap-09-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "6dfeedf5abe7191e2f9d8e8f9375786eb6e4420c1ed3aabe50054031f02c603b"
@@ -12957,6 +12966,9 @@
     "rfc-gap-02-willow-run-videos--willow-run-videos-non-obvious.md": {
       "sha256": "54a88bbd5ea78aab02112dd0c64225206833e0c1881922c2ca6ffe7dc86c36b4"
     },
+    "rfc-gap-02-willow-run-videos--willow-run-videos-under-sourc.md": {
+      "sha256": "602b6d9dd10bc137206b3fe12bb6b8380a9b8766faf3d72f6979671bed6b5db6"
+    },
     "rfc-gap-02.md": {
       "sha256": "4de5193a065f8a8546a82cc14f27e095cb4d5b23e45bfa5aad276257cead54e2"
     },
@@ -13896,6 +13908,9 @@
     "rfc-gap-07-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "82705593de697d150d0c39fbdbd3f0f232388661731c81712b1b69f00a95a79a"
     },
+    "rfc-gap-07-willow-run-videos--willow-run-videos-dyn-src-39f.md": {
+      "sha256": "0617e1d86fd071d69038e03c017835d4797a8558bf9b9b7d91790ee767d76816"
+    },
     "rfc-gap-07-willow-run-videos--willow-run-videos-dynamic-gap.md": {
       "sha256": "c3cf1c57ab0e41f125bdf26b71ec6503150808c3abbb93b573faf0efbb431746"
     },
@@ -14043,6 +14058,9 @@
     "rfc-gap-08-willow-run-videos--willow-run-videos-adjacent-to.md": {
       "sha256": "ec513455ac70446dc51de93ced8bca7380d37bdec6f636d6e0cf898a2ea355d0"
     },
+    "rfc-gap-08-willow-run-videos--willow-run-videos-dyn-src-39f.md": {
+      "sha256": "efb0fdda6bce6a2bc9917b3543943ad6ffb9ebe63612ff2793fc0d2fe28c4aa3"
+    },
     "rfc-gap-08-willow-run-videos--willow-run-videos-dynamic-gap.md": {
       "sha256": "e9ed988dc72fe49b21fdc07ed14f85cb151655e2190cc15b53f1b83491642837"
     },
@@ -14167,7 +14185,7 @@
       "sha256": "d280f28f03ec0ae6ec8fadd41436e2fc6ef823d8675adeaab96733bdbc52e5af"
     },
     "rfc-gap-09-willow-run-videos--willow-run-videos-dynamic-gap.md": {
-      "sha256": "d6cb74f89c0803befd14a2ebb5f962c34967fb00d3351035a76cbbc399b4db74"
+      "sha256": "f069bb16b319921793b338c6598b18b6646e8476ddb6b1df0102a914e8e1a8d2"
     },
     "rfc-gap-09-willow-run-videos--willow-run-videos-follow-up-1.md": {
       "sha256": "6dfeedf5abe7191e2f9d8e8f9375786eb6e4420c1ed3aabe50054031f02c603b"
