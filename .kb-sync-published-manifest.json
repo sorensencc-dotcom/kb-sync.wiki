@@ -1963,7 +1963,7 @@
       "sha256": "0bc0162ab87ef0592c9c7452571b7f510e724ac8fd4d81d8972dd0256dec9ee8"
     },
     "entities/kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "bacaf486d68e96b4fb2a23eb94040f0a43b5b14ed13c1f7cbbad646c3ed2a0c7"
+      "sha256": "0f327e1fa79673b18b068c0c3e7255c6968d7ef157f867b8b901fe6bed2236f5"
     },
     "entities/kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md": {
       "sha256": "69e824a7404f73193350eae88570886a837e754002393315563b0cfc9b825c71"
@@ -2254,7 +2254,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "entities/kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "7eeb4bdf97e3c12d23b2a65a836c87c8134fe9cb3e30aa707b17d0ceeb44eef5"
+      "sha256": "bcfa7ab358a0b24289616a5f5bd2608fbd58e85a8d206dd2079e9e78282ebe16"
     },
     "entities/kb-sync--tests-enrich-pending-lessons.test.mjs--0e5891b8.md": {
       "sha256": "9a16746b944b273dbad3e94d1cbd2291366b5eb04a96a5112ed972f5f36b3d19"
@@ -3679,7 +3679,7 @@
       "sha256": "bb2f7d82afc940f3a6d785a0b520bc90f293a5f5a75bb2dbd5750b5ad217cc17"
     },
     "index-research.md": {
-      "sha256": "58fdc0614cadf68b2e4cf56cfb862645f5c7f322e958c1f8cc27902cfae410b5"
+      "sha256": "fdcbca6cd99d646c978fd976ab53ec13d9eb7ce43b1f3c7cdd0845e3d4264a1b"
     },
     "index-source.md": {
       "sha256": "c945f3702b603210a8e3eff6ed00e73978482852ae18d081ea795841ffa8964a"
@@ -4225,7 +4225,7 @@
       "sha256": "0bc0162ab87ef0592c9c7452571b7f510e724ac8fd4d81d8972dd0256dec9ee8"
     },
     "kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e.md": {
-      "sha256": "bacaf486d68e96b4fb2a23eb94040f0a43b5b14ed13c1f7cbbad646c3ed2a0c7"
+      "sha256": "0f327e1fa79673b18b068c0c3e7255c6968d7ef157f867b8b901fe6bed2236f5"
     },
     "kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md": {
       "sha256": "69e824a7404f73193350eae88570886a837e754002393315563b0cfc9b825c71"
@@ -4516,7 +4516,7 @@
       "sha256": "b5093f69329df2dec2d8eee749139f93ec45fa8b74fc9383b56a25b9e86ac5b0"
     },
     "kb-sync--tests-dynamic-question-battery.test.mjs--87dd8222.md": {
-      "sha256": "7eeb4bdf97e3c12d23b2a65a836c87c8134fe9cb3e30aa707b17d0ceeb44eef5"
+      "sha256": "bcfa7ab358a0b24289616a5f5bd2608fbd58e85a8d206dd2079e9e78282ebe16"
     },
     "kb-sync--tests-enrich-pending-lessons.test.mjs--0e5891b8.md": {
       "sha256": "9a16746b944b273dbad3e94d1cbd2291366b5eb04a96a5112ed972f5f36b3d19"

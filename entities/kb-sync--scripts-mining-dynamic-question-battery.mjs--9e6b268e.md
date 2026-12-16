@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-mining-dynamic-question-battery.mjs--9e6b268e
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: c62c02e73992c9df5ded00ce3b411094b6ff5c88ff58cbdc46e6208623442e57
-sha256: f71e4574b4575520052e0a96ebbe5e7ff13f591bf49fa15deaeda22464b347da
-lastCommit: 2026-12-07T12:36:17-05:00
-summary: Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (340 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PATH, DEFAULT_GAPS_PATH, calculateContentEntropy, calculateBatteryEntropy, loadCategories, resolveNotebookMetadata, loadOpenGapsForNotebook, queryRecentlyModifiedEntities, generateDomainFallbackBattery, generateDynamicQuestionBattery.
+inputHash: b24557807e43a162fc7a2df88d9d15affa78bc7254e45d1f0d74d4be4ae5ba1d
+sha256: d6ac0f2205cd775dbdb42c55b5a0a449efefd412975d6c9d371bbced71169ae3
+lastCommit: 2026-12-16T09:05:15-05:00
+summary: Metadata inventory for scripts/mining/dynamic-question-battery.mjs in kb-sync (459 lines). Exports: DEFAULT_DB_PATH, DEFAULT_CATEGORIES_PATH, DEFAULT_GAPS_PATH, calculateContentEntropy, calculateBatteryEntropy, loadCategories, resolveNotebookMetadata, getNotebookPartition, loadOpenGapsForNotebook, queryRecentlyModifiedEntities, generateDomainFallbackBattery, generateDynamicQuestionBattery.
 ---
 
 # dynamic-question-battery.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/mining/dynamic-question-battery.mjs in k
 Metadata inventory for `scripts/mining/dynamic-question-battery.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/mining/dynamic-question-battery.mjs`
-- **Lines of Code:** 340
-- **Last Modified:** `2026-12-07T12:36:17-05:00`
-- **SHA-256:** `f71e4574b4575520052e0a96ebbe5e7ff13f591bf49fa15deaeda22464b347da`
+- **Lines of Code:** 459
+- **Last Modified:** `2026-12-16T09:05:15-05:00`
+- **SHA-256:** `d6ac0f2205cd775dbdb42c55b5a0a449efefd412975d6c9d371bbced71169ae3`
 
 ## Exported Symbols & API
 - `DEFAULT_DB_PATH`
@@ -37,6 +37,7 @@ Metadata inventory for `scripts/mining/dynamic-question-battery.mjs` in **kb-syn
 - `calculateBatteryEntropy`
 - `loadCategories`
 - `resolveNotebookMetadata`
+- `getNotebookPartition`
 - `loadOpenGapsForNotebook`
 - `queryRecentlyModifiedEntities`
 - `generateDomainFallbackBattery`
