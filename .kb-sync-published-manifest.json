@@ -1747,7 +1747,7 @@
       "sha256": "ecc43e294527d2b512f99105132e9315409e6f8984d1c5d87bb5f885fe8c17c1"
     },
     "entities/kb-sync--modules-wiki-autoheal-engine.mjs--351fe787.md": {
-      "sha256": "02638d9216a75dd8f94b158a0d5bd72cf59b2cf56ce5d8f2c648c231caee0c4d"
+      "sha256": "6a16047bcbcccedb7eb935e587ba52baab31bd93742d4325035be2907d7c12bd"
     },
     "entities/kb-sync--modules-wiki-cleanup-staging-archives.mjs--a975b4ea.md": {
       "sha256": "d60dae9cf7ad14e10b0b588378d90343699c61d0815cc9b34082d10e221ade7f"
@@ -3673,7 +3673,7 @@
       "sha256": "a03303ec75c249c9ee6a831ae7e994eb1f8653c1d4572227d009668739f13abd"
     },
     "historical-revocation-verification.md": {
-      "sha256": "38aff1973885559a57ed3605301f771122a2ccdf0a5ea57123dd0b315647576c"
+      "sha256": "80d0cb6d79077d0f4bbe5959d140171febf1112b9e6396aa36b72ce08b4697cc"
     },
     "icf__act-icf-fix-backlog-target-routing-map.md": {
       "sha256": "59f8690e7d1feebce1ad3088266801e0a16f586f31a61300ff7b34e78a555e53"
@@ -3703,7 +3703,7 @@
       "sha256": "1fb46e95c0ead27b2f3da041ab10f9da7040a18be7c5a4f3d27018649b7ca336"
     },
     "index-research.md": {
-      "sha256": "6fdfd718729905897997236bd19075a89fe235307eb127455455dcaf3fcc2644"
+      "sha256": "744d6bb730beeb64240e8148135d6ed0408bb8b88467454b9f1c16aeff4963c7"
     },
     "index-source.md": {
       "sha256": "e0d7225ecadcecb246bd11d256aaca66024e22e0f846664fca9588a7198d7cbd"
@@ -4030,7 +4030,7 @@
       "sha256": "ecc43e294527d2b512f99105132e9315409e6f8984d1c5d87bb5f885fe8c17c1"
     },
     "kb-sync--modules-wiki-autoheal-engine.mjs--351fe787.md": {
-      "sha256": "02638d9216a75dd8f94b158a0d5bd72cf59b2cf56ce5d8f2c648c231caee0c4d"
+      "sha256": "6a16047bcbcccedb7eb935e587ba52baab31bd93742d4325035be2907d7c12bd"
     },
     "kb-sync--modules-wiki-cleanup-staging-archives.mjs--a975b4ea.md": {
       "sha256": "d60dae9cf7ad14e10b0b588378d90343699c61d0815cc9b34082d10e221ade7f"
@@ -5689,7 +5689,7 @@
       "sha256": "cb7c6f67254d0b896bad5b0869efa945d3114e6f86ea2018086bf38a2126e1e7"
     },
     "mobile-websocket-heartbeats.md": {
-      "sha256": "03e96c379d09568237f91ff0f2b70818449cb9b5d88e3b1c015b2b1baf4f3012"
+      "sha256": "5972ee31519bd56e3bcc6a9f744989824ad9e7ce5c2c24ab0818a8f7b23afca8"
     },
     "mock-nlm-cli.mjs.md": {
       "sha256": "1c0ee8daaac934e47e091d9e36a5e6d1124e47686d0d2042bd215473b79ec696"
@@ -5977,13 +5977,13 @@
       "sha256": "81f6d5964a489f85e6ea6827731dc556d90e55fccad6207add074d53a2d958e5"
     },
     "research/historical-revocation-verification.md": {
-      "sha256": "38aff1973885559a57ed3605301f771122a2ccdf0a5ea57123dd0b315647576c"
+      "sha256": "80d0cb6d79077d0f4bbe5959d140171febf1112b9e6396aa36b72ce08b4697cc"
     },
     "research/maryland-vital-records-sorensen-death-certificate.md": {
       "sha256": "5fd404427772dd5690163e1084865b90f80b7a986a927ba0d06f5b52c05a4850"
     },
     "research/mobile-websocket-heartbeats.md": {
-      "sha256": "03e96c379d09568237f91ff0f2b70818449cb9b5d88e3b1c015b2b1baf4f3012"
+      "sha256": "5972ee31519bd56e3bcc6a9f744989824ad9e7ce5c2c24ab0818a8f7b23afca8"
     },
     "research/raf-museum-gap-02-06-primary-archive-records.md": {
       "sha256": "3a01d031e389c000152a98635c32702dd9b6e4a8b6b0a0b918406c97a05e40fa"
