@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "ea7fca80527ed5fcfc31e0d6531f5e263e8abfd05cbd43806c95a5b229023326"
+      "sha256": "b3bc74ae3c29ec7a13840b373613d5718ef665ee6fd3ce6acaf5d064c3b5e69f"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -3682,7 +3682,7 @@
       "sha256": "5d122e70edf0eac54307f9266351a06ec3812a634b8711ac270e5f15604da19e"
     },
     "index-gap.md": {
-      "sha256": "bb2f7d82afc940f3a6d785a0b520bc90f293a5f5a75bb2dbd5750b5ad217cc17"
+      "sha256": "1fb46e95c0ead27b2f3da041ab10f9da7040a18be7c5a4f3d27018649b7ca336"
     },
     "index-research.md": {
       "sha256": "3706728ca3305c3ccfcad567ff6244c0606e4b94c760d6dbcb25dd7bd66fd2d6"
@@ -5859,6 +5859,9 @@
     "queue.mjs.md": {
       "sha256": "0d5347c5ced258703c67fe1e60131390239302d9e2c7ee28818367b2996b2ec9"
     },
+    "raf-museum-gap-02-06-primary-archive-records.md": {
+      "sha256": "3a01d031e389c000152a98635c32702dd9b6e4a8b6b0a0b918406c97a05e40fa"
+    },
     "raw-source-staging.md": {
       "sha256": "09e438b54ed9c19956ed86beb25559e81cd8055e45eea09f9b21e7a26e19842e"
     },
@@ -5954,6 +5957,9 @@
     },
     "research/mobile-websocket-heartbeats.md": {
       "sha256": "a1c1b9e14fcf12f9c5f698a5654f92fc75c4c955d6c24a46b13dabea049d41b9"
+    },
+    "research/raf-museum-gap-02-06-primary-archive-records.md": {
+      "sha256": "3a01d031e389c000152a98635c32702dd9b6e4a8b6b0a0b918406c97a05e40fa"
     },
     "research/rfc-act-03-evaluate-muse-wonder-active-focus.md": {
       "sha256": "e28fb040ad055d59a52b2e32a8cf07e5d492b8b5b1f543eb5abf029833495a4c"
