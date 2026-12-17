@@ -8,9 +8,9 @@ entityId: kb-sync--scripts-triage-drift.mjs--a2506dc9
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: b39e9fb215a3853ee0560a3e9605e0c0b26fc0431307c5303c386a4ac284d5f6
-sha256: f5be1bcd2ca1c437b2c966ce8145bdd828971877a989661dd06319ee72019baf
-lastCommit: 2026-12-15T16:11:48-05:00
+inputHash: 14498cc9d008f2b058ce1d5e01cdafb5a51e9d6f0f7235c877808ed5241b3ed1
+sha256: c411e66d5c177042fdf2cc07a33a3b82ca6dec8e48a33b7cf40c772564c1852d
+lastCommit: 2026-12-17T11:08:26-05:00
 summary: Metadata inventory for scripts/triage-drift.mjs in kb-sync (320 lines). Exports: evaluateDriftDiff, triageDriftedFiles, formatMobileInboxActionCard, formatSigilDriftEnvelope.
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `scripts/triage-drift.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/triage-drift.mjs`
 - **Lines of Code:** 320
-- **Last Modified:** `2026-12-15T16:11:48-05:00`
-- **SHA-256:** `f5be1bcd2ca1c437b2c966ce8145bdd828971877a989661dd06319ee72019baf`
+- **Last Modified:** `2026-12-17T11:08:26-05:00`
+- **SHA-256:** `c411e66d5c177042fdf2cc07a33a3b82ca6dec8e48a33b7cf40c772564c1852d`
 
 ## Exported Symbols & API
 - `evaluateDriftDiff`

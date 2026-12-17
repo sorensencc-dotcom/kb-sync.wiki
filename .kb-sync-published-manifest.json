@@ -2125,7 +2125,7 @@
       "sha256": "1cecf295578db44d525dcb516b344a05752fb30bd76a630e06dc8b3e14ed9e9d"
     },
     "entities/kb-sync--scripts-triage-drift.mjs--a2506dc9.md": {
-      "sha256": "7091c66ab3bab4517889596a7bcadaeed59629c4b6ddf7b75d6c8e5eb888c009"
+      "sha256": "eb1116d8801971ef5c443eec884f4795c87b59aa1e1e483c79c38685c9b5475e"
     },
     "entities/kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md": {
       "sha256": "636b8a035bd1134057b70ed21a3cad3a641d6bb62527ebf780ff3163590f12f1"
@@ -4408,7 +4408,7 @@
       "sha256": "1cecf295578db44d525dcb516b344a05752fb30bd76a630e06dc8b3e14ed9e9d"
     },
     "kb-sync--scripts-triage-drift.mjs--a2506dc9.md": {
-      "sha256": "7091c66ab3bab4517889596a7bcadaeed59629c4b6ddf7b75d6c8e5eb888c009"
+      "sha256": "eb1116d8801971ef5c443eec884f4795c87b59aa1e1e483c79c38685c9b5475e"
     },
     "kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md": {
       "sha256": "636b8a035bd1134057b70ed21a3cad3a641d6bb62527ebf780ff3163590f12f1"
