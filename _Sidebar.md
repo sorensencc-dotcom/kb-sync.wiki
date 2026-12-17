@@ -32,6 +32,7 @@
 #### Concepts & Architecture
 - [[Deterministic Sync Pipeline|deterministic-sync-pipeline]]
 - [[Fail Soft Orchestration|fail-soft-orchestration]]
+- [[Historical Docket Dispositions|historical-docket-dispositions]]
 - [[Immutable Staging|immutable-staging]]
 - [[Karpathy Llm Wiki Pattern|karpathy-llm-wiki-pattern]]
 - [[Local Context Cache|local-context-cache]]

@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: b986fbf952e8c622b33e4994054696888450ec0c4e2ce122cc86e0ba1d1855fe
-sha256: 382db5225dfffc771b09ed161c03c61eec904a96c9299327533de68ace5f0ecb
-lastCommit: 2026-12-16T20:18:39-05:00
-summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (684 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine, persistClusterTelemetry, getClusterNotebooks, PACK_FAMILY_ALIASES.
+inputHash: 6a65ecca70a071ae315296a8950850c93aaf1a6db9f26a9c2b6e861a80ce1f27
+sha256: 78d04d8191302d8a7b15dc4254b40524eb4e98aae0dd48bbcaa8030b128dbb1e
+lastCommit: 2026-12-17T09:00:41-05:00
+summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (724 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STATUS_FILE, NIGHTLY_INGEST_CONTRACT_PATH, loadRuntimeContract, validateRuntimeStatusPayload, loadManifest, loadQuarantine, checkQuarantineState, runQuarantineCheck, recordQuarantine, clearQuarantine.
 ---
 
 # cluster-sync-runner.mjs
@@ -25,14 +25,17 @@ summary: Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-s
 Metadata inventory for `scripts/pipeline/cluster-sync-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/pipeline/cluster-sync-runner.mjs`
-- **Lines of Code:** 684
-- **Last Modified:** `2026-12-16T20:18:39-05:00`
-- **SHA-256:** `382db5225dfffc771b09ed161c03c61eec904a96c9299327533de68ace5f0ecb`
+- **Lines of Code:** 724
+- **Last Modified:** `2026-12-17T09:00:41-05:00`
+- **SHA-256:** `78d04d8191302d8a7b15dc4254b40524eb4e98aae0dd48bbcaa8030b128dbb1e`
 
 ## Exported Symbols & API
 - `MANIFEST_PATHS`
 - `QUARANTINE_FILE`
 - `SYNC_STATUS_FILE`
+- `NIGHTLY_INGEST_CONTRACT_PATH`
+- `loadRuntimeContract`
+- `validateRuntimeStatusPayload`
 - `loadManifest`
 - `loadQuarantine`
 - `checkQuarantineState`
