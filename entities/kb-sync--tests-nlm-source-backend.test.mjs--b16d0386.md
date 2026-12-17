@@ -8,10 +8,10 @@ entityId: kb-sync--tests-nlm-source-backend.test.mjs--b16d0386
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 3a03a20859fbdf67b2181a2db5defef0252bd527a77cce40807d9f8c3600601a
-sha256: bb05abb5ee2f5c632384b2ef44517b90d2985fe1aebbbe9cb1f2aa02001a28c8
-lastCommit: 2026-12-13T06:33:39-05:00
-summary: Metadata inventory for tests/nlm-source-backend.test.mjs in kb-sync (164 lines). Exports: listSources.
+inputHash: d058ca9a3f3a3a538d854ff59f9bc3532f242bf4af5b535408a4ed0019fefe22
+sha256: 9f1019d4ca5b25610d9ce3830d2187809099cd139e6de3f5200d1dda4f0f5afb
+lastCommit: 2026-12-16T20:18:39-05:00
+summary: Metadata inventory for tests/nlm-source-backend.test.mjs in kb-sync (234 lines). Exports: listSources.
 ---
 
 # nlm-source-backend.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/nlm-source-backend.test.mjs in kb-sync (16
 Metadata inventory for `tests/nlm-source-backend.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/nlm-source-backend.test.mjs`
-- **Lines of Code:** 164
-- **Last Modified:** `2026-12-13T06:33:39-05:00`
-- **SHA-256:** `bb05abb5ee2f5c632384b2ef44517b90d2985fe1aebbbe9cb1f2aa02001a28c8`
+- **Lines of Code:** 234
+- **Last Modified:** `2026-12-16T20:18:39-05:00`
+- **SHA-256:** `9f1019d4ca5b25610d9ce3830d2187809099cd139e6de3f5200d1dda4f0f5afb`
 
 ## Exported Symbols & API
 - `listSources`

@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-nlm-source-backend.mjs--2a8d719f
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: bab29994518a6bbd9d98d1921e00347b95813f9c339d2d0e2939113e411279cf
-sha256: 1ce666d7c1b41cfaa5ffcbc1f58f04d740747b4d59b208a016baaae7307f5536
-lastCommit: 2026-12-13T06:33:39-05:00
-summary: Metadata inventory for scripts/notebooklm/nlm-source-backend.mjs in kb-sync (180 lines). Exports: sourceIdOf, sourceTitleOf, loadOfficialClient, useCliBackend, listSourcesBackend, getSourceBackend, waitSourceActive, addTextSourceBackend, uploadSourceBackend, deleteSourceBackend, queryNotebookBackend.
+inputHash: 04f1ee25c084e4b4f1133460946ed795287a3ec43d661404edb313b0ea6a36e3
+sha256: 31397069d4b085af9c5414edcf1bce0bedf6748eadeb3cb4aa19343a707306a1
+lastCommit: 2026-12-16T20:18:39-05:00
+summary: Metadata inventory for scripts/notebooklm/nlm-source-backend.mjs in kb-sync (234 lines). Exports: isAuthScopeError, resetBackendStateForTests, sourceIdOf, sourceTitleOf, loadOfficialClient, useCliBackend, listSourcesBackend, getSourceBackend, waitSourceActive, addTextSourceBackend, uploadSourceBackend, deleteSourceBackend.
 ---
 
 # nlm-source-backend.mjs
@@ -25,11 +25,13 @@ summary: Metadata inventory for scripts/notebooklm/nlm-source-backend.mjs in kb-
 Metadata inventory for `scripts/notebooklm/nlm-source-backend.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/nlm-source-backend.mjs`
-- **Lines of Code:** 180
-- **Last Modified:** `2026-12-13T06:33:39-05:00`
-- **SHA-256:** `1ce666d7c1b41cfaa5ffcbc1f58f04d740747b4d59b208a016baaae7307f5536`
+- **Lines of Code:** 234
+- **Last Modified:** `2026-12-16T20:18:39-05:00`
+- **SHA-256:** `31397069d4b085af9c5414edcf1bce0bedf6748eadeb3cb4aa19343a707306a1`
 
 ## Exported Symbols & API
+- `isAuthScopeError`
+- `resetBackendStateForTests`
 - `sourceIdOf`
 - `sourceTitleOf`
 - `loadOfficialClient`

@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 6c3ff1d17c7042b2174b9259dead6534516480335a28ba11a62aa6089a868cce
-sha256: 2d57956c80e663b2f769d1481c94e2099b12a0e3d9b7f7ea26d844fe1c3164a7
-lastCommit: 2026-11-22T22:33:05-05:00
-summary: Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research.ps1 in kb-sync (63 lines).
+inputHash: 5dc15358c96c6938884fc7b897c50c326e57c7cd6c53580c6766e1c242c19029
+sha256: 8830995243b3a341b397ff43cd24d54b7a9d39f41f64eb32f0b4990eaca5100b
+lastCommit: 2026-12-16T20:18:39-05:00
+summary: Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research.ps1 in kb-sync (72 lines).
 ---
 
 # schedule-task-wrapper-KB-Sync-Research.ps1
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research.p
 Metadata inventory for `scripts/schedule-task-wrapper-KB-Sync-Research.ps1` in **kb-sync**.
 
 - **File Path:** `scripts/schedule-task-wrapper-KB-Sync-Research.ps1`
-- **Lines of Code:** 63
-- **Last Modified:** `2026-11-22T22:33:05-05:00`
-- **SHA-256:** `2d57956c80e663b2f769d1481c94e2099b12a0e3d9b7f7ea26d844fe1c3164a7`
+- **Lines of Code:** 72
+- **Last Modified:** `2026-12-16T20:18:39-05:00`
+- **SHA-256:** `8830995243b3a341b397ff43cd24d54b7a9d39f41f64eb32f0b4990eaca5100b`
 
 ## Source Citations
 - Source: `scripts/schedule-task-wrapper-KB-Sync-Research.ps1`

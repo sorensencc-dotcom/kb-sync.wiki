@@ -13,7 +13,7 @@
 - [[entities/kb-sync--modules-wiki-audit-coverage.ts--53a81a6a.md]] — Metadata inventory for modules/wiki/audit-coverage.ts in kb-sync (328 lines). Exports: CoverageReport, runCoverageAudit.
 - [[entities/kb-sync--scripts-audit-spur.mjs--ad556ba5.md]] — Metadata inventory for scripts/audit-spur.mjs in kb-sync (34 lines).
 - [[entities/kb-sync--scripts-cross-audit.mjs--8ed640dc.md]] — Metadata inventory for scripts/cross-audit.mjs in kb-sync (52 lines). Exports: validatePacket, runCrossAudit.
-- [[entities/kb-sync--tests-cluster-sync-quarantine-audit.test.mjs--d34d38a7.md]] — Metadata inventory for tests/cluster-sync-quarantine-audit.test.mjs in kb-sync (220 lines).
+- [[entities/kb-sync--tests-cluster-sync-quarantine-audit.test.mjs--d34d38a7.md]] — Metadata inventory for tests/cluster-sync-quarantine-audit.test.mjs in kb-sync (253 lines).
 - [[entities/kb-sync--tests-coverage-audit.test.ts--f8287fe9.md]] — Metadata inventory for tests/coverage-audit.test.ts in kb-sync (42 lines).
 - [[entities/kb-sync--tests-cross-audit.test.mjs--e068cecc.md]] — Metadata inventory for tests/cross-audit.test.mjs in kb-sync (50 lines).
 - [[entities/kb-sync--tests-trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs--4fc0021e.md]] — Metadata inventory for tests/trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs in kb-sync (58 lines).
