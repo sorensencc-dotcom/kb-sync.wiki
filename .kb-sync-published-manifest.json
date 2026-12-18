@@ -235,7 +235,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "3b8a64955dc128498b3f4b2954c178503f34750d13147fdd3c5de60466f6e60e"
+      "sha256": "0488c68e83cdd4dd16bc749cfe386536d5c4ee72c7fc94d87f60c20c48e43151"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -3700,7 +3700,7 @@
       "sha256": "5d122e70edf0eac54307f9266351a06ec3812a634b8711ac270e5f15604da19e"
     },
     "index-gap.md": {
-      "sha256": "1fb46e95c0ead27b2f3da041ab10f9da7040a18be7c5a4f3d27018649b7ca336"
+      "sha256": "0d482cd7578cf37c9e228f26502d0822975c33797d6bc97d4a7cc8d60e916fe6"
     },
     "index-research.md": {
       "sha256": "744d6bb730beeb64240e8148135d6ed0408bb8b88467454b9f1c16aeff4963c7"
@@ -6184,7 +6184,7 @@
       "sha256": "de636608ec25c8a6e66e684659340d108eddb0409c7d8347fb698a81f354666c"
     },
     "research/rfc-gap-01-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
-      "sha256": "86ede3a8347231228e04b8e41fc18f16be578c02608a9e57c994b3df62a0d097"
+      "sha256": "26d6c6cba6c901d8a2bde6b0b8b8f07f5678acae5387e40e1b0f6231eeb794cb"
     },
     "research/rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "b306ee6dd0ba0076d2f021f36f70ffb1baa21568743119112f5a218d8029cde0"
@@ -6391,7 +6391,7 @@
       "sha256": "a3e70635f8b2d10f18f6c983544df270b3b39d1f81051b1cb3d18a0ff0630d43"
     },
     "research/rfc-gap-02-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
-      "sha256": "34a081e649b61cbea374649cbe464f7166096a856cb0f17cf7f83699e47e3901"
+      "sha256": "b7b800623748e136aa763006ac4284f388e177aab7d08f1ec30b8f43ee75ad0a"
     },
     "research/rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "a95ab4b830be1a96373151a0aa0b8e0946c15b3f7d1049c604ca96f7e5913ad5"
@@ -6621,6 +6621,9 @@
     "research/rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
       "sha256": "9586f644b42d548c33267b6900cd3cbd9c4fed03d599186c0fff38f27f7f89c6"
     },
+    "research/rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
+      "sha256": "02d9c51258b521214b8c2cf65bd98c358344144db3150fe161e39ec35a7af9c8"
+    },
     "research/rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "4557de5d4abd4bfef8402ed66b11de5032611abfdae1aaf5bd0f34ec671a9d96"
     },
@@ -6829,7 +6832,7 @@
       "sha256": "64d5e64e497a11b128467389fbd468ca959132474d3c2d5751f95e42bf28c524"
     },
     "research/rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
-      "sha256": "b079b17f73a553538eb385b82081a0813f7752c1a951828907353868d72c64f3"
+      "sha256": "1155e6d9bfd0c6edd4c9faa148dbdddee2f464608a4d231b6fbd37a1fb8c502f"
     },
     "research/rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
       "sha256": "c0b9067b92c483cc404e0b58f5c6b055157e655cbd832c43fc22b1cec7831a7c"
@@ -7010,6 +7013,9 @@
     },
     "research/rfc-gap-05-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
       "sha256": "fc5b25ea058f2b572db3cd353948eae3410685c3a995b75c0ae8e36a6fc7743d"
+    },
+    "research/rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
+      "sha256": "c0b97775e0e9400f7aec315ab9db2706de6363768c46ad1d151d9d36d048446d"
     },
     "research/rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
       "sha256": "eeddcbfe7366ab07cce83fbe09f0bac2d75c668e1284af94c47614e172d5d1c8"
@@ -12778,7 +12784,7 @@
       "sha256": "de636608ec25c8a6e66e684659340d108eddb0409c7d8347fb698a81f354666c"
     },
     "rfc-gap-01-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
-      "sha256": "86ede3a8347231228e04b8e41fc18f16be578c02608a9e57c994b3df62a0d097"
+      "sha256": "26d6c6cba6c901d8a2bde6b0b8b8f07f5678acae5387e40e1b0f6231eeb794cb"
     },
     "rfc-gap-01-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "b306ee6dd0ba0076d2f021f36f70ffb1baa21568743119112f5a218d8029cde0"
@@ -12982,7 +12988,7 @@
       "sha256": "a3e70635f8b2d10f18f6c983544df270b3b39d1f81051b1cb3d18a0ff0630d43"
     },
     "rfc-gap-02-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
-      "sha256": "34a081e649b61cbea374649cbe464f7166096a856cb0f17cf7f83699e47e3901"
+      "sha256": "b7b800623748e136aa763006ac4284f388e177aab7d08f1ec30b8f43ee75ad0a"
     },
     "rfc-gap-02-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "a95ab4b830be1a96373151a0aa0b8e0946c15b3f7d1049c604ca96f7e5913ad5"
@@ -13212,6 +13218,9 @@
     "rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
       "sha256": "9586f644b42d548c33267b6900cd3cbd9c4fed03d599186c0fff38f27f7f89c6"
     },
+    "rfc-gap-03-sigil-protocol-federation--sigil-protocol-federation-fol.md": {
+      "sha256": "02d9c51258b521214b8c2cf65bd98c358344144db3150fe161e39ec35a7af9c8"
+    },
     "rfc-gap-03-the-sorensen-photographic-archive--the-sorensen-photographic-arc.md": {
       "sha256": "4557de5d4abd4bfef8402ed66b11de5032611abfdae1aaf5bd0f34ec671a9d96"
     },
@@ -13420,7 +13429,7 @@
       "sha256": "64d5e64e497a11b128467389fbd468ca959132474d3c2d5751f95e42bf28c524"
     },
     "rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
-      "sha256": "b079b17f73a553538eb385b82081a0813f7752c1a951828907353868d72c64f3"
+      "sha256": "1155e6d9bfd0c6edd4c9faa148dbdddee2f464608a4d231b6fbd37a1fb8c502f"
     },
     "rfc-gap-04-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
       "sha256": "c0b9067b92c483cc404e0b58f5c6b055157e655cbd832c43fc22b1cec7831a7c"
@@ -13601,6 +13610,9 @@
     },
     "rfc-gap-05-rewrite-labs-ssg-redesign-platform--rewrite-labs-ssg-redesign-pla.md": {
       "sha256": "fc5b25ea058f2b572db3cd353948eae3410685c3a995b75c0ae8e36a6fc7743d"
+    },
+    "rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-adj.md": {
+      "sha256": "c0b97775e0e9400f7aec315ab9db2706de6363768c46ad1d151d9d36d048446d"
     },
     "rfc-gap-05-sigil-protocol-federation--sigil-protocol-federation-dyn.md": {
       "sha256": "eeddcbfe7366ab07cce83fbe09f0bac2d75c668e1284af94c47614e172d5d1c8"
