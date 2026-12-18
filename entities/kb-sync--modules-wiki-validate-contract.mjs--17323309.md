@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-validate-contract.mjs--17323309
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: bdef2dd207e427846bd850d96b41d1a233c3f0deaa211d0a533c953c15ed1a59
-sha256: 388981f6d97e34311d5e185d66f908513c90805c2c6927fc25b31a84d8b86c34
-lastCommit: 2026-12-17T09:00:41-05:00
-summary: Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (582 lines). Exports: ALLOWED_CATEGORIES, ALLOWED_STATUSES, WIKI_NAV_PARTIALS, isWikiNavPartial, VAULT_DASHBOARD_SCHEMA_PATH, DEFAULT_QUARANTINE_DIR, loadVaultDashboardSchema, quarantineMalformedPayload, validateVaultConfig, validateDashboardTelemetry, resolveCanonicalVaultPath, validateLessonSchema.
+inputHash: 1142c3756d73cc5339f80fe8de6b53b977d74045b70764b601f4a585c5ddc7cd
+sha256: 565f401a57a53b0ef46f4dda0b7d82de30e4bcf373daf2d30544ff458e0df7e1
+lastCommit: 2026-12-18T11:19:45-05:00
+summary: Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (577 lines). Exports: WIKI_NAV_PARTIALS, isWikiNavPartial, VAULT_DASHBOARD_SCHEMA_PATH, DEFAULT_QUARANTINE_DIR, loadVaultDashboardSchema, quarantineMalformedPayload, validateVaultConfig, validateDashboardTelemetry, resolveCanonicalVaultPath, validateLessonSchema.
 ---
 
 # validate-contract.mjs
@@ -25,13 +25,11 @@ summary: Metadata inventory for modules/wiki/validate-contract.mjs in kb-sync (5
 Metadata inventory for `modules/wiki/validate-contract.mjs` in **kb-sync**.
 
 - **File Path:** `modules/wiki/validate-contract.mjs`
-- **Lines of Code:** 582
-- **Last Modified:** `2026-12-17T09:00:41-05:00`
-- **SHA-256:** `388981f6d97e34311d5e185d66f908513c90805c2c6927fc25b31a84d8b86c34`
+- **Lines of Code:** 577
+- **Last Modified:** `2026-12-18T11:19:45-05:00`
+- **SHA-256:** `565f401a57a53b0ef46f4dda0b7d82de30e4bcf373daf2d30544ff458e0df7e1`
 
 ## Exported Symbols & API
-- `ALLOWED_CATEGORIES`
-- `ALLOWED_STATUSES`
 - `WIKI_NAV_PARTIALS`
 - `isWikiNavPartial`
 - `VAULT_DASHBOARD_SCHEMA_PATH`

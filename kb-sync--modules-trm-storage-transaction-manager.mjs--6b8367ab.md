@@ -8,10 +8,10 @@ entityId: kb-sync--modules-trm-storage-transaction-manager.mjs--6b8367ab
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 640038b673257637105ea8a2282cfd32c52a03263233f8bcb6b453cfe9a730d4
-sha256: 0ade1e0a4a32c5af5c913cf1e0de02626701949e7c936d921b1b99fa503c325e
-lastCommit: 2026-12-09T15:37:59-05:00
-summary: Metadata inventory for modules/trm/storage/transaction-manager.mjs in kb-sync (210 lines). Exports: acquireLock, atomicWriteJson, updateJsonLocked, createTransaction.
+inputHash: a41f08ac8e2c98bb8ee9111588449acc4774ae825460458dd33a423574b0c123
+sha256: 143bdd645534a6af0a8561e20c6aef014264c54f702ed554c0f2b3528f44c080
+lastCommit: 2026-12-18T11:19:45-05:00
+summary: Metadata inventory for modules/trm/storage/transaction-manager.mjs in kb-sync (218 lines). Exports: acquireLock, atomicWriteJson, updateJsonLocked, createTransaction.
 ---
 
 # transaction-manager.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/trm/storage/transaction-manager.mjs in k
 Metadata inventory for `modules/trm/storage/transaction-manager.mjs` in **kb-sync**.
 
 - **File Path:** `modules/trm/storage/transaction-manager.mjs`
-- **Lines of Code:** 210
-- **Last Modified:** `2026-12-09T15:37:59-05:00`
-- **SHA-256:** `0ade1e0a4a32c5af5c913cf1e0de02626701949e7c936d921b1b99fa503c325e`
+- **Lines of Code:** 218
+- **Last Modified:** `2026-12-18T11:19:45-05:00`
+- **SHA-256:** `143bdd645534a6af0a8561e20c6aef014264c54f702ed554c0f2b3528f44c080`
 
 ## Exported Symbols & API
 - `acquireLock`

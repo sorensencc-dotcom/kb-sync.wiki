@@ -8,10 +8,10 @@ entityId: kb-sync--tests-shared-lock-liveness.test.mjs--eb9fa97c
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: c340039c172c31c5c2ae76281252e733fba096d320f2e28cf2bd8dc92ab42c7e
-sha256: 3236b47adb3aa7cb01327365b68af359855bf118f87f179e3c288c14608ce721
-lastCommit: 2026-12-09T15:37:59-05:00
-summary: Metadata inventory for tests/shared-lock-liveness.test.mjs in kb-sync (254 lines).
+inputHash: 8d3c71f2b0f402b8f903ece2074d5323a7f591bc70e25dd712589cfd457e52ca
+sha256: a57517f1c1f2d1f659bf9deb27f3b44bd1ca61a7618bdfd2e3e6eddac6e194ef
+lastCommit: 2026-12-18T11:19:45-05:00
+summary: Metadata inventory for tests/shared-lock-liveness.test.mjs in kb-sync (271 lines).
 ---
 
 # shared-lock-liveness.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/shared-lock-liveness.test.mjs in kb-sync (
 Metadata inventory for `tests/shared-lock-liveness.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/shared-lock-liveness.test.mjs`
-- **Lines of Code:** 254
-- **Last Modified:** `2026-12-09T15:37:59-05:00`
-- **SHA-256:** `3236b47adb3aa7cb01327365b68af359855bf118f87f179e3c288c14608ce721`
+- **Lines of Code:** 271
+- **Last Modified:** `2026-12-18T11:19:45-05:00`
+- **SHA-256:** `a57517f1c1f2d1f659bf9deb27f3b44bd1ca61a7618bdfd2e3e6eddac6e194ef`
 
 ## Source Citations
 - Source: `tests/shared-lock-liveness.test.mjs`

@@ -8,10 +8,10 @@ entityId: kb-sync--tests-wiki-frontmatter-sanitization.test.mjs--f6d89727
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 01ad86eb44cfdb1b7cb4184f509d87d89e0d882e2dd411b43a77924aed86be2b
-sha256: c045a9c00db7620a45ffa834bdaa5b3bfff88197e6eb28390f2d1f249aa4f599
-lastCommit: 2026-11-17T07:32:49-05:00
-summary: Metadata inventory for tests/wiki-frontmatter-sanitization.test.mjs in kb-sync (24 lines).
+inputHash: 882d530ce58be14ca554f9aea015ba94172ff651bd2b6a551cca42979dcbb609
+sha256: f9bc1778398cc5f87bced7c86c63af6a90d9a21e55b0724a9e14ee4c0c0dea6b
+lastCommit: 2026-12-18T11:19:45-05:00
+summary: Metadata inventory for tests/wiki-frontmatter-sanitization.test.mjs in kb-sync (98 lines). Exports: x, ok.
 ---
 
 # wiki-frontmatter-sanitization.test.mjs
@@ -25,9 +25,13 @@ summary: Metadata inventory for tests/wiki-frontmatter-sanitization.test.mjs in 
 Metadata inventory for `tests/wiki-frontmatter-sanitization.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/wiki-frontmatter-sanitization.test.mjs`
-- **Lines of Code:** 24
-- **Last Modified:** `2026-11-17T07:32:49-05:00`
-- **SHA-256:** `c045a9c00db7620a45ffa834bdaa5b3bfff88197e6eb28390f2d1f249aa4f599`
+- **Lines of Code:** 98
+- **Last Modified:** `2026-12-18T11:19:45-05:00`
+- **SHA-256:** `f9bc1778398cc5f87bced7c86c63af6a90d9a21e55b0724a9e14ee4c0c0dea6b`
+
+## Exported Symbols & API
+- `x`
+- `ok`
 
 ## Source Citations
 - Source: `tests/wiki-frontmatter-sanitization.test.mjs`

@@ -8,10 +8,10 @@ entityId: kb-sync--core-config.mjs--cc763f02
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: f0f33a6a4e38adf3260adbe76ffcfe0f240dfc8afd80e966ee415286d8088219
-sha256: 976085d5136601080a74a0e232c91098aa2d87277998024049415180e38ba562
-lastCommit: 2026-12-09T15:02:56-05:00
-summary: Metadata inventory for core/config.mjs in kb-sync (207 lines). Exports: loadCategoriesData, validateCategoriesData, saveCategoriesData, updateCategoriesData, buildNotebookTargetMap, NOTEBOOK_TARGETS, resolveCategoryKey, getMasterKbExclusions, resolveNotebookId.
+inputHash: eab36b8fbfe33c866fb79a87e59777dc0ad188bd814749e63aca30c4b211d841
+sha256: bcab9ac6f97083f8246bf65939d2ce2f977ad055fb05be8852e65e4092f3dbed
+lastCommit: 2026-12-18T11:19:45-05:00
+summary: Metadata inventory for core/config.mjs in kb-sync (246 lines). Exports: VALID_PARTITIONS, loadCategoriesData, validateCategoriesData, saveCategoriesData, updateCategoriesData, buildNotebookTargetMap, NOTEBOOK_TARGETS, resolveCategoryKey, getMasterKbExclusions, resolveNotebookId, getNotebookPartition, isHistoricalNotebook.
 ---
 
 # config.mjs
@@ -25,11 +25,12 @@ summary: Metadata inventory for core/config.mjs in kb-sync (207 lines). Exports:
 Metadata inventory for `core/config.mjs` in **kb-sync**.
 
 - **File Path:** `core/config.mjs`
-- **Lines of Code:** 207
-- **Last Modified:** `2026-12-09T15:02:56-05:00`
-- **SHA-256:** `976085d5136601080a74a0e232c91098aa2d87277998024049415180e38ba562`
+- **Lines of Code:** 246
+- **Last Modified:** `2026-12-18T11:19:45-05:00`
+- **SHA-256:** `bcab9ac6f97083f8246bf65939d2ce2f977ad055fb05be8852e65e4092f3dbed`
 
 ## Exported Symbols & API
+- `VALID_PARTITIONS`
 - `loadCategoriesData`
 - `validateCategoriesData`
 - `saveCategoriesData`
@@ -39,6 +40,8 @@ Metadata inventory for `core/config.mjs` in **kb-sync**.
 - `resolveCategoryKey`
 - `getMasterKbExclusions`
 - `resolveNotebookId`
+- `getNotebookPartition`
+- `isHistoricalNotebook`
 
 ## Source Citations
 - Source: `core/config.mjs`
