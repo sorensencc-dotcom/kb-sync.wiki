@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 591e0d0d325d85ffda8696cbe4e226ab81b4bce56c4026886e034ea57e2d61fe
-sha256: 88d0e1d4969c2117c62b4d36a96c874c74cb7df35cea1f675bfe7b8725a93ff2
-lastCommit: 2026-12-15T07:52:33-05:00
-summary: Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1095 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTROPY_THRESHOLD, calculateQuestionEntropy, loadClusterRegistry, loadSynthesisTargets, selectChatTargets, ensureSyncDirectories, getRecentGitCommits, synthesizeDynamicQuestions, SYNTHETIC_SOURCE_PATTERNS, isSyntheticSource, filterPrimarySources.
+inputHash: fc4deb100e0ff2673ec851b865dbbe72a40f4e29a2418eb772e602e50787f7c0
+sha256: 3a349f6ea13e468694c21b659a21ee70de523c3b450698cdf9001d42ed1d7013
+lastCommit: 2026-12-19T20:24:34Z
+summary: Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1171 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTROPY_THRESHOLD, calculateQuestionEntropy, loadClusterRegistry, loadSynthesisTargets, selectChatTargets, ensureSyncDirectories, getRecentGitCommits, synthesizeDynamicQuestions, SYNTHETIC_SOURCE_PATTERNS, isSyntheticSource, filterPrimarySources.
 ---
 
 # chat-injection-runner.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in 
 Metadata inventory for `scripts/notebooklm/chat-injection-runner.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/chat-injection-runner.mjs`
-- **Lines of Code:** 1095
-- **Last Modified:** `2026-12-15T07:52:33-05:00`
-- **SHA-256:** `88d0e1d4969c2117c62b4d36a96c874c74cb7df35cea1f675bfe7b8725a93ff2`
+- **Lines of Code:** 1171
+- **Last Modified:** `2026-12-19T20:24:34Z`
+- **SHA-256:** `3a349f6ea13e468694c21b659a21ee70de523c3b450698cdf9001d42ed1d7013`
 
 ## Exported Symbols & API
 - `BANNED_BOILERPLATE_PATTERNS`
@@ -44,12 +44,17 @@ Metadata inventory for `scripts/notebooklm/chat-injection-runner.mjs` in **kb-sy
 - `filterPrimarySources`
 - `estimateSourceTokens`
 - `buildSourceFilter`
+- `listNotebookSources`
 - `getNotebookSources`
 - `selectInjectionQuestions`
 - `executeNlmQuery`
 - `formatSynthesisLog`
 - `auditClusterLatency`
 - `runChatInjection`
+- `summarizeRunResults`
+- `chatInjectionExitCode`
+- `parseCliArgs`
+- `runCli`
 
 ## Source Citations
 - Source: `scripts/notebooklm/chat-injection-runner.mjs`

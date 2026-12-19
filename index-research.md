@@ -39,6 +39,7 @@
 - [[entities/build-packs.mjs.md]] — Legacy page name for build-packs.mjs; redirects to 1 entity page.
 - [[entities/categories-concurrency.test.mjs.md]] — Legacy page name for categories-concurrency.test.mjs; redirects to 1 entity page.
 - [[entities/categories.json.md]] — Legacy page name for categories.json; redirects to 1 entity page.
+- [[entities/chat-injection-fail-loud.test.mjs.md]] — Legacy page name for chat-injection-fail-loud.test.mjs; redirects to 1 entity page.
 - [[entities/chat-injection-runner.mjs.md]] — Legacy page name for chat-injection-runner.mjs; redirects to 1 entity page.
 - [[entities/chat-injection-runner.test.mjs.md]] — Legacy page name for chat-injection-runner.test.mjs; redirects to 1 entity page.
 - [[entities/check-status.mjs.md]] — Legacy page name for check-status.mjs; redirects to 1 entity page.
@@ -301,7 +302,7 @@
 - [[entities/kb-sync--scripts-mining-mining-question-manifest.mjs--0ac9f897.md]] — Metadata inventory for scripts/mining/mining-question-manifest.mjs in kb-sync (89 lines). Exports: DEFAULT_MINING_QUESTION_MANIFEST_PATH, D…
 - [[entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md]] — Metadata inventory for scripts/nlm-pack-count-check.mjs in kb-sync (545 lines). Exports: loadNotebooks, defaultRunner, normalizePackFamilyK…
 - [[entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md]] — Metadata inventory for scripts/nlm-pack-replace-gate.mjs in kb-sync (1070 lines). Exports: PACK_FAMILY_TITLE_RE, HISTORICAL_NOTEBOOK_IDS, S…
-- [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1095 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTR…
+- [[entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md]] — Metadata inventory for scripts/notebooklm/chat-injection-runner.mjs in kb-sync (1171 lines). Exports: BANNED_BOILERPLATE_PATTERNS, MIN_ENTR…
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.js--dc55b1fc.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.js in kb-sync (430 lines).
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.mjs in kb-sync (435 lines). Exports: applyArtifactSyncStatus.
 - [[entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.ts--27bd2004.md]] — Metadata inventory for scripts/notebooklm/generate-kb-sync-artifact.ts in kb-sync (475 lines).
@@ -366,6 +367,7 @@
 - [[entities/kb-sync--tests-ast-grounding.test.mjs--6ccbda36.md]] — Metadata inventory for tests/ast-grounding.test.mjs in kb-sync (178 lines).
 - [[entities/kb-sync--tests-build-dag-cli.test.mjs--e3c11691.md]] — Metadata inventory for tests/build-dag-cli.test.mjs in kb-sync (73 lines).
 - [[entities/kb-sync--tests-categories-concurrency.test.mjs--09145d34.md]] — Metadata inventory for tests/categories-concurrency.test.mjs in kb-sync (81 lines).
+- [[entities/kb-sync--tests-chat-injection-fail-loud.test.mjs--3b3495eb.md]] — Metadata inventory for tests/chat-injection-fail-loud.test.mjs in kb-sync (166 lines).
 - [[entities/kb-sync--tests-chat-injection-runner.test.mjs--38b9e85e.md]] — Metadata inventory for tests/chat-injection-runner.test.mjs in kb-sync (492 lines).
 - [[entities/kb-sync--tests-cluster-sync-consolidate-step.test.mjs--f57942b0.md]] — Metadata inventory for tests/cluster-sync-consolidate-step.test.mjs in kb-sync (37 lines).
 - [[entities/kb-sync--tests-cluster-sync-query-retry.test.mjs--78b92107.md]] — Metadata inventory for tests/cluster-sync-query-retry.test.mjs in kb-sync (79 lines).
