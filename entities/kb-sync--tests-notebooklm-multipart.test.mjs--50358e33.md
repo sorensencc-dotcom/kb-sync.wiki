@@ -8,9 +8,9 @@ entityId: kb-sync--tests-notebooklm-multipart.test.mjs--50358e33
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: ddf14e6fd18d10ce8a860021af839ba26aa47eade78b46d546b4461825c1c107
-sha256: 0852554c402531b302453353b07eab56a7e76afe36a0cdb570183db8f7dd7a71
-lastCommit: 2026-12-14T11:37:36-05:00
+inputHash: 8862ec8c26fedde9a988de47fb6759384dbaff1f3c9361a8cda4bc23a9c4f38d
+sha256: 54f2edba9529f83784707fb18d00210e53a87d5bbcd089f3535a6706d36bafae
+lastCommit: 2026-12-19T01:04:06-05:00
 summary: Metadata inventory for tests/notebooklm-multipart.test.mjs in kb-sync (173 lines).
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `tests/notebooklm-multipart.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/notebooklm-multipart.test.mjs`
 - **Lines of Code:** 173
-- **Last Modified:** `2026-12-14T11:37:36-05:00`
-- **SHA-256:** `0852554c402531b302453353b07eab56a7e76afe36a0cdb570183db8f7dd7a71`
+- **Last Modified:** `2026-12-19T01:04:06-05:00`
+- **SHA-256:** `54f2edba9529f83784707fb18d00210e53a87d5bbcd089f3535a6706d36bafae`
 
 ## Source Citations
 - Source: `tests/notebooklm-multipart.test.mjs`
