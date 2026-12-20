@@ -2125,7 +2125,7 @@
       "sha256": "1cecf295578db44d525dcb516b344a05752fb30bd76a630e06dc8b3e14ed9e9d"
     },
     "entities/kb-sync--scripts-triage-drift.mjs--a2506dc9.md": {
-      "sha256": "eb1116d8801971ef5c443eec884f4795c87b59aa1e1e483c79c38685c9b5475e"
+      "sha256": "2230ac6a14371e8d3528ba9cc66f09ae9f00b4b44e34a765b75c80773e4b5a15"
     },
     "entities/kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md": {
       "sha256": "636b8a035bd1134057b70ed21a3cad3a641d6bb62527ebf780ff3163590f12f1"
@@ -2563,7 +2563,7 @@
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
     },
     "entities/kb-sync--tests-triage-drift.test.mjs--4e3fa8e7.md": {
-      "sha256": "b37e5c2531ee97f5c672a86e799c3b4b8c9c9080248716794beb69a41af50631"
+      "sha256": "bbd6cb28b2bca7fd964a13cbf40d4ef3927eff6bf594acfcc0d5277e67d94182"
     },
     "entities/kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md": {
       "sha256": "29a16535e97910cbcebcc8ed3d024f1b0803e903bad8bec79b95300bec77f8ad"
@@ -3706,7 +3706,7 @@
       "sha256": "411f6cae9267433dc3e64a154ab1d7da873e29e3e08eca3ba067738464e690d5"
     },
     "index-research.md": {
-      "sha256": "8f418a0d3378b19ffbcb872d998dab191690d854090990381604b1ce4afe88eb"
+      "sha256": "def59e2d6947622986ca09522f090380f2d37c4c5746c3398417ea03c33e353f"
     },
     "index-source.md": {
       "sha256": "e0d7225ecadcecb246bd11d256aaca66024e22e0f846664fca9588a7198d7cbd"
@@ -4405,7 +4405,7 @@
       "sha256": "1cecf295578db44d525dcb516b344a05752fb30bd76a630e06dc8b3e14ed9e9d"
     },
     "kb-sync--scripts-triage-drift.mjs--a2506dc9.md": {
-      "sha256": "eb1116d8801971ef5c443eec884f4795c87b59aa1e1e483c79c38685c9b5475e"
+      "sha256": "2230ac6a14371e8d3528ba9cc66f09ae9f00b4b44e34a765b75c80773e4b5a15"
     },
     "kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md": {
       "sha256": "636b8a035bd1134057b70ed21a3cad3a641d6bb62527ebf780ff3163590f12f1"
@@ -4843,7 +4843,7 @@
       "sha256": "406c657440c568db68536a259538477a55db05149a838ad1d7673a35fadbb2ed"
     },
     "kb-sync--tests-triage-drift.test.mjs--4e3fa8e7.md": {
-      "sha256": "b37e5c2531ee97f5c672a86e799c3b4b8c9c9080248716794beb69a41af50631"
+      "sha256": "bbd6cb28b2bca7fd964a13cbf40d4ef3927eff6bf594acfcc0d5277e67d94182"
     },
     "kb-sync--tests-trm-act-kbsync-20261206-nlm-toolforge-omission-stale-registry.test.mjs--2f090422.md": {
       "sha256": "29a16535e97910cbcebcc8ed3d024f1b0803e903bad8bec79b95300bec77f8ad"
