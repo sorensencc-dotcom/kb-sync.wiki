@@ -8,10 +8,10 @@ entityId: kb-sync--tests-cluster-sync-query-retry.test.mjs--78b92107
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 519e5805b568b896b24536fbed35acef91c5d63807aa9e2fdec2c95a1406c3c2
-sha256: b950432b40649ef8d35c829ee4121ac989e1376fb4e0b16e8e7a2b0aef59ed6c
-lastCommit: 2026-11-15T23:38:08-05:00
-summary: Metadata inventory for tests/cluster-sync-query-retry.test.mjs in kb-sync (79 lines).
+inputHash: 50a7280d6af72ef7215012a65ec91fe13b37a2920ac6f83a6dfea03c0b4f9b27
+sha256: 401137af7d1587b808f41f750c678f50a249570fac6b06d4ac3885f435772a0e
+lastCommit: 2026-12-20T15:57:53-05:00
+summary: Metadata inventory for tests/cluster-sync-query-retry.test.mjs in kb-sync (111 lines).
 ---
 
 # cluster-sync-query-retry.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/cluster-sync-query-retry.test.mjs in kb-sy
 Metadata inventory for `tests/cluster-sync-query-retry.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/cluster-sync-query-retry.test.mjs`
-- **Lines of Code:** 79
-- **Last Modified:** `2026-11-15T23:38:08-05:00`
-- **SHA-256:** `b950432b40649ef8d35c829ee4121ac989e1376fb4e0b16e8e7a2b0aef59ed6c`
+- **Lines of Code:** 111
+- **Last Modified:** `2026-12-20T15:57:53-05:00`
+- **SHA-256:** `401137af7d1587b808f41f750c678f50a249570fac6b06d4ac3885f435772a0e`
 
 ## Source Citations
 - Source: `tests/cluster-sync-query-retry.test.mjs`
