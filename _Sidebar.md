@@ -34,6 +34,7 @@
 - [[Fail Soft Orchestration|fail-soft-orchestration]]
 - [[Historical Docket Dispositions|historical-docket-dispositions]]
 - [[Immutable Staging|immutable-staging]]
+- [[Ironledger Architecture|ironledger-architecture]]
 - [[Karpathy Llm Wiki Pattern|karpathy-llm-wiki-pattern]]
 - [[Local Context Cache|local-context-cache]]
 - [[Manifest Mode|manifest-mode]]

@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-validate-drive-findings.mjs--967c64d0
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: b93f1c2d00520f65261af22684b9a8adea63444ee6ceae0284de2ca93f21bf4b
-sha256: 3de4f6d73c14fb34335851b953638ac1bb6d61ee15c571d446a7b88af430ac78
-lastCommit: 2026-11-06T23:53:26-05:00
-summary: Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (264 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, LINK_SCRUBBER_REGEX, computeFindingId, normalizePayloadBody, unwrapCodeFences, validateFinding, inferActionType, validatePayload, sanitizeSlug, validateMobileInboxDrop.
+inputHash: d6b3e7aef35e238b0963e3d67a3feb64318f017616fdead3c06fdc1a5df0cf06
+sha256: 1fd260b0f2aea2fd3762883cd4e7cf5b7be96a64e2899ee99c93e6cac0816149
+lastCommit: 2026-12-21T12:07:02-05:00
+summary: Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (382 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, LINK_SCRUBBER_REGEX, computeFindingId, normalizePayloadBody, unwrapCodeFences, validateFinding, inferActionType, validatePayload, sanitizeSlug, VALID_ACTION_TYPES, validateRawActionCard.
 ---
 
 # validate-drive-findings.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (
 Metadata inventory for `scripts/validate-drive-findings.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/validate-drive-findings.mjs`
-- **Lines of Code:** 264
-- **Last Modified:** `2026-11-06T23:53:26-05:00`
-- **SHA-256:** `3de4f6d73c14fb34335851b953638ac1bb6d61ee15c571d446a7b88af430ac78`
+- **Lines of Code:** 382
+- **Last Modified:** `2026-12-21T12:07:02-05:00`
+- **SHA-256:** `1fd260b0f2aea2fd3762883cd4e7cf5b7be96a64e2899ee99c93e6cac0816149`
 
 ## Exported Symbols & API
 - `GAP_ID_REGEX`
@@ -40,6 +40,8 @@ Metadata inventory for `scripts/validate-drive-findings.mjs` in **kb-sync**.
 - `inferActionType`
 - `validatePayload`
 - `sanitizeSlug`
+- `VALID_ACTION_TYPES`
+- `validateRawActionCard`
 - `validateMobileInboxDrop`
 
 ## Source Citations
