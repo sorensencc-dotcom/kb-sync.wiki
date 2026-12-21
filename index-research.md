@@ -315,11 +315,14 @@
 - [[entities/kb-sync--scripts-notebooklm-kb-sync-nightly.sh--33234b22.md]] — Metadata inventory for scripts/notebooklm/kb-sync-nightly.sh in kb-sync (134 lines).
 - [[entities/kb-sync--scripts-notebooklm-mining-status.mjs--8bb7b3ef.md]] — Metadata inventory for scripts/notebooklm/mining-status.mjs in kb-sync (83 lines). Exports: DEFAULT_VAULT_REGISTRY_PATH, DEFAULT_STATUS_PAT…
 - [[entities/kb-sync--scripts-notebooklm-post-commit-hook-example.sh--c3ee04e2.md]] — Metadata inventory for scripts/notebooklm/post-commit-hook-example.sh in kb-sync (28 lines).
+- [[entities/kb-sync--scripts-notebooklm-publish-immersive-briefing.mjs--63693d6c.md]] — Metadata inventory for scripts/notebooklm/publish-immersive-briefing.mjs in kb-sync (343 lines).
+- [[entities/kb-sync--scripts-notebooklm-register-social-creation.ps1--a03cede1.md]] — Metadata inventory for scripts/notebooklm/register-social-creation.ps1 in kb-sync (23 lines).
 - [[entities/kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md]] — Metadata inventory for scripts/notebooklm/replace-pack-family-cli.mjs in kb-sync (95 lines).
 - [[entities/kb-sync--scripts-notebooklm-run-nlm-chat.sh--946b3e22.md]] — Metadata inventory for scripts/notebooklm/run-nlm-chat.sh in kb-sync (48 lines).
 - [[entities/kb-sync--scripts-notebooklm-sandbox-contract.mjs--4d248f9d.md]] — Metadata inventory for scripts/notebooklm/sandbox-contract.mjs in kb-sync (22 lines). Exports: KB_TESTING_SANDBOX_UUID, KB_TESTING_FIXTURE_…
 - [[entities/kb-sync--scripts-notebooklm-scan-nlm-deletion-policy.mjs--69b1ef1b.md]] — Metadata inventory for scripts/notebooklm/scan-nlm-deletion-policy.mjs in kb-sync (42 lines). Exports: scanDeletionPolicy.
 - [[entities/kb-sync--scripts-notebooklm-setup-auth.mjs--16bdcfb7.md]] — Metadata inventory for scripts/notebooklm/setup-auth.mjs in kb-sync (97 lines).
+- [[entities/kb-sync--scripts-notebooklm-social-creation.mjs--d72c1679.md]] — Metadata inventory for scripts/notebooklm/social-creation.mjs in kb-sync (439 lines). Exports: publish.
 - [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (214 lines). Exports: GROUNDING_PROMPT, resolveGroundingQues…
 - [[entities/kb-sync--scripts-pipeline-archive-rolling-docs.mjs--e44718af.md]] — Metadata inventory for scripts/pipeline/archive-rolling-docs.mjs in kb-sync (206 lines). Exports: DEFAULT_RETENTION_DAYS, DEFAULT_ROLLING_D…
 - [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (731 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
@@ -461,6 +464,7 @@
 - [[entities/kb-sync--tests-notebooklm-ps1-verification.test.ps1--547026dc.md]] — Metadata inventory for tests/notebooklm-ps1-verification.test.ps1 in kb-sync (56 lines).
 - [[entities/kb-sync--tests-notebooklm-session-health-check.test.mjs--c03f5515.md]] — Metadata inventory for tests/notebooklm-session-health-check.test.mjs in kb-sync (122 lines).
 - [[entities/kb-sync--tests-notebooklm-shell-json-contract.test.mjs--6e3912d7.md]] — Metadata inventory for tests/notebooklm-shell-json-contract.test.mjs in kb-sync (69 lines).
+- [[entities/kb-sync--tests-notebooklm-social-creation.test.mjs--785fc1a8.md]] — Metadata inventory for tests/notebooklm-social-creation.test.mjs in kb-sync (178 lines). Exports: spawnResolvedCli.
 - [[entities/kb-sync--tests-notebooklm-submodule-guard.test.sh--e572371d.md]] — Metadata inventory for tests/notebooklm-submodule-guard.test.sh in kb-sync (106 lines).
 - [[entities/kb-sync--tests-notebooklm-sync-verification.ts--d241ca27.md]] — Metadata inventory for tests/notebooklm-sync-verification.ts in kb-sync (465 lines).
 - [[entities/kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md]] — Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (37 lines).
@@ -603,6 +607,7 @@
 - [[entities/notebooklm-ps1-verification.test.ps1.md]] — Legacy page name for notebooklm-ps1-verification.test.ps1; redirects to 1 entity page.
 - [[entities/notebooklm-session-health-check.test.mjs.md]] — Legacy page name for notebooklm-session-health-check.test.mjs; redirects to 1 entity page.
 - [[entities/notebooklm-shell-json-contract.test.mjs.md]] — Legacy page name for notebooklm-shell-json-contract.test.mjs; redirects to 1 entity page.
+- [[entities/notebooklm-social-creation.test.mjs.md]] — Legacy page name for notebooklm-social-creation.test.mjs; redirects to 1 entity page.
 - [[entities/notebooklm-submodule-guard.test.sh.md]] — Legacy page name for notebooklm-submodule-guard.test.sh; redirects to 1 entity page.
 - [[entities/notebooklm-sync-verification.ts.md]] — Legacy page name for notebooklm-sync-verification.ts; redirects to 1 entity page.
 - [[entities/notebooklm-telemetry-contract.test.mjs.md]] — Legacy page name for notebooklm-telemetry-contract.test.mjs; redirects to 1 entity page.
@@ -631,6 +636,7 @@
 - [[entities/property_entities.json.md]] — Legacy page name for property_entities.json; redirects to 1 entity page.
 - [[entities/property_input_modalities.json.md]] — Legacy page name for property_input_modalities.json; redirects to 1 entity page.
 - [[entities/prune-studio-notes.mjs.md]] — Legacy page name for prune-studio-notes.mjs; redirects to 1 entity page.
+- [[entities/publish-immersive-briefing.mjs.md]] — Legacy page name for publish-immersive-briefing.mjs; redirects to 1 entity page.
 - [[entities/query-expander.mjs.md]] — Legacy page name for query-expander.mjs; redirects to 1 entity page.
 - [[entities/query-expander.test.mjs.md]] — Legacy page name for query-expander.test.mjs; redirects to 1 entity page.
 - [[entities/queue.mjs.md]] — Legacy page name for queue.mjs; redirects to 1 entity page.
@@ -638,6 +644,7 @@
 - [[entities/register-ironbot-task.ps1.md]] — Legacy page name for register-ironbot-task.ps1; redirects to 1 entity page.
 - [[entities/register-kb-sync-task.ps1.md]] — Legacy page name for register-kb-sync-task.ps1; redirects to 1 entity page.
 - [[entities/register-nlm-pack-count-task.ps1.md]] — Legacy page name for register-nlm-pack-count-task.ps1; redirects to 1 entity page.
+- [[entities/register-social-creation.ps1.md]] — Legacy page name for register-social-creation.ps1; redirects to 1 entity page.
 - [[entities/register-trm-triage-task.ps1.md]] — Legacy page name for register-trm-triage-task.ps1; redirects to 1 entity page.
 - [[entities/repair-provider.mjs.md]] — Legacy page name for repair-provider.mjs; redirects to 1 entity page.
 - [[entities/replace-pack-family-cli.mjs.md]] — Legacy page name for replace-pack-family-cli.mjs; redirects to 1 entity page.
@@ -684,6 +691,7 @@
 - [[entities/skeletonizer.test.mjs.md]] — Legacy page name for skeletonizer.test.mjs; redirects to 1 entity page.
 - [[entities/sleep.mjs.md]] — Legacy page name for sleep.mjs; redirects to 1 entity page.
 - [[entities/sleep.test.mjs.md]] — Legacy page name for sleep.test.mjs; redirects to 1 entity page.
+- [[entities/social-creation.mjs.md]] — Legacy page name for social-creation.mjs; redirects to 1 entity page.
 - [[entities/spawn-cli.mjs.md]] — Legacy page name for spawn-cli.mjs; redirects to 1 entity page.
 - [[entities/spur-content-telemetry.mjs.md]] — Legacy page name for spur-content-telemetry.mjs; redirects to 1 entity page.
 - [[entities/spur-content-telemetry.test.mjs.md]] — Legacy page name for spur-content-telemetry.test.mjs; redirects to 1 entity page.
