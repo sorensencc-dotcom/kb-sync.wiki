@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-lint-invariants.mjs--aa74ea88
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 3cb19bedc69e3d1955deda91b7cbef5fd3127416dd339609ce0aa68df0547855
-sha256: b8e812806c94a2d3a82436381ba534fe520d4278ba64f0c1084003e8637f0e8e
-lastCommit: 2026-12-21T09:30:14-05:00
-summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (707 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkImmutableStagingChanges, checkRuntimeStateStaging, checkDuplicateNotebookTargets, checkUnreferencedPackExports, checkRepoUnreferencedPackExports.
+inputHash: b38630ecea262188c9e784e5e7444ca84a446be1aaafcd56601cf3d5912bf9d7
+sha256: d6b7e896f9d3ca9d1773dc63d81e5368cfb7e1be45379d996abf40b1929fc4b4
+lastCommit: 2026-12-21T09:44:57-05:00
+summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (757 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkImmutableStagingChanges, checkRuntimeStateStaging, checkTrackedGeneratedWikiStubs, checkRepoTrackedGeneratedWikiStubs, checkDuplicateNotebookTargets, checkUnreferencedPackExports, checkRepoUnreferencedPackExports.
 ---
 
 # lint-invariants.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (707 line
 Metadata inventory for `scripts/lint-invariants.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/lint-invariants.mjs`
-- **Lines of Code:** 707
-- **Last Modified:** `2026-12-21T09:30:14-05:00`
-- **SHA-256:** `b8e812806c94a2d3a82436381ba534fe520d4278ba64f0c1084003e8637f0e8e`
+- **Lines of Code:** 757
+- **Last Modified:** `2026-12-21T09:44:57-05:00`
+- **SHA-256:** `d6b7e896f9d3ca9d1773dc63d81e5368cfb7e1be45379d996abf40b1929fc4b4`
 
 ## Exported Symbols & API
 - `lintSourceFile`
@@ -35,6 +35,8 @@ Metadata inventory for `scripts/lint-invariants.mjs` in **kb-sync**.
 - `collectDefaultFiles`
 - `checkImmutableStagingChanges`
 - `checkRuntimeStateStaging`
+- `checkTrackedGeneratedWikiStubs`
+- `checkRepoTrackedGeneratedWikiStubs`
 - `checkDuplicateNotebookTargets`
 - `checkUnreferencedPackExports`
 - `checkRepoUnreferencedPackExports`
