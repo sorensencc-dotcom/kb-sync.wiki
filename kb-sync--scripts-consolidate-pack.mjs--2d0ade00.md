@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-consolidate-pack.mjs--2d0ade00
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: a5ecd28ec9a5e7c4230ed155cd82c504e9d78c069eaa72d454aef92d30a25517
-sha256: d4bba1112100cdfe9ef6df14751bc0f5da579157ebbfc9fa8a24f35b1e7616d2
-lastCommit: 2026-12-21T09:30:14-05:00
-summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (606 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK_MAP, isSoftwareEntityReference, isSoftwareDomainContamination, passesMasterKbPromotionGates, isSoftwareEntityLeak, resolveFilenameBuckets, computeSha256, formatFactEntry, formatFactRegistrySection, loadScopedFacts.
+inputHash: a1ec0ec59acc91b3a7896644220b0252cd1078bba4e342daa22078c06d3629a6
+sha256: e73928135faa237ef9618035026685cba762b65882c237a215fcd090e015ca6b
+lastCommit: 2026-12-21T11:50:19-05:00
+summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (607 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK_MAP, isSoftwareEntityReference, isSoftwareDomainContamination, passesMasterKbPromotionGates, isSoftwareEntityLeak, resolveFilenameBuckets, computeSha256, formatFactEntry, formatFactRegistrySection, loadScopedFacts.
 ---
 
 # consolidate-pack.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (606 lin
 Metadata inventory for `scripts/consolidate-pack.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/consolidate-pack.mjs`
-- **Lines of Code:** 606
-- **Last Modified:** `2026-12-21T09:30:14-05:00`
-- **SHA-256:** `d4bba1112100cdfe9ef6df14751bc0f5da579157ebbfc9fa8a24f35b1e7616d2`
+- **Lines of Code:** 607
+- **Last Modified:** `2026-12-21T11:50:19-05:00`
+- **SHA-256:** `e73928135faa237ef9618035026685cba762b65882c237a215fcd090e015ca6b`
 
 ## Exported Symbols & API
 - `MAX_FACT_REGISTRY_BYTES`
