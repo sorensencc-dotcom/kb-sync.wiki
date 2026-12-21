@@ -360,7 +360,7 @@
 - [[entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md]] — Metadata inventory for scripts/trm-review-queue.mjs in kb-sync (64 lines). Exports: listCandidateEvidence, promoteCandidateEvidence.
 - [[entities/kb-sync--scripts-trm-triage.mjs--b359105a.md]] — Metadata inventory for scripts/trm-triage.mjs in kb-sync (68 lines).
 - [[entities/kb-sync--scripts-validate-chunks.mjs--0cc731ff.md]] — Metadata inventory for scripts/validate-chunks.mjs in kb-sync (143 lines). Exports: REQUIRED_PROVENANCE_FIELDS, extractFrontmatter, validat…
-- [[entities/kb-sync--scripts-validate-drive-findings.mjs--967c64d0.md]] — Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (382 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, LINK_SCRUBBER_REGEX…
+- [[entities/kb-sync--scripts-validate-drive-findings.mjs--967c64d0.md]] — Metadata inventory for scripts/validate-drive-findings.mjs in kb-sync (395 lines). Exports: GAP_ID_REGEX, EMPTY_SHA256, LINK_SCRUBBER_REGEX…
 - [[entities/kb-sync--scripts-verify-dependencies.mjs--f9202d26.md]] — Metadata inventory for scripts/verify-dependencies.mjs in kb-sync (35 lines). Exports: REQUIRED, verifyDependencies.
 - [[entities/kb-sync--scripts-verify-dependencies.test.mjs--83a4de3e.md]] — Metadata inventory for scripts/verify-dependencies.test.mjs in kb-sync (43 lines).
 - [[entities/kb-sync--scripts-wiki-contract-backfill.mjs--312b2bf4.md]] — Metadata inventory for scripts/wiki-contract-backfill.mjs in kb-sync (195 lines).
@@ -523,7 +523,7 @@
 - [[entities/kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md]] — Metadata inventory for tests/trm/transaction-manager.test.mjs in kb-sync (63 lines).
 - [[entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md]] — Metadata inventory for tests/trm/trm-diff-ingestion.test.mjs in kb-sync (368 lines).
 - [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (185 lines).
-- [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (242 lines).
+- [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (270 lines).
 - [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (88 lines).
 - [[entities/kb-sync--tests-validate-staging-diff-subdir.test.mjs--b61b5f12.md]] — Metadata inventory for tests/validate-staging-diff-subdir.test.mjs in kb-sync (28 lines).
 - [[entities/kb-sync--tests-validate-staging-v12-features.ts--6c9da47a.md]] — Metadata inventory for tests/validate-staging-v12-features.ts in kb-sync (277 lines).

@@ -2137,7 +2137,7 @@
       "sha256": "95a69ac16d764473077c8c587645dd3d0f199ff37da69961b85e5205a82f27b1"
     },
     "entities/kb-sync--scripts-validate-drive-findings.mjs--967c64d0.md": {
-      "sha256": "55591646819b40c66bdd48c4e04b52188729a104fcfc7b7c9a5a4661fd911883"
+      "sha256": "12c7b57b22f89c626b85e9a97f649efe3a5978b9f08bf840cfc314bb54c1d202"
     },
     "entities/kb-sync--scripts-verify-dependencies.mjs--f9202d26.md": {
       "sha256": "a110d960340ce28070f6927257678596495ee8439cfbde04f17cb06be46c88cf"
@@ -2671,7 +2671,7 @@
       "sha256": "f1ca6d7ff08f118fd917aae83f30a9f4fdc9eb6ff8c0a9e7c82211c55d2c1640"
     },
     "entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md": {
-      "sha256": "99049d2a5ee21a48c35d4857118f13cdd7b233db7e49ddecad0503d59fabff14"
+      "sha256": "eb82cf61b2217f99583769f4bb26dd0ab62bdea0a5fd8d3c8ef5c33d11f153c8"
     },
     "entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md": {
       "sha256": "bb36cb28c56cebc091ca2976fbc5993891b4867c11a625cdc0c5185936cc8fd0"
@@ -3709,7 +3709,7 @@
       "sha256": "411f6cae9267433dc3e64a154ab1d7da873e29e3e08eca3ba067738464e690d5"
     },
     "index-research.md": {
-      "sha256": "530e1442036f9af3601dab01b9fd567d224c157d057d2f434d099aeaa30ac18a"
+      "sha256": "89c417f1675ce59c53dccb10b5683019952085b2f299a4abaa1570f584cbc9ba"
     },
     "index-source.md": {
       "sha256": "e0d7225ecadcecb246bd11d256aaca66024e22e0f846664fca9588a7198d7cbd"
@@ -4441,7 +4441,7 @@
       "sha256": "95a69ac16d764473077c8c587645dd3d0f199ff37da69961b85e5205a82f27b1"
     },
     "kb-sync--scripts-validate-drive-findings.mjs--967c64d0.md": {
-      "sha256": "55591646819b40c66bdd48c4e04b52188729a104fcfc7b7c9a5a4661fd911883"
+      "sha256": "12c7b57b22f89c626b85e9a97f649efe3a5978b9f08bf840cfc314bb54c1d202"
     },
     "kb-sync--scripts-verify-dependencies.mjs--f9202d26.md": {
       "sha256": "a110d960340ce28070f6927257678596495ee8439cfbde04f17cb06be46c88cf"
@@ -4975,7 +4975,7 @@
       "sha256": "f1ca6d7ff08f118fd917aae83f30a9f4fdc9eb6ff8c0a9e7c82211c55d2c1640"
     },
     "kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md": {
-      "sha256": "99049d2a5ee21a48c35d4857118f13cdd7b233db7e49ddecad0503d59fabff14"
+      "sha256": "eb82cf61b2217f99583769f4bb26dd0ab62bdea0a5fd8d3c8ef5c33d11f153c8"
     },
     "kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md": {
       "sha256": "bb36cb28c56cebc091ca2976fbc5993891b4867c11a625cdc0c5185936cc8fd0"
