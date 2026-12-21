@@ -65,6 +65,7 @@
 - [[entities/config.test.mjs.md]] — Legacy page name for config.test.mjs; redirects to 1 entity page.
 - [[entities/consolidate-pack-filename-buckets.test.mjs.md]] — Legacy page name for consolidate-pack-filename-buckets.test.mjs; redirects to 1 entity page.
 - [[entities/consolidate-pack-personal-os.test.mjs.md]] — Legacy page name for consolidate-pack-personal-os.test.mjs; redirects to 1 entity page.
+- [[entities/consolidate-pack-promotion-gates.test.mjs.md]] — Legacy page name for consolidate-pack-promotion-gates.test.mjs; redirects to 1 entity page.
 - [[entities/consolidate-pack-sharding.test.mjs.md]] — Legacy page name for consolidate-pack-sharding.test.mjs; redirects to 1 entity page.
 - [[entities/consolidate-pack.mjs.md]] — Legacy page name for consolidate-pack.mjs; redirects to 1 entity page.
 - [[entities/context-cache.test.ts.md]] — Legacy page name for context-cache.test.ts; redirects to 1 entity page.
@@ -274,7 +275,7 @@
 - [[entities/kb-sync--scripts-build-packs.mjs--3c450999.md]] — Metadata inventory for scripts/build-packs.mjs in kb-sync (28 lines). Exports: buildPacks.
 - [[entities/kb-sync--scripts-check-status.mjs--77152e14.md]] — Metadata inventory for scripts/check-status.mjs in kb-sync (133 lines).
 - [[entities/kb-sync--scripts-cleanup-logs-and-backups.mjs--dbed1d5e.md]] — Metadata inventory for scripts/cleanup-logs-and-backups.mjs in kb-sync (138 lines).
-- [[entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md]] — Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (631 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK…
+- [[entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md]] — Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (606 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK…
 - [[entities/kb-sync--scripts-ensure-dashboard-server.ps1--b7df880b.md]] — Metadata inventory for scripts/ensure-dashboard-server.ps1 in kb-sync (106 lines).
 - [[entities/kb-sync--scripts-fix-wiki-frontmatter.mjs--56c14522.md]] — Metadata inventory for scripts/fix-wiki-frontmatter.mjs in kb-sync (21 lines).
 - [[entities/kb-sync--scripts-fix-wiki-links.mjs--35762777.md]] — Metadata inventory for scripts/fix-wiki-links.mjs in kb-sync (16 lines).
@@ -291,7 +292,7 @@
 - [[entities/kb-sync--scripts-kb-content-lint.mjs--6853a871.md]] — Metadata inventory for scripts/kb-content-lint.mjs in kb-sync (130 lines). Exports: DEFAULT_MAX_AGE_DAYS, gitLastCommitTimes, lintContent, …
 - [[entities/kb-sync--scripts-kb-file-answer.mjs--d1783007.md]] — Metadata inventory for scripts/kb-file-answer.mjs in kb-sync (83 lines). Exports: ANSWERS_SUBDIR, slugify, buildNote, fileAnswer.
 - [[entities/kb-sync--scripts-launch-nlm-chrome.ps1--9714e3d4.md]] — Metadata inventory for scripts/launch-nlm-chrome.ps1 in kb-sync (156 lines).
-- [[entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md]] — Metadata inventory for scripts/lint-invariants.mjs in kb-sync (647 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkIm…
+- [[entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md]] — Metadata inventory for scripts/lint-invariants.mjs in kb-sync (707 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkIm…
 - [[entities/kb-sync--scripts-materialize-approved-result.mjs--63ae60c9.md]] — Metadata inventory for scripts/materialize-approved-result.mjs in kb-sync (53 lines).
 - [[entities/kb-sync--scripts-mcp-context-server.mjs--cd342ce0.md]] — Metadata inventory for scripts/mcp-context-server.mjs in kb-sync (7 lines).
 - [[entities/kb-sync--scripts-mcp-idempotency.mjs--0787e497.md]] — Metadata inventory for scripts/mcp-idempotency.mjs in kb-sync (200 lines). Exports: CLIENT_REQUEST_ID, RETRY_AFTER_SECONDS, FAILED_RETRY_CA…
@@ -375,7 +376,8 @@
 - [[entities/kb-sync--tests-compactor-integration.test.mjs--be18bee6.md]] — Metadata inventory for tests/compactor-integration.test.mjs in kb-sync (59 lines).
 - [[entities/kb-sync--tests-config-loader-array.test.mjs--3b2a1372.md]] — Metadata inventory for tests/config-loader-array.test.mjs in kb-sync (32 lines).
 - [[entities/kb-sync--tests-consolidate-pack-filename-buckets.test.mjs--b35c2800.md]] — Metadata inventory for tests/consolidate-pack-filename-buckets.test.mjs in kb-sync (229 lines).
-- [[entities/kb-sync--tests-consolidate-pack-personal-os.test.mjs--10c1f38d.md]] — Metadata inventory for tests/consolidate-pack-personal-os.test.mjs in kb-sync (81 lines).
+- [[entities/kb-sync--tests-consolidate-pack-personal-os.test.mjs--10c1f38d.md]] — Metadata inventory for tests/consolidate-pack-personal-os.test.mjs in kb-sync (133 lines).
+- [[entities/kb-sync--tests-consolidate-pack-promotion-gates.test.mjs--503dae96.md]] — Metadata inventory for tests/consolidate-pack-promotion-gates.test.mjs in kb-sync (188 lines).
 - [[entities/kb-sync--tests-consolidate-pack-sharding.test.mjs--6938b066.md]] — Metadata inventory for tests/consolidate-pack-sharding.test.mjs in kb-sync (66 lines).
 - [[entities/kb-sync--tests-context-cache.test.ts--fe4ab315.md]] — Metadata inventory for tests/context-cache.test.ts in kb-sync (317 lines).
 - [[entities/kb-sync--tests-core-config.test.mjs--95fe7cf1.md]] — Metadata inventory for tests/core/config.test.mjs in kb-sync (495 lines).
@@ -417,7 +419,7 @@
 - [[entities/kb-sync--tests-key-registry-concurrency.test.mjs--4ddc2047.md]] — Metadata inventory for tests/key-registry-concurrency.test.mjs in kb-sync (59 lines).
 - [[entities/kb-sync--tests-link-sanitizer.test.ts--88db243b.md]] — Metadata inventory for tests/link-sanitizer.test.ts in kb-sync (43 lines).
 - [[entities/kb-sync--tests-lint-invariants-runtime-state.test.mjs--094727d8.md]] — Metadata inventory for tests/lint-invariants-runtime-state.test.mjs in kb-sync (33 lines).
-- [[entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md]] — Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (363 lines). Exports: saveCategoriesData, writeFileAtomic, isPidAlive.
+- [[entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md]] — Metadata inventory for tests/lint-invariants.test.mjs in kb-sync (437 lines). Exports: saveCategoriesData, writeFileAtomic, isPidAlive, DEA…
 - [[entities/kb-sync--tests-lint-question-configs.test.mjs--81510275.md]] — Metadata inventory for tests/lint-question-configs.test.mjs in kb-sync (65 lines).
 - [[entities/kb-sync--tests-local-file-adapter-transport.test.mjs--db8bbcb3.md]] — Metadata inventory for tests/local-file-adapter-transport.test.mjs in kb-sync (51 lines).
 - [[entities/kb-sync--tests-materialize-approved-result-cli.test.mjs--7acab434.md]] — Metadata inventory for tests/materialize-approved-result-cli.test.mjs in kb-sync (366 lines).
