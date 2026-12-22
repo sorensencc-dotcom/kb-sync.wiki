@@ -8,10 +8,10 @@ entityId: kb-sync--tests-lint-invariants-runtime-state.test.mjs--094727d8
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: aa2f4a9fd442395cdc6e30477d0a9443acd846d52fc0d34abd72cdc19a727efe
-sha256: 29e722a0683e02f0e0b618946cabf23f8ab1ce07232ebaca82f12860a1d487cc
-lastCommit: 2026-12-21T09:32:46-05:00
-summary: Metadata inventory for tests/lint-invariants-runtime-state.test.mjs in kb-sync (38 lines).
+inputHash: 30a0d13a1c62f1e4dae08977663d092ff8f19bb86f7634fa34d82503fed20bab
+sha256: c9e9605ca2d7d86914cbf8e093e42f65002ac4c25ea9f71f51c0e1060606324f
+lastCommit: 2026-12-22T21:10:21Z
+summary: Metadata inventory for tests/lint-invariants-runtime-state.test.mjs in kb-sync (74 lines).
 ---
 
 # lint-invariants-runtime-state.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/lint-invariants-runtime-state.test.mjs in 
 Metadata inventory for `tests/lint-invariants-runtime-state.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/lint-invariants-runtime-state.test.mjs`
-- **Lines of Code:** 38
-- **Last Modified:** `2026-12-21T09:32:46-05:00`
-- **SHA-256:** `29e722a0683e02f0e0b618946cabf23f8ab1ce07232ebaca82f12860a1d487cc`
+- **Lines of Code:** 74
+- **Last Modified:** `2026-12-22T21:10:21Z`
+- **SHA-256:** `c9e9605ca2d7d86914cbf8e093e42f65002ac4c25ea9f71f51c0e1060606324f`
 
 ## Source Citations
 - Source: `tests/lint-invariants-runtime-state.test.mjs`

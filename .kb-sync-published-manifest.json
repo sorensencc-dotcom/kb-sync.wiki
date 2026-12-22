@@ -1930,7 +1930,7 @@
       "sha256": "83d55822c06a51d015ef667f5b9801a4c6aa47771175f1474006ddd6d36c1639"
     },
     "entities/kb-sync--scripts-lint-invariants.mjs--aa74ea88.md": {
-      "sha256": "82645e10e1a60093515ae276d62ae284335f52d5a28c5cd5142c5b695c09c57a"
+      "sha256": "1f758b85e40ed8648333536299477ee4ea3c02bec006677821ce9bb1bcede75a"
     },
     "entities/kb-sync--scripts-materialize-approved-result.mjs--63ae60c9.md": {
       "sha256": "872d1432b53675aa62ff90fbe0503fc74304759f81a796b72b7e154b5d12c991"
@@ -2347,7 +2347,7 @@
       "sha256": "f5e4f1f53ff9e5ac5ec1b48dff7ee2f091a7282b90b25ec80c46e9fcbfceb5b1"
     },
     "entities/kb-sync--tests-lint-invariants-runtime-state.test.mjs--094727d8.md": {
-      "sha256": "73d76b6632a34c3cbc3cca1a6d30044550f06ab6b8c6a9b0ee15bbf443fc20df"
+      "sha256": "dd7df38cf835bd51e68688ed8ed0bcc7754638f32a35fdfe0656ccbf2268e656"
     },
     "entities/kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md": {
       "sha256": "3fcd5e60495d2eae6484ecaa1d1934252b01b0aea8400f703cacda7632829cc3"
@@ -3733,7 +3733,7 @@
       "sha256": "411f6cae9267433dc3e64a154ab1d7da873e29e3e08eca3ba067738464e690d5"
     },
     "index-research.md": {
-      "sha256": "b52a292bb8f482fc72804455cefdbfa196d069d0aea089a5a9deede53da52af7"
+      "sha256": "e4936f7e735ce6e44496f5931015d04a5fd190619c1f4516b122befc9e115cf5"
     },
     "index-source.md": {
       "sha256": "e0d7225ecadcecb246bd11d256aaca66024e22e0f846664fca9588a7198d7cbd"
@@ -4258,7 +4258,7 @@
       "sha256": "83d55822c06a51d015ef667f5b9801a4c6aa47771175f1474006ddd6d36c1639"
     },
     "kb-sync--scripts-lint-invariants.mjs--aa74ea88.md": {
-      "sha256": "82645e10e1a60093515ae276d62ae284335f52d5a28c5cd5142c5b695c09c57a"
+      "sha256": "1f758b85e40ed8648333536299477ee4ea3c02bec006677821ce9bb1bcede75a"
     },
     "kb-sync--scripts-materialize-approved-result.mjs--63ae60c9.md": {
       "sha256": "872d1432b53675aa62ff90fbe0503fc74304759f81a796b72b7e154b5d12c991"
@@ -4675,7 +4675,7 @@
       "sha256": "f5e4f1f53ff9e5ac5ec1b48dff7ee2f091a7282b90b25ec80c46e9fcbfceb5b1"
     },
     "kb-sync--tests-lint-invariants-runtime-state.test.mjs--094727d8.md": {
-      "sha256": "73d76b6632a34c3cbc3cca1a6d30044550f06ab6b8c6a9b0ee15bbf443fc20df"
+      "sha256": "dd7df38cf835bd51e68688ed8ed0bcc7754638f32a35fdfe0656ccbf2268e656"
     },
     "kb-sync--tests-lint-invariants.test.mjs--ce248bb1.md": {
       "sha256": "3fcd5e60495d2eae6484ecaa1d1934252b01b0aea8400f703cacda7632829cc3"

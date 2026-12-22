@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-lint-invariants.mjs--aa74ea88
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: b38630ecea262188c9e784e5e7444ca84a446be1aaafcd56601cf3d5912bf9d7
-sha256: d6b7e896f9d3ca9d1773dc63d81e5368cfb7e1be45379d996abf40b1929fc4b4
-lastCommit: 2026-12-21T09:44:57-05:00
-summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (757 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkImmutableStagingChanges, checkRuntimeStateStaging, checkTrackedGeneratedWikiStubs, checkRepoTrackedGeneratedWikiStubs, checkDuplicateNotebookTargets, checkUnreferencedPackExports, checkRepoUnreferencedPackExports.
+inputHash: 8387a4dbeae69b6ee3501f647ab280950bed8d4939999bd1efc2858bd2d87136
+sha256: 9a565e877f6217a436eeec04dc1beab62cda9667eede5c4c3dbdb5b3734ef3f5
+lastCommit: 2026-12-22T21:10:21Z
+summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (775 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkImmutableStagingChanges, checkRuntimeStateStaging, checkTrackedGeneratedWikiStubs, checkRepoTrackedGeneratedWikiStubs, checkDuplicateNotebookTargets, checkUnreferencedPackExports, checkRepoUnreferencedPackExports.
 ---
 
 # lint-invariants.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (757 line
 Metadata inventory for `scripts/lint-invariants.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/lint-invariants.mjs`
-- **Lines of Code:** 757
-- **Last Modified:** `2026-12-21T09:44:57-05:00`
-- **SHA-256:** `d6b7e896f9d3ca9d1773dc63d81e5368cfb7e1be45379d996abf40b1929fc4b4`
+- **Lines of Code:** 775
+- **Last Modified:** `2026-12-22T21:10:21Z`
+- **SHA-256:** `9a565e877f6217a436eeec04dc1beab62cda9667eede5c4c3dbdb5b3734ef3f5`
 
 ## Exported Symbols & API
 - `lintSourceFile`
