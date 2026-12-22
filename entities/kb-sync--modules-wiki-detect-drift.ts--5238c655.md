@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-detect-drift.ts--5238c655
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: df6644191aa11cf2c04de71e5e7f4e34d013ac3be90a2efa600f70abe802e754
-sha256: 98d61295185ec09fb330a947e49062521527306374f3642abcd13ef2abee88bd
-lastCommit: 2026-12-14T12:04:37-05:00
-summary: Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (940 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptions, SyncMeta, sanitizeRelativePath, resolveStagingPaths, validateSnapshot, getLatestValidStagingDir, acquireLock, releaseLock, computeIncrementalDelta, materializeIncrementalStaging.
+inputHash: 8abdd10be39afca98afbc6040b5ae9ba83951b729668bd83ab2174721be50805
+sha256: ca7156b71047364ec426c996a3cbfebc980ee17ad28fc872b7ff9546eb102e82
+lastCommit: 2026-12-22T00:54:23-05:00
+summary: Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (950 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptions, SyncMeta, sanitizeRelativePath, resolveStagingPaths, validateSnapshot, getLatestValidStagingDir, acquireLock, releaseLock, computeIncrementalDelta, materializeIncrementalStaging.
 ---
 
 # detect-drift.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (940 lin
 Metadata inventory for `modules/wiki/detect-drift.ts` in **kb-sync**.
 
 - **File Path:** `modules/wiki/detect-drift.ts`
-- **Lines of Code:** 940
-- **Last Modified:** `2026-12-14T12:04:37-05:00`
-- **SHA-256:** `98d61295185ec09fb330a947e49062521527306374f3642abcd13ef2abee88bd`
+- **Lines of Code:** 950
+- **Last Modified:** `2026-12-22T00:54:23-05:00`
+- **SHA-256:** `ca7156b71047364ec426c996a3cbfebc980ee17ad28fc872b7ff9546eb102e82`
 
 ## Exported Symbols & API
 - `validateIsoUtcTimestamp`
@@ -42,6 +42,8 @@ Metadata inventory for `modules/wiki/detect-drift.ts` in **kb-sync**.
 - `releaseLock`
 - `computeIncrementalDelta`
 - `materializeIncrementalStaging`
+- `RUNTIME_TELEMETRY_EXCLUDES`
+- `isRuntimeTelemetryFile`
 - `classifySourceDrift`
 - `runDriftDetection`
 
