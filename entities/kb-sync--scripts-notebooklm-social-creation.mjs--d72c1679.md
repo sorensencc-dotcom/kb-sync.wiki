@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-notebooklm-social-creation.mjs--d72c1679
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: c9f58195c5f98be7f67747b3eaff54a476c6b7afaa27f56f67a81beace44d2bc
-sha256: a655542962cf8767c13d9aaf703566f112514fcc1fc75f70e170878bfc48010e
-lastCommit: 2026-12-21T16:04:23-05:00
-summary: Metadata inventory for scripts/notebooklm/social-creation.mjs in kb-sync (439 lines). Exports: publish.
+inputHash: 4d36a3fd79c70af3e87c61812bf1ebf7fe9b66b428ccf7f07d80649a9aa6d16a
+sha256: 7a246a7d494e56f34cda959d7bd997c8b1d431c8d52777e3c3fdd7e9cc4f866d
+lastCommit: 2026-12-22T15:18:13-05:00
+summary: Metadata inventory for scripts/notebooklm/social-creation.mjs in kb-sync (440 lines). Exports: publish.
 ---
 
 # social-creation.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/notebooklm/social-creation.mjs in kb-syn
 Metadata inventory for `scripts/notebooklm/social-creation.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/notebooklm/social-creation.mjs`
-- **Lines of Code:** 439
-- **Last Modified:** `2026-12-21T16:04:23-05:00`
-- **SHA-256:** `a655542962cf8767c13d9aaf703566f112514fcc1fc75f70e170878bfc48010e`
+- **Lines of Code:** 440
+- **Last Modified:** `2026-12-22T15:18:13-05:00`
+- **SHA-256:** `7a246a7d494e56f34cda959d7bd997c8b1d431c8d52777e3c3fdd7e9cc4f866d`
 
 ## Exported Symbols & API
 - `publish`
