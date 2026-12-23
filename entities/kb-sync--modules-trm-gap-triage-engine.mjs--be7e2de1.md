@@ -8,10 +8,10 @@ entityId: kb-sync--modules-trm-gap-triage-engine.mjs--be7e2de1
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 1b8f3ab7111057066ede018ea6c139416c6451b7721b64aea530d87f00e8d895
-sha256: 1539625d34171e6884f77caf56e15ab60bcb7b95f69bc4030355d51fbc17b7be
-lastCommit: 2026-12-18T09:25:32-05:00
-summary: Metadata inventory for modules/trm/gap-triage-engine.mjs in kb-sync (755 lines). Exports: parseNumericRange, evaluateClaim, slugifyTopicKey, parseGapItems, triageGapAgainstCache, executeGapTriage, reconcileResolvedGaps, evaluateActionCard.
+inputHash: 13bd8b796de0b75beac87a5081928d804a8284b095a8f849be614c672af29e05
+sha256: 7f5ec0d9d6486ab32143d9dc9612ff38fd4559da924c1ef923d42341eb6db283
+lastCommit: 2026-12-23T13:37:50-05:00
+summary: Metadata inventory for modules/trm/gap-triage-engine.mjs in kb-sync (782 lines). Exports: parseNumericRange, evaluateClaim, slugifyTopicKey, rfcSlugForGap, rfcHasFindings, parseGapItems, triageGapAgainstCache, executeGapTriage, reconcileResolvedGaps, evaluateActionCard.
 ---
 
 # gap-triage-engine.mjs
@@ -25,14 +25,16 @@ summary: Metadata inventory for modules/trm/gap-triage-engine.mjs in kb-sync (75
 Metadata inventory for `modules/trm/gap-triage-engine.mjs` in **kb-sync**.
 
 - **File Path:** `modules/trm/gap-triage-engine.mjs`
-- **Lines of Code:** 755
-- **Last Modified:** `2026-12-18T09:25:32-05:00`
-- **SHA-256:** `1539625d34171e6884f77caf56e15ab60bcb7b95f69bc4030355d51fbc17b7be`
+- **Lines of Code:** 782
+- **Last Modified:** `2026-12-23T13:37:50-05:00`
+- **SHA-256:** `7f5ec0d9d6486ab32143d9dc9612ff38fd4559da924c1ef923d42341eb6db283`
 
 ## Exported Symbols & API
 - `parseNumericRange`
 - `evaluateClaim`
 - `slugifyTopicKey`
+- `rfcSlugForGap`
+- `rfcHasFindings`
 - `parseGapItems`
 - `triageGapAgainstCache`
 - `executeGapTriage`

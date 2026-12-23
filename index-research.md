@@ -360,6 +360,7 @@
 - [[entities/kb-sync--scripts-trm-audio-drop.mjs--9215b68e.md]] — Metadata inventory for scripts/trm-audio-drop.mjs in kb-sync (117 lines). Exports: AUDIO_EXTS, isAudioFile, hashFileStream, whisperTranscri…
 - [[entities/kb-sync--scripts-trm-drive-common.mjs--a5d1e8b3.md]] — Metadata inventory for scripts/trm-drive-common.mjs in kb-sync (96 lines). Exports: KB_SYNC_ROOT, DEFAULT_CONFIG, loadDriveConfig, isDriveR…
 - [[entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md]] — Metadata inventory for scripts/trm-ingest-drive.mjs in kb-sync (610 lines). Exports: withInboxLock, detectReadySignal, resolveTopicTargetDi…
+- [[entities/kb-sync--scripts-trm-migrate-rfc-filenames.mjs--3960d919.md]] — Metadata inventory for scripts/trm-migrate-rfc-filenames.mjs in kb-sync (212 lines). Exports: gitHistory, planRfcMigration, applyRfcMigrati…
 - [[entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md]] — Metadata inventory for scripts/trm-review-queue.mjs in kb-sync (64 lines). Exports: listCandidateEvidence, promoteCandidateEvidence.
 - [[entities/kb-sync--scripts-trm-triage.mjs--b359105a.md]] — Metadata inventory for scripts/trm-triage.mjs in kb-sync (68 lines).
 - [[entities/kb-sync--scripts-validate-chunks.mjs--0cc731ff.md]] — Metadata inventory for scripts/validate-chunks.mjs in kb-sync (143 lines). Exports: REQUIRED_PROVENANCE_FIELDS, extractFrontmatter, validat…
@@ -523,6 +524,7 @@
 - [[entities/kb-sync--tests-trm-manifest-runner.test.mjs--4edb5e84.md]] — Metadata inventory for tests/trm/manifest-runner.test.mjs in kb-sync (43 lines).
 - [[entities/kb-sync--tests-trm-pipeline.test.ts--162fcb2f.md]] — Metadata inventory for tests/trm-pipeline.test.ts in kb-sync (362 lines).
 - [[entities/kb-sync--tests-trm-review-queue.test.mjs--4dbd7e2e.md]] — Metadata inventory for tests/trm-review-queue.test.mjs in kb-sync (32 lines).
+- [[entities/kb-sync--tests-trm-rfc-filename-collisions.test.mjs--d2718c2a.md]] — Metadata inventory for tests/trm/rfc-filename-collisions.test.mjs in kb-sync (158 lines).
 - [[entities/kb-sync--tests-trm-scheduler.test.ps1--79717717.md]] — Metadata inventory for tests/trm/scheduler.test.ps1 in kb-sync (16 lines).
 - [[entities/kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md]] — Metadata inventory for tests/trm/transaction-manager.test.mjs in kb-sync (63 lines).
 - [[entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md]] — Metadata inventory for tests/trm/trm-diff-ingestion.test.mjs in kb-sync (368 lines).
@@ -650,6 +652,7 @@
 - [[entities/replace-pack-family-cli.mjs.md]] — Legacy page name for replace-pack-family-cli.mjs; redirects to 1 entity page.
 - [[entities/research_pipeline.json.md]] — Legacy page name for research_pipeline.json; redirects to 1 entity page.
 - [[entities/review-capacity.test.ts.md]] — Legacy page name for review-capacity.test.ts; redirects to 1 entity page.
+- [[entities/rfc-filename-collisions.test.mjs.md]] — Legacy page name for rfc-filename-collisions.test.mjs; redirects to 1 entity page.
 - [[entities/rollback.sh.md]] — Legacy page name for rollback.sh; redirects to 1 entity page.
 - [[entities/run-all.sh.md]] — Legacy page name for run-all.sh; redirects to 1 entity page.
 - [[entities/run-closed-loop-research-v2.mjs.md]] — Legacy page name for run-closed-loop-research-v2.mjs; redirects to 1 entity page.
@@ -746,6 +749,7 @@
 - [[entities/trm-drive-ready-precedence.test.mjs.md]] — Legacy page name for trm-drive-ready-precedence.test.mjs; redirects to 1 entity page.
 - [[entities/trm-ingest-audio.test.mjs.md]] — Legacy page name for trm-ingest-audio.test.mjs; redirects to 1 entity page.
 - [[entities/trm-ingest-drive.mjs.md]] — Legacy page name for trm-ingest-drive.mjs; redirects to 1 entity page.
+- [[entities/trm-migrate-rfc-filenames.mjs.md]] — Legacy page name for trm-migrate-rfc-filenames.mjs; redirects to 1 entity page.
 - [[entities/trm-pipeline.test.ts.md]] — Legacy page name for trm-pipeline.test.ts; redirects to 1 entity page.
 - [[entities/trm-review-queue.mjs.md]] — Legacy page name for trm-review-queue.mjs; redirects to 1 entity page.
 - [[entities/trm-review-queue.test.mjs.md]] — Legacy page name for trm-review-queue.test.mjs; redirects to 1 entity page.
