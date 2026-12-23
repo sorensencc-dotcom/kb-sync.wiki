@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-trm-migrate-rfc-filenames.mjs--3960d919
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 506d118e404e85e281ddfe23304a0a2c94b9e43d5f8928c5625d7c37720ac3fe
-sha256: f127443a39d4acf4e2416a8fb02b89d2e94ff0ad1865811efcc7dfc006c8b6d6
-lastCommit: 2026-12-23T13:37:50-05:00
-summary: Metadata inventory for scripts/trm-migrate-rfc-filenames.mjs in kb-sync (212 lines). Exports: gitHistory, planRfcMigration, applyRfcMigration, auditResolvedGaps.
+inputHash: f01eb1e3b98030082655b9fc2b9550217dc573b13cc4c3c89d74084e2f1d0564
+sha256: 5a76f40d27c8ad2d3ac26edd4bf6aa271862c3866649962a450f3201cbc5799c
+lastCommit: 2026-12-23T15:40:32-05:00
+summary: Metadata inventory for scripts/trm-migrate-rfc-filenames.mjs in kb-sync (263 lines). Exports: gitHistory, planRfcMigration, planResolvedRestore, applyRfcMigration, applyResolvedRestore, auditResolvedGaps.
 ---
 
 # trm-migrate-rfc-filenames.mjs
@@ -25,14 +25,16 @@ summary: Metadata inventory for scripts/trm-migrate-rfc-filenames.mjs in kb-sync
 Metadata inventory for `scripts/trm-migrate-rfc-filenames.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/trm-migrate-rfc-filenames.mjs`
-- **Lines of Code:** 212
-- **Last Modified:** `2026-12-23T13:37:50-05:00`
-- **SHA-256:** `f127443a39d4acf4e2416a8fb02b89d2e94ff0ad1865811efcc7dfc006c8b6d6`
+- **Lines of Code:** 263
+- **Last Modified:** `2026-12-23T15:40:32-05:00`
+- **SHA-256:** `5a76f40d27c8ad2d3ac26edd4bf6aa271862c3866649962a450f3201cbc5799c`
 
 ## Exported Symbols & API
 - `gitHistory`
 - `planRfcMigration`
+- `planResolvedRestore`
 - `applyRfcMigration`
+- `applyResolvedRestore`
 - `auditResolvedGaps`
 
 ## Source Citations

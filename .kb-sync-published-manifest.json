@@ -2137,7 +2137,7 @@
       "sha256": "0eca5bd663c6131c2fcff44393aa60a492b41c3d21cdbc4ea77d060c4135b36a"
     },
     "entities/kb-sync--scripts-trm-migrate-rfc-filenames.mjs--3960d919.md": {
-      "sha256": "d2fe399a9388b38dc9ce096fcfea0ba751dbc80455767d7ca5e063c37d9c90d4"
+      "sha256": "237dd3979b0672da13c5b044a2250672bb027b6af33050316de17e3345726b55"
     },
     "entities/kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -2671,7 +2671,7 @@
       "sha256": "27d2b09e929ba4cf8d7f27ae058b7ec9d33c2a5e926f366442f1bf4ef664bdcb"
     },
     "entities/kb-sync--tests-trm-rfc-filename-collisions.test.mjs--d2718c2a.md": {
-      "sha256": "a3874706cccd1cddaf9058073aaff2b1a3b596a91aad100967fde16a9d6ac345"
+      "sha256": "221ad0da6c793d247ca708c050c351ff8c2e444669c0d414b4376137e4331760"
     },
     "entities/kb-sync--tests-trm-scheduler.test.ps1--79717717.md": {
       "sha256": "00849dc2d88ee305e88405dcb1ec5b04eeba864fb4798e4feafd2c15f6bd8601"
@@ -3745,7 +3745,7 @@
       "sha256": "3d045e697b51a600a84cf532e45f94ad03d525eda9db8026f471358ff99d8360"
     },
     "index-research.md": {
-      "sha256": "bc6e28db82e3aad64bc2c363abc37f7aa0179a6e1b158deb578b438fcc8c82fc"
+      "sha256": "52ba27e380119a52939e208ae3f26093479bc09e4fc613917d468b6fd5b66e61"
     },
     "index-source.md": {
       "sha256": "e0d7225ecadcecb246bd11d256aaca66024e22e0f846664fca9588a7198d7cbd"
@@ -4477,7 +4477,7 @@
       "sha256": "0eca5bd663c6131c2fcff44393aa60a492b41c3d21cdbc4ea77d060c4135b36a"
     },
     "kb-sync--scripts-trm-migrate-rfc-filenames.mjs--3960d919.md": {
-      "sha256": "d2fe399a9388b38dc9ce096fcfea0ba751dbc80455767d7ca5e063c37d9c90d4"
+      "sha256": "237dd3979b0672da13c5b044a2250672bb027b6af33050316de17e3345726b55"
     },
     "kb-sync--scripts-trm-review-queue.mjs--33e7c2bd.md": {
       "sha256": "bb2a57f6f2becfbb379476d23dbc50e02dbe3ddeb0febdbc940f3350d5978d50"
@@ -5011,7 +5011,7 @@
       "sha256": "27d2b09e929ba4cf8d7f27ae058b7ec9d33c2a5e926f366442f1bf4ef664bdcb"
     },
     "kb-sync--tests-trm-rfc-filename-collisions.test.mjs--d2718c2a.md": {
-      "sha256": "a3874706cccd1cddaf9058073aaff2b1a3b596a91aad100967fde16a9d6ac345"
+      "sha256": "221ad0da6c793d247ca708c050c351ff8c2e444669c0d414b4376137e4331760"
     },
     "kb-sync--tests-trm-scheduler.test.ps1--79717717.md": {
       "sha256": "00849dc2d88ee305e88405dcb1ec5b04eeba864fb4798e4feafd2c15f6bd8601"
