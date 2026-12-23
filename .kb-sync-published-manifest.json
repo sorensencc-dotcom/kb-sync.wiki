@@ -1876,7 +1876,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "8f57d4d7567a54c7eee6fb7d745f208ec813d2a4b037276efb20420cb25551a7"
+      "sha256": "b7a12f77f7b5d6a7eceb4d55eacd4933e8b74a837831dac21c294a920f4d1ec8"
     },
     "entities/kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -2215,7 +2215,7 @@
       "sha256": "82244affd8431c1360f9487a4ff92911869efa873f4a30316c2c22d7ca604b16"
     },
     "entities/kb-sync--tests-consolidate-pack-promotion-gates.test.mjs--503dae96.md": {
-      "sha256": "661194babb27b1aff1a3ae062064c84423495d03f03a69dd30d897f381bfdd2d"
+      "sha256": "3a5ca5f48de873fa525ca477444bc2edfa9a8113c6427927f9425eb601bf0249"
     },
     "entities/kb-sync--tests-consolidate-pack-sharding.test.mjs--6938b066.md": {
       "sha256": "2d29103d8adee4ae230e5559351c8ea01571677885883dea521419e6517b950b"
@@ -3733,7 +3733,7 @@
       "sha256": "411f6cae9267433dc3e64a154ab1d7da873e29e3e08eca3ba067738464e690d5"
     },
     "index-research.md": {
-      "sha256": "e4936f7e735ce6e44496f5931015d04a5fd190619c1f4516b122befc9e115cf5"
+      "sha256": "8fdb1130b76e692576cf3e6052bac20c1367ad05406b7fa44ffebb65c1d985f2"
     },
     "index-source.md": {
       "sha256": "e0d7225ecadcecb246bd11d256aaca66024e22e0f846664fca9588a7198d7cbd"
@@ -4204,7 +4204,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "8f57d4d7567a54c7eee6fb7d745f208ec813d2a4b037276efb20420cb25551a7"
+      "sha256": "b7a12f77f7b5d6a7eceb4d55eacd4933e8b74a837831dac21c294a920f4d1ec8"
     },
     "kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "920e2d90a3673b9b49152515b03b54133cc59ed0c03523660eb4a49cc09cb72c"
@@ -4543,7 +4543,7 @@
       "sha256": "82244affd8431c1360f9487a4ff92911869efa873f4a30316c2c22d7ca604b16"
     },
     "kb-sync--tests-consolidate-pack-promotion-gates.test.mjs--503dae96.md": {
-      "sha256": "661194babb27b1aff1a3ae062064c84423495d03f03a69dd30d897f381bfdd2d"
+      "sha256": "3a5ca5f48de873fa525ca477444bc2edfa9a8113c6427927f9425eb601bf0249"
     },
     "kb-sync--tests-consolidate-pack-sharding.test.mjs--6938b066.md": {
       "sha256": "2d29103d8adee4ae230e5559351c8ea01571677885883dea521419e6517b950b"

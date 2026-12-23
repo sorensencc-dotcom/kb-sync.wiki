@@ -8,10 +8,10 @@ entityId: kb-sync--tests-consolidate-pack-promotion-gates.test.mjs--503dae96
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 6e7ac256323545c0514c5d6f4c22769c2cfa969492dc1d30aada834607c04f26
-sha256: 626ae9ae461492e26fe1b61090f79cdf7d95368852bcc9ca7982ea15e369ae10
-lastCommit: 2026-12-21T09:30:14-05:00
-summary: Metadata inventory for tests/consolidate-pack-promotion-gates.test.mjs in kb-sync (188 lines).
+inputHash: 0fa61d03c0cbc6acb0999a25aab1c974c98906558148ce61ed91296f3df17cc9
+sha256: 42699a8d56bd562edb4f7e2018e5f23c397e53fbe5289f3e5c43df169a7bf5fd
+lastCommit: 2026-12-23T13:52:25Z
+summary: Metadata inventory for tests/consolidate-pack-promotion-gates.test.mjs in kb-sync (302 lines).
 ---
 
 # consolidate-pack-promotion-gates.test.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/consolidate-pack-promotion-gates.test.mjs 
 Metadata inventory for `tests/consolidate-pack-promotion-gates.test.mjs` in **kb-sync**.
 
 - **File Path:** `tests/consolidate-pack-promotion-gates.test.mjs`
-- **Lines of Code:** 188
-- **Last Modified:** `2026-12-21T09:30:14-05:00`
-- **SHA-256:** `626ae9ae461492e26fe1b61090f79cdf7d95368852bcc9ca7982ea15e369ae10`
+- **Lines of Code:** 302
+- **Last Modified:** `2026-12-23T13:52:25Z`
+- **SHA-256:** `42699a8d56bd562edb4f7e2018e5f23c397e53fbe5289f3e5c43df169a7bf5fd`
 
 ## Source Citations
 - Source: `tests/consolidate-pack-promotion-gates.test.mjs`

@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-consolidate-pack.mjs--2d0ade00
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 2448ba0b47bdc250b8ad29e7d1264588c36b9c2f6a503388b5338d1018aef28e
-sha256: 1ebac9fe3e491579d6b60e18707c342a7a4f9962020ce02b195976331d4a1bf9
-lastCommit: 2026-12-21T12:07:02-05:00
-summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (618 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK_MAP, isSoftwareEntityReference, isSoftwareDomainContamination, passesMasterKbPromotionGates, isSoftwareEntityLeak, resolveFilenameBuckets, computeSha256, formatFactEntry, formatFactRegistrySection, loadScopedFacts.
+inputHash: f55c6a87ee805eb680f9c2c745e108e330eef245e7dd855e7c648560e78f008d
+sha256: bc4d0388354fee3f51522624a6185af959a47104b93d7ceb857fb29bb09af47f
+lastCommit: 2026-12-23T13:52:25Z
+summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (648 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK_MAP, isSoftwareEntityReference, isSoftwareDomainContamination, normalizeFrontmatterStatus, passesMasterKbPromotionGates, isSoftwareEntityLeak, resolveFilenameBuckets, computeSha256, formatFactEntry, formatFactRegistrySection.
 ---
 
 # consolidate-pack.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (618 lin
 Metadata inventory for `scripts/consolidate-pack.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/consolidate-pack.mjs`
-- **Lines of Code:** 618
-- **Last Modified:** `2026-12-21T12:07:02-05:00`
-- **SHA-256:** `1ebac9fe3e491579d6b60e18707c342a7a4f9962020ce02b195976331d4a1bf9`
+- **Lines of Code:** 648
+- **Last Modified:** `2026-12-23T13:52:25Z`
+- **SHA-256:** `bc4d0388354fee3f51522624a6185af959a47104b93d7ceb857fb29bb09af47f`
 
 ## Exported Symbols & API
 - `MAX_FACT_REGISTRY_BYTES`
@@ -35,6 +35,7 @@ Metadata inventory for `scripts/consolidate-pack.mjs` in **kb-sync**.
 - `THEMATIC_PACK_MAP`
 - `isSoftwareEntityReference`
 - `isSoftwareDomainContamination`
+- `normalizeFrontmatterStatus`
 - `passesMasterKbPromotionGates`
 - `isSoftwareEntityLeak`
 - `resolveFilenameBuckets`
