@@ -346,7 +346,7 @@
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research-Audit.ps1--44709308.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research-Audit.ps1 in kb-sync (95 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Research.ps1--00d8ca28.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Research.ps1 in kb-sync (72 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1--3e9c82e3.md]] — Metadata inventory for scripts/schedule-task-wrapper-KB-Sync-Wiki-Automate.ps1 in kb-sync (46 lines).
-- [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Drive-Sync.ps1--813323b1.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Drive-Sync.ps1 in kb-sync (113 lines).
+- [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Drive-Sync.ps1--813323b1.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Drive-Sync.ps1 in kb-sync (115 lines).
 - [[entities/kb-sync--scripts-schedule-task-wrapper-TRM-Triage.ps1--887d6fbc.md]] — Metadata inventory for scripts/schedule-task-wrapper-TRM-Triage.ps1 in kb-sync (143 lines).
 - [[entities/kb-sync--scripts-secret-scan-hook.sh--544b19bf.md]] — Metadata inventory for scripts/secret-scan-hook.sh in kb-sync (36 lines).
 - [[entities/kb-sync--scripts-secret-scan.mjs--4e399018.md]] — Metadata inventory for scripts/secret-scan.mjs in kb-sync (51 lines).
@@ -519,6 +519,7 @@
 - [[entities/kb-sync--tests-trm-drive-mixed-agent.test.mjs--5cdfb75b.md]] — Metadata inventory for tests/trm-drive-mixed-agent.test.mjs in kb-sync (14 lines).
 - [[entities/kb-sync--tests-trm-drive-mobile-inbox.test.mjs--deabb1b7.md]] — Metadata inventory for tests/trm-drive-mobile-inbox.test.mjs in kb-sync (384 lines).
 - [[entities/kb-sync--tests-trm-drive-ready-precedence.test.mjs--e924860b.md]] — Metadata inventory for tests/trm-drive-ready-precedence.test.mjs in kb-sync (18 lines).
+- [[entities/kb-sync--tests-trm-drive-sync-wrapper.test.mjs--f3048533.md]] — Metadata inventory for tests/trm-drive-sync-wrapper.test.mjs in kb-sync (39 lines).
 - [[entities/kb-sync--tests-trm-evaluators.test.mjs--10d6419a.md]] — Metadata inventory for tests/trm/evaluators.test.mjs in kb-sync (17 lines).
 - [[entities/kb-sync--tests-trm-ingest-audio.test.mjs--96ae3a84.md]] — Metadata inventory for tests/trm-ingest-audio.test.mjs in kb-sync (93 lines).
 - [[entities/kb-sync--tests-trm-manifest-runner.test.mjs--4edb5e84.md]] — Metadata inventory for tests/trm/manifest-runner.test.mjs in kb-sync (43 lines).
@@ -747,6 +748,7 @@
 - [[entities/trm-drive-mixed-agent.test.mjs.md]] — Legacy page name for trm-drive-mixed-agent.test.mjs; redirects to 1 entity page.
 - [[entities/trm-drive-mobile-inbox.test.mjs.md]] — Legacy page name for trm-drive-mobile-inbox.test.mjs; redirects to 1 entity page.
 - [[entities/trm-drive-ready-precedence.test.mjs.md]] — Legacy page name for trm-drive-ready-precedence.test.mjs; redirects to 1 entity page.
+- [[entities/trm-drive-sync-wrapper.test.mjs.md]] — Legacy page name for trm-drive-sync-wrapper.test.mjs; redirects to 1 entity page.
 - [[entities/trm-ingest-audio.test.mjs.md]] — Legacy page name for trm-ingest-audio.test.mjs; redirects to 1 entity page.
 - [[entities/trm-ingest-drive.mjs.md]] — Legacy page name for trm-ingest-drive.mjs; redirects to 1 entity page.
 - [[entities/trm-migrate-rfc-filenames.mjs.md]] — Legacy page name for trm-migrate-rfc-filenames.mjs; redirects to 1 entity page.
