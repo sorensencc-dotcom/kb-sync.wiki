@@ -8,10 +8,10 @@ entityId: kb-sync--modules-obsidian-providers-anthropicProvider.ts--d4de665a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 8cb221b9926ae7de61bf9c0ceda363dac4886a73ded61e166e5ef23e321de731
-sha256: 5d079268e941ea620c7b491f616a6c3763ea09501ace8eab28d53deed388f5f3
-lastCommit: 2026-08-15T13:26:14-04:00
-summary: Metadata inventory for modules/obsidian/providers/anthropicProvider.ts in kb-sync (162 lines). Exports: AnthropicProvider.
+inputHash: f95aed0f549dedf0c07da796897f32e19690bb5c2aeefab852bc2b6287a1cec5
+sha256: fb3e3f993bc03e0f7cb7e4034f40eb78473fbbe9fad8b6045df3ed8bc7f728a4
+lastCommit: 2026-12-24T06:00:23-05:00
+summary: Metadata inventory for modules/obsidian/providers/anthropicProvider.ts in kb-sync (163 lines). Exports: AnthropicProvider.
 ---
 
 # anthropicProvider.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/obsidian/providers/anthropicProvider.ts 
 Metadata inventory for `modules/obsidian/providers/anthropicProvider.ts` in **kb-sync**.
 
 - **File Path:** `modules/obsidian/providers/anthropicProvider.ts`
-- **Lines of Code:** 162
-- **Last Modified:** `2026-08-15T13:26:14-04:00`
-- **SHA-256:** `5d079268e941ea620c7b491f616a6c3763ea09501ace8eab28d53deed388f5f3`
+- **Lines of Code:** 163
+- **Last Modified:** `2026-12-24T06:00:23-05:00`
+- **SHA-256:** `fb3e3f993bc03e0f7cb7e4034f40eb78473fbbe9fad8b6045df3ed8bc7f728a4`
 
 ## Exported Symbols & API
 - `AnthropicProvider`

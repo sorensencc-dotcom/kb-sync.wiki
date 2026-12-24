@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-lint-invariants.mjs--aa74ea88
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 8387a4dbeae69b6ee3501f647ab280950bed8d4939999bd1efc2858bd2d87136
-sha256: 9a565e877f6217a436eeec04dc1beab62cda9667eede5c4c3dbdb5b3734ef3f5
-lastCommit: 2026-12-22T21:10:21Z
-summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (775 lines). Exports: lintSourceFile, lintFiles, collectDefaultFiles, checkImmutableStagingChanges, checkRuntimeStateStaging, checkTrackedGeneratedWikiStubs, checkRepoTrackedGeneratedWikiStubs, checkDuplicateNotebookTargets, checkUnreferencedPackExports, checkRepoUnreferencedPackExports.
+inputHash: 2616ce1c6336258697eb7d0a59501145a5edb9eab61da35cd9ebfa71b4fa6c75
+sha256: f4e0b11843a8c6bb5f6cc6e9b37eeea0c244a95afaad06b7fc81858fd4c9c3b0
+lastCommit: 2026-12-24T06:32:08-05:00
+summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (849 lines). Exports: lintSourceFile, lintRatchetedFiles, collectRatchetedViolations, lintFiles, collectDefaultFiles, checkImmutableStagingChanges, checkRuntimeStateStaging, checkTrackedGeneratedWikiStubs, checkRepoTrackedGeneratedWikiStubs, checkDuplicateNotebookTargets, checkUnreferencedPackExports, checkRepoUnreferencedPackExports.
 ---
 
 # lint-invariants.mjs
@@ -25,12 +25,14 @@ summary: Metadata inventory for scripts/lint-invariants.mjs in kb-sync (775 line
 Metadata inventory for `scripts/lint-invariants.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/lint-invariants.mjs`
-- **Lines of Code:** 775
-- **Last Modified:** `2026-12-22T21:10:21Z`
-- **SHA-256:** `9a565e877f6217a436eeec04dc1beab62cda9667eede5c4c3dbdb5b3734ef3f5`
+- **Lines of Code:** 849
+- **Last Modified:** `2026-12-24T06:32:08-05:00`
+- **SHA-256:** `f4e0b11843a8c6bb5f6cc6e9b37eeea0c244a95afaad06b7fc81858fd4c9c3b0`
 
 ## Exported Symbols & API
 - `lintSourceFile`
+- `lintRatchetedFiles`
+- `collectRatchetedViolations`
 - `lintFiles`
 - `collectDefaultFiles`
 - `checkImmutableStagingChanges`

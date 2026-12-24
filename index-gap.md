@@ -8,13 +8,13 @@
 - [[entities/gap-triage-engine.mjs.md]] — Legacy page name for gap-triage-engine.mjs; redirects to 1 entity page.
 - [[entities/gap-triage-engine.test.mjs.md]] — Legacy page name for gap-triage-engine.test.mjs; redirects to 1 entity page.
 - [[entities/kb-sync--modules-trm-gap-normalizer.mjs--08eba60d.md]] — Metadata inventory for modules/trm/gap-normalizer.mjs in kb-sync (327 lines). Exports: canonicalizeSpanText, computeSpanHash, normalizeGapT…
-- [[entities/kb-sync--modules-trm-gap-triage-engine.mjs--be7e2de1.md]] — Metadata inventory for modules/trm/gap-triage-engine.mjs in kb-sync (786 lines). Exports: parseNumericRange, evaluateClaim, slugifyTopicKey…
+- [[entities/kb-sync--modules-trm-gap-triage-engine.mjs--be7e2de1.md]] — Metadata inventory for modules/trm/gap-triage-engine.mjs in kb-sync (795 lines). Exports: parseNumericRange, evaluateClaim, slugifyTopicKey…
 - [[entities/kb-sync--scripts-trm-export-gaps.mjs--a02302a7.md]] — Metadata inventory for scripts/trm-export-gaps.mjs in kb-sync (279 lines). Exports: BANNED_MODERN_TERMS, validateGapCardForExport, evaluate…
 - [[entities/kb-sync--scripts-trm-gap-backlog.mjs--43e4beba.md]] — Metadata inventory for scripts/trm-gap-backlog.mjs in kb-sync (121 lines). Exports: demoteGaps, promoteGaps.
 - [[entities/kb-sync--tests-gap-normalizer.test.mjs--4c620266.md]] — Metadata inventory for tests/gap-normalizer.test.mjs in kb-sync (153 lines).
 - [[entities/kb-sync--tests-trm-gap-backlog.test.mjs--72287f6a.md]] — Metadata inventory for tests/trm/gap-backlog.test.mjs in kb-sync (87 lines).
 - [[entities/kb-sync--tests-trm-gap-normalizer.test.mjs--c043bc7c.md]] — Metadata inventory for tests/trm/gap-normalizer.test.mjs in kb-sync (35 lines).
-- [[entities/kb-sync--tests-trm-gap-triage-engine.test.mjs--aac28213.md]] — Metadata inventory for tests/trm/gap-triage-engine.test.mjs in kb-sync (136 lines).
+- [[entities/kb-sync--tests-trm-gap-triage-engine.test.mjs--aac28213.md]] — Metadata inventory for tests/trm/gap-triage-engine.test.mjs in kb-sync (109 lines).
 - [[entities/kb-sync--tests-trm-gap-triage.test.ts--2cf8bf72.md]] — Metadata inventory for tests/trm-gap-triage.test.ts in kb-sync (393 lines).
 - [[entities/kb-sync--tests-trm-gaps-rfc-links.test.mjs--91b03395.md]] — Metadata inventory for tests/trm-gaps-rfc-links.test.mjs in kb-sync (31 lines).
 - [[entities/trm-export-gaps.mjs.md]] — Legacy page name for trm-export-gaps.mjs; redirects to 1 entity page.
