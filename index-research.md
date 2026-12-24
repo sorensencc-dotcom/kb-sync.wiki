@@ -471,7 +471,7 @@
 - [[entities/kb-sync--tests-notebooklm-telemetry-contract.test.mjs--f4bf4dfa.md]] — Metadata inventory for tests/notebooklm-telemetry-contract.test.mjs in kb-sync (37 lines).
 - [[entities/kb-sync--tests-obsidian-coverage-policy.test.mjs--82c060c0.md]] — Metadata inventory for tests/obsidian-coverage-policy.test.mjs in kb-sync (38 lines).
 - [[entities/kb-sync--tests-obsidian-providers-localProvider.test.ts--cd63164e.md]] — Metadata inventory for tests/obsidian/providers/localProvider.test.ts in kb-sync (58 lines).
-- [[entities/kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md]] — Metadata inventory for tests/obsidian-sync-verification.ts in kb-sync (272 lines).
+- [[entities/kb-sync--tests-obsidian-sync-verification.ts--459bdcc1.md]] — Metadata inventory for tests/obsidian-sync-verification.ts in kb-sync (274 lines).
 - [[entities/kb-sync--tests-offline-template-provider.test.ts--f54b8218.md]] — Metadata inventory for tests/offline-template-provider.test.ts in kb-sync (125 lines).
 - [[entities/kb-sync--tests-pack-registry-coverage.test.mjs--c6ed5d57.md]] — Metadata inventory for tests/pack-registry-coverage.test.mjs in kb-sync (48 lines).
 - [[entities/kb-sync--tests-path-normalizer-verification.ts--4e501233.md]] — Metadata inventory for tests/path-normalizer-verification.ts in kb-sync (61 lines).
