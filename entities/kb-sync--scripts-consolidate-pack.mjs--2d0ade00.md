@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-consolidate-pack.mjs--2d0ade00
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: f55c6a87ee805eb680f9c2c745e108e330eef245e7dd855e7c648560e78f008d
-sha256: bc4d0388354fee3f51522624a6185af959a47104b93d7ceb857fb29bb09af47f
-lastCommit: 2026-12-23T13:52:25Z
-summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (648 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK_MAP, isSoftwareEntityReference, isSoftwareDomainContamination, normalizeFrontmatterStatus, passesMasterKbPromotionGates, isSoftwareEntityLeak, resolveFilenameBuckets, computeSha256, formatFactEntry, formatFactRegistrySection.
+inputHash: a6965c1767c781dbb805e8d56a33bc81f93103e599e462b570424d006a407a54
+sha256: 7db331b137c7cd7b4e8080a4cff496ef0ff5014d6e979f588400f2e8b5407018
+lastCommit: 2026-12-24T13:34:16-05:00
+summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (740 lines). Exports: MAX_FACT_REGISTRY_BYTES, MAX_PACK_BYTES, THEMATIC_PACK_MAP, isSoftwareEntityReference, isSoftwareDomainContamination, isDocumentaryTargetForMasterKb, passesMasterKbPromotionGates, isSoftwareEntityLeak, resolveFilenameBuckets, computeSha256, formatFactEntry, formatFactRegistrySection.
 ---
 
 # consolidate-pack.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/consolidate-pack.mjs in kb-sync (648 lin
 Metadata inventory for `scripts/consolidate-pack.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/consolidate-pack.mjs`
-- **Lines of Code:** 648
-- **Last Modified:** `2026-12-23T13:52:25Z`
-- **SHA-256:** `bc4d0388354fee3f51522624a6185af959a47104b93d7ceb857fb29bb09af47f`
+- **Lines of Code:** 740
+- **Last Modified:** `2026-12-24T13:34:16-05:00`
+- **SHA-256:** `7db331b137c7cd7b4e8080a4cff496ef0ff5014d6e979f588400f2e8b5407018`
 
 ## Exported Symbols & API
 - `MAX_FACT_REGISTRY_BYTES`
@@ -35,7 +35,7 @@ Metadata inventory for `scripts/consolidate-pack.mjs` in **kb-sync**.
 - `THEMATIC_PACK_MAP`
 - `isSoftwareEntityReference`
 - `isSoftwareDomainContamination`
-- `normalizeFrontmatterStatus`
+- `isDocumentaryTargetForMasterKb`
 - `passesMasterKbPromotionGates`
 - `isSoftwareEntityLeak`
 - `resolveFilenameBuckets`
