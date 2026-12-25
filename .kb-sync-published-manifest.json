@@ -2128,13 +2128,13 @@
       "sha256": "69e824a7404f73193350eae88570886a837e754002393315563b0cfc9b825c71"
     },
     "entities/kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
-      "sha256": "73c25c0005e3d6dfce5402022adc862bbc8d867fa1ea4e77dc4a1d9227781d2f"
+      "sha256": "9ad9a2895dc5d1f27438a6c0906ab920e4b49fc4a798cee811c441315c5090e9"
     },
     "entities/kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
       "sha256": "2f3c984b92f62fba4c87254b09753962dc46c7ff21b4827c0046141eb5e71d35"
     },
     "entities/kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
-      "sha256": "62601dd2579b6c7de33739781be9f3fe215a5affe97c83f2eb0157f4c685f08c"
+      "sha256": "781cd82bab29ea23de3c0e6267c6392f2f221046e8d9a427b4daae33f0d37c23"
     },
     "entities/kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md": {
       "sha256": "30a4d5e82232ba8de5845d5abc31d78aeb891cc9fa655da9d3883f5bea36925a"
@@ -3868,7 +3868,7 @@
       "sha256": "46ea599dca75f84212d41bcf28c319e8acad759ed2b6672c792b9ea9376b2480"
     },
     "index-research.md": {
-      "sha256": "ea92c584da9765090bb8b789f72b4e3a2bdb008b2d4b9641ea3d282c0fe69eab"
+      "sha256": "acef2bbf87146e50b6099350c31ef20f3d4543f33c711329b59cd54d32ac5514"
     },
     "index-source.md": {
       "sha256": "331b39b308cc4749883aec4503814eac40b2683992cfc3f8f6e3d014693980b6"
@@ -4414,13 +4414,13 @@
       "sha256": "69e824a7404f73193350eae88570886a837e754002393315563b0cfc9b825c71"
     },
     "kb-sync--scripts-nlm-pack-count-check.mjs--5932fba4.md": {
-      "sha256": "73c25c0005e3d6dfce5402022adc862bbc8d867fa1ea4e77dc4a1d9227781d2f"
+      "sha256": "9ad9a2895dc5d1f27438a6c0906ab920e4b49fc4a798cee811c441315c5090e9"
     },
     "kb-sync--scripts-nlm-pack-replace-gate.mjs--fda931d1.md": {
       "sha256": "2f3c984b92f62fba4c87254b09753962dc46c7ff21b4827c0046141eb5e71d35"
     },
     "kb-sync--scripts-notebooklm-chat-injection-runner.mjs--8bad2a6a.md": {
-      "sha256": "62601dd2579b6c7de33739781be9f3fe215a5affe97c83f2eb0157f4c685f08c"
+      "sha256": "781cd82bab29ea23de3c0e6267c6392f2f221046e8d9a427b4daae33f0d37c23"
     },
     "kb-sync--scripts-notebooklm-generate-kb-sync-artifact.mjs--7f121f1a.md": {
       "sha256": "30a4d5e82232ba8de5845d5abc31d78aeb891cc9fa655da9d3883f5bea36925a"
