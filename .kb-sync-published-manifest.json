@@ -196,7 +196,7 @@
       "sha256": "27db81745655b70c0f02ba11ba46ac4069634563d2097551881f5aff252a5f75"
     },
     "Index.md": {
-      "sha256": "64a75d918ccdeb67a0844238d93ee4587f09cf5cf57e0b6ad47cb2779bd8c019"
+      "sha256": "3471ee6fce62e1f3d4e9e6fe5fb6e6e4a89a9928229e916a17b76681bd398935"
     },
     "IngestNotebooklm.md": {
       "sha256": "bf05ebd2de9502f5496ca88a07a9e2006d6cabb953efbe82ad14af44a855d23a"
@@ -2170,7 +2170,7 @@
       "sha256": "772dfa854632e6ef7f04e91d27bc4502c352cd9b26a5836eb9586abc3c677647"
     },
     "entities/kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md": {
-      "sha256": "3dd399aadae80dbb418d1d4f7d17e071805d1b85e88144c7c2d9db2a858911fc"
+      "sha256": "ecbb75436810a874d6fcebf15a540276ccecab5dc419e9a264e94b7b3e50713e"
     },
     "entities/kb-sync--scripts-notebooklm-run-nlm-chat.sh--946b3e22.md": {
       "sha256": "b14fb6959e4179cdbd059d6405775632c5d177f90a2a55652c568305efd15a8f"
@@ -2186,6 +2186,9 @@
     },
     "entities/kb-sync--scripts-notebooklm-source-domain-policy.mjs--234224a9.md": {
       "sha256": "28e9540e594224fc30eee6b4af1a772274dfbcf4e49c1542df7d19782e68ab6d"
+    },
+    "entities/kb-sync--scripts-notebooklm-upload-with-timeout-retry.mjs--9d6779f9.md": {
+      "sha256": "3130c5df27a514db724523a5cbf0c8b1e7521b416dac9af83a4a68cf85837f7c"
     },
     "entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md": {
       "sha256": "436deeada2f906af21b637f20dd45271b02f2aa6c27cdfd38bb51c0eb05c8834"
@@ -2620,7 +2623,7 @@
       "sha256": "01b0b06dc3e152510fef37984a19e05836e5e95d322190c87dde003fa9adaa0d"
     },
     "entities/kb-sync--tests-notebooklm-multipart.test.mjs--50358e33.md": {
-      "sha256": "a2336d554b361aebf6de31b661e499726f4ff70a2982729b441b0151741b3628"
+      "sha256": "284dd7abb7d3d74d1ecb62174277776b223b917135bec5ac5778320294dfd3de"
     },
     "entities/kb-sync--tests-notebooklm-polling.test.sh--54629e1e.md": {
       "sha256": "02fdfab3f8055b64c1deb4784fcab25cd1aab766a2ec1aa962ccf5ef4e44628b"
@@ -2852,6 +2855,9 @@
     },
     "entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md": {
       "sha256": "3d7c9c11d3d1dd25398756acd6f7187659d5bb26bf092315536a26c67519231e"
+    },
+    "entities/kb-sync--tests-upload-with-timeout-retry.test.mjs--f51c7223.md": {
+      "sha256": "9ef5a0a9d982bb8f91335ba543cbbc310df6106340e3455000b30ee2a03b23f0"
     },
     "entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md": {
       "sha256": "f1ca6d7ff08f118fd917aae83f30a9f4fdc9eb6ff8c0a9e7c82211c55d2c1640"
@@ -3582,6 +3588,12 @@
     "entities/trm-triage.mjs.md": {
       "sha256": "facec179678235f669722878e72cc3c630ac4d89a6a71e25a67aa81fa96484ef"
     },
+    "entities/upload-with-timeout-retry.mjs.md": {
+      "sha256": "8db904d190e38175340263d00b19bec4606189738defdf8a26501ffe80085c05"
+    },
+    "entities/upload-with-timeout-retry.test.mjs.md": {
+      "sha256": "291bf8d3dbfd4e869285eabb81e6f61a79712f35f362c4f85a822c274ee24506"
+    },
     "entities/validate-chunks.mjs.md": {
       "sha256": "f2d5183072fea0261cdd8c1751ea7f5055551943463d50fd64c1213ebde96b60"
     },
@@ -3898,7 +3910,7 @@
       "sha256": "eff580dca69be2b713296eddd9380194c80052cc4e4f56a849cd35e9d4045937"
     },
     "index-research.md": {
-      "sha256": "150716b986c26416def863f9f9db63cc565fef52f812d51a99173508b12054f0"
+      "sha256": "971a11c544b4bb69adad26cc8b243351e54a89affb4c897225b2e4d18bca7c07"
     },
     "index-source.md": {
       "sha256": "e2ca7fdf66c66706c501d1c6d6a352aa669ec55e7135c953c3f0d64d42453f24"
@@ -4483,7 +4495,7 @@
       "sha256": "772dfa854632e6ef7f04e91d27bc4502c352cd9b26a5836eb9586abc3c677647"
     },
     "kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md": {
-      "sha256": "3dd399aadae80dbb418d1d4f7d17e071805d1b85e88144c7c2d9db2a858911fc"
+      "sha256": "ecbb75436810a874d6fcebf15a540276ccecab5dc419e9a264e94b7b3e50713e"
     },
     "kb-sync--scripts-notebooklm-run-nlm-chat.sh--946b3e22.md": {
       "sha256": "b14fb6959e4179cdbd059d6405775632c5d177f90a2a55652c568305efd15a8f"
@@ -4499,6 +4511,9 @@
     },
     "kb-sync--scripts-notebooklm-source-domain-policy.mjs--234224a9.md": {
       "sha256": "28e9540e594224fc30eee6b4af1a772274dfbcf4e49c1542df7d19782e68ab6d"
+    },
+    "kb-sync--scripts-notebooklm-upload-with-timeout-retry.mjs--9d6779f9.md": {
+      "sha256": "3130c5df27a514db724523a5cbf0c8b1e7521b416dac9af83a4a68cf85837f7c"
     },
     "kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md": {
       "sha256": "436deeada2f906af21b637f20dd45271b02f2aa6c27cdfd38bb51c0eb05c8834"
@@ -4933,7 +4948,7 @@
       "sha256": "01b0b06dc3e152510fef37984a19e05836e5e95d322190c87dde003fa9adaa0d"
     },
     "kb-sync--tests-notebooklm-multipart.test.mjs--50358e33.md": {
-      "sha256": "a2336d554b361aebf6de31b661e499726f4ff70a2982729b441b0151741b3628"
+      "sha256": "284dd7abb7d3d74d1ecb62174277776b223b917135bec5ac5778320294dfd3de"
     },
     "kb-sync--tests-notebooklm-polling.test.sh--54629e1e.md": {
       "sha256": "02fdfab3f8055b64c1deb4784fcab25cd1aab766a2ec1aa962ccf5ef4e44628b"
@@ -5165,6 +5180,9 @@
     },
     "kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md": {
       "sha256": "3d7c9c11d3d1dd25398756acd6f7187659d5bb26bf092315536a26c67519231e"
+    },
+    "kb-sync--tests-upload-with-timeout-retry.test.mjs--f51c7223.md": {
+      "sha256": "9ef5a0a9d982bb8f91335ba543cbbc310df6106340e3455000b30ee2a03b23f0"
     },
     "kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md": {
       "sha256": "f1ca6d7ff08f118fd917aae83f30a9f4fdc9eb6ff8c0a9e7c82211c55d2c1640"
@@ -21527,6 +21545,12 @@
     },
     "trm-triage.mjs.md": {
       "sha256": "facec179678235f669722878e72cc3c630ac4d89a6a71e25a67aa81fa96484ef"
+    },
+    "upload-with-timeout-retry.mjs.md": {
+      "sha256": "8db904d190e38175340263d00b19bec4606189738defdf8a26501ffe80085c05"
+    },
+    "upload-with-timeout-retry.test.mjs.md": {
+      "sha256": "291bf8d3dbfd4e869285eabb81e6f61a79712f35f362c4f85a822c274ee24506"
     },
     "validate-chunks.mjs.md": {
       "sha256": "f2d5183072fea0261cdd8c1751ea7f5055551943463d50fd64c1213ebde96b60"

@@ -309,11 +309,12 @@
 - [[entities/kb-sync--scripts-notebooklm-post-commit-hook-example.sh--c3ee04e2.md]] — Metadata inventory for scripts/notebooklm/post-commit-hook-example.sh in kb-sync (28 lines).
 - [[entities/kb-sync--scripts-notebooklm-publish-immersive-briefing.mjs--63693d6c.md]] — Metadata inventory for scripts/notebooklm/publish-immersive-briefing.mjs in kb-sync (343 lines).
 - [[entities/kb-sync--scripts-notebooklm-register-social-creation.ps1--a03cede1.md]] — Metadata inventory for scripts/notebooklm/register-social-creation.ps1 in kb-sync (23 lines).
-- [[entities/kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md]] — Metadata inventory for scripts/notebooklm/replace-pack-family-cli.mjs in kb-sync (95 lines).
+- [[entities/kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md]] — Metadata inventory for scripts/notebooklm/replace-pack-family-cli.mjs in kb-sync (109 lines).
 - [[entities/kb-sync--scripts-notebooklm-run-nlm-chat.sh--946b3e22.md]] — Metadata inventory for scripts/notebooklm/run-nlm-chat.sh in kb-sync (48 lines).
 - [[entities/kb-sync--scripts-notebooklm-sandbox-contract.mjs--4d248f9d.md]] — Metadata inventory for scripts/notebooklm/sandbox-contract.mjs in kb-sync (22 lines). Exports: KB_TESTING_SANDBOX_UUID, KB_TESTING_FIXTURE_…
 - [[entities/kb-sync--scripts-notebooklm-scan-nlm-deletion-policy.mjs--69b1ef1b.md]] — Metadata inventory for scripts/notebooklm/scan-nlm-deletion-policy.mjs in kb-sync (43 lines). Exports: scanDeletionPolicy.
 - [[entities/kb-sync--scripts-notebooklm-social-creation.mjs--d72c1679.md]] — Metadata inventory for scripts/notebooklm/social-creation.mjs in kb-sync (440 lines). Exports: publish.
+- [[entities/kb-sync--scripts-notebooklm-upload-with-timeout-retry.mjs--9d6779f9.md]] — Metadata inventory for scripts/notebooklm/upload-with-timeout-retry.mjs in kb-sync (30 lines). Exports: uploadWithTimeoutRetry.
 - [[entities/kb-sync--scripts-notebooklm-verify-grounding-gate.mjs--732edd1c.md]] — Metadata inventory for scripts/notebooklm/verify-grounding-gate.mjs in kb-sync (214 lines). Exports: GROUNDING_PROMPT, resolveGroundingQues…
 - [[entities/kb-sync--scripts-pipeline-archive-rolling-docs.mjs--e44718af.md]] — Metadata inventory for scripts/pipeline/archive-rolling-docs.mjs in kb-sync (206 lines). Exports: DEFAULT_RETENTION_DAYS, DEFAULT_ROLLING_D…
 - [[entities/kb-sync--scripts-pipeline-cluster-sync-runner.mjs--b492b5c3.md]] — Metadata inventory for scripts/pipeline/cluster-sync-runner.mjs in kb-sync (731 lines). Exports: MANIFEST_PATHS, QUARANTINE_FILE, SYNC_STAT…
@@ -518,6 +519,7 @@
 - [[entities/kb-sync--tests-trm-scheduler.test.ps1--79717717.md]] — Metadata inventory for tests/trm/scheduler.test.ps1 in kb-sync (16 lines).
 - [[entities/kb-sync--tests-trm-transaction-manager.test.mjs--54726d5e.md]] — Metadata inventory for tests/trm/transaction-manager.test.mjs in kb-sync (63 lines).
 - [[entities/kb-sync--tests-trm-trm-diff-ingestion.test.mjs--61e7c0f7.md]] — Metadata inventory for tests/trm/trm-diff-ingestion.test.mjs in kb-sync (368 lines).
+- [[entities/kb-sync--tests-upload-with-timeout-retry.test.mjs--f51c7223.md]] — Metadata inventory for tests/upload-with-timeout-retry.test.mjs in kb-sync (221 lines).
 - [[entities/kb-sync--tests-validate-contract-json.test.js--6a3d4e43.md]] — Metadata inventory for tests/validate-contract-json.test.js in kb-sync (185 lines).
 - [[entities/kb-sync--tests-validate-drive-findings.test.mjs--c50de3e2.md]] — Metadata inventory for tests/validate-drive-findings.test.mjs in kb-sync (270 lines).
 - [[entities/kb-sync--tests-validate-proposal-schema.test.ts--4671adbd.md]] — Metadata inventory for tests/validate-proposal-schema.test.ts in kb-sync (88 lines).
@@ -743,6 +745,8 @@
 - [[entities/trm-review-queue.mjs.md]] — Legacy page name for trm-review-queue.mjs; redirects to 1 entity page.
 - [[entities/trm-review-queue.test.mjs.md]] — Legacy page name for trm-review-queue.test.mjs; redirects to 1 entity page.
 - [[entities/trm-triage.mjs.md]] — Legacy page name for trm-triage.mjs; redirects to 1 entity page.
+- [[entities/upload-with-timeout-retry.mjs.md]] — Legacy page name for upload-with-timeout-retry.mjs; redirects to 1 entity page.
+- [[entities/upload-with-timeout-retry.test.mjs.md]] — Legacy page name for upload-with-timeout-retry.test.mjs; redirects to 1 entity page.
 - [[entities/validate-chunks.mjs.md]] — Legacy page name for validate-chunks.mjs; redirects to 1 entity page.
 - [[entities/validate-contract-json.test.js.md]] — Legacy page name for validate-contract-json.test.js; redirects to 1 entity page.
 - [[entities/validate-contract.mjs.md]] — Legacy page name for validate-contract.mjs; redirects to 1 entity page.
