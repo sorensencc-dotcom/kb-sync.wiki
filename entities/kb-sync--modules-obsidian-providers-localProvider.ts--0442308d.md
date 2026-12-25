@@ -8,10 +8,10 @@ entityId: kb-sync--modules-obsidian-providers-localProvider.ts--0442308d
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 7fab37bce0d8bf43d16abdb3b03d59bc59291a72594a8fed454a7fa107c39b73
-sha256: ab4880c9032fe61d750bd7390311d2f7006777dbb32bc2dd7b1f73f665e91515
-lastCommit: 2026-12-24T06:00:23-05:00
-summary: Metadata inventory for modules/obsidian/providers/localProvider.ts in kb-sync (342 lines). Exports: LocalProvider.
+inputHash: aa1228428d87615b48fa9f4215bbedff2b85ecaa752eea1361720b775bbdb7ab
+sha256: c4b3172792aeb68ed20a760025a1c88630b672580b951c5ea3baceecd05ff71a
+lastCommit: 2026-12-25T12:18:51-05:00
+summary: Metadata inventory for modules/obsidian/providers/localProvider.ts in kb-sync (335 lines). Exports: LocalProvider.
 ---
 
 # localProvider.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/obsidian/providers/localProvider.ts in k
 Metadata inventory for `modules/obsidian/providers/localProvider.ts` in **kb-sync**.
 
 - **File Path:** `modules/obsidian/providers/localProvider.ts`
-- **Lines of Code:** 342
-- **Last Modified:** `2026-12-24T06:00:23-05:00`
-- **SHA-256:** `ab4880c9032fe61d750bd7390311d2f7006777dbb32bc2dd7b1f73f665e91515`
+- **Lines of Code:** 335
+- **Last Modified:** `2026-12-25T12:18:51-05:00`
+- **SHA-256:** `c4b3172792aeb68ed20a760025a1c88630b672580b951c5ea3baceecd05ff71a`
 
 ## Exported Symbols & API
 - `LocalProvider`
