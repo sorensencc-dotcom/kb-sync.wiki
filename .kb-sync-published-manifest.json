@@ -1747,7 +1747,7 @@
       "sha256": "9bd0a6f1fe1efc36cb04154e1633dab31ff8b930ac3b882a133e0b54fe4d2833"
     },
     "entities/kb-sync--modules-cache-vector-store.mjs--3d0a2094.md": {
-      "sha256": "fe652c8491c766654bb73858b991d62bba97b811039ab541993aa1f76ebd469b"
+      "sha256": "5fd27732bc7826e1cc2993bfb84d95312b31d264752a1bbc086efd90b9283bbd"
     },
     "entities/kb-sync--modules-cache-vfs-upsert.mjs--30075143.md": {
       "sha256": "778b9ba4cb00bb8d53bc708ed72b50f4b16a49a33bdd0e81347161a5f1ae982b"
@@ -2290,7 +2290,7 @@
       "sha256": "67591664a7bd978ea820bc9955102c54ba17b7f1dc4daed85f0c53334ba3d629"
     },
     "entities/kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "ebfc13fd3c83561faed37f1280405a0c637ec294efe6fd053e779b0308aae64a"
+      "sha256": "d354e039c910d0beec9f84401dd3b002ef6443714506d703b348060b7def33e7"
     },
     "entities/kb-sync--scripts-trm-migrate-rfc-filenames.mjs--3960d919.md": {
       "sha256": "237dd3979b0672da13c5b044a2250672bb027b6af33050316de17e3345726b55"
@@ -3868,7 +3868,7 @@
       "sha256": "46ea599dca75f84212d41bcf28c319e8acad759ed2b6672c792b9ea9376b2480"
     },
     "index-research.md": {
-      "sha256": "37a0ba67a553d38958523f78fdadcb2d2bd863078c5912afeacabc4686011f93"
+      "sha256": "ea92c584da9765090bb8b789f72b4e3a2bdb008b2d4b9641ea3d282c0fe69eab"
     },
     "index-source.md": {
       "sha256": "331b39b308cc4749883aec4503814eac40b2683992cfc3f8f6e3d014693980b6"
@@ -4033,7 +4033,7 @@
       "sha256": "9bd0a6f1fe1efc36cb04154e1633dab31ff8b930ac3b882a133e0b54fe4d2833"
     },
     "kb-sync--modules-cache-vector-store.mjs--3d0a2094.md": {
-      "sha256": "fe652c8491c766654bb73858b991d62bba97b811039ab541993aa1f76ebd469b"
+      "sha256": "5fd27732bc7826e1cc2993bfb84d95312b31d264752a1bbc086efd90b9283bbd"
     },
     "kb-sync--modules-cache-vfs-upsert.mjs--30075143.md": {
       "sha256": "778b9ba4cb00bb8d53bc708ed72b50f4b16a49a33bdd0e81347161a5f1ae982b"
@@ -4576,7 +4576,7 @@
       "sha256": "67591664a7bd978ea820bc9955102c54ba17b7f1dc4daed85f0c53334ba3d629"
     },
     "kb-sync--scripts-trm-ingest-drive.mjs--a0084f0c.md": {
-      "sha256": "ebfc13fd3c83561faed37f1280405a0c637ec294efe6fd053e779b0308aae64a"
+      "sha256": "d354e039c910d0beec9f84401dd3b002ef6443714506d703b348060b7def33e7"
     },
     "kb-sync--scripts-trm-migrate-rfc-filenames.mjs--3960d919.md": {
       "sha256": "237dd3979b0672da13c5b044a2250672bb027b6af33050316de17e3345726b55"
