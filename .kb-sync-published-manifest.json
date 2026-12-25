@@ -2116,7 +2116,7 @@
       "sha256": "786b4d90742e3d6acacd83b218fe4df81a39ebe9ad85c9d4ad8ca2f9aa73bebd"
     },
     "entities/kb-sync--scripts-mcp-memory-daemon.mjs--882034a3.md": {
-      "sha256": "fab6dc01735a55c654c0837ffba156556e30bdacf4cae23669803283d1cee99f"
+      "sha256": "30b0f83d7b6e8d9b614c2ea87bb1817d8ceb6496dba2290ec1e1ed100b07f510"
     },
     "entities/kb-sync--scripts-mcp-memory-server.mjs--37108451.md": {
       "sha256": "bad0b38cf778714a29217eaedfd387869d6aec849ca452d69e3860a5d2068c74"
@@ -3868,7 +3868,7 @@
       "sha256": "46ea599dca75f84212d41bcf28c319e8acad759ed2b6672c792b9ea9376b2480"
     },
     "index-research.md": {
-      "sha256": "acef2bbf87146e50b6099350c31ef20f3d4543f33c711329b59cd54d32ac5514"
+      "sha256": "a91865faf75a083b3db9f1102c4d90eb16b03d7bb080aa5a4a8fbd0a1782faa1"
     },
     "index-source.md": {
       "sha256": "331b39b308cc4749883aec4503814eac40b2683992cfc3f8f6e3d014693980b6"
@@ -4402,7 +4402,7 @@
       "sha256": "786b4d90742e3d6acacd83b218fe4df81a39ebe9ad85c9d4ad8ca2f9aa73bebd"
     },
     "kb-sync--scripts-mcp-memory-daemon.mjs--882034a3.md": {
-      "sha256": "fab6dc01735a55c654c0837ffba156556e30bdacf4cae23669803283d1cee99f"
+      "sha256": "30b0f83d7b6e8d9b614c2ea87bb1817d8ceb6496dba2290ec1e1ed100b07f510"
     },
     "kb-sync--scripts-mcp-memory-server.mjs--37108451.md": {
       "sha256": "bad0b38cf778714a29217eaedfd387869d6aec849ca452d69e3860a5d2068c74"
