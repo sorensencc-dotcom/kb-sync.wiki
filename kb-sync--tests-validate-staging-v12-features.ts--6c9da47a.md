@@ -8,10 +8,10 @@ entityId: kb-sync--tests-validate-staging-v12-features.ts--6c9da47a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 4d0e307f2ade577a723359c563e259cb55e2acb3d4b1caeb8994deb3628c3022
-sha256: ca85cc500c10726d4785adff030d3e2077b473721f3b7b6c792fc58aa68cee12
-lastCommit: 2026-08-06T09:29:21-04:00
-summary: Metadata inventory for tests/validate-staging-v12-features.ts in kb-sync (277 lines).
+inputHash: 04f974fb5526272600bc371c855005b306dce10777bf5e06a90a0f582f5a7f4b
+sha256: 195bd0c5b0ac0ed69727ca47cac3bb2acabf287a23530b248586fde45f6ddbb2
+lastCommit: 2026-12-25T12:20:30-05:00
+summary: Metadata inventory for tests/validate-staging-v12-features.ts in kb-sync (232 lines).
 ---
 
 # validate-staging-v12-features.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/validate-staging-v12-features.ts in kb-syn
 Metadata inventory for `tests/validate-staging-v12-features.ts` in **kb-sync**.
 
 - **File Path:** `tests/validate-staging-v12-features.ts`
-- **Lines of Code:** 277
-- **Last Modified:** `2026-08-06T09:29:21-04:00`
-- **SHA-256:** `ca85cc500c10726d4785adff030d3e2077b473721f3b7b6c792fc58aa68cee12`
+- **Lines of Code:** 232
+- **Last Modified:** `2026-12-25T12:20:30-05:00`
+- **SHA-256:** `195bd0c5b0ac0ed69727ca47cac3bb2acabf287a23530b248586fde45f6ddbb2`
 
 ## Source Citations
 - Source: `tests/validate-staging-v12-features.ts`

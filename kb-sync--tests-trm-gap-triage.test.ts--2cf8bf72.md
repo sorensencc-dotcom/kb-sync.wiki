@@ -8,10 +8,10 @@ entityId: kb-sync--tests-trm-gap-triage.test.ts--2cf8bf72
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 69c9c7dba362de13a9c4f1607e56d4bd622b1b4045f764fa02f5b2378eb83774
-sha256: e47021aba5f10443086d77850566ba639239b1db006550f3bb3f1bdf87091c6f
-lastCommit: 2026-12-23T16:07:29-05:00
-summary: Metadata inventory for tests/trm-gap-triage.test.ts in kb-sync (393 lines).
+inputHash: 2d32ff09d349125be8972fcd95c7fb40c2190112a0e3ae5a38f79f3d05cf3c51
+sha256: 84f2885bd0d64dd022961d297d29129df0640d520a4558bd207745680daa7b05
+lastCommit: 2026-12-25T12:20:30-05:00
+summary: Metadata inventory for tests/trm-gap-triage.test.ts in kb-sync (380 lines).
 ---
 
 # trm-gap-triage.test.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for tests/trm-gap-triage.test.ts in kb-sync (393 lin
 Metadata inventory for `tests/trm-gap-triage.test.ts` in **kb-sync**.
 
 - **File Path:** `tests/trm-gap-triage.test.ts`
-- **Lines of Code:** 393
-- **Last Modified:** `2026-12-23T16:07:29-05:00`
-- **SHA-256:** `e47021aba5f10443086d77850566ba639239b1db006550f3bb3f1bdf87091c6f`
+- **Lines of Code:** 380
+- **Last Modified:** `2026-12-25T12:20:30-05:00`
+- **SHA-256:** `84f2885bd0d64dd022961d297d29129df0640d520a4558bd207745680daa7b05`
 
 ## Source Citations
 - Source: `tests/trm-gap-triage.test.ts`

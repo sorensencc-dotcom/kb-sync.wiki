@@ -19,13 +19,11 @@
 - [[entities/kb-sync--tests-cross-audit.test.mjs--e068cecc.md]] — Metadata inventory for tests/cross-audit.test.mjs in kb-sync (50 lines).
 - [[entities/kb-sync--tests-mcp-audit-compliance.test.mjs--f161a94d.md]] — Metadata inventory for tests/mcp-audit-compliance.test.mjs in kb-sync (276 lines).
 - [[entities/kb-sync--tests-notebook-audit-summary.test.mjs--8b04f708.md]] — Metadata inventory for tests/notebook-audit-summary.test.mjs in kb-sync (79 lines).
-- [[entities/kb-sync--tests-trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs--4fc0021e.md]] — Metadata inventory for tests/trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs in kb-sync (58 lines).
-- [[entities/kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md]] — Metadata inventory for tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs in kb-sync (86 lines).
+- [[entities/kb-sync--tests-trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs--1a58dd00.md]] — Metadata inventory for tests/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs in kb-sync (69 lines).
 - [[entities/mcp-audit-compliance.test.mjs.md]] — Legacy page name for mcp-audit-compliance.test.mjs; redirects to 1 entity page.
 - [[entities/notebook-audit-summary.mjs.md]] — Legacy page name for notebook-audit-summary.mjs; redirects to 1 entity page.
 - [[entities/notebook-audit-summary.test.mjs.md]] — Legacy page name for notebook-audit-summary.test.mjs; redirects to 1 entity page.
 - [[entities/repair-audit-gate.test.ts.md]] — Legacy page name for repair-audit-gate.test.ts; redirects to 1 entity page.
 - [[entities/repair-audit-gate.ts.md]] — Legacy page name for repair-audit-gate.ts; redirects to 1 entity page.
-- [[entities/trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs.md]] — Legacy page name for trm-act-kbsync-20261210-nlm-staleness-audit-fail.test.mjs; redirects to 1 entity page.
 - [[entities/trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs.md]] — Legacy page name for trm-act-kbsync-nlm-chat-injection-staleness-entropy-audit.test.mjs; redirects to 1 entity page.
 - [[research/cic-archival-audit-cork-operations-investigation]] — Processed the Charles E. Sorensen Archival Audit & Reconstruction (Landscape Edition, 4 pp.) for the Cast Iron Charlie project. Resolved de…
