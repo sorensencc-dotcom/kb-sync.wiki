@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-mcp-memory-server.mjs--37108451
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: cc421eef3d26e434dcec93bc88baf4ed9a938e6616b222f4ff84fa9603505b17
-sha256: 1f86ac4c906f71c73eb8c12b54b8fcbabb94cfc06719bb615393d82b8fc403c9
-lastCommit: 2026-12-18T10:38:28-05:00
-summary: Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (816 lines). Exports: daemonDatabase, daemonDatabasePath, MAX_RESPONSE_BYTES, resolveToolScope, getEnabledToolDefinitions, buildDynamicInstructions, stripNullish, capTextPayload, capJsonListPayload, validateToolArguments, handleVfsUpsertDocument, handleQueryContextCache.
+inputHash: 839c10e7684bebb0d622dceac91de915b29f5a4678d82fc5bcbd6e345a9feb17
+sha256: 9104525fff590f1e458b41560170a5f318427be0de28b49b04b14efadf828084
+lastCommit: 2026-12-25T12:19:59-05:00
+summary: Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (825 lines). Exports: daemonDatabase, daemonDatabasePath, MAX_RESPONSE_BYTES, resolveToolScope, getEnabledToolDefinitions, buildDynamicInstructions, stripNullish, capTextPayload, capJsonListPayload, validateToolArguments, handleVfsUpsertDocument, handleQueryContextCache.
 ---
 
 # mcp-memory-server.mjs
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/mcp-memory-server.mjs in kb-sync (816 li
 Metadata inventory for `scripts/mcp-memory-server.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/mcp-memory-server.mjs`
-- **Lines of Code:** 816
-- **Last Modified:** `2026-12-18T10:38:28-05:00`
-- **SHA-256:** `1f86ac4c906f71c73eb8c12b54b8fcbabb94cfc06719bb615393d82b8fc403c9`
+- **Lines of Code:** 825
+- **Last Modified:** `2026-12-25T12:19:59-05:00`
+- **SHA-256:** `9104525fff590f1e458b41560170a5f318427be0de28b49b04b14efadf828084`
 
 ## Exported Symbols & API
 - `daemonDatabase`

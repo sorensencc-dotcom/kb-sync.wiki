@@ -8,10 +8,10 @@ entityId: kb-sync--scripts-lint-baseline.json--7dcbaa8f
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: ae6d530fa98bb4898096f2fb8d52c6da6e1ceab392607e3a07484d0f65f95052
-sha256: 3dac460b3afb8b3b6895e9d497aea1a7f794fbac6a41c0ca468065d416775bf8
-lastCommit: 2026-12-25T12:18:51-05:00
-summary: Metadata inventory for scripts/lint-baseline.json in kb-sync (226 lines).
+inputHash: 5392765a433cd418d75ddd2fcc2feb78878537e041cc859469c245131f1e62da
+sha256: ab260f6ac0841520400136bd63cb623b4610782abe90e61189089faa55891f22
+lastCommit: 2026-12-25T12:23:37-05:00
+summary: Metadata inventory for scripts/lint-baseline.json in kb-sync (225 lines).
 ---
 
 # lint-baseline.json
@@ -25,9 +25,9 @@ summary: Metadata inventory for scripts/lint-baseline.json in kb-sync (226 lines
 Metadata inventory for `scripts/lint-baseline.json` in **kb-sync**.
 
 - **File Path:** `scripts/lint-baseline.json`
-- **Lines of Code:** 226
-- **Last Modified:** `2026-12-25T12:18:51-05:00`
-- **SHA-256:** `3dac460b3afb8b3b6895e9d497aea1a7f794fbac6a41c0ca468065d416775bf8`
+- **Lines of Code:** 225
+- **Last Modified:** `2026-12-25T12:23:37-05:00`
+- **SHA-256:** `ab260f6ac0841520400136bd63cb623b4610782abe90e61189089faa55891f22`
 
 ## Source Citations
 - Source: `scripts/lint-baseline.json`
