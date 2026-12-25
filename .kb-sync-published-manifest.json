@@ -1960,7 +1960,7 @@
       "sha256": "c314667b91f088c2a8188537f2f3c78ae2c8241547f19a04897c4dfaef9e0191"
     },
     "entities/kb-sync--modules-wiki-nightly-dag.ts--7c62b9b7.md": {
-      "sha256": "2e49eabb063f92a285886452086efa5bd8ef3917261f4e9b6f3ebf05e8bb6f7a"
+      "sha256": "f85a0f6ca8ad453343e5de4badde26d0d0321fd81f67c26666c33fccab896a47"
     },
     "entities/kb-sync--modules-wiki-normalized-diff-guard.mjs--6372c63b.md": {
       "sha256": "4f9695194e516895728e4c45ce43748e6cac5b4853d273045324e2f9bf37e266"
@@ -2164,7 +2164,7 @@
       "sha256": "2e7bac86b3acbdd5e2664a68549080b12e843b00a1e598da27b19fe4b29e5c9c"
     },
     "entities/kb-sync--scripts-notebooklm-register-social-creation.ps1--a03cede1.md": {
-      "sha256": "772dfa854632e6ef7f04e91d27bc4502c352cd9b26a5836eb9586abc3c677647"
+      "sha256": "ee1bf8a900eaf62d381455c45a345616bd63c05d65f9e46750f9e8b448fba460"
     },
     "entities/kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md": {
       "sha256": "ecbb75436810a874d6fcebf15a540276ccecab5dc419e9a264e94b7b3e50713e"
@@ -3868,7 +3868,7 @@
       "sha256": "46ea599dca75f84212d41bcf28c319e8acad759ed2b6672c792b9ea9376b2480"
     },
     "index-research.md": {
-      "sha256": "a91865faf75a083b3db9f1102c4d90eb16b03d7bb080aa5a4a8fbd0a1782faa1"
+      "sha256": "3e20fced06db4e1ba4a8c63f8672a302b61ca4e9b1da413e5c32940b0eadf85b"
     },
     "index-source.md": {
       "sha256": "331b39b308cc4749883aec4503814eac40b2683992cfc3f8f6e3d014693980b6"
@@ -4246,7 +4246,7 @@
       "sha256": "c314667b91f088c2a8188537f2f3c78ae2c8241547f19a04897c4dfaef9e0191"
     },
     "kb-sync--modules-wiki-nightly-dag.ts--7c62b9b7.md": {
-      "sha256": "2e49eabb063f92a285886452086efa5bd8ef3917261f4e9b6f3ebf05e8bb6f7a"
+      "sha256": "f85a0f6ca8ad453343e5de4badde26d0d0321fd81f67c26666c33fccab896a47"
     },
     "kb-sync--modules-wiki-normalized-diff-guard.mjs--6372c63b.md": {
       "sha256": "4f9695194e516895728e4c45ce43748e6cac5b4853d273045324e2f9bf37e266"
@@ -4450,7 +4450,7 @@
       "sha256": "2e7bac86b3acbdd5e2664a68549080b12e843b00a1e598da27b19fe4b29e5c9c"
     },
     "kb-sync--scripts-notebooklm-register-social-creation.ps1--a03cede1.md": {
-      "sha256": "772dfa854632e6ef7f04e91d27bc4502c352cd9b26a5836eb9586abc3c677647"
+      "sha256": "ee1bf8a900eaf62d381455c45a345616bd63c05d65f9e46750f9e8b448fba460"
     },
     "kb-sync--scripts-notebooklm-replace-pack-family-cli.mjs--4a5824de.md": {
       "sha256": "ecbb75436810a874d6fcebf15a540276ccecab5dc419e9a264e94b7b3e50713e"
