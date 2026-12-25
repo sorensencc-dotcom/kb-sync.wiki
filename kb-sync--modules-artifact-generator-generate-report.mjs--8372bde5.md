@@ -8,9 +8,9 @@ entityId: kb-sync--modules-artifact-generator-generate-report.mjs--8372bde5
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 3e056fe9b77b2095914f5f64de5f452e577e8085e326195d06a1f65e3a8e4c2f
-sha256: f957580d332e67c29219a60d583125f6a7302daca43056a09e125a127714fbe3
-lastCommit: 2026-07-21T15:52:50-04:00
+inputHash: 560fc428f65feb72eead1500c5ae006334c3fdcde945cc9818f341d2eb589060
+sha256: f9a13030607edac93e866ceffeff53307179f98d479aaf6dbfe6381aef38c2ce
+lastCommit: 2026-12-25T13:01:10-05:00
 summary: Metadata inventory for modules/artifact-generator/generate-report.mjs in kb-sync (437 lines).
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `modules/artifact-generator/generate-report.mjs` in **kb-
 
 - **File Path:** `modules/artifact-generator/generate-report.mjs`
 - **Lines of Code:** 437
-- **Last Modified:** `2026-07-21T15:52:50-04:00`
-- **SHA-256:** `f957580d332e67c29219a60d583125f6a7302daca43056a09e125a127714fbe3`
+- **Last Modified:** `2026-12-25T13:01:10-05:00`
+- **SHA-256:** `f9a13030607edac93e866ceffeff53307179f98d479aaf6dbfe6381aef38c2ce`
 
 ## Source Citations
 - Source: `modules/artifact-generator/generate-report.mjs`

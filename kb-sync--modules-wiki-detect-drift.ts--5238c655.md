@@ -8,10 +8,10 @@ entityId: kb-sync--modules-wiki-detect-drift.ts--5238c655
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 8abdd10be39afca98afbc6040b5ae9ba83951b729668bd83ab2174721be50805
-sha256: ca7156b71047364ec426c996a3cbfebc980ee17ad28fc872b7ff9546eb102e82
-lastCommit: 2026-12-22T00:54:23-05:00
-summary: Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (950 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptions, SyncMeta, sanitizeRelativePath, resolveStagingPaths, validateSnapshot, getLatestValidStagingDir, acquireLock, releaseLock, computeIncrementalDelta, materializeIncrementalStaging.
+inputHash: a8dd966705e350fe2dc251aeadaaf73ed2e2fa55d5c35e09eb77b68d04c78bec
+sha256: 564dc7533e13cb694b825205fda16267c10a1097b7a1314607216c324aac3c57
+lastCommit: 2026-12-25T13:01:10-05:00
+summary: Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (954 lines). Exports: validateIsoUtcTimestamp, DriftReport, StagingPathOptions, SyncMeta, sanitizeRelativePath, resolveStagingPaths, validateSnapshot, getLatestValidStagingDir, acquireLock, releaseLock, computeIncrementalDelta, materializeIncrementalStaging.
 ---
 
 # detect-drift.ts
@@ -25,9 +25,9 @@ summary: Metadata inventory for modules/wiki/detect-drift.ts in kb-sync (950 lin
 Metadata inventory for `modules/wiki/detect-drift.ts` in **kb-sync**.
 
 - **File Path:** `modules/wiki/detect-drift.ts`
-- **Lines of Code:** 950
-- **Last Modified:** `2026-12-22T00:54:23-05:00`
-- **SHA-256:** `ca7156b71047364ec426c996a3cbfebc980ee17ad28fc872b7ff9546eb102e82`
+- **Lines of Code:** 954
+- **Last Modified:** `2026-12-25T13:01:10-05:00`
+- **SHA-256:** `564dc7533e13cb694b825205fda16267c10a1097b7a1314607216c324aac3c57`
 
 ## Exported Symbols & API
 - `validateIsoUtcTimestamp`

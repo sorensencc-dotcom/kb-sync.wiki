@@ -8,9 +8,9 @@ entityId: kb-sync--scripts-kb-content-lint.mjs--6853a871
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 6f42a42549efabd6f95b55a095651796bab1e197550b96a1515e98d365b260c9
-sha256: 5cd16239ce0eec6ee618a664c9b61f13383bb1ffd2f0e23ca1d2ca65060bfe2d
-lastCommit: 2026-11-03T19:10:57-05:00
+inputHash: 980d0aec66cd553a8ab461ab82eed2466e7eaf45d350487fb3a4b306071a0daf
+sha256: 34a5b58399abbbbbe4faea6dfd111656c5ee199abde761602237f822df8c3c24
+lastCommit: 2026-12-25T13:01:10-05:00
 summary: Metadata inventory for scripts/kb-content-lint.mjs in kb-sync (130 lines). Exports: DEFAULT_MAX_AGE_DAYS, gitLastCommitTimes, lintContent, runContentLint.
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `scripts/kb-content-lint.mjs` in **kb-sync**.
 
 - **File Path:** `scripts/kb-content-lint.mjs`
 - **Lines of Code:** 130
-- **Last Modified:** `2026-11-03T19:10:57-05:00`
-- **SHA-256:** `5cd16239ce0eec6ee618a664c9b61f13383bb1ffd2f0e23ca1d2ca65060bfe2d`
+- **Last Modified:** `2026-12-25T13:01:10-05:00`
+- **SHA-256:** `34a5b58399abbbbbe4faea6dfd111656c5ee199abde761602237f822df8c3c24`
 
 ## Exported Symbols & API
 - `DEFAULT_MAX_AGE_DAYS`
