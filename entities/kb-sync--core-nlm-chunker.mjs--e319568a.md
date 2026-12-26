@@ -8,9 +8,9 @@ entityId: kb-sync--core-nlm-chunker.mjs--e319568a
 generator: entity-synthesizer@2
 generationKind: metadata-inventory
 semanticContent: false
-inputHash: 2fde358c6a08200234de2dfee912936b9344702bf4f5dd50cf3d43b0d8d62a0a
-sha256: 4de818aafdf2bcd53b2ac401fa99e0fa6ef9a1e2977e53d6e9d093782d38f509
-lastCommit: 2026-11-07T08:27:05-05:00
+inputHash: f7847c4cf84777125e1b942dfee889ef0390617db52d6663ec39a7a286a9af98
+sha256: 854636e98c7b9ff5b2d487de02d0928adfcf0baf5f7fb83ae1e9b1ecb34496e1
+lastCommit: 2026-12-26T08:59:08-05:00
 summary: Metadata inventory for core/nlm-chunker.mjs in kb-sync (234 lines). Exports: MAX_PACK_BYTES, MAX_FACT_REGISTRY_BYTES, computeSha256, formatFactEntry, formatFactRegistrySection, formatFileSection, segmentOversizedItem, buildChunkHeader, partitionPackIntoChunks.
 ---
 
@@ -26,8 +26,8 @@ Metadata inventory for `core/nlm-chunker.mjs` in **kb-sync**.
 
 - **File Path:** `core/nlm-chunker.mjs`
 - **Lines of Code:** 234
-- **Last Modified:** `2026-11-07T08:27:05-05:00`
-- **SHA-256:** `4de818aafdf2bcd53b2ac401fa99e0fa6ef9a1e2977e53d6e9d093782d38f509`
+- **Last Modified:** `2026-12-26T08:59:08-05:00`
+- **SHA-256:** `854636e98c7b9ff5b2d487de02d0928adfcf0baf5f7fb83ae1e9b1ecb34496e1`
 
 ## Exported Symbols & API
 - `MAX_PACK_BYTES`

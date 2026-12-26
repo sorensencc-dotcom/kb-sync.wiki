@@ -1690,7 +1690,7 @@
       "sha256": "dd7537b359a627fe6a328183a29cc7ae1b35d859ecc79843c3aaa63dd17cc467"
     },
     "entities/kb-sync--core-nlm-chunker.mjs--e319568a.md": {
-      "sha256": "45b1b0f44412d77df1a4aad6888bb1e136a561edf6db0ff00a37d8bf5ae10082"
+      "sha256": "2df24b438be6450408fabb108f5e52af80078f6a82aed515b70763724d0d6b7d"
     },
     "entities/kb-sync--core-notebook-manifest.mjs--fc63691c.md": {
       "sha256": "e3641d38f620a9c3d601a6c9849f4594ab21c2c4c8c93cc6de2f7d9453fbddc2"
@@ -2053,7 +2053,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "entities/kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "25c6ef1addbe2f5deea82c1353f41184e6b421ab3f8e3fd96fc90895525a73e6"
+      "sha256": "d0cac16ba67292e91a6b3f689d20398d2599480d789ce1eb39f7c65b1e2d8957"
     },
     "entities/kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "c8bb37fcfd64ece5eb0a0a6c3bbffa023be775802aa23ea43db9ff865fa2f10f"
@@ -3868,7 +3868,7 @@
       "sha256": "46ea599dca75f84212d41bcf28c319e8acad759ed2b6672c792b9ea9376b2480"
     },
     "index-research.md": {
-      "sha256": "3e20fced06db4e1ba4a8c63f8672a302b61ca4e9b1da413e5c32940b0eadf85b"
+      "sha256": "5fc41798279e607e8fa0e768576de4a365dff8cd728d1f8a6c33b6d3e6c88956"
     },
     "index-source.md": {
       "sha256": "331b39b308cc4749883aec4503814eac40b2683992cfc3f8f6e3d014693980b6"
@@ -3976,7 +3976,7 @@
       "sha256": "dd7537b359a627fe6a328183a29cc7ae1b35d859ecc79843c3aaa63dd17cc467"
     },
     "kb-sync--core-nlm-chunker.mjs--e319568a.md": {
-      "sha256": "45b1b0f44412d77df1a4aad6888bb1e136a561edf6db0ff00a37d8bf5ae10082"
+      "sha256": "2df24b438be6450408fabb108f5e52af80078f6a82aed515b70763724d0d6b7d"
     },
     "kb-sync--core-notebook-manifest.mjs--fc63691c.md": {
       "sha256": "e3641d38f620a9c3d601a6c9849f4594ab21c2c4c8c93cc6de2f7d9453fbddc2"
@@ -4339,7 +4339,7 @@
       "sha256": "a084bb4a43ddcfbf76ecf6d9c18ecb90eaf5ae54377fcf114001a2c9fa128f55"
     },
     "kb-sync--scripts-consolidate-pack.mjs--2d0ade00.md": {
-      "sha256": "25c6ef1addbe2f5deea82c1353f41184e6b421ab3f8e3fd96fc90895525a73e6"
+      "sha256": "d0cac16ba67292e91a6b3f689d20398d2599480d789ce1eb39f7c65b1e2d8957"
     },
     "kb-sync--scripts-cross-audit.mjs--8ed640dc.md": {
       "sha256": "c8bb37fcfd64ece5eb0a0a6c3bbffa023be775802aa23ea43db9ff865fa2f10f"
